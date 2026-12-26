@@ -44,6 +44,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "6bc1e20fed12",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "En primavera hace buen tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_08237698",
+    "it": "In primavera fa bel tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "2ec513bdbab0",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -214,6 +226,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "17fb473d0bb5",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Solo tengo diez euros.",
+    "es_author": "IA (Claude)",
+    "id": "a_2e2ce6bb",
+    "it": "Ho solo dieci euro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "d44f8f23f3c2",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -233,6 +257,18 @@
     "es_author": "IA (Claude)",
     "id": "a_397aca59",
     "it": "Compro un quaderno in cartoleria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "2afcea0c3394",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Ana tiene veintitrés años.",
+    "es_author": "IA (Claude)",
+    "id": "a_3bfa7db7",
+    "it": "Ana ha ventitré anni.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -317,6 +353,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4634b3005865",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Quisiera un descuento, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "a_46427f4e",
+    "it": "Vorrei uno sconto, per favore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "9665e85be5a5",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -324,6 +372,18 @@
     "es_author": "IA (Claude)",
     "id": "a_530afabf",
     "it": "È il secondo giorno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "91de3ebbbaeb",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¡Tienes tantos amigos!",
+    "es_author": "IA (Claude)",
+    "id": "a_596b3251",
+    "it": "Hai tanti amici!",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -388,6 +448,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "70ef6e16f89b",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Hay veintiocho estudiantes.",
+    "es_author": "IA (Claude)",
+    "id": "a_6d809bfd",
+    "it": "Ci sono ventotto studenti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d83777cccff0",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Tengo veintiún años.",
+    "es_author": "IA (Claude)",
+    "id": "a_6de81434",
+    "it": "Ho ventuno anni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "fd5d391ed196",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -422,6 +506,18 @@
     "es_author": "IA (Claude)",
     "id": "a_71e27452",
     "it": "Tanti auguri, Anna!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "499bf743c631",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "En la montaña hace mal tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_79fd7b1b",
+    "it": "In montagna fa brutto tempo.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -505,6 +601,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "00baf15af00d",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¿Me da dos cafés, por favor? (usted)",
+    "es_author": "IA (Claude)",
+    "id": "a_93691cd8",
+    "it": "Mi dà due caffè, per favore?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "bb66e0179965",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -512,6 +620,18 @@
     "es_author": "IA (Claude)",
     "id": "a_9b386613",
     "it": "Buongiorno, professoressa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "800e3fd158be",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Hay niebla y hace frío.",
+    "es_author": "IA (Claude)",
+    "id": "a_9e645dbd",
+    "it": "C'è nebbia e fa freddo.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -561,6 +681,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "fb492344113c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Hoy hace mal tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_a44798e6",
+    "it": "Oggi fa brutto tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "La macelleria il lunedì è chiusa.",
       "La macelleria è chiusa di lunedì.",
@@ -592,6 +724,30 @@
     "es_author": "IA (Claude)",
     "id": "a_a93990ce",
     "it": "La gelateria è vicino alla piazza.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "f031b46879d9",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Hoy hay nubes negras.",
+    "es_author": "IA (Claude)",
+    "id": "a_abba0bb8",
+    "it": "Oggi ci sono nuvole nere.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c1cbde2149c7",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¿Me da una botella de agua? (usted)",
+    "es_author": "IA (Claude)",
+    "id": "a_b09f80d0",
+    "it": "Mi dà una bottiglia d'acqua?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -2619,6 +2775,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "59354e0231f2",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánto cuestan las galletas?",
+    "es_author": "IA (Claude)",
+    "id": "s_10691429",
+    "it": "Quanto costano i biscotti?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10691429",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "0aa41123e789",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -2640,6 +2808,18 @@
     "it": "Questi sono i miei nonni.",
     "license": "CC BY 2.0 FR",
     "source_id": "10696845",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4504bb65e5ad",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuáles habitaciones están libres?",
+    "es_author": "IA (Claude)",
+    "id": "s_10703154",
+    "it": "Quali stanze sono libere?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10703154",
     "translation_kind": "llm"
   },
   {
@@ -2674,6 +2854,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1071896",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "396bc96ffb29",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánto es el alquiler de esta habitación?",
+    "es_author": "IA (Claude)",
+    "id": "s_1073098",
+    "it": "Quant'è l'affitto per questa stanza?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1073098",
+    "translation_kind": "llm"
   },
   {
     "audio": "8b875d376527",
@@ -2957,6 +3149,18 @@
     "it": "Partiamo l'undici giugno.",
     "license": "CC BY 2.0 FR",
     "source_id": "10814750",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "74db85bbf073",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengo demasiadas cosas que hacer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1081780",
+    "it": "Ho troppe cose da fare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1081780",
     "translation_kind": "llm"
   },
   {
@@ -4188,6 +4392,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7f38f2b17dbf",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Hay sol y hace calor.",
+    "es_author": "IA (Claude)",
+    "id": "s_11157453",
+    "it": "C'è il sole e fa caldo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11157453",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Nuotiamo a luglio."
     ],
@@ -4376,6 +4592,18 @@
     "it": "Questo libro contiene quaranta fotografie.",
     "license": "CC BY 2.0 FR",
     "source_id": "11225996",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "dbbd158e183c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Es un buen libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_11226135",
+    "it": "È un buon libro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11226135",
     "translation_kind": "llm"
   },
   {
@@ -5486,6 +5714,31 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8c35b203f8cc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él bebe demasiada cerveza.",
+    "es_author": "IA (Claude)",
+    "id": "s_11711836",
+    "it": "Beve troppa birra.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11711836",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "13862f375222",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Los tomates son rojos.",
+    "es_author": "Adelpa",
+    "es_source_id": "12686896",
+    "id": "s_11712832",
+    "it": "I pomodori sono rossi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11712832",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Coltiva i pomodori nel suo giardino.",
       "Nel suo giardino coltiva pomodori.",
@@ -5647,6 +5900,18 @@
     "it": "Come si chiama quell'uccello?",
     "license": "CC BY 2.0 FR",
     "source_id": "1176187",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e06870052c7e",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "¿De quién es esta billetera?",
+    "es_author": "IA (Claude)",
+    "id": "s_11766744",
+    "it": "Di chi è questo portafoglio?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11766744",
     "translation_kind": "llm"
   },
   {
@@ -7391,6 +7656,19 @@
     "it": "Quest'orologio è rotto.",
     "license": "CC BY 2.0 FR",
     "source_id": "1254484",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "2d4a818b82ba",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánto cuesta una manzana?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1502211",
+    "id": "s_1254516",
+    "it": "Quanto costa una mela?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1254516",
     "translation_kind": "direct"
   },
   {
@@ -9732,6 +10010,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5056b3e7b52f",
+    "author": "Adelpa",
+    "cefr_estimate": "A1",
+    "es": "Tengo dolor de estómago.",
+    "es_author": "IA (Claude)",
+    "id": "s_13229286",
+    "it": "Ho mal di stomaco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13229286",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Abitiamo qui da luglio."
     ],
@@ -10373,6 +10663,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "a18a9e514ba8",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánto cuestan las manzanas?",
+    "es_author": "IA (Claude)",
+    "id": "s_13322762",
+    "it": "Quanto costano le mele?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13322762",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "La lettera è nella busta.",
       "La lettera è dentro alla busta."
@@ -10591,6 +10893,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "13381185",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "8e2fbd4d56ed",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengo demasiados libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_13381439",
+    "it": "Ho troppi libri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13381439",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -11097,6 +11411,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1160735e60db",
+    "author": "riccioberto",
+    "cefr_estimate": "A1",
+    "es": "¿Cuál perro es el tuyo?",
+    "es_author": "IA (Claude)",
+    "id": "s_1369321",
+    "it": "Quale cane è il tuo?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1369321",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sei uscita ieri sera?"
     ],
@@ -11530,6 +11856,18 @@
     "it": "Loro guardano la TV?",
     "license": "CC BY 2.0 FR",
     "source_id": "14002417",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "065d1d130756",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengo el pelo gris.",
+    "es_author": "IA (Claude)",
+    "id": "s_14003857",
+    "it": "Ho i capelli grigi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14003857",
     "translation_kind": "llm"
   },
   {
@@ -12233,6 +12571,18 @@
     "it": "È la mia vita.",
     "license": "CC BY 2.0 FR",
     "source_id": "1461867",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "eadb3009afe4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Menos mal que hay sol.",
+    "es_author": "IA (Claude)",
+    "id": "s_1465885",
+    "it": "Per fortuna che c'è il sole.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1465885",
     "translation_kind": "llm"
   },
   {
@@ -13045,7 +13395,10 @@
   {
     "alt_ia": [
       "Sai cosa significa questo?",
-      "Sai che cosa vuol dire questo?"
+      "Sai che cosa vuol dire questo?",
+      "Sai che vuol dire questo?",
+      "Sai che significa questo?",
+      "Sai che cosa significa questo?"
     ],
     "audio": "c0915139223e",
     "author": "Guybrush88",
@@ -13151,6 +13504,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4aee5d5061ee",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuál prefieres?",
+    "es_author": "IA (Claude)",
+    "id": "s_1529372",
+    "it": "Quale preferisci?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1529372",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "42912f2c2857",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -13207,6 +13572,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1536305",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "0b115bbb923a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Los lentes de sol cuestan veinte euros.",
+    "es_author": "IA (Claude)",
+    "id": "s_1538317",
+    "it": "Gli occhiali da sole costano venti euro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1538317",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -13347,6 +13724,18 @@
     "it": "Per favore, restate seduti.",
     "license": "CC BY 2.0 FR",
     "source_id": "1543232",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "25ae81dcda54",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Me puede hacer un descuento? (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1543486",
+    "it": "Mi può fare uno sconto?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1543486",
     "translation_kind": "llm"
   },
   {
@@ -16801,6 +17190,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "5b16dce6d3a7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Esos son para mí?",
+    "es_author": "IA (Claude)",
+    "id": "s_2003290",
+    "it": "Quelli sono per me?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2003290",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Adesso è pronto.",
       "Ora è pronto."
@@ -18754,6 +19155,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "267998ace464",
+    "author": "Zaghawa",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánto cuesta el boleto?",
+    "es_author": "IA (Claude)",
+    "id": "s_2272543",
+    "it": "Quanto costa il biglietto?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2272543",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Bevo alcolici.",
       "Io bevo alcolici.",
@@ -18797,6 +19210,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2286944",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "05ac712e60f0",
+    "author": "hitori37",
+    "cefr_estimate": "A1",
+    "es": "¿Dónde está mi billetera?",
+    "es_author": "IA (Claude)",
+    "id": "s_2286948",
+    "it": "Dov'è il mio portafoglio?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2286948",
+    "translation_kind": "llm"
   },
   {
     "audio": "26c75d2e40a4",
@@ -19000,6 +19425,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "5ca7bfbb2273",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Me gusta cuando nieva.",
+    "es_author": "IA (Claude)",
+    "id": "s_2377710",
+    "it": "Mi piace quando nevica.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2377710",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "A me la tua cravatta piace.",
       "La tua cravatta mi piace.",
@@ -19199,6 +19636,18 @@
     "it": "Io so che John è onesto.",
     "license": "CC BY 2.0 FR",
     "source_id": "2411939",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "553ce4b912a6",
+    "author": "rodolfo333",
+    "cefr_estimate": "A1",
+    "es": "Hay dos mil libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_2415119",
+    "it": "Ci sono duemila libri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2415119",
     "translation_kind": "llm"
   },
   {
@@ -19631,6 +20080,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2455002",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "dc0cf943c386",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Mira esas nubes.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1538185",
+    "id": "s_2455629",
+    "it": "Guarda quelle nuvole.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2455629",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -23305,6 +23767,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e8d4034cb390",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Quieres pagar en efectivo?",
+    "es_author": "IA (Claude)",
+    "id": "s_2793049",
+    "it": "Vuoi pagare in contanti?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2793049",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Come ti chiami tu?"
     ],
@@ -25040,6 +25514,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f8e7dc378975",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Me duele el estómago.",
+    "es_author": "tatoerique",
+    "es_source_id": "346304",
+    "id": "s_2966381",
+    "it": "Mi fa male lo stomaco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2966381",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sto a casa di mia zia.",
       "Sono a casa di mia zia.",
@@ -26352,6 +26839,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "934df8f3caa1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hoy hace buen tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3158210",
+    "it": "Fa un bel tempo oggi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3158210",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e777f26f0fa6",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -26491,6 +26990,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3174024",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "d45cc2de2093",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él tiene tantos libros de historia.",
+    "es_author": "IA (Claude)",
+    "id": "s_3175513",
+    "it": "Ha tanti libri di storia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3175513",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -26634,6 +27145,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3202879",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "16f94fa4331b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hay niebla.",
+    "es_author": "IA (Claude)",
+    "id": "s_3218919",
+    "it": "C'è nebbia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3218919",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -27470,6 +27993,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d7feac47929f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Esos son míos.",
+    "es_author": "IA (Claude)",
+    "id": "s_3323167",
+    "it": "Quelli sono miei.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3323167",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4ea7acd7cb13",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Esas son mías.",
+    "es_author": "IA (Claude)",
+    "id": "s_3323168",
+    "it": "Quelle sono mie.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3323168",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "6904680ee751",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -27720,6 +28267,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3349173",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e35f8b07c5f7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Vas a hacer las compras todos los días?",
+    "es_author": "IA (Claude)",
+    "id": "s_3349344",
+    "it": "Vai a fare la spesa ogni giorno?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3349344",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -30091,6 +30650,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "7515352885be",
+    "author": "martin",
+    "cefr_estimate": "A1",
+    "es": "¿Cuántos años tiene ese perro?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1552562",
+    "id": "s_357983",
+    "it": "Quanti anni ha quel cane?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "357983",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "70c2c767e561",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -30100,6 +30672,18 @@
     "it": "Io vedo Dana e Corina.",
     "license": "CC BY 2.0 FR",
     "source_id": "3580504",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1eb5dade739b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella tiene dos mil libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_3582020",
+    "it": "Ha duemila libri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3582020",
     "translation_kind": "llm"
   },
   {
@@ -32203,6 +32787,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "be1644feaa01",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "No hay nubes en el cielo.",
+    "es_author": "IA (Claude)",
+    "id": "s_375029",
+    "it": "Non ci sono nuvole in cielo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "375029",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "a2054e8c9d17",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -32595,6 +33191,18 @@
     "it": "Il computer è nuovo.",
     "license": "CC BY 2.0 FR",
     "source_id": "376577",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4bfad32e4bbb",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Este video es aburrido.",
+    "es_author": "IA (Claude)",
+    "id": "s_376596",
+    "it": "Questo video è noioso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "376596",
     "translation_kind": "llm"
   },
   {
@@ -33719,6 +34327,21 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Mi fa male la testa."
+    ],
+    "audio": "6d1cdd5c28b5",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Tengo dolor de cabeza.",
+    "es_author": "IA (Claude)",
+    "id": "s_380234",
+    "it": "Ho mal di testa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "380234",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Vado a scuola per imparare."
     ],
@@ -33768,6 +34391,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "380667",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "c297df3e5d11",
+    "author": "ver",
+    "cefr_estimate": "A1",
+    "es": "Hoy nieva.",
+    "es_author": "IA (Claude)",
+    "id": "s_380929",
+    "it": "Oggi nevica.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "380929",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -34696,6 +35331,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "386850",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "3f9a59980270",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy un buen padre.",
+    "es_author": "IA (Claude)",
+    "id": "s_3869817",
+    "it": "Sono un buon padre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3869817",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -37484,6 +38131,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ebf0052092d5",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Las manzanas son rojas.",
+    "es_author": "Shishir",
+    "es_source_id": "540313",
+    "id": "s_430078",
+    "it": "Le mele sono rosse.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "430078",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sto arrivando."
     ],
@@ -37884,6 +38544,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "439940",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "2b523ab9f690",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Podemos pagar en efectivo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4400030",
+    "it": "Possiamo pagare in contanti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4400030",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -39186,6 +39858,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2e0fd488da71",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Voy todas las mañanas a hacer las compras.",
+    "es_author": "IA (Claude)",
+    "id": "s_4555",
+    "it": "Vado ogni mattina a fare la spesa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4555",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Scendete!",
       "Scendete qui!",
@@ -40320,6 +41004,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3df9b9f50e4f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Esta habitación está en alquiler.",
+    "es_author": "IA (Claude)",
+    "id": "s_4739757",
+    "it": "Questa stanza è in affitto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4739757",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8596d70f5238",
     "author": "gina",
     "cefr_estimate": "A1",
@@ -40473,6 +41169,18 @@
     "it": "Non c'è nessun pericolo.",
     "license": "CC BY 2.0 FR",
     "source_id": "4766467",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "81e83d79b3e7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ellos van a hacer las compras.",
+    "es_author": "IA (Claude)",
+    "id": "s_4782244",
+    "it": "Vanno a fare la spesa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4782244",
     "translation_kind": "llm"
   },
   {
@@ -40876,6 +41584,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2ad8418f22e9",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Afuera llueve.",
+    "es_author": "IA (Claude)",
+    "id": "s_493642",
+    "it": "Fuori piove.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "493642",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c2c82147889e",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -41110,6 +41830,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "499912",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "2dda068bb629",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánta torta puedes comer?",
+    "es_author": "IA (Claude)",
+    "id": "s_5007302",
+    "it": "Quanta torta puoi mangiare?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5007302",
+    "translation_kind": "llm"
   },
   {
     "audio": "65235d90da1d",
@@ -44319,6 +45051,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a0cb884c49ba",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tienes un perro hermoso.",
+    "es_author": "IA (Claude)",
+    "id": "s_5651359",
+    "it": "Hai un bel cane.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5651359",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "726a947fa29e",
     "author": "dnnywld",
     "cefr_estimate": "A1",
@@ -44357,6 +45101,18 @@
     "it": "La minestra è densa.",
     "license": "CC BY 2.0 FR",
     "source_id": "5665851",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "133db63f542d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuáles son tus planes?",
+    "es_author": "IA (Claude)",
+    "id": "s_5673282",
+    "it": "Quali sono i tuoi piani?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5673282",
     "translation_kind": "llm"
   },
   {
@@ -44487,6 +45243,18 @@
     "it": "Sto cenando ora.",
     "license": "CC BY 2.0 FR",
     "source_id": "5692705",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4b9ad8aafc8a",
+    "author": "bruno_b",
+    "cefr_estimate": "A1",
+    "es": "¿Cuántos amigos tienes?",
+    "es_author": "IA (Claude)",
+    "id": "s_569293",
+    "it": "Quanti amici hai?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "569293",
     "translation_kind": "llm"
   },
   {
@@ -45355,6 +46123,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "9052fe6920c6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Esas flores son hermosas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5953849",
+    "it": "Quei fiori sono belli.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5953849",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "54345a4816fa",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -45567,6 +46347,19 @@
     "it": "Quante dita ha la mano?",
     "license": "CC BY 2.0 FR",
     "source_id": "6021598",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "4389292e7f21",
+    "author": "Valdast",
+    "cefr_estimate": "A1",
+    "es": "No me duele nada.",
+    "es_author": "Adelpa",
+    "es_source_id": "6021267",
+    "id": "s_6021602",
+    "it": "Non mi fa male niente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6021602",
     "translation_kind": "direct"
   },
   {
@@ -46530,6 +47323,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "631232",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "23cd7e45a145",
+    "author": "bruno_b",
+    "cefr_estimate": "A1",
+    "es": "Estas manzanas son grandes.",
+    "es_author": "IA (Claude)",
+    "id": "s_632017",
+    "it": "Queste mele sono grandi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "632017",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -48618,6 +49423,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5822283d394e",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "El cuarto mes se llama abril.",
+    "es_author": "hayastan",
+    "es_source_id": "1251487",
+    "id": "s_691868",
+    "it": "Il quarto mese si chiama aprile.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "691868",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "La Luna gira attorno alla Terra."
     ],
@@ -49156,6 +49974,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7bad5752c697",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuánta agua tienes?",
+    "es_author": "IA (Claude)",
+    "id": "s_7037979",
+    "it": "Quanta acqua hai?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7037979",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8806912139ee",
     "author": "Heracleum",
     "cefr_estimate": "A1",
@@ -49165,6 +49995,30 @@
     "it": "Dimmi quale vuoi.",
     "license": "CC BY 2.0 FR",
     "source_id": "704072",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "49cee8acd766",
+    "author": "Heracleum",
+    "cefr_estimate": "A1",
+    "es": "Quiero esa bolsa.",
+    "es_author": "IA (Claude)",
+    "id": "s_704153",
+    "it": "Voglio quella borsa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "704153",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bd1f233023d5",
+    "author": "Heracleum",
+    "cefr_estimate": "A1",
+    "es": "¿Cuántas manzanas quieres?",
+    "es_author": "IA (Claude)",
+    "id": "s_704201",
+    "it": "Quante mele vuoi?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "704201",
     "translation_kind": "llm"
   },
   {
@@ -49859,6 +50713,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f52708f50d2f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estos perros son grandes.",
+    "es_author": "Shishir",
+    "es_source_id": "503578",
+    "id": "s_716053",
+    "it": "Questi cani sono grandi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "716053",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "6080e2da9801",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -50159,6 +51026,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "723305",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "3efc563665e3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hay viento.",
+    "es_author": "IA (Claude)",
+    "id": "s_724396",
+    "it": "C'è vento.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "724396",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -51232,6 +52111,18 @@
     "it": "Siete già a casa?",
     "license": "CC BY 2.0 FR",
     "source_id": "7716415",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bed155540448",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Tengo dolor de garganta.",
+    "es_author": "IA (Claude)",
+    "id": "s_772644",
+    "it": "Ho mal di gola.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "772644",
     "translation_kind": "llm"
   },
   {
@@ -52526,6 +53417,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "e29f6256ceb8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cuál es el problema?",
+    "es_author": "Shishir",
+    "es_source_id": "574334",
+    "id": "s_833643",
+    "it": "Qual è il problema?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "833643",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Posso fare alcune domande?",
       "Posso fare delle domande?",
@@ -53701,6 +54605,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "1441b1090918",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Nunca pago en efectivo.",
+    "es_author": "IA (Claude)",
+    "id": "s_8785404",
+    "it": "Non pago mai in contanti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8785404",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "57d04f1fb14d",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -53731,6 +54647,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "878860",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "de19a1a9e97b",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Las nubes son grises.",
+    "es_author": "IA (Claude)",
+    "id": "s_8793998",
+    "it": "Le nuvole sono grigie.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8793998",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -54499,6 +55427,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3529652e3147",
+    "author": "riccioberto",
+    "cefr_estimate": "A1",
+    "es": "Me duele el hombro.",
+    "es_author": "Shishir",
+    "es_source_id": "900776",
+    "id": "s_914298",
+    "it": "Mi fa male la spalla.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "914298",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "b8e28eb4d3d9",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -55142,14 +56083,13 @@
     "audio": "41ea359e1860",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿En dónde puedo encontrar una cabina telefónica?",
-    "es_author": "marcelostockle",
-    "es_source_id": "1854903",
+    "es": "¿Dónde puedo encontrar una cabina telefónica?",
+    "es_author": "IA (Claude)",
     "id": "s_955459",
     "it": "Dove posso trovare una cabina telefonica?",
     "license": "CC BY 2.0 FR",
     "source_id": "955459",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "7ec4482f6624",
@@ -57869,6 +58809,18 @@
     "es_author": "IA (Claude)",
     "id": "a_49cb1742",
     "it": "Sono d'accordo, la lezione è utile.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0cdde1c025f9",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "No logro subir las fotos.",
+    "es_author": "IA (Claude)",
+    "id": "a_4ac65c40",
+    "it": "Non riesco a caricare le foto.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61961,6 +62913,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4c3e37dd5395",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Puedes cargar tu teléfono ahí.",
+    "es_author": "IA (Claude)",
+    "id": "s_10696829",
+    "it": "Puoi caricare il tuo telefono lì.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10696829",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Se siete in pericolo, urlate \"AIUTO!\".",
       "Gridate \"AIUTO!\" se siete in pericolo."
@@ -63193,6 +64157,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "72c6cc31a155",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "Subimos a la torre.",
+    "es_author": "IA (Claude)",
+    "id": "s_11221278",
+    "it": "Saliamo sulla torre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11221278",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "bab0d8ce278a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -63546,6 +64522,18 @@
     "it": "Non parlare in classe.",
     "license": "CC BY 2.0 FR",
     "source_id": "11352416",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0ae6577790f9",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "¿Cuándo se espera la llegada del próximo tren?",
+    "es_author": "IA (Claude)",
+    "id": "s_11353383",
+    "it": "Quando è previsto l'arrivo del prossimo treno?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11353383",
     "translation_kind": "llm"
   },
   {
@@ -65490,6 +66478,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "522c8aad8c8d",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "Él fue a la tienda.",
+    "es_author": "IA (Claude)",
+    "id": "s_1243680",
+    "it": "È andato al negozio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1243680",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c6d4eaf0ce4d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -67006,6 +68006,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1329353",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "1bd6bd66fc5b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Me encanta el caldo!",
+    "es_author": "IA (Claude)",
+    "id": "s_13297414",
+    "it": "Amo il brodo!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13297414",
+    "translation_kind": "llm"
   },
   {
     "audio": "a9b69b0a7410",
@@ -68875,6 +69887,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "3486ebd0e814",
+    "author": "marco87",
+    "cefr_estimate": "A2",
+    "es": "El teatro es aburrido.",
+    "es_author": "marco87",
+    "es_source_id": "1490004",
+    "id": "s_1490002",
+    "it": "Il teatro è noioso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1490002",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Là si mangia molto bene.",
       "Si mangia molto bene lì.",
@@ -70531,6 +71556,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "81dca420b106",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy calculando mi sueldo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1664457",
+    "it": "Sto calcolando il mio stipendio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1664457",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lei non ci pensi troppo.",
       "Non ci pensi tanto.",
@@ -71148,6 +72185,12 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Potrei sbagliarmi.",
+      "Io potrei sbagliarmi.",
+      "Potrei essermi sbagliato.",
+      "Potrei essermi sbagliata."
+    ],
     "audio": "c0c291e70582",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -72073,6 +73116,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1996695",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "9278651d9a35",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Detén el auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_1996834",
+    "it": "Ferma la macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1996834",
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -73107,6 +74162,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2161313",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "bee67cad96a7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿No estás feliz de estar jubilado?",
+    "es_author": "IA (Claude)",
+    "id": "s_2162042",
+    "it": "Non sei felice di essere in pensione?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2162042",
+    "translation_kind": "llm"
   },
   {
     "audio": "e91aa9778239",
@@ -75844,7 +76911,9 @@
   },
   {
     "alt_ia": [
-      "Aveva ragione dopotutto."
+      "Aveva ragione dopotutto.",
+      "Avevo ragione dopo tutto.",
+      "Avevo ragione dopotutto."
     ],
     "audio": "434c27358013",
     "author": "Guybrush88",
@@ -76488,6 +77557,18 @@
     "it": "Se siete libere, datemi una mano.",
     "license": "CC BY 2.0 FR",
     "source_id": "2757926",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "11af38d22d93",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ken está esperando la llegada del tren.",
+    "es_author": "IA (Claude)",
+    "id": "s_2760765",
+    "it": "Ken sta aspettando l'arrivo del treno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2760765",
     "translation_kind": "llm"
   },
   {
@@ -81965,6 +83046,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8bfd11330a8e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy contento con mi sueldo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3757596",
+    "it": "Sono contento del mio stipendio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3757596",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7e04907918d0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -82304,6 +83397,18 @@
     "it": "Chiuda la finestra, per favore.",
     "license": "CC BY 2.0 FR",
     "source_id": "3778847",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "6fb31e93a743",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tengo que subir a este tren.",
+    "es_author": "IA (Claude)",
+    "id": "s_3779013",
+    "it": "Devo salire su questo treno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3779013",
     "translation_kind": "llm"
   },
   {
@@ -87389,7 +88494,8 @@
       "L'ho vista mentre attraversava la via.",
       "L'ho vista che attraversava la strada.",
       "Mentre attraversava la strada l'ho vista.",
-      "L'ho vista mentre stava attraversando la strada."
+      "L'ho vista mentre stava attraversando la strada.",
+      "L'ho vista mentre attraversavo la strada."
     ],
     "audio": "61b01ad00274",
     "author": "Guybrush88",
@@ -90119,6 +91225,18 @@
     "it": "È stato un sogno?",
     "license": "CC BY 2.0 FR",
     "source_id": "5688443",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4aabbb3d5ee4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Es un viaje largo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5692460",
+    "it": "È un lungo viaggio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5692460",
     "translation_kind": "llm"
   },
   {
@@ -93978,6 +95096,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "504ff6882f13",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Calienta medio litro de caldo.",
+    "es_author": "IA (Claude)",
+    "id": "s_7037834",
+    "it": "Scalda mezzo litro di brodo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7037834",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Puoi restare qui se vuoi.",
       "Se vuoi, puoi restare qui."
@@ -96387,6 +97517,18 @@
     "it": "Se puoi, vieni con noi.",
     "license": "CC BY 2.0 FR",
     "source_id": "814053",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "155899c3c16e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Ya has firmado el contrato?",
+    "es_author": "IA (Claude)",
+    "id": "s_8164114",
+    "it": "Hai già firmato il contratto?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8164114",
     "translation_kind": "llm"
   },
   {
@@ -100005,7 +101147,7 @@
     "audio": "c600edd5699b",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
-    "es": "Haría mejor en volver al trabajo.",
+    "es": "Yo haría mejor en volver al trabajo.",
     "es_author": "IA (Claude)",
     "id": "s_2738144",
     "it": "Io farei meglio a tornare al lavoro.",

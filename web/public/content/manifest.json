@@ -533,7 +533,7 @@
     "ERR_VOC_AGGETTIVI": {
       "capsule": true,
       "reason": null,
-      "usable": 41
+      "usable": 49
     },
     "ERR_VOC_ANIMALI": {
       "capsule": true,
@@ -578,12 +578,12 @@
     "ERR_VOC_CLIMA": {
       "capsule": true,
       "reason": null,
-      "usable": 35
+      "usable": 51
     },
     "ERR_VOC_COLORI": {
       "capsule": true,
       "reason": null,
-      "usable": 33
+      "usable": 37
     },
     "ERR_VOC_COMUNICAZIONE": {
       "capsule": true,
@@ -608,17 +608,17 @@
     "ERR_VOC_CULTURA": {
       "capsule": true,
       "reason": null,
-      "usable": 57
+      "usable": 59
     },
     "ERR_VOC_DENARO": {
       "capsule": true,
       "reason": null,
-      "usable": 54
+      "usable": 73
     },
     "ERR_VOC_DIMOSTRATIVI": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 53
     },
     "ERR_VOC_DIREZIONI": {
       "capsule": true,
@@ -628,17 +628,17 @@
     "ERR_VOC_EMOZIONI": {
       "capsule": true,
       "reason": null,
-      "usable": 159
+      "usable": 161
     },
     "ERR_VOC_FALSI_CASA": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 55
     },
     "ERR_VOC_FALSI_CITTA": {
       "capsule": true,
       "reason": null,
-      "usable": 60
+      "usable": 65
     },
     "ERR_VOC_FAMILIA": {
       "capsule": true,
@@ -653,17 +653,17 @@
     "ERR_VOC_IGIENE": {
       "capsule": true,
       "reason": null,
-      "usable": 42
+      "usable": 44
     },
     "ERR_VOC_IMPIEGO": {
       "capsule": true,
       "reason": null,
-      "usable": 83
+      "usable": 86
     },
     "ERR_VOC_INTERROG": {
       "capsule": true,
       "reason": null,
-      "usable": 32
+      "usable": 44
     },
     "ERR_VOC_LAVORO": {
       "capsule": true,
@@ -688,7 +688,7 @@
     "ERR_VOC_NUMERI": {
       "capsule": true,
       "reason": null,
-      "usable": 81
+      "usable": 86
     },
     "ERR_VOC_OGGETTI": {
       "capsule": true,
@@ -713,12 +713,12 @@
     "ERR_VOC_QUANTITA": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 57
     },
     "ERR_VOC_SALUTE": {
       "capsule": true,
       "reason": null,
-      "usable": 33
+      "usable": 39
     },
     "ERR_VOC_SALUTI": {
       "capsule": true,
@@ -743,7 +743,7 @@
     "ERR_VOC_TEMPO": {
       "capsule": true,
       "reason": null,
-      "usable": 86
+      "usable": 88
     },
     "ERR_VOC_TEMPOLIBERO": {
       "capsule": true,
@@ -763,12 +763,12 @@
     "ERR_VOC_VIAGGIO": {
       "capsule": true,
       "reason": null,
-      "usable": 65
+      "usable": 67
     },
     "ERR_VOC_VORREI": {
       "capsule": true,
       "reason": null,
-      "usable": 68
+      "usable": 70
     }
   },
   "item_files": {
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 4047,
-    "A2": 2991,
+    "A1": 4115,
+    "A2": 3006,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7217,
+    "llm-audit": 7300,
     "me": 24
   },
-  "sentences_used": 6618,
+  "sentences_used": 6711,
   "translation_kind": {
-    "direct": 2597,
-    "llm": 4021
+    "direct": 2608,
+    "llm": 4103
   }
 }

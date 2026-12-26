@@ -149,7 +149,9 @@ export function spanishSource(w: string, es: string, tongue?: TypicalCtx["tongue
 
 /** Todos los errores típicos de la frase, en el orden en que se leen. `ref`: la respuesta aceptada más parecida. */
 export function typicalErrors(said: string, ref: string, accepted: readonly string[], ctx: TypicalCtx = {}): Typical[] {
-  const a = wordsOf(said), b = wordsOf(ref), all = accepted.map(wordsOf), es = (ctx.es ?? "").toLowerCase().normalize("NFC"), out: Typical[] = [];
+  // «Sono la tosse» ante «Io ho la tosse»: el «io» que no hace falta corría las palabras de sitio y el error quedaba sin explicar.
+  const subject = /^(?:io|tu|lui|lei|noi|voi|loro)$/, bare = wordsOf(ref), silent = subject.test(bare[0] ?? "") && bare.length === wordsOf(said).length + 1 && !wordsOf(said).some((w) => subject.test(w));
+  const a = wordsOf(said), b = silent ? bare.slice(1) : bare, all = accepted.map(wordsOf), es = (ctx.es ?? "").toLowerCase().normalize("NFC"), out: Typical[] = [];
   if (!a.length || a.join(" ") === b.join(" ")) return out;
   const texts = all.map((x) => ` ${x.join(" ")} `), has = (...seq: string[]) => { const s = ` ${seq.join(" ")} `; return texts.some((t) => t.includes(s)); };
   const refHas = (re: RegExp) => b.some((w) => re.test(w)), right = ` ${b.join(" ")} `, mine = ` ${a.join(" ")} `;

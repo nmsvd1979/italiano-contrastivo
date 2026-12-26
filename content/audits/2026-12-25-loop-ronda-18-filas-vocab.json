@@ -1,0 +1,871 @@
+{
+ "_nota": "Formas y expresiones que la tabla de la regla enseña en las lecciones de vocabulario y que ningún ejercicio preguntaba (ronda 18). Las eligió y revisó una IA; las de «etiquetar» y «validar» son frases reales de Tatoeba (salvo las que ya eran de la app) y las de «nuevas» las escribió la IA porque no había una real. Ningún hablante nativo las revisó.",
+ "etiquetar": [
+  {
+   "id": "s_3613046",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Quanto costa questo vestito?",
+   "es": "¿Cuánto cuesta este vestido?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_6738414",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Piove da ieri.",
+   "es": "Llueve desde ayer.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_823826",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Non c'è vento oggi.",
+   "es": "Hoy no hay viento.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_357983",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quanti anni ha quel cane?",
+   "es": "¿Cuántos años tiene ese perro?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1207405",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quante sorelle hai?",
+   "es": "¿Cuántas hermanas tienes?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1369321",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quale cane è il tuo?",
+   "es": "¿Cuál perro es el tuyo?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1318413",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Qual è la parola?",
+   "es": "¿Cuál es la palabra?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_380234",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Ho mal di testa.",
+   "es": "Tengo dolor de cabeza.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_914298",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Mi fa male la spalla.",
+   "es": "Me duele el hombro.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_13220814",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Firmi il contratto.",
+   "es": "Firme el contrato.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_5167448",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "Ho i capelli lunghi.",
+   "es": "Tengo el pelo largo.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_634390",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "Vorrei un bicchiere d'acqua.",
+   "es": "Me gustaría un vaso de agua.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2749378",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "Questo è un bicchiere d'acqua.",
+   "es": "Esto es un vaso de agua.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_378139",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "Il negozio chiude alle sette.",
+   "es": "La tienda cierra a las siete.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1243680",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "È andato al negozio.",
+   "es": "Él fue a la tienda.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2516415",
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Vorrei un po' di gelato.",
+   "es": "Quisiera un poco de helado.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3318058",
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Vuoi un po' d'acqua?",
+   "es": "¿Quieres un poco de agua?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4427872",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Loro sono alti?",
+   "es": "¿Ellos son altos?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4427873",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Loro sono alte?",
+   "es": "¿Ellas son altas?",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_632017",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Queste mele sono grandi.",
+   "es": "Estas manzanas son grandes.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3009380",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Hai un bel sorriso.",
+   "es": "Tienes una linda sonrisa.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_430078",
+   "codigo": "ERR_VOC_COLORI",
+   "it": "Le mele sono rosse.",
+   "es": "Las manzanas son rojas.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_704153",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Voglio quella borsa.",
+   "es": "Quiero esa bolsa.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1851498",
+   "codigo": "ERR_VOC_TEMPO",
+   "it": "Sono all'ottavo piano.",
+   "es": "Estoy en el octavo piso.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "a_134879aa",
+   "codigo": "ERR_VOC_IGIENE",
+   "it": "I bambini si lavano i denti.",
+   "es": "Los niños se lavan los dientes.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1828200",
+   "codigo": "ERR_VOC_IGIENE",
+   "it": "Mi lavo i denti ogni mattina.",
+   "es": "Me cepillo los dientes cada mañana.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_376596",
+   "codigo": "ERR_VOC_EMOZIONI",
+   "it": "Questo video è noioso.",
+   "es": "Este video es aburrido.",
+   "auditoria": "misma-ia"
+  }
+ ],
+ "validar": [
+  {
+   "id": "s_1538317",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Gli occhiali da sole costano venti euro.",
+   "es": "Los lentes de sol cuestan veinte euros.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1254516",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Quanto costa una mela?",
+   "es": "¿Cuánto cuesta una manzana?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2272543",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Quanto costa il biglietto?",
+   "es": "¿Cuánto cuesta el boleto?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_13322762",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Quanto costano le mele?",
+   "es": "¿Cuánto cuestan las manzanas?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_10691429",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Quanto costano i biscotti?",
+   "es": "¿Cuánto cuestan las galletas?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2793049",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Vuoi pagare in contanti?",
+   "es": "¿Quieres pagar en efectivo?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_8785404",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Non pago mai in contanti.",
+   "es": "Nunca pago en efectivo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4400030",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Possiamo pagare in contanti.",
+   "es": "Podemos pagar en efectivo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1543486",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Mi può fare uno sconto?",
+   "es": "¿Me puede hacer un descuento? (usted)",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4782244",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Vanno a fare la spesa.",
+   "es": "Ellos van a hacer las compras.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3349344",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Vai a fare la spesa ogni giorno?",
+   "es": "¿Vas a hacer las compras todos los días?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4555",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Vado ogni mattina a fare la spesa.",
+   "es": "Voy todas las mañanas a hacer las compras.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1073098",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Quant'è l'affitto per questa stanza?",
+   "es": "¿Cuánto es el alquiler de esta habitación?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4739757",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Questa stanza è in affitto.",
+   "es": "Esta habitación está en alquiler.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2286948",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Dov'è il mio portafoglio?",
+   "es": "¿Dónde está mi billetera?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11766744",
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Di chi è questo portafoglio?",
+   "es": "¿De quién es esta billetera?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_493642",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Fuori piove.",
+   "es": "Afuera llueve.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_380929",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Oggi nevica.",
+   "es": "Hoy nieva.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2377710",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Mi piace quando nevica.",
+   "es": "Me gusta cuando nieva.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3158210",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Fa un bel tempo oggi.",
+   "es": "Hoy hace buen tiempo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1465885",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Per fortuna che c'è il sole.",
+   "es": "Menos mal que hay sol.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11157453",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "C'è il sole e fa caldo.",
+   "es": "Hay sol y hace calor.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_724396",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "C'è vento.",
+   "es": "Hay viento.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_375029",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Non ci sono nuvole in cielo.",
+   "es": "No hay nubes en el cielo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3218919",
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "C'è nebbia.",
+   "es": "Hay niebla.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_7037979",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quanta acqua hai?",
+   "es": "¿Cuánta agua tienes?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_5007302",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quanta torta puoi mangiare?",
+   "es": "¿Cuánta torta puedes comer?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_569293",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quanti amici hai?",
+   "es": "¿Cuántos amigos tienes?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_704201",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quante mele vuoi?",
+   "es": "¿Cuántas manzanas quieres?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1529372",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quale preferisci?",
+   "es": "¿Cuál prefieres?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_10703154",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quali stanze sono libere?",
+   "es": "¿Cuáles habitaciones están libres?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_5673282",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Quali sono i tuoi piani?",
+   "es": "¿Cuáles son tus planes?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_833643",
+   "codigo": "ERR_VOC_INTERROG",
+   "it": "Qual è il problema?",
+   "es": "¿Cuál es el problema?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_13229286",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Ho mal di stomaco.",
+   "es": "Tengo dolor de estómago.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_772644",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Ho mal di gola.",
+   "es": "Tengo dolor de garganta.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2966381",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Mi fa male lo stomaco.",
+   "es": "Me duele el estómago.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_6021602",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Non mi fa male niente.",
+   "es": "No me duele nada.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3779013",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Devo salire su questo treno.",
+   "es": "Tengo que subir a este tren.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11221278",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Saliamo sulla torre.",
+   "es": "Subimos a la torre.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1996834",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Ferma la macchina.",
+   "es": "Detén el auto.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_8164114",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Hai già firmato il contratto?",
+   "es": "¿Ya has firmado el contrato?",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_5692460",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "È un lungo viaggio.",
+   "es": "Es un viaje largo.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_7037834",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "Scalda mezzo litro di brodo.",
+   "es": "Calienta medio litro de caldo.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_13297414",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "it": "Amo il brodo!",
+   "es": "¡Me encanta el caldo!",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11711836",
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Beve troppa birra.",
+   "es": "Él bebe demasiada cerveza.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_13381439",
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Ho troppi libri.",
+   "es": "Tengo demasiados libros.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1081780",
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Ho troppe cose da fare.",
+   "es": "Tengo demasiadas cosas que hacer.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3175513",
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Ha tanti libri di storia.",
+   "es": "Él tiene tantos libros de historia.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_716053",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Questi cani sono grandi.",
+   "es": "Estos perros son grandes.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_5651359",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Hai un bel cane.",
+   "es": "Tienes un perro hermoso.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11226135",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "È un buon libro.",
+   "es": "Es un buen libro.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3869817",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "it": "Sono un buon padre.",
+   "es": "Soy un buen padre.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11712832",
+   "codigo": "ERR_VOC_COLORI",
+   "it": "I pomodori sono rossi.",
+   "es": "Los tomates son rojos.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_8793998",
+   "codigo": "ERR_VOC_COLORI",
+   "it": "Le nuvole sono grigie.",
+   "es": "Las nubes son grises.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_14003857",
+   "codigo": "ERR_VOC_COLORI",
+   "it": "Ho i capelli grigi.",
+   "es": "Tengo el pelo gris.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3323167",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Quelli sono miei.",
+   "es": "Esos son míos.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2003290",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Quelli sono per me?",
+   "es": "¿Esos son para mí?",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3323168",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Quelle sono mie.",
+   "es": "Esas son mías.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2455629",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Guarda quelle nuvole.",
+   "es": "Mira esas nubes.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_5953849",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Quei fiori sono belli.",
+   "es": "Esas flores son hermosas.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3582020",
+   "codigo": "ERR_VOC_NUMERI",
+   "it": "Ha duemila libri.",
+   "es": "Ella tiene dos mil libros.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2415119",
+   "codigo": "ERR_VOC_NUMERI",
+   "it": "Ci sono duemila libri.",
+   "es": "Hay dos mil libros.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1490002",
+   "codigo": "ERR_VOC_EMOZIONI",
+   "it": "Il teatro è noioso.",
+   "es": "El teatro es aburrido.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_10696829",
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "Puoi caricare il tuo telefono lì.",
+   "es": "Puedes cargar tu teléfono ahí.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2760765",
+   "codigo": "ERR_VOC_VIAGGIO",
+   "it": "Ken sta aspettando l'arrivo del treno.",
+   "es": "Ken está esperando la llegada del tren.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11353383",
+   "codigo": "ERR_VOC_VIAGGIO",
+   "it": "Quando è previsto l'arrivo del prossimo treno?",
+   "es": "¿Cuándo se espera la llegada del próximo tren?",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_3757596",
+   "codigo": "ERR_VOC_IMPIEGO",
+   "it": "Sono contento del mio stipendio.",
+   "es": "Estoy contento con mi sueldo.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1664457",
+   "codigo": "ERR_VOC_IMPIEGO",
+   "it": "Sto calcolando il mio stipendio.",
+   "es": "Estoy calculando mi sueldo.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_2162042",
+   "codigo": "ERR_VOC_IMPIEGO",
+   "it": "Non sei felice di essere in pensione?",
+   "es": "¿No estás feliz de estar jubilado?",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  }
+ ],
+ "nuevas": [
+  {
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Ho solo dieci euro.",
+   "es": "Solo tengo diez euros.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_DENARO",
+   "it": "Vorrei uno sconto, per favore.",
+   "es": "Quisiera un descuento, por favor.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "In primavera fa bel tempo.",
+   "es": "En primavera hace buen tiempo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Oggi fa brutto tempo.",
+   "es": "Hoy hace mal tiempo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "In montagna fa brutto tempo.",
+   "es": "En la montaña hace mal tiempo.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "Oggi ci sono nuvole nere.",
+   "es": "Hoy hay nubes negras.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CLIMA",
+   "it": "C'è nebbia e fa freddo.",
+   "es": "Hay niebla y hace frío.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_QUANTITA",
+   "it": "Hai tanti amici!",
+   "es": "¡Tienes tantos amigos!",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_NUMERI",
+   "it": "Ho ventuno anni.",
+   "es": "Tengo veintiún años.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_NUMERI",
+   "it": "Ana ha ventitré anni.",
+   "es": "Ana tiene veintitrés años.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_NUMERI",
+   "it": "Ci sono ventotto studenti.",
+   "es": "Hay veintiocho estudiantes.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_VORREI",
+   "it": "Mi dà una bottiglia d'acqua?",
+   "es": "¿Me da una botella de agua? (usted)",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_VORREI",
+   "it": "Mi dà due caffè, per favore?",
+   "es": "¿Me da dos cafés, por favor? (usted)",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "Non riesco a caricare le foto.",
+   "es": "No logro subir las fotos.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  }
+ ],
+ "quitar": [],
+ "espanol": [
+  {
+   "id": "s_955459",
+   "it": "Dove posso trovare una cabina telefonica?",
+   "es": "¿Dónde puedo encontrar una cabina telefónica?"
+  },
+  {
+   "id": "s_2738144",
+   "it": "Io farei meglio a tornare al lavoro.",
+   "es": "Yo haría mejor en volver al trabajo."
+  },
+  {
+   "id": "s_380234",
+   "it": "Ho mal di testa.",
+   "es": "Tengo dolor de cabeza."
+  },
+  {
+   "id": "s_1243680",
+   "it": "È andato al negozio.",
+   "es": "Él fue a la tienda."
+  }
+ ]
+}

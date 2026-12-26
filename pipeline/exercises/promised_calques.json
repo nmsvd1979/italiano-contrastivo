@@ -1440,6 +1440,48 @@
    "wrong": "Quei",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Quelli sono miei.",
+   "correct": "Quelli",
+   "wrong": "Quei",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quelli sono per me?",
+   "correct": "Quelli",
+   "wrong": "Quei",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quelle sono mie.",
+   "correct": "Quelle",
+   "wrong": "Quegli",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Guarda quelle nuvole.",
+   "correct": "quelle",
+   "wrong": "quei",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Voglio quella borsa.",
+   "correct": "quella",
+   "wrong": "quel",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quei fiori sono belli.",
+   "correct": "Quei",
+   "wrong": "Quelli",
+   "kind": "morphological",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_TRASPORTI": [
@@ -1558,6 +1600,34 @@
    "wrong": "tercera",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Il quarto mese si chiama aprile.",
+   "correct": "quarto",
+   "wrong": "cuarto",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Sono all'ottavo piano.",
+   "correct": "ottavo",
+   "wrong": "octavo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Oggi è il due gennaio.",
+   "correct": "il due gennaio",
+   "wrong": "il due de gennaio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il mio compleanno è il dieci novembre.",
+   "correct": "il dieci novembre",
+   "wrong": "il dieci de novembre",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_DIREZIONI": [
@@ -1691,6 +1761,20 @@
    "wrong": "Vorrebbemo",
    "kind": "morphological",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Mi dà una bottiglia d'acqua?",
+   "correct": "Mi dà",
+   "wrong": "Me da",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi dà due caffè, per favore?",
+   "correct": "Mi dà",
+   "wrong": "Me da",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_CONNETTIVI": [
@@ -1814,6 +1898,41 @@
    "wrong": "fabrica",
    "kind": "morphological",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Devo salire su questo treno.",
+   "correct": "salire",
+   "wrong": "subire",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Saliamo sulla torre.",
+   "correct": "Saliamo",
+   "wrong": "Subiamo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ferma la macchina.",
+   "correct": "Ferma",
+   "wrong": "Firma",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Firmi il contratto.",
+   "correct": "Firmi",
+   "wrong": "Fermi",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Hai già firmato il contratto?",
+   "correct": "firmato",
+   "wrong": "fermato",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_VIAGGIO": [
@@ -1837,6 +1956,20 @@
    "wrong": "reservare",
    "kind": "morphological",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ken sta aspettando l'arrivo del treno.",
+   "correct": "l'arrivo",
+   "wrong": "la arrivata",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quando è previsto l'arrivo del prossimo treno?",
+   "correct": "l'arrivo",
+   "wrong": "la arrivata",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_CARATTERE": [
@@ -1890,6 +2023,20 @@
    "wrong": "discaricare",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Puoi caricare il tuo telefono lì.",
+   "correct": "caricare",
+   "wrong": "cargare",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non riesco a caricare le foto.",
+   "correct": "caricare",
+   "wrong": "subire",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_PREP_FIXED_GOV": [
@@ -2932,6 +3079,681 @@
    "wrong": "ho",
    "kind": "omission",
    "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_DENARO": [
+  {
+   "it": "Gli occhiali da sole costano venti euro.",
+   "correct": "euro",
+   "wrong": "euros",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho solo dieci euro.",
+   "correct": "euro",
+   "wrong": "euros",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanto costa questo vestito?",
+   "correct": "Quanto costa",
+   "wrong": "Quanto cuesta",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanto costa una mela?",
+   "correct": "Quanto costa",
+   "wrong": "Quanto cuesta",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanto costa il biglietto?",
+   "correct": "Quanto costa",
+   "wrong": "Quanto cuesta",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanto costano le mele?",
+   "correct": "Quanto costano",
+   "wrong": "Quanto costa",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanto costano i biscotti?",
+   "correct": "Quanto costano",
+   "wrong": "Quanto costa",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vuoi pagare in contanti?",
+   "correct": "in contanti",
+   "wrong": "in effettivo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non pago mai in contanti.",
+   "correct": "in contanti",
+   "wrong": "in effettivo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Possiamo pagare in contanti.",
+   "correct": "in contanti",
+   "wrong": "in effettivo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi può fare uno sconto?",
+   "correct": "sconto",
+   "wrong": "desconto",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorrei uno sconto, per favore.",
+   "correct": "sconto",
+   "wrong": "desconto",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vanno a fare la spesa.",
+   "correct": "fare la spesa",
+   "wrong": "fare la compra",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vai a fare la spesa ogni giorno?",
+   "correct": "fare la spesa",
+   "wrong": "fare la compra",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vado ogni mattina a fare la spesa.",
+   "correct": "fare la spesa",
+   "wrong": "fare la compra",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quant'è l'affitto per questa stanza?",
+   "correct": "affitto",
+   "wrong": "afitto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Questa stanza è in affitto.",
+   "correct": "affitto",
+   "wrong": "afitto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dov'è il mio portafoglio?",
+   "correct": "portafoglio",
+   "wrong": "portafolio",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Di chi è questo portafoglio?",
+   "correct": "portafoglio",
+   "wrong": "portafolio",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_CLIMA": [
+  {
+   "it": "Piove da ieri.",
+   "correct": "Piove",
+   "wrong": "Llueve",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Fuori piove.",
+   "correct": "piove",
+   "wrong": "llueve",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Oggi nevica.",
+   "correct": "nevica",
+   "wrong": "neva",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi piace quando nevica.",
+   "correct": "nevica",
+   "wrong": "neva",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Fa un bel tempo oggi.",
+   "correct": "bel tempo",
+   "wrong": "bello tempo",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "In primavera fa bel tempo.",
+   "correct": "bel tempo",
+   "wrong": "bello tempo",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Oggi fa brutto tempo.",
+   "correct": "brutto tempo",
+   "wrong": "malo tempo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "In montagna fa brutto tempo.",
+   "correct": "brutto tempo",
+   "wrong": "malo tempo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Per fortuna che c'è il sole.",
+   "correct": "c'è il sole",
+   "wrong": "fa il sole",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "C'è il sole e fa caldo.",
+   "correct": "C'è il sole",
+   "wrong": "Fa il sole",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non c'è vento oggi.",
+   "correct": "c'è vento",
+   "wrong": "ha vento",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "C'è vento.",
+   "correct": "C'è vento",
+   "wrong": "Ha vento",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non ci sono nuvole in cielo.",
+   "correct": "ci sono nuvole",
+   "wrong": "c'è nuvole",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Oggi ci sono nuvole nere.",
+   "correct": "ci sono nuvole",
+   "wrong": "c'è nuvole",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "C'è nebbia.",
+   "correct": "C'è nebbia",
+   "wrong": "Ha nebbia",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "C'è nebbia e fa freddo.",
+   "correct": "C'è nebbia",
+   "wrong": "Ha nebbia",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_INTERROG": [
+  {
+   "it": "Quanta acqua hai?",
+   "correct": "Quanta",
+   "wrong": "Quanto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanta torta puoi mangiare?",
+   "correct": "Quanta",
+   "wrong": "Quanto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanti anni ha quel cane?",
+   "correct": "Quanti",
+   "wrong": "Quanto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quanti amici hai?",
+   "correct": "Quanti",
+   "wrong": "Quanto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quante sorelle hai?",
+   "correct": "Quante",
+   "wrong": "Quanti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quante mele vuoi?",
+   "correct": "Quante",
+   "wrong": "Quanti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quale cane è il tuo?",
+   "correct": "Quale",
+   "wrong": "Quali",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quale preferisci?",
+   "correct": "Quale",
+   "wrong": "Cuale",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quali stanze sono libere?",
+   "correct": "Quali",
+   "wrong": "Quale",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quali sono i tuoi piani?",
+   "correct": "Quali",
+   "wrong": "Quale",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Qual è la parola?",
+   "correct": "Qual è",
+   "wrong": "Qual'è",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Qual è il problema?",
+   "correct": "Qual è",
+   "wrong": "Qual'è",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_SALUTE": [
+  {
+   "it": "Ho mal di testa.",
+   "correct": "mal di testa",
+   "wrong": "dolore di testa",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho mal di stomaco.",
+   "correct": "mal di stomaco",
+   "wrong": "mal de stomaco",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho mal di gola.",
+   "correct": "mal di gola",
+   "wrong": "mal de gola",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi fa male la spalla.",
+   "correct": "Mi fa male",
+   "wrong": "Mi duele",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi fa male lo stomaco.",
+   "correct": "Mi fa male",
+   "wrong": "Mi duele",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non mi fa male niente.",
+   "correct": "mi fa male",
+   "wrong": "mi duele",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_FALSI_CASA": [
+  {
+   "it": "Ho i capelli lunghi.",
+   "correct": "lunghi",
+   "wrong": "larghi",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È un lungo viaggio.",
+   "correct": "lungo",
+   "wrong": "largo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Scalda mezzo litro di brodo.",
+   "correct": "brodo",
+   "wrong": "caldo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Amo il brodo!",
+   "correct": "brodo",
+   "wrong": "caldo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorrei un bicchiere d'acqua.",
+   "correct": "bicchiere",
+   "wrong": "vaso",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Questo è un bicchiere d'acqua.",
+   "correct": "bicchiere",
+   "wrong": "vaso",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il negozio chiude alle sette.",
+   "correct": "Il negozio",
+   "wrong": "La tenda",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È andato al negozio.",
+   "correct": "al negozio",
+   "wrong": "alla tenda",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_QUANTITA": [
+  {
+   "it": "Beve troppa birra.",
+   "correct": "troppa",
+   "wrong": "troppo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho troppi libri.",
+   "correct": "troppi",
+   "wrong": "troppo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho troppe cose da fare.",
+   "correct": "troppe",
+   "wrong": "troppi",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ha tanti libri di storia.",
+   "correct": "tanti",
+   "wrong": "tanto",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Hai tanti amici!",
+   "correct": "tanti",
+   "wrong": "tanto",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorrei un po' di gelato.",
+   "correct": "un po' di",
+   "wrong": "un po di",
+   "kind": "omission",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vuoi un po' d'acqua?",
+   "correct": "un po' d'",
+   "wrong": "un po d'",
+   "kind": "omission",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_AGGETTIVI": [
+  {
+   "it": "Loro sono alti?",
+   "correct": "alti",
+   "wrong": "altos",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Loro sono alte?",
+   "correct": "alte",
+   "wrong": "altas",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Queste mele sono grandi.",
+   "correct": "grandi",
+   "wrong": "grande",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Questi cani sono grandi.",
+   "correct": "grandi",
+   "wrong": "grande",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Hai un bel sorriso.",
+   "correct": "bel",
+   "wrong": "bello",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Hai un bel cane.",
+   "correct": "bel",
+   "wrong": "bello",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È un buon libro.",
+   "correct": "buon",
+   "wrong": "buono",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Sono un buon padre.",
+   "correct": "buon",
+   "wrong": "buono",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_COLORI": [
+  {
+   "it": "Le mele sono rosse.",
+   "correct": "rosse",
+   "wrong": "rossi",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "I pomodori sono rossi.",
+   "correct": "rossi",
+   "wrong": "rosso",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Le nuvole sono grigie.",
+   "correct": "grigie",
+   "wrong": "grigi",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho i capelli grigi.",
+   "correct": "grigi",
+   "wrong": "grigio",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_NUMERI": [
+  {
+   "it": "Ho ventuno anni.",
+   "correct": "ventuno",
+   "wrong": "ventiuno",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ana ha ventitré anni.",
+   "correct": "ventitré",
+   "wrong": "ventitre",
+   "kind": "omission",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ci sono ventotto studenti.",
+   "correct": "ventotto",
+   "wrong": "ventiotto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ha duemila libri.",
+   "correct": "duemila",
+   "wrong": "duemille",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ci sono duemila libri.",
+   "correct": "duemila",
+   "wrong": "duemille",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_IGIENE": [
+  {
+   "it": "I bambini si lavano i denti.",
+   "correct": "si lavano i denti",
+   "wrong": "si lavano i dienti",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi lavo i denti ogni mattina.",
+   "correct": "Mi lavo i denti",
+   "wrong": "Mi cepillo i denti",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_EMOZIONI": [
+  {
+   "it": "Questo video è noioso.",
+   "correct": "noioso",
+   "wrong": "annoiato",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il teatro è noioso.",
+   "correct": "noioso",
+   "wrong": "annoiato",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_IMPIEGO": [
+  {
+   "it": "Sono contento del mio stipendio.",
+   "correct": "stipendio",
+   "wrong": "estipendio",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Sto calcolando il mio stipendio.",
+   "correct": "stipendio",
+   "wrong": "estipendio",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non sei felice di essere in pensione?",
+   "correct": "essere in pensione",
+   "wrong": "essere jubilato",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Voglio andare in pensione.",
+   "correct": "andare in pensione",
+   "wrong": "jubilarmi",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   }
  ]
 }

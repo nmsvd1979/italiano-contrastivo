@@ -69,6 +69,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "En primavera hace buen tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_08237698",
+    "it": "In primavera fa bel tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Buenas noches, mamá. (antes de dormir)",
@@ -113,7 +135,8 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_RIFLESSIVO_PRONOME"
+      "ERR_RIFLESSIVO_PRONOME",
+      "ERR_VOC_IGIENE"
     ],
     "es": "Los niños se lavan los dientes.",
     "es_author": "IA (Claude)",
@@ -127,7 +150,8 @@
     "review_status": "validated",
     "source": "authored",
     "tag_rules": {
-      "ERR_RIFLESSIVO_PRONOME": "loop"
+      "ERR_RIFLESSIVO_PRONOME": "loop",
+      "ERR_VOC_IGIENE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -355,6 +379,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Solo tengo diez euros.",
+    "es_author": "IA (Claude)",
+    "id": "a_2e2ce6bb",
+    "it": "Ho solo dieci euro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "Compro un helado en la heladería.",
@@ -392,6 +438,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NUMERI"
+    ],
+    "es": "Ana tiene veintitrés años.",
+    "es_author": "IA (Claude)",
+    "id": "a_3bfa7db7",
+    "it": "Ana ha ventitré anni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NUMERI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -531,6 +599,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Quisiera un descuento, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "a_46427f4e",
+    "it": "Vorrei uno sconto, per favore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TEMPO"
     ],
     "es": "Es el segundo día.",
@@ -546,6 +636,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_TEMPO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_QUANTITA"
+    ],
+    "es": "¡Tienes tantos amigos!",
+    "es_author": "IA (Claude)",
+    "id": "a_596b3251",
+    "it": "Hai tanti amici!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_QUANTITA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -641,6 +753,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_NUMERI"
+    ],
+    "es": "Hay veintiocho estudiantes.",
+    "es_author": "IA (Claude)",
+    "id": "a_6d809bfd",
+    "it": "Ci sono ventotto studenti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NUMERI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NUMERI"
+    ],
+    "es": "Tengo veintiún años.",
+    "es_author": "IA (Claude)",
+    "id": "a_6de81434",
+    "it": "Ho ventuno anni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NUMERI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PARTICIPIO_ES"
     ],
     "es": "Vendió el auto.",
@@ -700,6 +856,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "En la montaña hace mal tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_79fd7b1b",
+    "it": "In montagna fa brutto tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -817,6 +995,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_VORREI"
+    ],
+    "es": "¿Me da dos cafés, por favor? (usted)",
+    "es_author": "IA (Claude)",
+    "id": "a_93691cd8",
+    "it": "Mi dà due caffè, per favore?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_VORREI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Buenos días, profesora.",
@@ -832,6 +1032,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hay niebla y hace frío.",
+    "es_author": "IA (Claude)",
+    "id": "a_9e645dbd",
+    "it": "C'è nebbia e fa freddo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -905,6 +1127,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hoy hace mal tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_a44798e6",
+    "it": "Oggi fa brutto tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "La carnicería está cerrada los lunes.",
@@ -942,6 +1186,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hoy hay nubes negras.",
+    "es_author": "IA (Claude)",
+    "id": "a_abba0bb8",
+    "it": "Oggi ci sono nuvole nere.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_VORREI"
+    ],
+    "es": "¿Me da una botella de agua? (usted)",
+    "es_author": "IA (Claude)",
+    "id": "a_b09f80d0",
+    "it": "Mi dà una bottiglia d'acqua?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_VORREI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -4191,6 +4479,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Cuánto cuestan las galletas?",
+    "es_author": "IA (Claude)",
+    "id": "s_10691429",
+    "it": "Quanto costano i biscotti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10691429",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_PRONOMI"
     ],
     "es": "Dame una galleta.",
@@ -4229,6 +4541,30 @@
     "source_id": "10696845",
     "tag_rules": {
       "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuáles habitaciones están libres?",
+    "es_author": "IA (Claude)",
+    "id": "s_10703154",
+    "it": "Quali stanze sono libere?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10703154",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
     },
     "translation_kind": "llm"
   },
@@ -4298,6 +4634,31 @@
       "ERR_AUX_ESSERE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Cuánto es el alquiler de esta habitación?",
+    "es_author": "IA (Claude)",
+    "id": "s_1073098",
+    "it": "Quant'è l'affitto per questa stanza?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1073098",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",
@@ -4684,6 +5045,30 @@
     "source_id": "10814750",
     "tag_rules": {
       "ERR_VOC_TEMPO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_QUANTITA"
+    ],
+    "es": "Tengo demasiadas cosas que hacer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1081780",
+    "it": "Ho troppe cose da fare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1081780",
+    "tag_rules": {
+      "ERR_VOC_QUANTITA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -6844,6 +7229,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hay sol y hace calor.",
+    "es_author": "IA (Claude)",
+    "id": "s_11157453",
+    "it": "C'è il sole e fa caldo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11157453",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TEMPO"
     ],
     "es": "En julio nadamos.",
@@ -7205,6 +7614,30 @@
     "source_id": "11225996",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_AGGETTIVI"
+    ],
+    "es": "Es un buen libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_11226135",
+    "it": "È un buon libro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11226135",
+    "tag_rules": {
+      "ERR_VOC_AGGETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -8999,6 +9432,53 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_QUANTITA"
+    ],
+    "es": "Él bebe demasiada cerveza.",
+    "es_author": "IA (Claude)",
+    "id": "s_11711836",
+    "it": "Beve troppa birra.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11711836",
+    "tag_rules": {
+      "ERR_VOC_QUANTITA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_COLORI"
+    ],
+    "es": "Los tomates son rojos.",
+    "es_author": "Adelpa",
+    "es_source_id": "12686896",
+    "id": "s_11712832",
+    "it": "I pomodori sono rossi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11712832",
+    "tag_rules": {
+      "ERR_VOC_COLORI": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
     "es": "Él cultiva tomates en su jardín.",
@@ -9280,6 +9760,30 @@
     "tag_rules": {
       "ERR_CHIAMARSI": "capsule_calque",
       "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿De quién es esta billetera?",
+    "es_author": "IA (Claude)",
+    "id": "s_11766744",
+    "it": "Di chi è questo portafoglio?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11766744",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -10433,6 +10937,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_INTERROG",
       "ERR_VOC_PARENTI"
     ],
     "es": "¿Cuántas hermanas tienes?",
@@ -10448,6 +10953,7 @@
     "source": "tatoeba",
     "source_id": "1207405",
     "tag_rules": {
+      "ERR_VOC_INTERROG": "metas",
       "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -12015,6 +12521,28 @@
     "source_id": "1254484",
     "tag_rules": {
       "ERR_VOC_ABITI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Cuánto cuesta una manzana?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1502211",
+    "id": "s_1254516",
+    "it": "Quanto costa una mela?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1254516",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
     },
     "translation_kind": "direct"
   },
@@ -15350,6 +15878,7 @@
     "cefr_estimate": "A1",
     "error_codes": [
       "ERR_ACCENT_TRANSFER",
+      "ERR_VOC_INTERROG",
       "ERR_VOC_SCUOLA"
     ],
     "es": "¿Cuál es la palabra?",
@@ -15364,6 +15893,7 @@
     "source_id": "1318413",
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "metas",
+      "ERR_VOC_INTERROG": "metas",
       "ERR_VOC_SCUOLA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -15530,6 +16060,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_FALSI_CITTA",
       "ERR_VOC_UFFICI"
     ],
     "es": "Firme el contrato.",
@@ -15544,6 +16075,7 @@
     "source": "tatoeba",
     "source_id": "13220814",
     "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas",
       "ERR_VOC_UFFICI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -15682,6 +16214,30 @@
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTE"
+    ],
+    "es": "Tengo dolor de estómago.",
+    "es_author": "IA (Claude)",
+    "id": "s_13229286",
+    "it": "Ho mal di stomaco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13229286",
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -16661,6 +17217,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Cuánto cuestan las manzanas?",
+    "es_author": "IA (Claude)",
+    "id": "s_13322762",
+    "it": "Quanto costano le mele?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13322762",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -16986,6 +17566,30 @@
       "ERR_VOC_CORPO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_QUANTITA"
+    ],
+    "es": "Tengo demasiados libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_13381439",
+    "it": "Ho troppi libri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13381439",
+    "tag_rules": {
+      "ERR_VOC_QUANTITA": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -17760,7 +18364,9 @@
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
     "es": "¿Cuál perro es el tuyo?",
     "es_author": "IA (Claude)",
     "id": "s_1369321",
@@ -17773,7 +18379,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1369321",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -18490,6 +19098,30 @@
     "source_id": "14002417",
     "tag_rules": {
       "ERR_PRESENT_ARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_COLORI"
+    ],
+    "es": "Tengo el pelo gris.",
+    "es_author": "IA (Claude)",
+    "id": "s_14003857",
+    "it": "Ho i capelli grigi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14003857",
+    "tag_rules": {
+      "ERR_VOC_COLORI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -19545,6 +20177,29 @@
     "source_id": "1461867",
     "tag_rules": {
       "ERR_POSSESSIVE_SPELLING": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Menos mal que hay sol.",
+    "es_author": "IA (Claude)",
+    "id": "s_1465885",
+    "it": "Per fortuna che c'è il sole.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1465885",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -20866,6 +21521,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuál prefieres?",
+    "es_author": "IA (Claude)",
+    "id": "s_1529372",
+    "it": "Quale preferisci?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1529372",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_NEG"
     ],
     "es": "No seas tímido.",
@@ -20952,6 +21631,30 @@
       "ERR_INDEFINITE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Los lentes de sol cuestan veinte euros.",
+    "es_author": "IA (Claude)",
+    "id": "s_1538317",
+    "it": "Gli occhiali da sole costano venti euro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1538317",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21156,6 +21859,30 @@
     "source_id": "1543232",
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Me puede hacer un descuento? (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1543486",
+    "it": "Mi può fare uno sconto?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1543486",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -24858,6 +25585,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IGIENE",
       "ERR_VOC_TEMPO"
     ],
     "es": "Me cepillo los dientes cada mañana.",
@@ -24873,6 +25601,7 @@
     "source": "tatoeba",
     "source_id": "1828200",
     "tag_rules": {
+      "ERR_VOC_IGIENE": "metas",
       "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -26319,6 +27048,30 @@
     "source_id": "2002702",
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "¿Esos son para mí?",
+    "es_author": "IA (Claude)",
+    "id": "s_2003290",
+    "it": "Quelli sono per me?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2003290",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -29416,6 +30169,31 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Zaghawa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Cuánto cuesta el boleto?",
+    "es_author": "IA (Claude)",
+    "id": "s_2272543",
+    "it": "Quanto costa il biglietto?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2272543",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A1",
@@ -29480,6 +30258,30 @@
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "hitori37",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Dónde está mi billetera?",
+    "es_author": "IA (Claude)",
+    "id": "s_2286948",
+    "it": "Dov'è il mio portafoglio?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2286948",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -29795,6 +30597,30 @@
     "source_id": "2374939",
     "tag_rules": {
       "ERR_PRESENT_ARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Me gusta cuando nieva.",
+    "es_author": "IA (Claude)",
+    "id": "s_2377710",
+    "it": "Mi piace quando nevica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2377710",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -30173,6 +30999,30 @@
     "source_id": "2411939",
     "tag_rules": {
       "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "rodolfo333",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NUMERI"
+    ],
+    "es": "Hay dos mil libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_2415119",
+    "it": "Ci sono duemila libri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2415119",
+    "tag_rules": {
+      "ERR_VOC_NUMERI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -30840,6 +31690,30 @@
       "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Mira esas nubes.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1538185",
+    "id": "s_2455629",
+    "it": "Guarda quelle nuvole.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2455629",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -36288,7 +37162,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_C_G_PALATAL"
+      "ERR_C_G_PALATAL",
+      "ERR_VOC_FALSI_CASA"
     ],
     "es": "Esto es un vaso de agua.",
     "es_author": "cueyayotl",
@@ -36301,7 +37176,8 @@
     "source": "tatoeba",
     "source_id": "2749378",
     "tag_rules": {
-      "ERR_C_G_PALATAL": "capsule_calque"
+      "ERR_C_G_PALATAL": "capsule_calque",
+      "ERR_VOC_FALSI_CASA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -36650,6 +37526,30 @@
     "source_id": "2792294",
     "tag_rules": {
       "ERR_GLI_PALATAL": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Quieres pagar en efectivo?",
+    "es_author": "IA (Claude)",
+    "id": "s_2793049",
+    "it": "Vuoi pagare in contanti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2793049",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -39264,6 +40164,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTE"
+    ],
+    "es": "Me duele el estómago.",
+    "es_author": "tatoerique",
+    "es_source_id": "346304",
+    "id": "s_2966381",
+    "it": "Mi fa male lo stomaco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2966381",
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Me estoy quedando en casa de mi tía.",
@@ -39757,6 +40681,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_AGGETTIVI",
       "ERR_VOC_EMOZIONI"
     ],
     "es": "Tienes una linda sonrisa.",
@@ -39770,6 +40695,7 @@
     "source": "tatoeba",
     "source_id": "3009380",
     "tag_rules": {
+      "ERR_VOC_AGGETTIVI": "metas",
       "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -41340,6 +42266,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hoy hace buen tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3158210",
+    "it": "Fa un bel tempo oggi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3158210",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_VOI"
     ],
     "es": "Por favor, escuchen.",
@@ -41585,6 +42536,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_QUANTITA"
+    ],
+    "es": "Él tiene tantos libros de historia.",
+    "es_author": "IA (Claude)",
+    "id": "s_3175513",
+    "it": "Ha tanti libri di storia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3175513",
+    "tag_rules": {
+      "ERR_VOC_QUANTITA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PARTITIVO"
     ],
     "es": "Ella tiene flores rojas.",
@@ -41785,6 +42761,30 @@
       "ERR_PRESENT_ERE_IRE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hay niebla.",
+    "es_author": "IA (Claude)",
+    "id": "s_3218919",
+    "it": "C'è nebbia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3218919",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -42930,7 +43930,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_CIBO"
+      "ERR_VOC_CIBO",
+      "ERR_VOC_QUANTITA"
     ],
     "es": "¿Quieres un poco de agua?",
     "es_author": "Shishir",
@@ -42943,7 +43944,8 @@
     "source": "tatoeba",
     "source_id": "3318058",
     "tag_rules": {
-      "ERR_VOC_CIBO": "capsule_calque"
+      "ERR_VOC_CIBO": "capsule_calque",
+      "ERR_VOC_QUANTITA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -43084,6 +44086,56 @@
     "source_id": "3322085",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Esos son míos.",
+    "es_author": "IA (Claude)",
+    "id": "s_3323167",
+    "it": "Quelli sono miei.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3323167",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Esas son mías.",
+    "es_author": "IA (Claude)",
+    "id": "s_3323168",
+    "it": "Quelle sono mie.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3323168",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -43476,6 +44528,30 @@
       "ERR_VOC_CULTURA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "¿Vas a hacer las compras todos los días?",
+    "es_author": "IA (Claude)",
+    "id": "s_3349344",
+    "it": "Vai a fare la spesa ogni giorno?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3349344",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -47743,7 +48819,9 @@
     "author": "martin",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
     "es": "¿Cuántos años tiene ese perro?",
     "es_author": "marcelostockle",
     "es_source_id": "1552562",
@@ -47754,7 +48832,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "357983",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -47777,6 +48857,31 @@
     "source_id": "3580504",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NUMERI"
+    ],
+    "es": "Ella tiene dos mil libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_3582020",
+    "it": "Ha duemila libri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3582020",
+    "tag_rules": {
+      "ERR_VOC_NUMERI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -48179,7 +49284,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_ABITI"
+      "ERR_VOC_ABITI",
+      "ERR_VOC_DENARO"
     ],
     "es": "¿Cuánto cuesta este vestido?",
     "es_author": "Shishir",
@@ -48194,7 +49300,8 @@
     "source": "tatoeba",
     "source_id": "3613046",
     "tag_rules": {
-      "ERR_VOC_ABITI": "capsule_calque"
+      "ERR_VOC_ABITI": "capsule_calque",
+      "ERR_VOC_DENARO": "metas"
     },
     "translation_kind": "direct"
   },
@@ -52073,6 +53180,30 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "No hay nubes en el cielo.",
+    "es_author": "IA (Claude)",
+    "id": "s_375029",
+    "it": "Non ci sono nuvole in cielo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "375029",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
     "error_codes": [],
     "es": "Conozco su dirección.",
     "es_author": "IA (Claude)",
@@ -53044,7 +54175,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
     "es": "Este video es aburrido.",
     "es_author": "IA (Claude)",
     "id": "s_376596",
@@ -53057,7 +54190,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "376596",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -55372,21 +56507,25 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
-    "es": "Me duele la cabeza.",
-    "es_author": "tatoerique",
-    "es_source_id": "339837",
+    "error_codes": [
+      "ERR_VOC_SALUTE"
+    ],
+    "es": "Tengo dolor de cabeza.",
+    "es_author": "IA (Claude)",
     "id": "s_380234",
     "it": "Ho mal di testa.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "380234",
-    "tag_rules": {},
-    "translation_kind": "direct"
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -55558,6 +56697,31 @@
       "ERR_VOC_CASA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "ver",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hoy nieva.",
+    "es_author": "IA (Claude)",
+    "id": "s_380929",
+    "it": "Oggi nevica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "380929",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "dif1754",
@@ -57016,6 +58180,30 @@
       "ERR_VOC_COLORI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_AGGETTIVI"
+    ],
+    "es": "Soy un buen padre.",
+    "es_author": "IA (Claude)",
+    "id": "s_3869817",
+    "it": "Sono un buon padre.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3869817",
+    "tag_rules": {
+      "ERR_VOC_AGGETTIVI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "valealb",
@@ -61845,7 +63033,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_COLORI"
+    ],
     "es": "Las manzanas son rojas.",
     "es_author": "Shishir",
     "es_source_id": "540313",
@@ -61856,7 +63046,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "430078",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_COLORI": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -62639,6 +63831,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Podemos pagar en efectivo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4400030",
+    "it": "Possiamo pagare in contanti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4400030",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_EMOZIONI"
     ],
     "es": "¿Ella es envidiosa?",
@@ -63060,7 +64276,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_ESSERE_AVERE"
+      "ERR_PRESENT_ESSERE_AVERE",
+      "ERR_VOC_AGGETTIVI"
     ],
     "es": "¿Ellos son altos?",
     "es_author": "IA (Claude)",
@@ -63075,7 +64292,8 @@
     "source": "tatoeba",
     "source_id": "4427872",
     "tag_rules": {
-      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
+      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque",
+      "ERR_VOC_AGGETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -63084,7 +64302,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_ESSERE_AVERE"
+      "ERR_PRESENT_ESSERE_AVERE",
+      "ERR_VOC_AGGETTIVI"
     ],
     "es": "¿Ellas son altas?",
     "es_author": "IA (Claude)",
@@ -63099,7 +64318,8 @@
     "source": "tatoeba",
     "source_id": "4427873",
     "tag_rules": {
-      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
+      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque",
+      "ERR_VOC_AGGETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -64749,6 +65969,31 @@
       "ERR_VOC_AGGETTIVI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Voy todas las mañanas a hacer las compras.",
+    "es_author": "IA (Claude)",
+    "id": "s_4555",
+    "it": "Vado ogni mattina a fare la spesa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4555",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -66578,6 +67823,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Esta habitación está en alquiler.",
+    "es_author": "IA (Claude)",
+    "id": "s_4739757",
+    "it": "Questa stanza è in affitto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4739757",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "gina",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -66812,6 +68081,30 @@
     "source_id": "4766467",
     "tag_rules": {
       "ERR_INDEFINITI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Ellos van a hacer las compras.",
+    "es_author": "IA (Claude)",
+    "id": "s_4782244",
+    "it": "Vanno a fare la spesa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4782244",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -67475,6 +68768,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Afuera llueve.",
+    "es_author": "IA (Claude)",
+    "id": "s_493642",
+    "it": "Fuori piove.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "493642",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -67838,6 +69155,30 @@
       "ERR_PIACERE_ACCORDO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuánta torta puedes comer?",
+    "es_author": "IA (Claude)",
+    "id": "s_5007302",
+    "it": "Quanta torta puoi mangiare?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5007302",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -69064,7 +70405,8 @@
     "cefr_estimate": "A1",
     "error_codes": [
       "ERR_PLURALE_CO_CA",
-      "ERR_VOC_CORPO"
+      "ERR_VOC_CORPO",
+      "ERR_VOC_FALSI_CASA"
     ],
     "es": "Tengo el pelo largo.",
     "es_author": "cueyayotl",
@@ -69078,7 +70420,8 @@
     "source_id": "5167448",
     "tag_rules": {
       "ERR_PLURALE_CO_CA": "metas",
-      "ERR_VOC_CORPO": "capsule_calque"
+      "ERR_VOC_CORPO": "capsule_calque",
+      "ERR_VOC_FALSI_CASA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -73372,6 +74715,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_AGGETTIVI"
+    ],
+    "es": "Tienes un perro hermoso.",
+    "es_author": "IA (Claude)",
+    "id": "s_5651359",
+    "it": "Hai un bel cane.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5651359",
+    "tag_rules": {
+      "ERR_VOC_AGGETTIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "dnnywld",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -73439,6 +74806,30 @@
     "source_id": "5665851",
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuáles son tus planes?",
+    "es_author": "IA (Claude)",
+    "id": "s_5673282",
+    "it": "Quali sono i tuoi piani?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5673282",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
     },
     "translation_kind": "llm"
   },
@@ -73687,6 +75078,30 @@
     "source_id": "5692705",
     "tag_rules": {
       "ERR_STARE_GERUNDIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "bruno_b",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuántos amigos tienes?",
+    "es_author": "IA (Claude)",
+    "id": "s_569293",
+    "it": "Quanti amici hai?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "569293",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
     },
     "translation_kind": "llm"
   },
@@ -75089,6 +76504,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Esas flores son hermosas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5953849",
+    "it": "Quei fiori sono belli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5953849",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_PARENTI"
     ],
     "es": "No conozco a la novia.",
@@ -75440,6 +76879,28 @@
     "source_id": "6021598",
     "tag_rules": {
       "ERR_VOC_CORPO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Valdast",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTE"
+    ],
+    "es": "No me duele nada.",
+    "es_author": "Adelpa",
+    "es_source_id": "6021267",
+    "id": "s_6021602",
+    "it": "Non mi fa male niente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6021602",
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
     },
     "translation_kind": "direct"
   },
@@ -77119,7 +78580,9 @@
     "author": "bruno_b",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_AGGETTIVI"
+    ],
     "es": "Estas manzanas son grandes.",
     "es_author": "IA (Claude)",
     "id": "s_632017",
@@ -77131,7 +78594,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "632017",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_AGGETTIVI": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -79437,6 +80902,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CLIMA",
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "Llueve desde ayer.",
@@ -79451,6 +80917,7 @@
     "source": "tatoeba",
     "source_id": "6738414",
     "tag_rules": {
+      "ERR_VOC_CLIMA": "metas",
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -81215,6 +82682,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuánta agua tienes?",
+    "es_author": "IA (Claude)",
+    "id": "s_7037979",
+    "it": "Quanta acqua hai?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7037979",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Heracleum",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -81242,7 +82733,9 @@
     "author": "Heracleum",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
     "es": "Quiero esa bolsa.",
     "es_author": "IA (Claude)",
     "id": "s_704153",
@@ -81255,7 +82748,33 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "704153",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Heracleum",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuántas manzanas quieres?",
+    "es_author": "IA (Claude)",
+    "id": "s_704201",
+    "it": "Quante mele vuoi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "704201",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -82376,6 +83895,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_AGGETTIVI"
+    ],
+    "es": "Estos perros son grandes.",
+    "es_author": "Shishir",
+    "es_source_id": "503578",
+    "id": "s_716053",
+    "it": "Questi cani sono grandi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "716053",
+    "tag_rules": {
+      "ERR_VOC_AGGETTIVI": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_CLITICO_MI_TI"
     ],
     "es": "No te entiendo.",
@@ -82810,6 +84351,29 @@
       "ERR_PRESENT_ERE_IRE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CLIMA"
+    ],
+    "es": "Hay viento.",
+    "es_author": "IA (Claude)",
+    "id": "s_724396",
+    "it": "C'è vento.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "724396",
+    "tag_rules": {
+      "ERR_VOC_CLIMA": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -84347,6 +85911,31 @@
     "source_id": "7716415",
     "tag_rules": {
       "ERR_VOC_CASA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTE"
+    ],
+    "es": "Tengo dolor de garganta.",
+    "es_author": "IA (Claude)",
+    "id": "s_772644",
+    "it": "Ho mal di gola.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "772644",
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -86084,7 +87673,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_CE_AGREEMENT"
+      "ERR_CE_AGREEMENT",
+      "ERR_VOC_CLIMA"
     ],
     "es": "Hoy no hay viento.",
     "es_author": "IA (Claude)",
@@ -86099,7 +87689,8 @@
     "source": "tatoeba",
     "source_id": "823826",
     "tag_rules": {
-      "ERR_CE_AGREEMENT": "metas"
+      "ERR_CE_AGREEMENT": "metas",
+      "ERR_VOC_CLIMA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -86331,6 +87922,30 @@
     "source_id": "833259",
     "tag_rules": {
       "ERR_VOC_QUANTITA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_INTERROG"
+    ],
+    "es": "¿Cuál es el problema?",
+    "es_author": "Shishir",
+    "es_source_id": "574334",
+    "id": "s_833643",
+    "it": "Qual è il problema?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "833643",
+    "tag_rules": {
+      "ERR_VOC_INTERROG": "metas"
     },
     "translation_kind": "direct"
   },
@@ -88062,6 +89677,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DENARO"
+    ],
+    "es": "Nunca pago en efectivo.",
+    "es_author": "IA (Claude)",
+    "id": "s_8785404",
+    "it": "Non pago mai in contanti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8785404",
+    "tag_rules": {
+      "ERR_VOC_DENARO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_FRUTTA"
     ],
     "es": "¿Te gusta la pimienta?",
@@ -88103,6 +89742,30 @@
       "ERR_VOC_TEMPOLIBERO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_COLORI"
+    ],
+    "es": "Las nubes son grises.",
+    "es_author": "IA (Claude)",
+    "id": "s_8793998",
+    "it": "Le nuvole sono grigie.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8793998",
+    "tag_rules": {
+      "ERR_VOC_COLORI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",
@@ -89275,7 +90938,9 @@
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_SALUTE"
+    ],
     "es": "Me duele el hombro.",
     "es_author": "Shishir",
     "es_source_id": "900776",
@@ -89286,7 +90951,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "914298",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -90370,20 +92037,21 @@
     "error_codes": [
       "ERR_VOC_INTERROG"
     ],
-    "es": "¿En dónde puedo encontrar una cabina telefónica?",
-    "es_author": "marcelostockle",
-    "es_source_id": "1854903",
+    "es": "¿Dónde puedo encontrar una cabina telefónica?",
+    "es_author": "IA (Claude)",
     "id": "s_955459",
     "it": "Dove posso trovare una cabina telefonica?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "955459",
     "tag_rules": {
       "ERR_VOC_INTERROG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

@@ -80,10 +80,11 @@ describe("«Corrige el error» en las lecciones", () => {
   it("muchas lecciones de gramática traen una frase con el error típico para corregir", () => {
     expect(new Set(fixes.map((f) => f.c.id)).size).toBeGreaterThanOrEqual(30);
   });
-  it("la frase mostrada es de verdad errónea: no coincide con ninguna respuesta aceptada, y el vocabulario no trae este ejercicio", () => {
+  it("la frase mostrada es de verdad errónea: no coincide con ninguna respuesta aceptada, y en vocabulario es una forma mal hecha («quanto acqua»), no otra palabra", () => {
     for (const { c, it } of fixes) {
       expect(it.accepted_it, it.id).not.toContain(it.fix_wrong);
-      expect(c.target_error_codes[0].startsWith("ERR_VOC_"), c.id).toBe(false);   // ahí la otra opción es otra palabra, no un error
+      const kind = c.retrieval.flatMap((x) => (x as { options?: { text: string; distractor_kind?: string }[] }).options ?? []).find((o) => o.text === it.fix_wrong)?.distractor_kind;
+      if (c.target_error_codes[0].startsWith("ERR_VOC_")) expect(["morphological", "hypercorrection"], c.id).toContain(kind);   // otra palabra no es un error que se vea en la frase
     }
   });
 });

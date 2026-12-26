@@ -1,3 +1,5 @@
+import { nounOf } from "./lexicon";
+
 /**
  * Órdenes que el italiano no admite, se mire como se mire: con ellos no se ofrece «Mi orden también es correcto» ni cuenta la opinión de la IA.
  * «Lui ha mi aiutato» acababa con un visto verde (docs/loop/ronda-06-disenador.md, I1). Solo reglas seguras; ante la duda, no se dice nada.
@@ -30,6 +32,9 @@ export function impossibleOrder(mine: readonly string[], right: readonly string[
     // «Ho mangiato»: entre el auxiliar y el participio solo cabe un adverbio, y el participio no va antes.
     if (AUX.test(w) && PARTICIPLE.test(r[i + 1] ?? "") && !NOT_PARTICIPLE.test(r[i + 1])) {
  const a = m.indexOf(w), p = m.indexOf(r[i + 1]); return p < a || m.slice(a + 1, p).some((x) => !BETWEEN.test(x)); }
+    // «Già urlando sta», «ricevuta la dov'è» (docs/loop/ronda-18-profesor.md, menor 15).
+    if (/^(?:sto|stai|sta|stiamo|state|stanno|stavo|stavi|stava|stavamo|stavate|stavano)$/.test(w) && /ndo$/.test(r[i + 1] ?? "")) return m.indexOf(r[i + 1]) < m.indexOf(w);
+    if (/^l[ae]$/.test(w) && nounOf(r[i + 1] ?? "")?.g === "f") return mineNext === undefined || /^(?:dov'è|com'è|c'è|cos'è|è|ho|hai|ha|sono|sei|di|da|in|con|per|e|che|non)$/.test(mineNext);
     if (CLITIC.test(w)) return mineNext !== r[i + 1];   // pegado a su verbo
     if (w === "non") return mineNext === undefined || (mineNext !== r[i + 1] && !BETWEEN.test(mineNext) && !BETWEEN.test(r[i + 1] ?? ""));   // «non sempre ha ragione» sí existe
     // «Treno un prendiamo»: el artículo no va detrás de su palabra.

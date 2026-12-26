@@ -2273,6 +2273,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CULTURA"
+    ],
+    "es": "No logro subir las fotos.",
+    "es_author": "IA (Claude)",
+    "id": "a_4ac65c40",
+    "it": "Non riesco a caricare le foto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CULTURA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_CARATTERE"
     ],
     "es": "Mi gato es muy curioso.",
@@ -8448,6 +8470,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CULTURA"
+    ],
+    "es": "Puedes cargar tu teléfono ahí.",
+    "es_author": "IA (Claude)",
+    "id": "s_10696829",
+    "it": "Puoi caricare il tuo telefono lì.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10696829",
+    "tag_rules": {
+      "ERR_VOC_CULTURA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SE_SI"
     ],
     "es": "Si están en peligro, griten «¡AUXILIO!».",
@@ -10466,6 +10512,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CITTA"
+    ],
+    "es": "Subimos a la torre.",
+    "es_author": "IA (Claude)",
+    "id": "s_11221278",
+    "it": "Saliamo sulla torre.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11221278",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -11014,6 +11084,30 @@
     "source_id": "11352416",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_VIAGGIO"
+    ],
+    "es": "¿Cuándo se espera la llegada del próximo tren?",
+    "es_author": "IA (Claude)",
+    "id": "s_11353383",
+    "it": "Quando è previsto l'arrivo del prossimo treno?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11353383",
+    "tag_rules": {
+      "ERR_VOC_VIAGGIO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -13959,8 +14053,10 @@
     "author": "riccioberto",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
-    "error_codes": [],
-    "es": "Fue a la tienda.",
+    "error_codes": [
+      "ERR_VOC_FALSI_CASA"
+    ],
+    "es": "Él fue a la tienda.",
     "es_author": "IA (Claude)",
     "id": "s_1243680",
     "it": "È andato al negozio.",
@@ -13972,7 +14068,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1243680",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_FALSI_CASA": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -16502,6 +16600,30 @@
       "ERR_IMPERATIVO_FORMA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CASA"
+    ],
+    "es": "¡Me encanta el caldo!",
+    "es_author": "IA (Claude)",
+    "id": "s_13297414",
+    "it": "Amo il brodo!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13297414",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CASA": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -19540,6 +19662,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "El teatro es aburrido.",
+    "es_author": "marco87",
+    "es_source_id": "1490004",
+    "id": "s_1490002",
+    "it": "Il teatro è noioso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1490002",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "marco87",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SI_IMPERSONALE"
     ],
     "es": "Allí se come muy bien.",
@@ -22108,6 +22252,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Estoy calculando mi sueldo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1664457",
+    "it": "Sto calcolando il mio stipendio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1664457",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI",
       "ERR_C_G_PALATAL",
       "ERR_GEMINATE_SPELLING"
@@ -23870,7 +24038,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_DATE_ORARI"
+      "ERR_DATE_ORARI",
+      "ERR_VOC_TEMPO"
     ],
     "es": "Estoy en el octavo piso.",
     "es_author": "IA (Claude)",
@@ -23885,7 +24054,8 @@
     "source": "tatoeba",
     "source_id": "1851498",
     "tag_rules": {
-      "ERR_DATE_ORARI": "capsule_calque"
+      "ERR_DATE_ORARI": "capsule_calque",
+      "ERR_VOC_TEMPO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -24554,6 +24724,30 @@
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CITTA"
+    ],
+    "es": "Detén el auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_1996834",
+    "it": "Ferma la macchina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1996834",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -26230,6 +26424,30 @@
       "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿No estás feliz de estar jubilado?",
+    "es_author": "IA (Claude)",
+    "id": "s_2162042",
+    "it": "Non sei felice di essere in pensione?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2162042",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -28890,6 +29108,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_QUANTITA",
       "ERR_VOC_VORREI"
     ],
     "es": "Quisiera un poco de helado.",
@@ -28904,6 +29123,7 @@
     "source": "tatoeba",
     "source_id": "2516415",
     "tag_rules": {
+      "ERR_VOC_QUANTITA": "metas",
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -31441,6 +31661,30 @@
     "source_id": "2757926",
     "tag_rules": {
       "ERR_SE_SI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_VIAGGIO"
+    ],
+    "es": "Ken está esperando la llegada del tren.",
+    "es_author": "IA (Claude)",
+    "id": "s_2760765",
+    "it": "Ken sta aspettando l'arrivo del treno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2760765",
+    "tag_rules": {
+      "ERR_VOC_VIAGGIO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -40639,6 +40883,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Estoy contento con mi sueldo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3757596",
+    "it": "Sono contento del mio stipendio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3757596",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Vaya a ver quién es. (usted)",
@@ -41292,6 +41560,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CITTA"
+    ],
+    "es": "Tengo que subir a este tren.",
+    "es_author": "IA (Claude)",
+    "id": "s_3779013",
+    "it": "Devo salire su questo treno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3779013",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -41432,7 +41724,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_DATE_ORARI"
+      "ERR_DATE_ORARI",
+      "ERR_VOC_FALSI_CASA"
     ],
     "es": "La tienda cierra a las siete.",
     "es_author": "IA (Claude)",
@@ -41446,7 +41739,8 @@
     "source": "tatoeba",
     "source_id": "378139",
     "tag_rules": {
-      "ERR_DATE_ORARI": "capsule_calque"
+      "ERR_DATE_ORARI": "capsule_calque",
+      "ERR_VOC_FALSI_CASA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -53969,6 +54263,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CASA"
+    ],
+    "es": "Es un viaje largo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5692460",
+    "it": "È un lungo viaggio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5692460",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CASA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -57522,6 +57840,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_FALSI_CASA",
       "ERR_VOC_VORREI"
     ],
     "es": "Me gustaría un vaso de agua.",
@@ -57537,6 +57856,7 @@
     "source": "tatoeba",
     "source_id": "634390",
     "tag_rules": {
+      "ERR_VOC_FALSI_CASA": "metas",
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -60084,6 +60404,30 @@
     "source_id": "7037665",
     "tag_rules": {
       "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CASA"
+    ],
+    "es": "Calienta medio litro de caldo.",
+    "es_author": "IA (Claude)",
+    "id": "s_7037834",
+    "it": "Scalda mezzo litro di brodo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7037834",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CASA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -63670,6 +64014,30 @@
     "source_id": "814053",
     "tag_rules": {
       "ERR_SE_SI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_FALSI_CITTA"
+    ],
+    "es": "¿Ya has firmado el contrato?",
+    "es_author": "IA (Claude)",
+    "id": "s_8164114",
+    "it": "Hai già firmato il contratto?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8164114",
+    "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas"
     },
     "translation_kind": "llm"
   },

@@ -38,7 +38,7 @@ describe("la prueba", () => {
     ["u72", "Ahora está cenando.", "Ora sta cenendo.", "«Cenare» termina en «-are»"], ["u72", "Estoy bailando.", "Sto ballendo.", "«-ando»"], ["u72", "¿Qué estás diciendo?", "Che stai dicando?", "«dicendo»"], ["u72", "Estoy tosiendo.", "Sto tossando.", "«-endo»"],
     ["u72", "Estoy bailando.", "Sto ballare.", "gerundio"], ["u72", "Está jugando aquí.", "Sta gioca qua.", "gerundio"], ["u72", "Ahora está cenando.", "Ora sta cena.", "gerundio"], ["u72", "¿Qué estás diciendo?", "Cosa stai dici?", "gerundio"],
     ["u72", "Ellos están hablando de música.", "Loro sono parlando di musica.", "se dice «stanno»"], ["u72", "Ellos están hablando de música.", "Sono parlando di musica.", "Loro stanno parlando"],
-    ["u43", "También Tom tiene hambre.", "Anche Tom è fame.", "avere"], ["u43", "Tienes miedo a la muerte.", "Sei paura della morte.", "avere"], ["u43", "Tom tiene tos.", "Tom è la tosse.", "avere"], ["u43", "Tengo un dolor en el pecho.", "Tengo un dolore nel petto.", "avere"],
+    ["u43", "No tengo hambre.", "Non sono fame.", "avere"], ["u43", "Tienes miedo a la muerte.", "Sei paura della morte.", "avere"], ["u43", "Tengo tos.", "Sono la tosse.", "avere"], ["u43", "Tengo un dolor en el pecho.", "Tengo un dolore nel petto.", "avere"],
     ["u52", "Yo ceno a las siete y cuarto.", "Io pranzo alle sette e un quarto.", "«pranzo» es «el almuerzo»"], ["u52", "la sartén", "la pentola", "«pentola» es «la olla»"], ["u123", "el tribunal", "il municipio", "«municipio» es"],
     ["u06", "Miren todos hacia el pizarrón.", "Guardate tutti a la lavagna.", "«alla»"], ["u126", "¡Yo quiero pizza!", "Io voglio di la pizza!", "«della»"],
     ["u15", "No entiendo la noticia.", "Non capo la notizia.", "«capisco»"], ["u98", "Deje de leer.", "Smetti di leggere.", "usted"], ["u98", "Piensen en mí.", "Pensate su di me.", "aquí va «a»"],
@@ -49,7 +49,7 @@ describe("la prueba", () => {
     expect(r.text).not.toContain("Mi versión también es correcta");
   });
   it.each([
-    ["u43", "Este medicamento funciona bien.", "Questo medicamento funziona bene."], ["u43", "Tom tiene tos.", "Tom ha tosse."], ["u52", "Es la hora del almuerzo.", "È l'ora del pranzo."], ["u98", "Intentaré resolver el problema cueste lo que cueste.", "Cercherò di risolvere il problema a tutti i costi."],
+    ["u43", "Este medicamento funciona bien.", "Questo medicamento funziona bene."], ["u43", "Tengo tos.", "Ho tosse."], ["u52", "Es la hora del almuerzo.", "È l'ora del pranzo."], ["u98", "Intentaré resolver el problema cueste lo que cueste.", "Cercherò di risolvere il problema a tutti i costi."],
     ["u98", "Diles que dejen de preocuparse.", "Digli che smettano di preoccuparsi."], ["u123", "Soy un ciudadano romano.", "Sono cittadino romano."],
   ])("%s: es correcto (%s ← %s)", async (u, es, said) => expect((await answer(u, es, said)).verdict).toBe("correcto"));
   // Desde la ronda 17 no suman sin el gerundio, que es lo que mide la lección, pero tampoco se dan por malas: primero se recuerda (docs/loop/ronda-17-profesor.md, I5).
@@ -65,7 +65,7 @@ describe("la prueba", () => {
     expect(ownNotes("Faccio la cena alle otto.")).toEqual([]);
     expect(diagnose("Faccio cena alle sette e un quarto.", "Io ceno alle sette e un quarto.")[0]).toContain("«Cenar» tiene verbo propio");
   });
-  it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u52", "¡La cena está lista!", "La cena è lista!", "«pronta»"], ["u43", "También Tom tiene hambre.", "Anche Tom ha la fame.", "sin artículo"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
+  it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u52", "¡La cena está lista!", "La cena è lista!", "«pronta»"], ["u43", "No tengo hambre.", "Non ho la fame.", "sin artículo"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
     "%s: cuenta, y nombra el error del resto (%s ← %s)", async (u, es, said, why) => { const r = await answer(u, es, said); expect(r.verdict).toBe("cuenta"); expect(r.text).toContain(why); });
 });
 

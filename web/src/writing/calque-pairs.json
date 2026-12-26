@@ -325,6 +325,11 @@
     "wrong": "Bevo il tè a il limone."
   },
   {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "C'è il sole e fa caldo.",
+    "wrong": "Ci sono il sole e fa caldo."
+  },
+  {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Mio figlio è più alto di me.",
     "wrong": "Mio figlio è più alto che me."
@@ -820,6 +825,11 @@
     "wrong": "La colpa è di il governo."
   },
   {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Per fortuna che c'è il sole.",
+    "wrong": "Per fortuna che ci sono il sole."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Puoi riparare la nostra lavastoviglie?",
     "wrong": "Puoi riparare nostra lavastoviglie?"
@@ -1223,6 +1233,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Dov'è la mia valigia?",
     "wrong": "Dov'è mia valigia?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Dov'è il mio portafoglio?",
+    "wrong": "Dov'è mio portafoglio?"
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -4015,6 +4030,11 @@
     "wrong": "Preparate vostra carta di identità."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Puoi caricare il tuo telefono lì.",
+    "wrong": "Puoi caricare tuo telefono lì."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Esiste qualcosa di più stupido e odioso della burocrazia universitaria?",
     "wrong": "Esiste qualcosa di più stupido e odioso di la burocrazia universitaria?"
@@ -4146,6 +4166,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Saliamo sulla torre.",
+    "wrong": "Saliamo su la torre."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "L'aeroporto si trova a nord della città.",
     "wrong": "L'aeroporto si trova a nord di la città."
   },
@@ -4183,6 +4208,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La festa è terminata alle dieci.",
     "wrong": "La festa è terminata a le dieci."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Quando è previsto l'arrivo del prossimo treno?",
+    "wrong": "Quando è previsto l'arrivo di il prossimo treno?"
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -4328,6 +4358,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quanto ci vuole per andare da qui all'Hilton Hotel?",
     "wrong": "Quanto ci vuole per andare da qui a l'Hilton Hotel?"
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "È andato al negozio.",
+    "wrong": "Ha andato al negozio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "È andato al negozio.",
+    "wrong": "È andato a il negozio."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -4850,6 +4890,11 @@
     "wrong": "Eravamo tutte presenti a la riunione."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Sto calcolando il mio stipendio.",
+    "wrong": "Sto calcolando mio stipendio."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Dammi un bacino sulla guancia.",
     "wrong": "Dammi un bacino su la guancia."
@@ -5366,6 +5411,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ken sta aspettando l'arrivo del treno.",
+    "wrong": "Ken sta aspettando l'arrivo di il treno."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Io sto per preparare degli hamburger.",
     "wrong": "Io sto per preparare di gli hamburger."
   },
@@ -5823,6 +5873,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Ho visto Bob stamattina.",
     "wrong": "Ho visto a Bob stamattina."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sono contento del mio stipendio.",
+    "wrong": "Sono contento di il mio stipendio."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

@@ -50,6 +50,7 @@ describe("I1 e I2: la ortografía que enseña la lección", () => {
   });
   it("lo que suena igual no se castiga", () => expect(lessonSlip("O fame.", "Ho fame.", { codes: ["ERR_TENERE_AVERE"], words: ["Ho"] })).toBeUndefined());
   it("cada dictado de lección sabe qué se enseña en su frase", () => { const u = unit("u17"), s = byId.get(u.parts.escucha[0])!; expect(taughtIn(u, pack)(s).words.length).toBeGreaterThan(0); });
+  it("el «io» que falta no tapa la explicación", () => expect(kinds("Sono la tosse.", "Io ho la tosse.", "Tengo tos.")).toEqual(["essere-avere"]));
   it("«a me non mi», «in dove» y «voliamo»", () => {
     expect(kinds("A me non mi piace il caffè.", "A me non piace il caffè.", "No me gusta el café.")).toContain("doble"); expect(isTaught("doble", ["ERR_PRONOME_TONICO"])).toBe(true);
     expect(kinds("In dove posso trovare una cabina telefonica?", "Dove posso trovare una cabina telefonica?", "¿En dónde puedo encontrar una cabina telefónica?")).toContain("in-dove");

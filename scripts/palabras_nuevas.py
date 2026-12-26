@@ -125,7 +125,7 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
         own = [[e, g] for e, g in own if not any(e != x and e in x for x, _ in own)] + [[w, g] for w, g in by_sentence.get(sid, {}).items()]
         covered = {x for e, _ in own for w in re.findall(r"[^\W\d_]+", e.lower()) for x in (w, lemmas.get(w, w))}
         names = {t.text.lower(): t.text for prev, t in zip(list(docs[sid]), list(docs[sid])[1:]) if t.text[:1].isupper() and prev.text not in {".", "?", "!", "…", ":", '"', "«", "“"}}   # «Marocco», no «marocco»: la ayuda también enseña a escribirlo
-        return [[w, g] for w, g in own if g] + [[names.get(w, w), g] for w, g in new if w not in covered and g != "nombre propio"]
+        return [[names.get(w, w), g] for w, g in own if g] + [[names.get(w, w), g] for w, g in new if w not in covered and g != "nombre propio"]
 
     known: set[str] = set()
     met: set[str] = set()   # todo lo que ya se vio escrito, incluidas las palabras cortas

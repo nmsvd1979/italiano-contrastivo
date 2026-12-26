@@ -29,6 +29,8 @@ describe("diseñador, G1: el sujeto mal colocado no es correcto", () => {
     expect(ownNotes("Non io capisco l'inglese.").join(" ")).toContain("«io non capisco»"); expect(ownNotes("Non io, ma lui parla.")).toEqual([]);
     expect(impossibleOrder(["Mi", "io", "chiamo", "John"], ["Io", "mi", "chiamo", "John"])).toBe(true); expect(impossibleOrder(["vuole", "una", "nuova", "lui", "macchina"], ["lui", "vuole", "una", "nuova", "macchina"])).toBe(true);
   });
+  it.each([[["Ricevuta", "la", "dov'è"], ["Dov'è", "la", "ricevuta"], true], [["Già", "urlando", "sta"], ["Sta", "già", "urlando"], false], [["Lui", "urlando", "sta"], ["Lui", "sta", "urlando"], true], [["La", "ricevuta", "dov'è"], ["Dov'è", "la", "ricevuta"], false], [["Sta", "Tom", "urlando"], ["Tom", "sta", "urlando"], false]])(
+    "%j ← %j: imposible = %s", (mine, right, no) => expect(impossibleOrder(mine, right)).toBe(no));
   it("una coma en otro sitio tampoco vale", () => { expect(sameClauses(["tu", "ciao,", "sei", "Ana"], ["ciao,", "tu", "sei", "Ana"])).toBe(false); expect(sameClauses(["vengo", "io"], ["io", "vengo"])).toBe(true); });
   it("al ordenar con énfasis se dice, y se ve la frase guardada", () => {
     const item = { id: "o", type: "reorder", tokens: ["vivo", "io", "a", "Osaka"], answer: ["io", "vivo", "a", "Osaka"], end: ".", prompt_es: "Ordena las palabras: «Yo vivo en Osaka.»", requires_server: false, review_status: "validated" } as unknown as ReorderItem;

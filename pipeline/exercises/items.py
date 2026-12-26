@@ -91,6 +91,10 @@ def extra_wrong_text(it: str, calque: Calque) -> str | None:
                     return it[:calque.start] + cand + it[calque.end:]
         return None
     if calque.code in vocab.VOCAB_CODES:
+        # Si lo que se pregunta no es la palabra del tema sino una expresión («fare la spesa»), otra palabra del tema da un disparate: «Vanno a moneta».
+        topic = vocab.find_vocab(calque.code, it)
+        if topic is None or tuple(topic[:2]) != (calque.start, calque.end):
+            return None
         alt = vocab.second_replacement(calque.code, it)
         return it[:calque.start] + alt + it[calque.end:] if alt and alt.lower() != calque.wrong.lower() else None
     if calque.code in phonetics.RULES:

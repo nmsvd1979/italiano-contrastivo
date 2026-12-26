@@ -6138,18 +6138,94 @@
     "id": "cap_err_voc_aggettivi",
     "retrieval": [
       {
+        "id": "it_choice_s_11226135_ERR_VOC_AGGETTIVI",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Es un buon libro."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_AGGETTIVI",
+            "text": "È un buono libro."
+          },
+          {
+            "correct": true,
+            "text": "È un buon libro."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_11226135",
+        "target_error_codes": [
+          "ERR_VOC_AGGETTIVI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "bel"
+        ],
+        "hint_es": "Tienes un perro hermoso.",
+        "id": "it_cloze_s_5651359_ERR_VOC_AGGETTIVI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5651359",
+        "target_error_codes": [
+          "ERR_VOC_AGGETTIVI"
+        ],
+        "text": "Hai un ___ cane.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "è",
+            "una",
+            "nuova",
+            "casa"
+          ]
+        ],
+        "answer": [
+          "è",
+          "una",
+          "casa",
+          "nuova"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_1241613_ERR_VOC_AGGETTIVI",
+        "prompt_es": "Ordena las palabras: «Es una casa nueva.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1241613",
+        "target_error_codes": [
+          "ERR_VOC_AGGETTIVI"
+        ],
+        "tokens": [
+          "casa",
+          "nuova",
+          "una",
+          "è"
+        ],
+        "type": "reorder"
+      },
+      {
         "id": "it_choice_s_5766040_ERR_VOC_AGGETTIVI",
         "listen": true,
         "options": [
+          {
+            "correct": true,
+            "text": "È un libro nuovo."
+          },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AGGETTIVI",
             "text": "È un libro cattivo."
-          },
-          {
-            "correct": true,
-            "text": "È un libro nuovo."
           },
           {
             "correct": false,
@@ -6184,10 +6260,10 @@
           "ERR_VOC_AGGETTIVI"
         ],
         "tokens": [
-          "un",
-          "è",
+          "alto",
           "ragazzo",
-          "alto"
+          "un",
+          "è"
         ],
         "type": "reorder"
       },
@@ -6196,14 +6272,14 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "È una storia lunga."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AGGETTIVI",
             "text": "È una storia nuova."
-          },
-          {
-            "correct": true,
-            "text": "È una storia lunga."
           },
           {
             "correct": false,
@@ -6220,75 +6296,6 @@
           "ERR_VOC_AGGETTIVI"
         ],
         "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "piccolo"
-        ],
-        "hint_es": "El libro es pequeño.",
-        "id": "it_cloze_s_1447156_ERR_VOC_AGGETTIVI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1447156",
-        "target_error_codes": [
-          "ERR_VOC_AGGETTIVI"
-        ],
-        "text": "Il libro è ___.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "il",
-          "caffè",
-          "è",
-          "cattivo"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_569349_ERR_VOC_AGGETTIVI",
-        "prompt_es": "Ordena las palabras: «El café está malo.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_569349",
-        "target_error_codes": [
-          "ERR_VOC_AGGETTIVI"
-        ],
-        "tokens": [
-          "caffè",
-          "cattivo",
-          "il",
-          "è"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_2620386_ERR_VOC_AGGETTIVI",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_AGGETTIVI",
-            "text": "Tom è molto piccolo."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_AGGETTIVI",
-            "text": "Tom è molto biondo."
-          },
-          {
-            "correct": true,
-            "text": "Tom è molto vecchio."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2620386",
-        "target_error_codes": [
-          "ERR_VOC_AGGETTIVI"
-        ],
-        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -6297,14 +6304,14 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È una casa nuova.",
-        "È una nuova casa."
+        "Loro sono alti?",
+        "Sono alti?"
       ],
-      "id": "it_translate_s_1241613_ERR_VOC_AGGETTIVI",
+      "id": "it_translate_s_4427872_ERR_VOC_AGGETTIVI",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_1241613",
-      "source_es": "Es una casa nueva.",
+      "sentence_id": "s_4427872",
+      "source_es": "¿Ellos son altos?",
       "target_error_codes": [
         "ERR_VOC_AGGETTIVI"
       ],
@@ -7543,12 +7550,76 @@
     "id": "cap_err_voc_clima",
     "retrieval": [
       {
+        "id": "it_choice_s_3218919_ERR_VOC_CLIMA",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Ha nebbia."
+          },
+          {
+            "correct": true,
+            "text": "C'è nebbia."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3218919",
+        "target_error_codes": [
+          "ERR_VOC_CLIMA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "piove"
+        ],
+        "hint_es": "Afuera llueve.",
+        "id": "it_cloze_s_493642_ERR_VOC_CLIMA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_493642",
+        "target_error_codes": [
+          "ERR_VOC_CLIMA"
+        ],
+        "text": "Fuori ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "fa",
+          "un",
+          "po'",
+          "freddo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_1246550_ERR_VOC_CLIMA",
+        "prompt_es": "Ordena las palabras: «Hace un poco de frío.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1246550",
+        "target_error_codes": [
+          "ERR_VOC_CLIMA"
+        ],
+        "tokens": [
+          "fa",
+          "freddo",
+          "un",
+          "po'"
+        ],
+        "type": "reorder"
+      },
+      {
         "id": "it_choice_s_1559380_ERR_VOC_CLIMA",
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Il cielo è grigio."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Il sole è grigio."
           },
           {
             "correct": false,
@@ -7557,10 +7628,8 @@
             "text": "Il chielo è grigio."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Il sole è grigio."
+            "correct": true,
+            "text": "Il cielo è grigio."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7597,10 +7666,10 @@
           "ERR_VOC_CLIMA"
         ],
         "tokens": [
-          "caldo",
-          "fa",
+          "molto",
           "oggi",
-          "molto"
+          "caldo",
+          "fa"
         ],
         "type": "reorder"
       },
@@ -7609,8 +7678,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Il clima è piacevole."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Il temporale è piacevole."
           },
           {
             "correct": false,
@@ -7619,85 +7690,14 @@
             "text": "Il sole è piacevole."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Il temporale è piacevole."
+            "correct": true,
+            "text": "Il clima è piacevole."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_759913",
-        "target_error_codes": [
-          "ERR_VOC_CLIMA"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "neve"
-        ],
-        "hint_es": "Es blanco como la nieve.",
-        "id": "it_cloze_s_5099781_ERR_VOC_CLIMA",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5099781",
-        "target_error_codes": [
-          "ERR_VOC_CLIMA"
-        ],
-        "text": "È bianco come la ___.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "il",
-          "clima",
-          "sta",
-          "cambiando"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_538625_ERR_VOC_CLIMA",
-        "prompt_es": "Ordena las palabras: «El clima está cambiando.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_538625",
-        "target_error_codes": [
-          "ERR_VOC_CLIMA"
-        ],
-        "tokens": [
-          "cambiando",
-          "sta",
-          "il",
-          "clima"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_3873574_ERR_VOC_CLIMA",
-        "listen": true,
-        "options": [
-          {
-            "correct": true,
-            "text": "Oggi fa molto più caldo."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Oggi fa molto più fulmine."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Oggi fa molto più sole."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3873574",
         "target_error_codes": [
           "ERR_VOC_CLIMA"
         ],
@@ -7710,14 +7710,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Fa un po' freddo.",
-        "Fa un po' di freddo."
+        "C'è vento."
       ],
-      "id": "it_translate_s_1246550_ERR_VOC_CLIMA",
+      "id": "it_translate_s_724396_ERR_VOC_CLIMA",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_1246550",
-      "source_es": "Hace un poco de frío.",
+      "sentence_id": "s_724396",
+      "source_es": "Hay viento.",
       "target_error_codes": [
         "ERR_VOC_CLIMA"
       ],
@@ -8708,40 +8707,48 @@
       },
       {
         "answers": [
-          "moneta"
+          "prezzo"
         ],
-        "hint_es": "Dame una moneda.",
-        "id": "it_cloze_s_8670223_ERR_VOC_DENARO",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_8670223",
-        "target_error_codes": [
-          "ERR_VOC_DENARO"
-        ],
-        "text": "Dammi una ___.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "il",
-          "prezzo",
-          "è",
-          "buono"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_1663342_ERR_VOC_DENARO",
-        "prompt_es": "Ordena las palabras: «El precio es bueno.»",
+        "hint_es": "El precio es bueno.",
+        "id": "it_cloze_s_1663342_ERR_VOC_DENARO",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1663342",
         "target_error_codes": [
           "ERR_VOC_DENARO"
         ],
-        "tokens": [
-          "prezzo",
-          "buono",
+        "text": "Il ___ è buono.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "è",
+            "d'oro",
+            "la",
+            "moneta"
+          ]
+        ],
+        "answer": [
+          "la",
+          "moneta",
           "è",
-          "il"
+          "d'oro"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2836946_ERR_VOC_DENARO",
+        "prompt_es": "Ordena las palabras: «La moneda es de oro.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2836946",
+        "target_error_codes": [
+          "ERR_VOC_DENARO"
+        ],
+        "tokens": [
+          "moneta",
+          "è",
+          "la",
+          "d'oro"
         ],
         "type": "reorder"
       }
@@ -8775,134 +8782,127 @@
     "id": "cap_err_voc_dimostrativi",
     "retrieval": [
       {
-        "id": "it_choice_s_373933_ERR_VOC_DIMOSTRATIVI",
-        "listen": true,
+        "id": "it_choice_s_3323167_ERR_VOC_DIMOSTRATIVI",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_DIMOSTRATIVI",
+            "text": "Quei sono miei."
+          },
+          {
             "correct": true,
-            "text": "Questo libro è suo."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_DIMOSTRATIVI",
-            "text": "Quel libro è suo."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_DIMOSTRATIVI",
-            "text": "Quello libro è suo."
+            "text": "Quelli sono miei."
           }
         ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3323167",
+        "target_error_codes": [
+          "ERR_VOC_DIMOSTRATIVI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Quello"
+        ],
+        "hint_es": "Esa mochila es mía.",
+        "id": "it_cloze_a_8d70a7aa_ERR_VOC_DIMOSTRATIVI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_8d70a7aa",
+        "target_error_codes": [
+          "ERR_VOC_DIMOSTRATIVI"
+        ],
+        "text": "___ zaino è mio.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "questo",
+          "libro",
+          "è",
+          "suo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_373933_ERR_VOC_DIMOSTRATIVI",
+        "prompt_es": "Ordena las palabras: «Este libro es suyo.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_373933",
         "target_error_codes": [
           "ERR_VOC_DIMOSTRATIVI"
         ],
-        "type": "choice_l1_distractor"
+        "tokens": [
+          "è",
+          "questo",
+          "suo",
+          "libro"
+        ],
+        "type": "reorder"
       },
       {
-        "answers": [
-          "Quei"
+        "id": "it_choice_s_2917439_ERR_VOC_DIMOSTRATIVI",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Quei libri sono tuoi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_DIMOSTRATIVI",
+            "text": "Questi libri sono tuoi."
+          }
         ],
-        "hint_es": "Esos libros son tuyos.",
-        "id": "it_cloze_s_2917439_ERR_VOC_DIMOSTRATIVI",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2917439",
         "target_error_codes": [
           "ERR_VOC_DIMOSTRATIVI"
         ],
-        "text": "___ libri sono tuoi.",
-        "type": "cloze"
+        "type": "choice_l1_distractor"
       },
       {
-        "answer": [
-          "quel",
-          "libro",
-          "è",
-          "piccolo"
+        "answers": [
+          "Quel"
         ],
-        "end": ".",
-        "id": "it_reorder_s_893690_ERR_VOC_DIMOSTRATIVI",
-        "prompt_es": "Ordena las palabras: «Ese libro es pequeño.»",
+        "hint_es": "Ese libro es pequeño.",
+        "id": "it_cloze_s_893690_ERR_VOC_DIMOSTRATIVI",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_893690",
         "target_error_codes": [
           "ERR_VOC_DIMOSTRATIVI"
         ],
-        "tokens": [
-          "piccolo",
-          "libro",
-          "quel",
-          "è"
-        ],
-        "type": "reorder"
+        "text": "___ libro è piccolo.",
+        "type": "cloze"
       },
       {
-        "id": "it_choice_s_351020_ERR_VOC_DIMOSTRATIVI",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_DIMOSTRATIVI",
-            "text": "Vivono in quella città."
-          },
-          {
-            "correct": true,
-            "text": "Vivono in questa città."
-          }
+        "answer": [
+          "vivono",
+          "in",
+          "questa",
+          "città"
         ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "end": ".",
+        "id": "it_reorder_s_351020_ERR_VOC_DIMOSTRATIVI",
+        "prompt_es": "Ordena las palabras: «Ellos viven en esta ciudad.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_351020",
         "target_error_codes": [
           "ERR_VOC_DIMOSTRATIVI"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "quegli"
-        ],
-        "hint_es": "¿Quiénes son esos hombres?",
-        "id": "it_cloze_s_4463618_ERR_VOC_DIMOSTRATIVI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4463618",
-        "target_error_codes": [
-          "ERR_VOC_DIMOSTRATIVI"
-        ],
-        "text": "Chi sono ___ uomini?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "io",
-          "amo",
-          "questo",
-          "cellulare"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_1302899_ERR_VOC_DIMOSTRATIVI",
-        "prompt_es": "Ordena las palabras: «Me encanta este celular.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1302899",
-        "target_error_codes": [
-          "ERR_VOC_DIMOSTRATIVI"
-        ],
         "tokens": [
-          "cellulare",
-          "amo",
-          "io",
-          "questo"
+          "in",
+          "città",
+          "questa",
+          "vivono"
         ],
         "type": "reorder"
       }
@@ -8913,13 +8913,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Quello zaino è mio."
+        "Quelle sono mie."
       ],
-      "id": "it_translate_a_8d70a7aa_ERR_VOC_DIMOSTRATIVI",
+      "id": "it_translate_s_3323168_ERR_VOC_DIMOSTRATIVI",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "a_8d70a7aa",
-      "source_es": "Esa mochila es mía.",
+      "sentence_id": "s_3323168",
+      "source_es": "Esas son mías.",
       "target_error_codes": [
         "ERR_VOC_DIMOSTRATIVI"
       ],
@@ -8940,12 +8940,6 @@
           {
             "correct": true,
             "text": "Gira a sinistra."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_VOC_DIREZIONI",
-            "text": "Gira destra."
           },
           {
             "correct": false,
@@ -9472,53 +9466,51 @@
       },
       {
         "answer": [
-          "amo",
-          "il",
-          "suo",
-          "profumo"
+          "siamo",
+          "senza",
+          "sapone"
         ],
-        "end": "!",
-        "id": "it_reorder_s_1334666_ERR_VOC_IGIENE",
-        "prompt_es": "Ordena las palabras: «¡Amo su perfume!»",
+        "end": ".",
+        "id": "it_reorder_s_6929161_ERR_VOC_IGIENE",
+        "prompt_es": "Ordena las palabras: «Estamos sin jabón.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1334666",
+        "sentence_id": "s_6929161",
         "target_error_codes": [
           "ERR_VOC_IGIENE"
         ],
         "tokens": [
-          "amo",
-          "profumo",
-          "il",
-          "suo"
+          "senza",
+          "siamo",
+          "sapone"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_6929161_ERR_VOC_IGIENE",
+        "id": "it_choice_s_13383815_ERR_VOC_IGIENE",
         "listen": true,
         "options": [
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_IGIENE",
-            "text": "Siamo senza lavandino."
+            "text": "Dov'è il mio petine?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_IGIENE",
-            "text": "Siamo senza pettine."
+            "text": "Dov'è il mio profumo?"
           },
           {
             "correct": true,
-            "text": "Siamo senza sapone."
+            "text": "Dov'è il mio pettine?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_6929161",
+        "sentence_id": "s_13383815",
         "target_error_codes": [
           "ERR_VOC_IGIENE"
         ],
@@ -9526,45 +9518,42 @@
       },
       {
         "answers": [
-          "pettine"
-        ],
-        "hint_es": "¿Dónde está mi peine?",
-        "id": "it_cloze_s_13383815_ERR_VOC_IGIENE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_13383815",
-        "target_error_codes": [
-          "ERR_VOC_IGIENE"
-        ],
-        "text": "Dov'è il mio ___?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "il",
-            "dentifricio",
-            "dov'è"
-          ]
-        ],
-        "answer": [
-          "dov'è",
-          "il",
           "dentifricio"
         ],
-        "end": "?",
-        "id": "it_reorder_s_390061_ERR_VOC_IGIENE",
-        "prompt_es": "Ordena las palabras: «¿Dónde está la pasta de dientes?»",
+        "hint_es": "¿Dónde está la pasta de dientes?",
+        "id": "it_cloze_s_390061_ERR_VOC_IGIENE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_390061",
         "target_error_codes": [
           "ERR_VOC_IGIENE"
         ],
+        "text": "Dov'è il ___?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Tom",
+          "è",
+          "sotto",
+          "la",
+          "doccia"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2037743_ERR_VOC_IGIENE",
+        "prompt_es": "Ordena las palabras: «Tom está en la ducha.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2037743",
+        "target_error_codes": [
+          "ERR_VOC_IGIENE"
+        ],
         "tokens": [
-          "il",
-          "dov'è",
-          "dentifricio"
+          "la",
+          "Tom",
+          "è",
+          "sotto",
+          "doccia"
         ],
         "type": "reorder"
       }
@@ -9598,157 +9587,124 @@
     "id": "cap_err_voc_interrog",
     "retrieval": [
       {
-        "id": "it_choice_s_4434_ERR_VOC_INTERROG",
-        "listen": true,
+        "id": "it_choice_s_1318413_ERR_VOC_INTERROG",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_INTERROG",
-            "text": "Chi sono le docce?"
-          },
-          {
             "correct": true,
-            "text": "Dove sono le docce?"
+            "text": "Qual è la parola?"
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "hypercorrection",
             "error_code": "ERR_VOC_INTERROG",
-            "text": "Quanto sono le docce?"
+            "text": "Qual'è la parola?"
           }
         ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1318413",
+        "target_error_codes": [
+          "ERR_VOC_INTERROG"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Quale"
+        ],
+        "hint_es": "¿Cuál prefieres?",
+        "id": "it_cloze_s_1529372_ERR_VOC_INTERROG",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1529372",
+        "target_error_codes": [
+          "ERR_VOC_INTERROG"
+        ],
+        "text": "___ preferisci?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "quanti",
+          "amici",
+          "hai"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_569293_ERR_VOC_INTERROG",
+        "prompt_es": "Ordena las palabras: «¿Cuántos amigos tienes?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_569293",
+        "target_error_codes": [
+          "ERR_VOC_INTERROG"
+        ],
+        "tokens": [
+          "quanti",
+          "hai",
+          "amici"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_7037979_ERR_VOC_INTERROG",
+        "options": [
+          {
+            "correct": true,
+            "text": "Quanta acqua hai?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_INTERROG",
+            "text": "Quanto acqua hai?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_7037979",
+        "target_error_codes": [
+          "ERR_VOC_INTERROG"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Quante"
+        ],
+        "hint_es": "¿Cuántas hermanas tienes?",
+        "id": "it_cloze_s_1207405_ERR_VOC_INTERROG",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1207405",
+        "target_error_codes": [
+          "ERR_VOC_INTERROG"
+        ],
+        "text": "___ sorelle hai?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "dove",
+          "sono",
+          "le",
+          "docce"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_4434_ERR_VOC_INTERROG",
+        "prompt_es": "Ordena las palabras: «¿Dónde están las duchas?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4434",
         "target_error_codes": [
           "ERR_VOC_INTERROG"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Dove"
-        ],
-        "hint_es": "¿Dónde están los chicos?",
-        "id": "it_cloze_s_922822_ERR_VOC_INTERROG",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_922822",
-        "target_error_codes": [
-          "ERR_VOC_INTERROG"
-        ],
-        "text": "___ sono i ragazzi?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "un",
-            "uovo",
-            "quanto",
-            "costa"
-          ]
-        ],
-        "answer": [
-          "quanto",
-          "costa",
-          "un",
-          "uovo"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_3697122_ERR_VOC_INTERROG",
-        "prompt_es": "Ordena las palabras: «¿Cuánto cuesta un huevo?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3697122",
-        "target_error_codes": [
-          "ERR_VOC_INTERROG"
-        ],
         "tokens": [
-          "costa",
-          "quanto",
-          "uovo",
-          "un"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_4463569_ERR_VOC_INTERROG",
-        "listen": true,
-        "options": [
-          {
-            "correct": true,
-            "text": "Chi sono i tuoi nemici?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_INTERROG",
-            "text": "Quando sono i tuoi nemici?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_INTERROG",
-            "text": "Cosa sono i tuoi nemici?"
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4463569",
-        "target_error_codes": [
-          "ERR_VOC_INTERROG"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "cosa",
-          "che cosa"
-        ],
-        "hint_es": "¿Para qué sirven los museos?",
-        "id": "it_cloze_s_6003305_ERR_VOC_INTERROG",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_6003305",
-        "target_error_codes": [
-          "ERR_VOC_INTERROG"
-        ],
-        "text": "A ___ servono i musei?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "questo",
-            "sofà",
-            "quanto",
-            "costa"
-          ]
-        ],
-        "answer": [
-          "quanto",
-          "costa",
-          "questo",
-          "sofà"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_381212_ERR_VOC_INTERROG",
-        "prompt_es": "Ordena las palabras: «¿Cuánto cuesta este sofá?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_381212",
-        "target_error_codes": [
-          "ERR_VOC_INTERROG"
-        ],
-        "tokens": [
-          "costa",
-          "quanto",
-          "questo",
-          "sofà"
+          "sono",
+          "dove",
+          "le",
+          "docce"
         ],
         "type": "reorder"
       }
@@ -10479,99 +10435,92 @@
     "id": "cap_err_voc_numeri",
     "retrieval": [
       {
-        "id": "it_choice_s_1577912_ERR_VOC_NUMERI",
-        "listen": true,
+        "id": "it_choice_a_6de81434_ERR_VOC_NUMERI",
         "options": [
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_NUMERI",
-            "text": "Io ho ottanta occhi."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_NUMERI",
-            "text": "Io ho tredici occhi."
+            "text": "Ho ventiuno anni."
           },
           {
             "correct": true,
-            "text": "Io ho due occhi."
+            "text": "Ho ventuno anni."
           }
         ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_6de81434",
+        "target_error_codes": [
+          "ERR_VOC_NUMERI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "due"
+        ],
+        "hint_es": "Tengo dos ojos.",
+        "id": "it_cloze_s_1577912_ERR_VOC_NUMERI",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1577912",
         "target_error_codes": [
           "ERR_VOC_NUMERI"
         ],
-        "type": "choice_l1_distractor"
+        "text": "Io ho ___ occhi.",
+        "type": "cloze"
       },
       {
-        "answers": [
-          "tre"
+        "answer": [
+          "io",
+          "ho",
+          "tre",
+          "cugini"
         ],
-        "hint_es": "Tengo tres primos.",
-        "id": "it_cloze_s_1307429_ERR_VOC_NUMERI",
+        "end": ".",
+        "id": "it_reorder_s_1307429_ERR_VOC_NUMERI",
+        "prompt_es": "Ordena las palabras: «Tengo tres primos.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1307429",
         "target_error_codes": [
           "ERR_VOC_NUMERI"
         ],
-        "text": "Io ho ___ cugini.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "lui",
-          "ha",
-          "otto",
-          "anni"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2808996_ERR_VOC_NUMERI",
-        "prompt_es": "Ordena las palabras: «Él tiene ocho años.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2808996",
-        "target_error_codes": [
-          "ERR_VOC_NUMERI"
-        ],
         "tokens": [
-          "otto",
-          "anni",
-          "lui",
-          "ha"
+          "tre",
+          "ho",
+          "io",
+          "cugini"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_374689_ERR_VOC_NUMERI",
+        "id": "it_choice_s_2808996_ERR_VOC_NUMERI",
         "listen": true,
         "options": [
           {
             "correct": false,
-            "distractor_kind": "morphological",
+            "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NUMERI",
-            "text": "Ho dicioto anni."
+            "text": "Lui ha due anni."
           },
           {
             "correct": true,
-            "text": "Ho diciotto anni."
+            "text": "Lui ha otto anni."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NUMERI",
-            "text": "Ho dodici anni."
+            "text": "Lui ha quattordici anni."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_374689",
+        "sentence_id": "s_2808996",
         "target_error_codes": [
           "ERR_VOC_NUMERI"
         ],
@@ -10579,40 +10528,38 @@
       },
       {
         "answers": [
-          "tredici"
+          "duemila"
         ],
-        "hint_es": "Tengo trece gatos.",
-        "id": "it_cloze_s_4470818_ERR_VOC_NUMERI",
+        "hint_es": "Ella tiene dos mil libros.",
+        "id": "it_cloze_s_3582020_ERR_VOC_NUMERI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4470818",
+        "sentence_id": "s_3582020",
         "target_error_codes": [
           "ERR_VOC_NUMERI"
         ],
-        "text": "Ho ___ gatti.",
+        "text": "Ha ___ libri.",
         "type": "cloze"
       },
       {
         "answer": [
-          "Ken",
-          "ha",
-          "due",
-          "gatti"
+          "ho",
+          "diciotto",
+          "anni"
         ],
         "end": ".",
-        "id": "it_reorder_s_614989_ERR_VOC_NUMERI",
-        "prompt_es": "Ordena las palabras: «Ken tiene dos gatos.»",
+        "id": "it_reorder_s_374689_ERR_VOC_NUMERI",
+        "prompt_es": "Ordena las palabras: «Tengo dieciocho años.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_614989",
+        "sentence_id": "s_374689",
         "target_error_codes": [
           "ERR_VOC_NUMERI"
         ],
         "tokens": [
-          "gatti",
-          "due",
-          "Ken",
-          "ha"
+          "anni",
+          "ho",
+          "diciotto"
         ],
         "type": "reorder"
       }
@@ -11251,42 +11198,48 @@
       },
       {
         "answers": [
-          "febbre"
-        ],
-        "hint_es": "Tengo fiebre.",
-        "id": "it_cloze_s_417975_ERR_VOC_SALUTE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_417975",
-        "target_error_codes": [
-          "ERR_VOC_SALUTE"
-        ],
-        "text": "Ho la ___.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "io",
-          "ho",
-          "la",
           "tosse"
         ],
-        "end": ".",
-        "id": "it_reorder_s_1260284_ERR_VOC_SALUTE",
-        "prompt_es": "Ordena las palabras: «Tengo tos.»",
+        "hint_es": "Tengo tos.",
+        "id": "it_cloze_s_1260284_ERR_VOC_SALUTE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1260284",
         "target_error_codes": [
           "ERR_VOC_SALUTE"
         ],
-        "tokens": [
-          "ho",
-          "io",
-          "tosse",
-          "la"
+        "text": "Io ho la ___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_3996570_ERR_VOC_SALUTE",
+        "listen": true,
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SALUTE",
+            "text": "Ho medicina di te."
+          },
+          {
+            "correct": true,
+            "text": "Ho paura di te."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SALUTE",
+            "text": "Ho ferita di te."
+          }
         ],
-        "type": "reorder"
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3996570",
+        "target_error_codes": [
+          "ERR_VOC_SALUTE"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -12391,45 +12344,45 @@
       },
       {
         "answer": [
-          "prendiamo",
-          "un",
-          "taxi"
+          "prendo",
+          "il",
+          "telefono"
         ],
         "end": ".",
-        "id": "it_reorder_s_4007802_ERR_VOC_VORREI",
-        "prompt_es": "Ordena las palabras: «Tomamos un taxi.»",
+        "id": "it_reorder_s_11546667_ERR_VOC_VORREI",
+        "prompt_es": "Ordena las palabras: «Tomo el teléfono.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4007802",
+        "sentence_id": "s_11546667",
         "target_error_codes": [
           "ERR_VOC_VORREI"
         ],
         "tokens": [
-          "taxi",
-          "prendiamo",
-          "un"
+          "il",
+          "prendo",
+          "telefono"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_11546667_ERR_VOC_VORREI",
+        "id": "it_choice_s_4832572_ERR_VOC_VORREI",
         "listen": true,
         "options": [
-          {
-            "correct": true,
-            "text": "Prendo il telefono."
-          },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VORREI",
-            "text": "Vorrei il telefono."
+            "text": "Vorremmo un treno."
+          },
+          {
+            "correct": true,
+            "text": "Prendiamo un treno."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_11546667",
+        "sentence_id": "s_4832572",
         "target_error_codes": [
           "ERR_VOC_VORREI"
         ],
@@ -12437,41 +12390,42 @@
       },
       {
         "answers": [
-          "Prendiamo",
-          "Usiamo"
+          "Prendiamo"
         ],
-        "hint_es": "Tomamos el ascensor.",
-        "id": "it_cloze_s_4470306_ERR_VOC_VORREI",
+        "hint_es": "Tomamos un autobús.",
+        "id": "it_cloze_s_967708_ERR_VOC_VORREI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4470306",
+        "sentence_id": "s_967708",
         "target_error_codes": [
           "ERR_VOC_VORREI"
         ],
-        "text": "___ l'ascensore.",
+        "text": "___ un autobus.",
         "type": "cloze"
       },
       {
-        "answer": [
-          "dove",
-          "prendo",
-          "l'autobus"
+        "id": "it_choice_s_5921770_ERR_VOC_VORREI",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Dove prendo l'autobus?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_VORREI",
+            "text": "Dove vorrei l'autobus?"
+          }
         ],
-        "end": "?",
-        "id": "it_reorder_s_5921770_ERR_VOC_VORREI",
-        "prompt_es": "Ordena las palabras: «¿Dónde tomo el autobús?»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_5921770",
         "target_error_codes": [
           "ERR_VOC_VORREI"
         ],
-        "tokens": [
-          "prendo",
-          "dove",
-          "l'autobus"
-        ],
-        "type": "reorder"
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -12749,15 +12703,15 @@
         "answers": [
           "Sei"
         ],
-        "hint_es": "¿Fuiste a Boston?",
-        "id": "it_cloze_s_4511722_ERR_AUX_ESSERE",
+        "hint_es": "¿Viniste en tren?",
+        "id": "it_cloze_s_3780837_ERR_AUX_ESSERE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4511722",
+        "sentence_id": "s_3780837",
         "target_error_codes": [
           "ERR_AUX_ESSERE"
         ],
-        "text": "___ andato a Boston?",
+        "text": "___ venuto in treno?",
         "type": "cloze"
       },
       {
@@ -20674,25 +20628,25 @@
       },
       {
         "answer": [
-          "la",
-          "minestra",
-          "è",
-          "densa"
+          "ho",
+          "i",
+          "capelli",
+          "lunghi"
         ],
         "end": ".",
-        "id": "it_reorder_s_5665851_ERR_VOC_FALSI_CASA",
-        "prompt_es": "Ordena las palabras: «La sopa está espesa.»",
+        "id": "it_reorder_s_5167448_ERR_VOC_FALSI_CASA",
+        "prompt_es": "Ordena las palabras: «Tengo el pelo largo.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5665851",
+        "sentence_id": "s_5167448",
         "target_error_codes": [
           "ERR_VOC_FALSI_CASA"
         ],
         "tokens": [
-          "densa",
-          "la",
-          "è",
-          "minestra"
+          "ho",
+          "lunghi",
+          "i",
+          "capelli"
         ],
         "type": "reorder"
       }
@@ -20845,27 +20799,23 @@
       },
       {
         "answer": [
-          "lui",
-          "lavora",
-          "in",
-          "una",
-          "fabbrica"
+          "firmi",
+          "il",
+          "contratto"
         ],
         "end": ".",
-        "id": "it_reorder_s_1278514_ERR_VOC_FALSI_CITTA",
-        "prompt_es": "Ordena las palabras: «Él trabaja en una fábrica.»",
+        "id": "it_reorder_s_13220814_ERR_VOC_FALSI_CITTA",
+        "prompt_es": "Ordena las palabras: «Firme el contrato.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1278514",
+        "sentence_id": "s_13220814",
         "target_error_codes": [
           "ERR_VOC_FALSI_CITTA"
         ],
         "tokens": [
-          "una",
-          "fabbrica",
-          "lui",
-          "lavora",
-          "in"
+          "firmi",
+          "contratto",
+          "il"
         ],
         "type": "reorder"
       }

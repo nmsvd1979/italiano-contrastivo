@@ -190,9 +190,16 @@ def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: 
     kept = Counter(promised_form(code, s["it"]) for s in practised)
     key = lambda s: promised_form(code, s["it"]) or "otra: " + _target_form(code, s)   # noqa: E731
 
+    def full() -> bool:
+        """Dos frases de A2 en una prueba de A1: por variar más la forma no entra una tercera."""
+        levels = Counter(s.get("cefr_estimate") for s in out)
+        return levels["A2"] >= 2 and levels["A1"] > len(out) // 2
+
     def swap(name: str, victims: list[dict]) -> None:
         old = victims[-1]
         fine = [s for s in groups[name] if s["id"] not in sole] or groups[name]
+        if full():
+            fine = [s for s in fine if s.get("cefr_estimate") == old.get("cefr_estimate")] or fine
         new = fine[len(fine) // 2]
         out[out.index(old)] = new
         spare[spare.index(new)] = old
@@ -213,7 +220,7 @@ def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: 
     while True:
         count, groups = Counter(map(key, out)), _by_form(spare, code)
         top, n = count.most_common(1)[0]
-        others = [f for f, g in groups.items() if f != top and len(g) + kept[f] >= 2 and count[f] + 1 < n]
+        others = [f for f, g in groups.items() if f != top and len(g) + kept[f] >= 2 and count[f] + 1 < n and (not full() or any(s.get("cefr_estimate") == "A1" and s["id"] not in sole for s in g))]
         if n <= max(2, len(out) // 2) or not others:
             return out
         swap(min(others, key=lambda f: count[f]), [s for s in out if key(s) == top])

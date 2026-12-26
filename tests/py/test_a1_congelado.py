@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "15030daeb18b58d0184333f9808fb1f0667cae8734b0261e55a9e72ea270f94e"   # 2026-12-25: 75 unidades A1. ronda 17 del loop: filas de las tablas practicadas y consignas en lista Antes: 9d4df172…
+HUELLA_A1 = "83e5d116d9afe45e1c9ba2c714bb81886d8a82c000bf4ddab9942434a8856c36"   # 2026-12-25: 75 unidades A1. ronda 18: filas de vocabulario que nadie preguntaba y formas de «essere» en u08 Antes: 15030dae…
 
 
 def _huella(course: dict) -> tuple[int, str]:

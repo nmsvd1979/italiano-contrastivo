@@ -29,17 +29,18 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_PRESENT_ERE_IRE": (("-ere", r"«(?:vedo|scriv\w+|leggo|legge|leggi|credete|risponde|viviamo|vive|vivono)»"),
                             ("-ire", r"«(?:dorm\w+|apr\w+|part\w+|sent\w+|segu\w+|offr\w+)»"), ("-isc-", r"«\w+isc(?:o|i|e|ono)»")),
     "ERR_ORA_ES": (("che ore sono", r"\bche «or[ea]»"), ("è l'una", r"«è l'una»"), ("e un quarto", r"«e un»"), ("mezza", r"«(?:mezza|mezzo)»"), ("meno", r"«meno un»")),
+    "ERR_AUX_ESSERE": (("è", _w("è")), ("siamo", _w("siamo")), ("sei", _w("sei"))),   # la prueba era toda con «sei» (docs/loop/ronda-18-profesor.md, I3)
     "ERR_STARE_GERUNDIO": _each("sto", "stai", "sta", "stiamo", "state", "stanno"),
     "ERR_ESSERE_STARE": (("essere", r"«(?:sono|sei|è|siamo|siete)»"), ("stare bene", r"«(?:sto|stai|sta|stiamo|state|stanno)» (?:bene|male|meglio)")),
-    "ERR_VOC_DIMOSTRATIVI": _each("quel", "quell'", "quello", "quella", "quei", "quegli", "questo", "questa"),
+    "ERR_VOC_DIMOSTRATIVI": _each("quelli", "quelle", "quel", "quell'", "quello", "quella", "quei", "quegli", "questo", "questa"),
     "ERR_PARTITIVO": _each("del", "dello", "della", "dell'", "dei", "degli", "delle"),
-    "ERR_VOC_TEMPO": (("il primo", r"«il primo»"), ("ordinales", _w("secondo", "terza"))),
+    "ERR_VOC_TEMPO": (("il primo", r"«il primo»"), ("ordinales", _w("secondo", "terza")), ("cuarto a décimo", _w("quarto", "ottavo")), ("fecha", r"«il (?:due|dieci) \w+»")),
     "ERR_VOC_TEMPOLIBERO": (("giocare a", r"«a (?:calcio|tennis)»"), ("fare una passeggiata", r"«fare» una passeggiata")),
     "ERR_VOC_DIREZIONI": (("a destra, dritto", _w("a destra", "dritto")), ("a sinistra", _w("a sinistra"))),
     "ERR_VOC_TRASPORTI": (("in treno, in macchina", _w("in treno", "in macchina")), ("a piedi", _w("a piedi"))),
     "ERR_VOC_CUCINA": (("ceno", r"«cen(?:o|iamo)»"), ("pranzo (verbo)", r"«pranz(?:o» all|iamo»)")),
     "ERR_CONSONANTE_DOPPIA": (("sette / sete", _w("sette", "sete")), ("cappello", _w("cappello")), ("nonno", _w("nonno"))),
-    "ERR_VOC_VORREI": _each("vorrei", "vorremmo", "prendo", "prendiamo"),
+    "ERR_VOC_VORREI": _each("vorrei", "vorremmo", "prendo", "prendiamo", "mi dà"),
     "ERR_VOC_CONNETTIVI": _each("e", "ma", "perché", "quando", "poi", "però", "anche"),
     # Filas de la tabla de la regla que nadie preguntaba (revisión de todas las tablas, ronda 16).
     "ERR_CHIAMARSI": (("ci chiamiamo", r"«ci chiamiamo»"),),
@@ -89,16 +90,29 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_CLITICO_POSIZIONE": (("cerco di farlo", r"«(?:di|a) \w+r(?:mi|ti|lo|la|ci|vi)»"),),
     "ERR_PP_AUSILIARE": (("è rimasto", r"«(?:è|sono) rimast\w»"), ("mi è piaciuto", r"«[mt]i è piaciut\w»"), ("ho camminato", r"«\w+ (?:camminat|viaggiat)\w»")),
     "ERR_CLITIC_NE": (("non ne ho nessuno", r"«ne ho» nessun"),),
-    "ERR_VOC_FALSI_CITTA": _each("pronto", "presto", "ufficio", "incinta", "fabbrica", "fattoria"),
-    "ERR_VOC_VIAGGIO": _each("prenotare", "ostello", "guasto"),
+    "ERR_VOC_FALSI_CITTA": _each("pronto", "presto", "ufficio", "incinta", "fabbrica", "fattoria") + (("salire", _w("salire", "saliamo")), ("fermare / firmare", _w("ferma", "si ferma", "firmi", "firmato"))),
+    "ERR_VOC_VIAGGIO": _each("prenotare", "ostello", "guasto", "l'arrivo"),
     "ERR_VOC_CARATTERE": (("straniero/a", _w("straniero", "straniera")), ("vicina", _w("vicina"))),
-    "ERR_VOC_CULTURA": _each("mostra", "spettacolo", "puntata", "scaricare"),
+    "ERR_VOC_CULTURA": _each("mostra", "spettacolo", "puntata", "scaricare", "caricare"),
+    # Filas de la tabla de cada lección de vocabulario que nadie preguntaba: en la del dinero, «quanto costa» y «euro» (docs/loop/ronda-18-profesor.md, I4).
+    "ERR_VOC_DENARO": (("quanto costa", _w("quanto costa")), ("quanto costano", _w("quanto costano")), ("euro", _w("euro")), ("in contanti", _w("in contanti")), ("fare la spesa", _w("fare la spesa")), ("sconto", _w("sconto")), ("affitto", _w("affitto"))),
+    "ERR_VOC_CLIMA": (("piove", _w("piove")), ("nevica", _w("nevica")), ("fa bel tempo", r"\bfa (?:un )?«bel tempo»"), ("fa brutto tempo", r"\bfa «brutto tempo»"), ("c'è il sole", _w("c'è il sole")), ("c'è vento", _w("c'è vento")), ("ci sono nuvole", _w("ci sono nuvole")), ("c'è nebbia", _w("c'è nebbia"))),
+    "ERR_VOC_INTERROG": _each("quanta", "quanti", "quante", "quale", "quali", "qual è"),
+    "ERR_VOC_SALUTE": (("ho mal di", r"«mal di \w+»"), ("mi fa male", _w("mi fa male"))),
+    "ERR_VOC_FALSI_CASA": (("lungo", _w("lungo", "lunghi")), ("bicchiere", _w("bicchiere")), ("brodo", _w("brodo")), ("negozio", _w("il negozio", "al negozio"))),
+    "ERR_VOC_QUANTITA": (("troppa, troppi, troppe", _w("troppa", "troppi", "troppe")), ("tanti", _w("tanti")), ("un po' di", r"«un po' d(?:i|')»")),
+    "ERR_VOC_AGGETTIVI": (("alti, alte", _w("alti", "alte")), ("grandi", _w("grandi")), ("bel", _w("bel")), ("buon", _w("buon"))),
+    "ERR_VOC_COLORI": (("rossi, rosse", _w("rossi", "rosse")), ("grigi, grigie", _w("grigi", "grigie"))),
+    "ERR_VOC_NUMERI": (("ventuno, ventitré, ventotto", _w("ventuno", "ventitré", "ventotto")), ("duemila", _w("duemila"))),
+    "ERR_VOC_IGIENE": (("lavarsi i denti", r"«(?:mi|si) lav\w+ i denti»"),),
+    "ERR_VOC_EMOZIONI": (("noioso", _w("noioso")),),
+    "ERR_VOC_IMPIEGO": (("stipendio", _w("stipendio")), ("in pensione", r"in pensione»")),
 }
 _COMPILED = {code: tuple((name, re.compile(rx)) for name, rx in forms) for code, forms in PROMISED.items()}
 
 
 # Lecciones cuya lista de arriba son solo las filas menos frecuentes de la tabla: los ejemplos del comienzo empiezan por lo básico («apri»), no por ellas («di'»).
-TABLE_ROWS = frozenset({"ERR_CHIAMARSI", "ERR_PLURAL_FORMA", "ERR_CLITICO_MI_TI", "ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_DOVERE_PASSATO", "ERR_PRIMA_DI",
+TABLE_ROWS = frozenset({"ERR_VOC_DENARO", "ERR_VOC_CLIMA", "ERR_VOC_INTERROG", "ERR_VOC_SALUTE", "ERR_VOC_FALSI_CASA", "ERR_VOC_QUANTITA", "ERR_VOC_AGGETTIVI", "ERR_VOC_COLORI", "ERR_VOC_NUMERI", "ERR_VOC_IGIENE", "ERR_VOC_EMOZIONI", "ERR_VOC_IMPIEGO", "ERR_CHIAMARSI", "ERR_PLURAL_FORMA", "ERR_CLITICO_MI_TI", "ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_DOVERE_PASSATO", "ERR_PRIMA_DI",
                         "ERR_COMPARATIVO_IRREG", "ERR_INDEFINITI", "ERR_SE_SI", "ERR_BISOGNA", "ERR_STARE_PER", "ERR_CLITICO_POSIZIONE", "ERR_PP_AUSILIARE", "ERR_CLITIC_NE"})
 
 
