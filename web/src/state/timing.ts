@@ -32,7 +32,21 @@ export function formatDuration(seconds: number): string {
   if (seconds < 20) return "menos de 1 min";
   if (seconds < 90) return `≈ ${Math.round(seconds / 10) * 10} s`;
   if (seconds >= 5 * 3600) return `≈ ${Math.round(seconds / 3600)} h`;   // «≈ 1807 min» no se lee
-  return `≈ ${Math.max(2, Math.round(seconds / 60))} min`;
+  const m = Math.max(2, Math.round(seconds / 60));
+  if (m >= 90) { const r = Math.round(m / 5) * 5; return `≈ ${Math.floor(r / 60)} h${r % 60 ? ` ${r % 60} min` : ""}`; }
+  return `≈ ${m} min`;
+}
+
+/** Recuerda una duración ya calculada: armar los ejercicios de un módulo solo para contarlos es lento, y el plan la pide varias veces. Cambia si cambian los ritmos medidos. */
+const known = new WeakMap<object, Map<string, number>>();
+export function remember(pack: object, key: string, samples: Samples, compute: () => number): number {
+  const map = known.get(pack) ?? known.set(pack, new Map()).get(pack)!;
+  const full = `${key}|${(Object.keys(PRIORS) as Kind[]).map((k) => estimateSeconds(k, samples)).join()}`;
+  const hit = map.get(full);
+  if (hit !== undefined) return hit;
+  const value = compute();
+  map.set(full, value);
+  return value;
 }
 
 const KEY = "italiano-contrastivo.timing.v1";

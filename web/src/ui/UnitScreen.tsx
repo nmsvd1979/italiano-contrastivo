@@ -1,7 +1,7 @@
 import { keepEndings } from "./kit/ending";
 import type { ContentPack } from "../content/load";
 import { canDoStep, EXTRA_STEPS, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
-import { stepSeconds } from "../state/steps";
+import { stepSeconds } from "../state/moduleTime";
 import { formatDuration, loadSamples } from "../state/timing";
 import { ContrastCard, contrastCards } from "./kit/ContrastCard";
 import { toneOf } from "./kit/tone";
@@ -25,7 +25,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
       <h1 lang="it">{keepEndings(unit.title)}</h1>
       <p>{keepEndings(unit.goal_es)}</p>
       {view.state === "locked" && <p role="status">Esta lección se abre cuando completes la Entrada de su módulo y la lección anterior, si la hay.</p>}
-      <UnitStrip view={view} />
+      <UnitStrip view={view} times={Object.fromEntries(stepsFor(unit).map((s) => [s, formatDuration(stepSeconds(unit, s, pack, samples))]))} />
       {cards.length > 0 && (
         <section aria-label="Contraste">
           <h2>Contraste</h2>

@@ -9,7 +9,7 @@ import { ModuleScreen } from "./ModuleScreen";
 afterEach(cleanup);
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const course = read("course.json") as ContentPack["course"];
-const pack = { course, readings: [] } as unknown as ContentPack;
+const pack = { course, readings: [], capsules: [], sentences: [], itemsByCode: {} } as unknown as ContentPack;
 
 describe("módulo con su casa", () => {
   it("la cabecera lleva el tono del módulo, la pantalla su casa, y dice cuántas etapas van", () => {

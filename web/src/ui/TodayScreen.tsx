@@ -5,7 +5,9 @@ import type { TodayPlan } from "../state/session";
 import type { DayMinutes } from "../state/store";
 import { DAY_OPTIONS, WEEK_HINT, WEEKDAYS, type WeekPlan } from "../state/weekplan";
 import { toneOf } from "./kit/tone";
-import { PathList } from "./kit/PathList";
+import { KIND_HELP, KIND_LABEL, type SessionKind, STAGE_KIND } from "../state/kinds";
+import { formatDuration } from "../state/timing";
+import { KindTile, SessionList, TimeBar } from "./kit/Sessions";
 import { houseOf, StreetScene } from "./kit/Street";
 
 /** El siguiente paso cuando el plan del día no deja ninguna fila: primero el repaso vencido, luego la ruta. */
@@ -29,11 +31,11 @@ type Props = {
 };
 
 /** Lo que queda del módulo después de lo de hoy, en orden: lecciones y etapas. Lo que ya está en el plan del día no se repite. */
-export function laterRows(view: ModuleView, today: { href: string }[]): { id: string; label: string }[] {
+export function laterRows(view: ModuleView, today: { href: string }[]): { id: string; label: string; kind: SessionKind }[] {
   const inPlan = (id: string) => today.some((r) => r.href.split("/").includes(id));
   return view.steps.flatMap((s) => s.id === "capsulas"
-    ? view.units.filter((u) => u.state !== "completed" && !inPlan(u.unit.id)).map((u) => ({ id: u.unit.id, label: u.unit.title }))
-    : s.done || inPlan(s.id) ? [] : [{ id: s.id, label: MODULE_STEP_LABEL[s.id] }]);
+    ? view.units.filter((u) => u.state !== "completed" && !inPlan(u.unit.id)).map((u) => ({ id: u.unit.id, label: u.unit.title, kind: STAGE_KIND.capsulas }))
+    : s.done || inPlan(s.id) ? [] : [{ id: s.id, label: MODULE_STEP_LABEL[s.id], kind: STAGE_KIND[s.id] }]);
 }
 /** Días de estudio que se proponen por semana. Es una referencia: no se pierde nada si no se llega. */
 const WEEK_GOAL = 5;
@@ -50,7 +52,9 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
   const place = plan.place;
   const index = place?.view.index ?? plan.module?.view.index;
   const lit = place?.view.units.filter((u) => u.state === "completed").length ?? 0;
-  const total = rows.reduce((t, r) => t + (r.done ? 0 : r.minutes), 0);
+  const spent = today.spent ?? 0;
+  const total = spent + rows.reduce((t, r) => t + r.minutes, 0), left = rows.reduce((t, r) => t + (r.done ? 0 : r.minutes), 0);
+  const laterSeconds = later.reduce((t, r) => t + (today.times?.[r.id] ?? 0), 0);
   const exam = plan.milestone && !plan.unit && !plan.module ? plan.milestone : null;
   return (
     <main className="today" data-tone={index === undefined ? undefined : toneOf(index)}>
@@ -85,20 +89,39 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       </div>
       <section aria-label="Tu plan de hoy">
         <h2>Tu plan de hoy</h2>
-        {rows.length > 1 && total > 0 && <p className="legend">{total} min en total. Puedes hacer solo una parte.</p>}
+        <fieldset className="time">
+          <legend>¿Cuánto tiempo tienes hoy?</legend>
+          <div>{DAY_OPTIONS.map((o) => <button key={o.minutes} type="button" aria-pressed={today.minutes === o.minutes} onClick={() => onMinutes(o.minutes)}><b>{o.minutes} min</b></button>)}</div>
+        </fieldset>
+        {rows.length > 0 && (
+          <>
+            <p className="tsum"><b>{total} min</b> en {rows.length} {rows.length === 1 ? "sesión" : "sesiones"}{left > 0 && left < total ? `, te quedan ${left}` : ""}</p>
+            <TimeBar rows={rows} spent={spent} />
+            {today.timeNote && <p className="legend">{today.timeNote}</p>}
+          </>
+        )}
         {today.note && <p className="note"><small>{today.note}</small></p>}
         {today.finished.length > 0 && <ul className="finished" aria-label="Ya hiciste hoy">{today.finished.map((t) => <li key={t}><span aria-hidden="true">✓</span> {t}<span className="sr-only"> · hecho hoy</span></li>)}</ul>}
         {rows.length > 0
-          ? <PathList label="Tu plan de hoy" items={rows.map((r, i) => ({ key: r.id, label: r.label, subtitle: r.subtitle, state: r.done ? "done" : i === next ? "now" : "todo", href: r.href, tag: <span className="mins">{r.minutes} min</span> }))} />
+          ? <SessionList label="Tu plan de hoy" rows={rows} next={next} />
           : <p>Hoy no queda nada pendiente.</p>}
-        {later.length > 0 && <><h3>Después, en este módulo</h3><PathList label="Después, en este módulo" items={later.map((r) => ({ key: r.id, label: r.label, state: "todo" }))} /></>}
+        {rows.length > 0 && (
+          <details className="how">
+            <summary>Cómo se reparte el tiempo</summary>
+            <ul className="kinds">{(Object.keys(KIND_LABEL) as SessionKind[]).map((k) => <li key={k}><KindTile kind={k} /><span><b>{KIND_LABEL[k]}</b>: {KIND_HELP[k]}.</span></li>)}</ul>
+            <p>Cada día mezcla repaso, italiano real y lección, y según el día añade hablar o escribir. Puedes hacer solo una parte: lo demás no se acumula.</p>
+            <p>Los minutos son estimados. Los de los ejercicios se ajustan a tu ritmo a medida que usas la app; el tiempo real que estudias está en <a href="#/progreso">Progreso</a>.</p>
+          </details>
+        )}
+        {later.length > 0 && (
+          <details className="how later">
+            <summary><span>Después, en este módulo{laterSeconds > 0 && <small>{later.length} {later.length === 1 ? "parte" : "partes"}, {formatDuration(laterSeconds)}. No son para hoy.</small>}</span></summary>
+            <ol className="klist" aria-label="Después, en este módulo">{later.map((r) => <li key={r.id}><KindTile kind={r.kind} /><b>{r.label}</b>{today.times?.[r.id] ? <span className="mins">{formatDuration(today.times[r.id])}</span> : null}</li>)}</ol>
+          </details>
+        )}
         <p><a className="tap" href="#/ruta">Ver todo el camino</a></p>
         {allDone && <p role="status"><strong>Listo por hoy.</strong> <small>Si te sobra tiempo, puedes seguir; no hace falta.</small></p>}
       </section>
-      <fieldset className="time">
-        <legend>¿Cuánto tiempo tienes hoy?</legend>
-        <div>{DAY_OPTIONS.map((o) => <button key={o.minutes} type="button" aria-pressed={today.minutes === o.minutes} onClick={() => onMinutes(o.minutes)}><b>{o.minutes} min</b><small>{o.label}</small></button>)}</div>
-      </fieldset>
       <section aria-label="Tu semana">
         <h2>Tu semana</h2>
         {place && goal && <p>Meta{week ? ` de ${week.of && week.of > 1 ? `estas ${week.of} semanas` : "esta semana"}` : ""}: {goal}.</p>}

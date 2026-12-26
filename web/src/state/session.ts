@@ -5,9 +5,10 @@ import type { Item } from "../generated/item";
 import type { ReviewLog } from "../generated/review-log";
 import { score, type CapsuleState } from "./capsuleMachine";
 import { currentView, isOptional, summary, type UnitView } from "./course";
-import { currentModule, MODULE_STEP_SECONDS, moduleViews, type ModuleStepId, type ModuleView } from "./modules";
+import { stageSeconds, stepSeconds } from "./moduleTime";
+import { currentModule, moduleViews, type ModuleStepId, type ModuleView } from "./modules";
 import { dueCards, newCard, review } from "./srs";
-import { kindOf, stepSeconds } from "./steps";
+import { kindOf } from "./steps";
 import { estimateSeconds, type Samples } from "./timing";
 import { type DayProgress, localDate, type StepId, type UnitProgress } from "./store";
 import { hitoId } from "./milestone";
@@ -116,7 +117,7 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
   return {
     review: { due, waitingWords: quota.waiting, newWordsCap: quota.cap, newAvailable: freshAllowed(units) && !pauseNew ? Math.min(NEW_LEXEMES_PER_BATCH, room, unseenLexemes(pack, cards).length) : 0, doneToday: day.reviewsDone, cap, seconds, filler: queue.filter((e) => "filler" in e).length },
     unit: cur && step ? { view: cur, step, seconds: stepSeconds(cur.unit, step, pack, samples) } : null,
-    module: cm && modStep ? { view: cm, step: modStep, seconds: MODULE_STEP_SECONDS[modStep] } : null,
+    module: cm && modStep ? { view: cm, step: modStep, seconds: stageSeconds(cm, modStep, pack, samples) } : null,
     route: { done: summary(views).done, total: views.length },
     stepsToday: (day.stepsDone ?? []).length,
     milestone: pendingMilestone(pack.course, mv.modules, units),

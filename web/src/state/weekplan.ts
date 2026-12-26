@@ -4,9 +4,10 @@ import { needed, STEP_LABEL, stepsFor } from "./course";
 import { DIFERIDA_KEY, DEFERRED_SIZE } from "./deferred";
 import { HABLA_KEY, REFUERZO_KEY } from "./dayplan";
 import { milestoneListening, milestoneReadings, milestoneTexts } from "./milestone";
-import { audioKey, MODULE_STEP_LABEL, MODULE_STEP_SECONDS, moduleProgressId, salidaKey, type ModuleStepId } from "./modules";
+import { audioKey, MODULE_STEP_LABEL, moduleProgressId, moduleViews, salidaKey, type ModuleStepId, type ModuleView } from "./modules";
+import { type SessionKind, STAGE_KIND } from "./kinds";
+import { lessonSeconds, stageParts, stageSeconds, stepSeconds, talkSeconds, textSeconds, writeSeconds } from "./moduleTime";
 import { isNewWord, type TodayPlan } from "./session";
-import { stepSeconds } from "./steps";
 import { type DayMinutes, type DayProgress, localDate, type StepId, type UnitProgress } from "./store";
 import { isActive } from "./streak";
 import { estimateSeconds, type Samples } from "./timing";
@@ -85,12 +86,15 @@ export function moduleWeek(module: CourseModule, units: UnitProgress[], today: s
   return n <= planned ? { n, of: planned } : { n };
 }
 
-export type WeekRow = { id: string; label: string; subtitle?: string; minutes: number; href: string; done: boolean };
+export type WeekRow = { id: string; kind: SessionKind; label: string; subtitle?: string; minutes: number; href: string; done: boolean; /** Se abre al terminar la fila anterior: aún no es un enlace. */ after?: boolean };
 export type WeekPlan = {
   minutes: DayMinutes; rows: WeekRow[]; /** Día que toca (0 = lunes). */ today: number; /** Por qué el plan de hoy es distinto, si lo es. */ note?: string;
   /** Módulo del que salen la escucha, el tema para hablar y el guion: el actual o, si aún no terminas ninguna lección suya, el anterior. */ focus?: CourseModule;
   week: ("done" | "today" | "todo")[];
   /** Lecciones y etapas terminadas hoy: siguen a la vista cuando el plan pasa a lo siguiente. */ finished: string[];
+  /** Minutos de la ruta ya hechos hoy que no salen en ninguna fila (la lección sigue abierta). */ spent?: number;
+  /** Por qué las sesiones no suman lo que elegiste, si no lo suman. */ timeNote?: string;
+  /** Segundos que le quedan a cada lección y etapa del módulo en curso, por su id. */ times?: Record<string, number>;
 };
 
 const heard = (l: ListeningLink, p?: UnitProgress) => p?.done[audioKey(l.id)];
@@ -112,18 +116,19 @@ const LISTEN_SUB: Record<ListenMode, (t: string) => string> = {
   reoir: (t) => `Vuelve a oír «${t}»`, facil: (t) => `«${t}»`, cuento: (t) => `«${t}»`,
 };
 
-const MODULE_STEPS = new Set(["entrada", "textos", "fluidez", "cierre"]);
+const MODULE_STEPS = new Set(["entrada", "fluidez", "cierre"]);
 /** Segundos (estimados) de la ruta ya hechos hoy, según las marcas del día. */
-export function pathSecondsToday(day: DayProgress, pack: ContentPack, samples: Samples = {}): number {
+export function pathSecondsToday(day: DayProgress, pack: ContentPack, samples: Samples = {}, views: ModuleView[] = []): number {
   let total = 0;
   for (const key of day.stepsDone ?? []) {
     const unit = key.match(/^(u\d+):(\w+)$/);
     if (unit) { const u = pack.course.units.find((x) => x.id === unit[1]); if (u && stepsFor(u).includes(unit[2] as StepId)) total += stepSeconds(u, unit[2] as StepId, pack, samples); continue; }
     const mod = key.match(/^mod:(\w+):(\w+)(?::(.+))?$/);
-    if (!mod) continue;
-    if (mod[2] === "texto") total += MODULE_STEP_SECONDS.textos;
-    else if (mod[2] === "salida") total += MODULE_STEP_SECONDS.salida / 3;   // una práctica hablada o el mensaje escrito
-    else if (MODULE_STEPS.has(mod[2])) total += MODULE_STEP_SECONDS[mod[2] as ModuleStepId];
+    const view = mod && views.find((v) => v.module.id === mod[1]);
+    if (!mod || !view) continue;
+    if (mod[2] === "texto") total += textSeconds(mod[3], pack, samples);
+    else if (mod[2] === "salida") total += mod[3] === "escritura" ? writeSeconds(view.module) : mod[3]?.startsWith("habla:") ? talkSeconds(mod[3].slice(6), pack) : 0;
+    else if (MODULE_STEPS.has(mod[2]) && !mod[3]) total += stageSeconds(view, mod[2] as ModuleStepId, pack, samples, true);
   }
   return total;
 }
@@ -132,33 +137,89 @@ const min = (s: number) => Math.max(1, Math.round(s / 60));
 const REVIEW_CARD_SECONDS = 25;   // tarjeta de Repaso: leer, escribir y mirar la corrección (criterio propio, no medido)
 const FIT_SLACK = 2 * 60;      // un paso que se pasa por 2 minutos igual cabe
 const MIN_BLOCK = 4 * 60;      // con menos de esto ya no se empieza otro paso
-/** La fila «Lección»: los pasos que caben en el bloque o, si el primero es más largo, ese solo con su duración real. */
-function lessonRow(plan: TodayPlan, day: DayProgress, pack: ContentPack, samples: Samples, budget: number): WeekRow | null {
-  const spent = pathSecondsToday(day, pack, samples);
+const NEW_BLOCK = 6 * 60;      // con menos de esto no se abre otra lección o etapa: quedaría en un pedazo suelto
+type Block = { id: string; kind: SessionKind; label: string; subtitle: (fit: { label: string }[]) => string; steps: { label: string; seconds: number }[]; href: string };
+const join = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} y ${names.at(-1)}` : names[0]);
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+/** Lo que queda de la ruta desde donde estás, en orden: la lección en curso, las que siguen en el módulo y sus etapas. */
+function pathBlocks(plan: TodayPlan, pack: ContentPack, samples: Samples): Block[] {
+  const view = plan.module?.view ?? plan.place?.view;
+  const lesson = (u: ModuleView["units"][number]): Block => ({
+    id: u.unit.id, kind: "estudiar", label: "Lección", href: `#/unidad/${u.unit.id}/${stepsFor(u.unit).find((s) => needed(u.progress, s)) ?? "practica"}`,
+    subtitle: (fit) => `${u.unit.title} · ${join(fit.map((s) => (s.label === "Prueba de la unidad" ? "Prueba" : s.label)))}`,
+    steps: stepsFor(u.unit).filter((s) => needed(u.progress, s)).map((s) => ({ label: STEP_LABEL[s], seconds: stepSeconds(u.unit, s, pack, samples) })),
+  });
+  const stage = (v: ModuleView, id: ModuleStepId): Block => {
+    const parts = stageParts(v, id, pack, samples);
+    return {
+      id, kind: STAGE_KIND[id], label: MODULE_STEP_LABEL[id], href: `#/modulo/${v.module.id}/${id}`, steps: parts,
+      subtitle: (fit) => {
+        if (id === "textos") return fit.length < parts.length ? `${fit.length} de los ${parts.length} textos que quedan` : plural(fit.length, "texto", "textos");
+        if (id !== "salida") return v.module.title;
+        const talks = fit.filter((p) => p.label === "práctica hablada").length;
+        return join([...(talks ? [plural(talks, "práctica hablada", "prácticas habladas")] : []), ...(talks < fit.length ? ["un mensaje escrito"] : [])]);
+      },
+    };
+  };
+  const unit = plan.unit?.view, out: Block[] = [];
+  if (unit) out.push({ ...lesson(unit), href: `#/unidad/${unit.unit.id}/${plan.unit!.step}` });
+  if (!view) return out;
+  const from = plan.module ? view.steps.findIndex((s) => s.id === plan.module!.step) : -1;
+  view.steps.forEach((s, i) => {
+    if (s.id === "capsulas") out.push(...view.units.filter((u) => !u.progress.completed && u.unit.id !== unit?.unit.id).map(lesson));
+    else if (!s.done && (s.id !== "entrada" || from >= 0) && i >= from) out.push(stage(view, s.id));
+  });
+  return out.filter((b) => b.steps.length > 0);
+}
+/** Las sesiones de la ruta: los pasos que caben en el bloque. El primero va siempre, aunque sea más largo; con hueco de sobra se abre lo siguiente. */
+function pathRows(plan: TodayPlan, day: DayProgress, pack: ContentPack, samples: Samples, budget: number, spent: number): WeekRow[] {
   const left = budget - spent;
-  const { unit, module } = plan;
-  if (!unit && !module) return spent > 0 ? { id: "leccion", label: "Lección", subtitle: "Hecho hoy", minutes: min(spent), href: "#/ruta", done: true } : null;
-  const steps: { label: string; seconds: number }[] = unit
-    ? stepsFor(unit.view.unit).filter((s) => needed(unit.view.progress, s)).map((s) => ({ label: STEP_LABEL[s], seconds: stepSeconds(unit.view.unit, s, pack, samples) }))
-    : [{ label: MODULE_STEP_LABEL[module!.step], seconds: module!.seconds }];
-  const href = unit ? `#/unidad/${unit.view.unit.id}/${unit.step}` : `#/modulo/${module!.view.module.id}/${module!.step}`;
-  const title = unit ? unit.view.unit.title : module!.view.module.title;
-  // Si lo de hoy fue otra lección, no se da por hecha la que tocaba (docs/loop/ronda-15-disenador.md, menor 12).
-  const at = (id?: string) => pack.course.units.findIndex((u) => u.id === id), studied = (day.stepsDone ?? []).flatMap((k) => /^(u\d+):/.exec(k)?.[1] ?? []);
-  const touched = !unit || !studied.length || studied.some((id) => at(id) <= at(unit.view.unit.id)) || studied.length < (day.stepsDone ?? []).length;
-  // Un día de solo prueba final no es «Lección ✓»: se dice lo que fue (docs/loop/ronda-17-disenador.md, menor 5).
-  const only = (day.stepsDone ?? []).filter((k) => /^(?:u\d+|mod):/.test(k)), tests = only.length > 0 && only.every((k) => /^mod:\w+:cierre$/.test(k));
-  const entry = only.length > 0 && only.every((k) => /^mod:\w+:entrada$/.test(k));   // con solo la Entrada hecha tampoco (docs/loop/ronda-21-disenador.md, menor 3)
-  if (entry && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Entrada", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
-  if (tests && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Prueba final", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
-  if (spent > 0 && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Lección", subtitle: touched ? "Hecho hoy" : "Tu tiempo de lección de hoy ya está", minutes: min(spent), href, done: true };
-  const fit: typeof steps = [];
+  const blocks = pathBlocks(plan, pack, samples), first = blocks[0];
+  const did = (label: string, kind: SessionKind, subtitle = "Hecho hoy"): WeekRow[] => [{ id: "leccion", kind, label, subtitle, minutes: min(spent), href: first?.href ?? "#/ruta", done: true }];
+  if (!first) return spent > 0 ? did("Lección", "estudiar") : [];
+  if (spent > 0 && (left < MIN_BLOCK || first.steps[0].seconds > left + FIT_SLACK)) {
+    // Si lo de hoy fue otra lección, no se da por hecha la que tocaba (docs/loop/ronda-15-disenador.md, menor 12).
+    const only = (day.stepsDone ?? []).filter((k) => /^(?:u\d+|mod):/.test(k)), at = (id: string) => pack.course.units.findIndex((u) => u.id === id);
+    const studied = only.flatMap((k) => /^(u\d+):/.exec(k)?.[1] ?? []), all = (re: RegExp) => only.length > 0 && only.every((k) => re.test(k));
+    // Un día de solo prueba final, o de solo una etapa, no es «Lección ✓»: se dice lo que fue (rondas 17 y 21).
+    if (all(/^mod:\w+:cierre$/)) return did("Prueba final", "prueba");
+    if (all(/^mod:\w+:entrada$/)) return did("Entrada", "entender");
+    if (all(/^mod:\w+:texto/)) return did("Textos", "entender");
+    if (all(/^mod:\w+:salida/)) return did("Hablar y escribir", "producir");
+    if (all(/^mod:\w+:fluidez/)) return did("Soltura", "soltura");
+    const unit = plan.unit?.view.unit.id;
+    const touched = !unit || !studied.length || studied.some((id) => at(id) <= at(unit)) || studied.length < (day.stepsDone ?? []).length;
+    return did("Lección", "estudiar", touched ? undefined : "Tu tiempo de lección de hoy ya está");
+  }
+  const rows: WeekRow[] = [];
   let acc = 0;
-  for (const s of steps) { if (fit.length && acc + s.seconds > left + Math.max(FIT_SLACK, (left - acc) / 2)) break;   /* si queda mucho hueco, cabe un paso algo más largo: el plan de 45 min no puede sumar 29 */ fit.push(s); acc += s.seconds; }
-  const names = fit.map((s) => (s.label === "Prueba de la unidad" ? "Prueba" : s.label));
-  const list = names.length > 1 ? `${names.slice(0, -1).join(", ")} y ${names.at(-1)}` : names[0];
-  if (!unit && module!.step === "entrada" && left - acc >= MIN_BLOCK) return { id: "leccion", label: "Entrada y primera lección", subtitle: title, minutes: min(left), href, done: false };   // la Entrada es corta: lo que queda del bloque es la primera lección
-  return { id: "leccion", label: unit ? "Lección" : list, subtitle: unit ? `${title} · ${list}` : title, minutes: min(acc), href, done: false };
+  for (const block of blocks) {
+    if (rows.length && left - acc < NEW_BLOCK) break;
+    const fit: Block["steps"] = [];
+    const before = acc;
+    for (const s of block.steps) {
+      const fits = acc + s.seconds <= left + Math.max(FIT_SLACK, rows.length ? 0 : (left - acc) / 2);   // si queda mucho hueco, cabe un paso algo más largo
+      if (!fits && (fit.length || rows.length)) break;
+      fit.push(s); acc += s.seconds;
+    }
+    if (!fit.length) break;
+    rows.push({ id: rows.length ? `sigue-${block.id}` : "leccion", kind: block.kind, label: block.label, subtitle: block.subtitle(fit), minutes: min(acc - before), href: block.href, done: false, ...(rows.length ? { after: true } : {}) });
+    if (fit.length < block.steps.length) break;   // lo siguiente se abre al terminar esto
+  }
+  return rows;
+}
+
+/** Hasta cuántos minutos de diferencia no hace falta explicar nada. */
+const TIME_SLACK = 3;
+/** Por qué el plan no suma lo elegido, en una frase. Nada si suma. */
+function whyTime(rows: WeekRow[], spent: number, chosen: number, today: number): string | undefined {
+  const total = spent + rows.reduce((n, r) => n + r.minutes, 0), diff = total - chosen;
+  const exam = rows.find((r) => r.id === "examen");
+  if (exam && total > chosen) return `El examen dura unos ${exam.minutes} min y hoy ocupa el plan entero. Puedes dejarlo a medias y seguir otro día.`;
+  if (Math.abs(diff) <= TIME_SLACK || !rows.length) return undefined;
+  if (rows.length === 1 && rows[0].id === "pareja") return `Los domingos son ${rows[0].minutes} min: solo la conversación con tu pareja.`;
+  if (diff > 0) return `Son ${diff} min más de los que elegiste, porque cada paso se hace entero.`;
+  return rows.some((r) => r.id === "leccion" && !r.done) ? `Son ${-diff} min menos de los que elegiste: el paso que sigue es más largo que ese hueco y queda para otro día.` : `Son ${-diff} min menos de los que elegiste: hoy no hace falta más.`;
 }
 
 export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayProgress[]; units: UnitProgress[]; pack: ContentPack; samples?: Samples; weak?: WeakSpot[]; deferredDue?: boolean }): WeekPlan {
@@ -196,13 +257,13 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
     if (pending + plan.review.filler === 0 && day.reviewsDone === 0) return [];
     // Una o dos tarjetas no son 8 minutos: se dice lo que toma y el resto pasa a la lección (docs/loop/ronda-13-disenador.md, menor 9).
     const cards = day.reviewsDone + pending + plan.review.filler;
-    return [{ id: "repaso", label: "Repaso", subtitle: finished ? "Hecho hoy" : plan.review.waitingWords ? `${plan.review.waitingWords} palabras nuevas esperan a los próximos días` : "Lo que toca recordar hoy", minutes: Math.min(m, min(cards * REVIEW_CARD_SECONDS)), href: "#/repaso", done: finished || pending + plan.review.filler === 0 }];
+    return [{ id: "repaso", kind: "repasar", label: "Repaso", subtitle: finished ? "Hecho hoy" : plan.review.waitingWords ? `${plan.review.waitingWords} palabras nuevas esperan a los próximos días` : "Lo que toca recordar hoy", minutes: Math.min(m, min(cards * REVIEW_CARD_SECONDS)), href: "#/repaso", done: finished || pending + plan.review.filler === 0 }];
   };
   const listen = (mode: ListenMode, m: number): WeekRow[] => {
     const row = (link: ListeningLink, real: ListenMode, key: ListenMode): WeekRow =>
-      ({ id: `escucha-${mode}`, label: real === "video" ? "Video" : mode === "facil" ? "Audio fácil" : mode === "cuento" ? "Cuento con audio" : "Escucha", subtitle: done.has(listenKey(key)) ? "Hecho hoy" : LISTEN_SUB[real](link.title), minutes: m,
+      ({ id: `escucha-${mode}`, kind: "entender", label: real === "video" ? "Video" : mode === "facil" ? "Audio fácil" : mode === "cuento" ? "Cuento con audio" : "Escucha", subtitle: done.has(listenKey(key)) ? "Hecho hoy" : LISTEN_SUB[real](link.title), minutes: m,
         href: `#/escucha/${focus!.id}/${link.id}/${real}`, done: done.has(listenKey(key)) });
-    if (!links) return [{ id: `escucha-${mode}`, label: "Italiano real", subtitle: `${m} minutos de oír o leer italiano de verdad`, minutes: m, href: "#/real", done: done.has("externa") }];
+    if (!links) return [{ id: `escucha-${mode}`, kind: "entender", label: "Italiano real", subtitle: `${m} minutos de oír o leer italiano de verdad`, minutes: m, href: "#/real", done: done.has("externa") }];
     if (mode === "cuento") { const story = pack.links?.story; return story ? [row(story, "cuento", "cuento")] : []; }
     // La marca del día se guarda con el modo que de verdad se hizo («dictado» pasa a «nuevo» si aún no oíste nada): se mira cualquiera de los dos.
     const picked = pickLink(links, progress, mode);
@@ -214,7 +275,7 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   const lastTime = (back: number, did: (key: string) => boolean) => days.filter((d) => d.date < day.date && dayNumber(d.date) >= dayNumber(day.date) - back && (d.stepsDone ?? []).some(did)).map((d) => d.date).sort().at(-1);
   const useRow = (use: Use, m: number): WeekRow[] => {
     if (!focus) return [];
-    const one = (id: string, label: string, subtitle: string, href: string, key: string): WeekRow[] => [{ id, label, subtitle: done.has(key) ? "Hecho hoy" : subtitle, minutes: m, href, done: done.has(key) }];
+    const one = (id: string, label: string, subtitle: string, href: string, key: string): WeekRow[] => [{ id, kind: use === "contar" ? "soltura" : "producir", label, subtitle: done.has(key) ? "Hecho hoy" : subtitle, minutes: m, href, done: done.has(key) }];
     const told = today === 5 ? lastTime(5, (k) => k === HABLA_KEY) : undefined;
     if (use === "contar") return one("contar", "Contarlo en voz alta", told ? `Repite lo que contaste el ${WEEKDAYS[weekday(told)].toLowerCase()}, sin mirar` : "Tres veces, sobre el tema de tu módulo", `#/habla/${focus.id}`, HABLA_KEY);
     if (use === "ia") return one("ia", "Hablar con la IA", "Un juego de rol sobre tu módulo", `#/conversar/${focus.id}`, CHAT_KEY);
@@ -226,27 +287,34 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
     return one(use, again ? "Escribirlo otra vez" : "Escribir", again ? "Lo último que escribiste, sin mirarlo" : "Un mensaje tuyo sobre el módulo", inModule && !done.has(WRITE_KEY) ? `#/modulo/${focus.id}/salida` : `#/escribir/${focus.id}`, done.has(WRITE_KEY) ? WRITE_KEY : key);
   };
   const exam: WeekRow[] = plan.milestone && !plan.milestone.passed && !plan.unit && !plan.module
-    ? [{ id: "examen", label: `Examen de nivel ${plan.milestone.level}`, ...examRest(pack, plan.milestone.level, byId.get(`hito:${plan.milestone.level}`)?.pendingExam), href: `#/hito/${plan.milestone.level}`, done: false }] : [];
+    ? [{ id: "examen", kind: "prueba", label: `Examen de nivel ${plan.milestone.level}`, ...examRest(pack, plan.milestone.level, byId.get(`hito:${plan.milestone.level}`)?.pendingExam), href: `#/hito/${plan.milestone.level}`, done: false }] : [];
   /** El bloque de lección: refuerzo y prueba diferida le quitan minutos el día en que tocan, no se suman. */
   const lesson = (m: number): WeekRow[] => {
     if (exam.length) return exam;
     const out: WeekRow[] = [];
     let budget = m * 60;
-    if (deferredDue || done.has(DIFERIDA_KEY)) { const s = DEFERRED_SIZE * estimateSeconds("translate", samples); out.push({ id: "diferida", label: "Prueba diferida", subtitle: done.has(DIFERIDA_KEY) ? "Hecho hoy" : "Frases de lecciones que terminaste hace dos semanas o más", minutes: min(s), href: "#/diferida", done: done.has(DIFERIDA_KEY) }); budget -= s; }
-    else if ((weak.length > 0 && !firstDay && finishedUnits.length > 0) || done.has(REFUERZO_KEY)) { const s = 10 * estimateSeconds("cloze", samples); out.push({ id: "refuerzo", label: "Refuerzo", subtitle: done.has(REFUERZO_KEY) ? "Hecho hoy" : "Lo que más te cuesta: 10 frases", minutes: min(s), href: "#/debiles", done: done.has(REFUERZO_KEY) }); budget -= s; }
-    const row = budget >= MIN_BLOCK || !out.length ? lessonRow(plan, day, pack, samples, budget) : null;
-    return row ? [...out, row] : out;
+    if (deferredDue || done.has(DIFERIDA_KEY)) { const s = DEFERRED_SIZE * estimateSeconds("translate", samples); out.push({ id: "diferida", kind: "repasar", label: "Prueba diferida", subtitle: done.has(DIFERIDA_KEY) ? "Hecho hoy" : "Frases de lecciones que terminaste hace dos semanas o más", minutes: min(s), href: "#/diferida", done: done.has(DIFERIDA_KEY) }); budget -= s; }
+    else if ((weak.length > 0 && !firstDay && finishedUnits.length > 0) || done.has(REFUERZO_KEY)) { const s = 10 * estimateSeconds("cloze", samples); out.push({ id: "refuerzo", kind: "repasar", label: "Refuerzo", subtitle: done.has(REFUERZO_KEY) ? "Hecho hoy" : "Lo que más te cuesta: 10 frases", minutes: min(s), href: "#/debiles", done: done.has(REFUERZO_KEY) }); budget -= s; }
+    return budget >= MIN_BLOCK || !out.length ? [...out, ...pathRows(plan, day, pack, samples, budget, spent)] : out;
   };
 
+  const spent = pathSecondsToday(day, pack, samples, moduleViews(pack.course, units).modules);
+  const place = plan.place?.view ?? plan.module?.view;
+  const times = place && Object.fromEntries([...place.units.map((u) => [u.unit.id, lessonSeconds(u, pack, samples)] as const), ...place.steps.filter((s) => s.id !== "capsulas" && !s.done).map((s) => [s.id, stageSeconds(place, s.id, pack, samples)] as const)]);
+  /** Cierra el plan: cuenta lo ya hecho que no sale en ninguna fila y explica el total si no es el elegido. */
+  const finish = (p: WeekPlan): WeekPlan => {
+    const loose = spent > 0 && p.rows.some((r) => r.id === "leccion" && !r.done) ? min(spent) : 0;
+    return { ...p, spent: loose, timeNote: whyTime(p.rows, loose, minutes, today), times };
+  };
   const missed = missedDays(days, day.date);
   const base = { minutes, today, focus, week, finished };
   // Vuelta tras una semana o más: repasar y repetir la última lección terminada.
   const last = missed >= COMEBACK_AFTER ? units.filter((u) => u.completed && u.mastery !== "ubicacion" && u.completedAt && /^u\d+$/.test(u.unitId)).sort((a, b) => a.completedAt!.localeCompare(b.completedAt!)).at(-1) : undefined;
   const lastUnit = last && pack.course.units.find((u) => u.id === last.unitId);
   if (lastUnit) {
-    const repeat: WeekRow = { id: "repetir-leccion", label: "Repetir tu última lección", subtitle: done.has(`${lastUnit.id}:practica`) ? "Hecho hoy" : lastUnit.title, minutes: 15, href: `#/unidad/${lastUnit.id}/practica`, done: done.has(`${lastUnit.id}:practica`) };
+    const repeat: WeekRow = { id: "repetir-leccion", kind: "estudiar", label: "Repetir tu última lección", subtitle: done.has(`${lastUnit.id}:practica`) ? "Hecho hoy" : lastUnit.title, minutes: 15, href: `#/unidad/${lastUnit.id}/practica`, done: done.has(`${lastUnit.id}:practica`) };
     const rows = minutes === 15 ? review(15) : [...review(15), repeat, ...listen("reoir", 7), ...(minutes === 75 ? [...useRow("ia", 15), ...listen("facil", 15)] : [])];
-    return { ...base, rows: rows.length ? rows : [repeat], note: `Volviste después de ${missed} días. Esta vez se repasa y se repite tu última lección, sin palabras nuevas. Nada se acumula.` };
+    return finish({ ...base, rows: rows.length ? rows : [repeat], note: `Volviste después de ${missed} días. Esta vez se repasa y se repite tu última lección, sin palabras nuevas. Nada se acumula.` });
   }
   const note = catchingUp(days, day.date) && missed >= PAUSE_AFTER ? `Pasaron ${missed} días. Hasta que termines el repaso no entran palabras nuevas. Nada se acumula.` : undefined;
 
@@ -270,5 +338,7 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
       rows.push(...listen("facil", 15));
     }
   }
-  return { ...base, rows, note };
+  // El día del examen, lo demás solo entra si cabe en el tiempo elegido.
+  if (exam.length) { let room = minutes - exam[0].minutes; rows = rows.filter((r) => { if (r.id === "examen") return true; if (r.minutes > room) return false; room -= r.minutes; return true; }); }
+  return finish({ ...base, rows, note });
 }

@@ -6,6 +6,8 @@ import { canDoKey, setCanDo } from "../state/cando";
 import { emptyProgress } from "../state/course";
 import { finishFluidezEscucha, finishModuleStep, finishModuleTest, finishModuleText, finishSalidaPart } from "../state/progress";
 import { type ModuleStepId, type ModuleView, MODULE_STEP_LABEL, fluidezKey, moduleProgressId, moduleTestItems, moduleViews, hablaItems, hablaKey, hablaMissing, salidaKey, salidaMissing, textoKey, unvoicedKey } from "../state/modules";
+import { talkSeconds, textSeconds, writeSeconds } from "../state/moduleTime";
+import { formatDuration, loadSamples } from "../state/timing";
 import { INTERVIEW_ID, INTERVIEW_SIZE, interviewRound } from "../state/interview";
 import type { Store } from "../state/store";
 import { loadRunFrozen } from "../state/runState";
@@ -86,6 +88,7 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
   const { module } = view;
   const ids = module.extra_readings ?? [];
   const all = ids.every((id) => !!view.progress.done[textoKey(id)]);
+  const samples = loadSamples(), time = (id: string) => formatDuration(textSeconds(id, pack, samples));
   return (
     <main>
       <p><a className="tap" href={exit}>‹ {module.title}</a></p>
@@ -95,9 +98,9 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
         {ids.map((id) => {
           const r = (pack.readings ?? []).find((x) => x.id === id);
           const read = !!view.progress.done[textoKey(id)];
-          if (isIntonation(id)) return <li key={id}><h3>¿Pregunta, afirmación u orden?{read ? " ✓" : ""}</h3><p><small><Icon name="oido" /> {INTONATION_SIZE} frases grabadas por una persona: reconoce cada una por el tono</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
-          if (isHumanDictation(id)) return <li key={id}><h3>Dictado con voz humana{read ? " ✓" : ""}</h3><p><small><Icon name="oido" /> {HUMAN_DICTATION_SIZE} frases grabadas por una persona (Tatoeba): escucha y escribe lo que oyes</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
-          return r ? <li key={id}><h3 lang="it">{r.title}{read ? " ✓" : ""}</h3><p><small>{r.listen ? "Escucha sin ver el texto" : "Para leer"}{r.authored ? " · IA*" : ""}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{r.listen ? (read ? "Volver a escuchar" : "Escuchar") : read ? "Volver a leer" : "Leer"}</a></li> : null;
+          if (isIntonation(id)) return <li key={id}><h3>¿Pregunta, afirmación u orden?{read ? " ✓" : ""}</h3><p><small><Icon name="oido" /> {INTONATION_SIZE} frases grabadas por una persona: reconoce cada una por el tono · {time(id)}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
+          if (isHumanDictation(id)) return <li key={id}><h3>Dictado con voz humana{read ? " ✓" : ""}</h3><p><small><Icon name="oido" /> {HUMAN_DICTATION_SIZE} frases grabadas por una persona (Tatoeba): escucha y escribe lo que oyes · {time(id)}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
+          return r ? <li key={id}><h3 lang="it">{r.title}{read ? " ✓" : ""}</h3><p><small>{r.listen ? "Escucha sin ver el texto" : "Para leer"} · {time(id)}{r.authored ? " · IA*" : ""}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{r.listen ? (read ? "Volver a escuchar" : "Escuchar") : read ? "Volver a leer" : "Leer"}</a></li> : null;
         })}
       </ul>
       {ids.some((id) => (pack.readings ?? []).find((x) => x.id === id)?.authored) && <p><small>* Textos escritos por la IA para esta app (no hay fuente abierta): sin revisión de un nativo.</small></p>}
@@ -161,14 +164,14 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
         <>
           <h2>Hablar{doneMark("habla")}</h2>
           <ul className="library">
-            {rps.map((rp) => <li key={rp.id}><h3>{rp.title}{tick(rp.id)}</h3>{quiet(rp.id)}<p>{rp.goal_es}</p><button type="button" onClick={() => setMode({ kind: "roleplay", rp })}>{itemDone(rp.id) ? "Repetir" : "Practicar"}</button></li>)}
-            {tasks.map((t) => <li key={t.id}><h3>{t.title}{tick(t.id)}</h3>{quiet(t.id)}<p><small>~{t.minutes} min · tarea oral</small></p><button type="button" onClick={() => setMode({ kind: "task", task: t })}>{itemDone(t.id) ? "Repetir" : "Empezar"}</button></li>)}
-            {hablaItems(module).includes(INTERVIEW_ID) && <li key={INTERVIEW_ID}><h3>Preguntas por voz{tick(INTERVIEW_ID)}</h3>{quiet(INTERVIEW_ID)}<p>Te hacen preguntas solo al oído, en orden al azar, y respondes sin guion.</p><p><small>~5 min · {INTERVIEW_SIZE} preguntas</small></p><button type="button" onClick={() => setMode({ kind: "interview" })}>{itemDone(INTERVIEW_ID) ? "Repetir" : "Empezar"}</button></li>}
+            {rps.map((rp) => <li key={rp.id}><h3>{rp.title}{tick(rp.id)}</h3>{quiet(rp.id)}<p>{rp.goal_es}</p><p><small>{formatDuration(talkSeconds(rp.id, pack))} · juego de rol</small></p><button type="button" onClick={() => setMode({ kind: "roleplay", rp })}>{itemDone(rp.id) ? "Repetir" : "Practicar"}</button></li>)}
+            {tasks.map((t) => <li key={t.id}><h3>{t.title}{tick(t.id)}</h3>{quiet(t.id)}<p><small>≈ {t.minutes} min · tarea oral</small></p><button type="button" onClick={() => setMode({ kind: "task", task: t })}>{itemDone(t.id) ? "Repetir" : "Empezar"}</button></li>)}
+            {hablaItems(module).includes(INTERVIEW_ID) && <li key={INTERVIEW_ID}><h3>Preguntas por voz{tick(INTERVIEW_ID)}</h3>{quiet(INTERVIEW_ID)}<p>Te hacen preguntas solo al oído, en orden al azar, y respondes sin guion.</p><p><small>≈ 5 min · {INTERVIEW_SIZE} preguntas</small></p><button type="button" onClick={() => setMode({ kind: "interview" })}>{itemDone(INTERVIEW_ID) ? "Repetir" : "Empezar"}</button></li>}
           </ul>
         </>
       )}
       <h2>Escribir{doneMark("escritura")}</h2>
-      <p>Un mensaje corto tuyo sobre la situación. La app te marca dónde traduces palabra por palabra del español (un «calco»), que es el error más común.</p>
+      <p>Un mensaje corto tuyo sobre la situación. La app te marca dónde traduces palabra por palabra del español (un «calco»), que es el error más común. {formatDuration(writeSeconds(module))}.</p>
       <p><button type="button" onClick={() => setMode({ kind: "write" })}>Escribir mi mensaje</button></p>
       {module.phrase_groups.length > 0 && sp?.phrases && (
         <>

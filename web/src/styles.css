@@ -14,7 +14,7 @@
   --bg: #f4f5f7; --ink: #1c2331; --muted: #4a5464; --card: #ffffff; --line: #d3d8e0; --accent: #263a5e; --accent-ink: #ffffff;
   --accent-soft: #e4e9f2; --ok: #2b7357; --ok-bg: #e0ece6; --bad: #9c4e2a; --bad-bg: #f3e6dc; --mark: #eebb66;
   --b1: #3d6a9c; --b2: #9c4e2a; --b3: #5f5a9e; --b4: #2b7357;
-  --s-in: #2f6299; --s-form: #5f5a9e; --s-out: #8a5a1c; --s-flu: #2b6f68;
+  --s-in: #2f6299; --s-form: #5f5a9e; --s-out: #5f6420; --s-flu: #2b6f68;
   --es: #4a5464; --es-soft: #eaedf2; --it: #263a5e; --it-soft: #faf0dc; --on-mark: #1c2331;
   --fill: #e6e9ee; --field-line: #7c8595;
   /* seis tonos de módulo (fuerte / tinte / tinta): rotan por número de módulo con data-tone="1".."6" */
@@ -41,7 +41,7 @@
   --bg: #151a26; --ink: #e9ebf0; --muted: #a4adbd; --card: #1d2433; --line: #30384a; --accent: #eebb66; --accent-ink: #1c2331;
     --accent-soft: #3a3224; --ok: #7dc4a5; --ok-bg: #1c332c; --bad: #e5a27c; --bad-bg: #3a2820; --mark: #eebb66;
     --b1: #86b4e6; --b2: #e5a27c; --b3: #b0a8ec; --b4: #7dc4a5;
-    --s-in: #86b4e6; --s-form: #b0a8ec; --s-out: #e0ae66; --s-flu: #78c0b6;
+    --s-in: #86b4e6; --s-form: #b0a8ec; --s-out: #b9c274; --s-flu: #78c0b6;
     --es: #a4adbd; --es-soft: #262e3f; --it: #eebb66; --it-soft: #2f2b26; --on-mark: #1c2331;
     --fill: #2a3244; --field-line: #76819a;
     --t1: #9db9de; --t1s: #22304a; --t1i: #dfe9f7;
@@ -57,7 +57,7 @@
   --bg: #151a26; --ink: #e9ebf0; --muted: #a4adbd; --card: #1d2433; --line: #30384a; --accent: #eebb66; --accent-ink: #1c2331;
     --accent-soft: #3a3224; --ok: #7dc4a5; --ok-bg: #1c332c; --bad: #e5a27c; --bad-bg: #3a2820; --mark: #eebb66;
     --b1: #86b4e6; --b2: #e5a27c; --b3: #b0a8ec; --b4: #7dc4a5;
-    --s-in: #86b4e6; --s-form: #b0a8ec; --s-out: #e0ae66; --s-flu: #78c0b6;
+    --s-in: #86b4e6; --s-form: #b0a8ec; --s-out: #b9c274; --s-flu: #78c0b6;
     --es: #a4adbd; --es-soft: #262e3f; --it: #eebb66; --it-soft: #2f2b26; --on-mark: #1c2331;
     --fill: #2a3244; --field-line: #76819a;
     --t1: #9db9de; --t1s: #22304a; --t1i: #dfe9f7;
@@ -1189,3 +1189,57 @@ main.plain details.how > summary { padding-inline: 0; }
 select { min-height: 44px; }
 .legend { font-size: var(--t-sm); line-height: 1.4; color: var(--muted); margin: 0 0 var(--sp2); }
 @media (max-width: 350px) { table.doc th, table.doc td { padding: 6px 5px; font-size: 14px; } }
+
+/* ───────── 10. Tipos de sesión ─────────
+   Seis tipos, cada uno con su color y su icono, iguales en Camino, en el módulo y en Practicar. La luz (--mark) sigue siendo solo «hecho». */
+[data-kind="repasar"] { --k: var(--t6); } [data-kind="entender"] { --k: var(--s-in); } [data-kind="estudiar"] { --k: var(--s-form); }
+[data-kind="producir"] { --k: var(--s-out); } [data-kind="soltura"] { --k: var(--s-flu); } [data-kind="prueba"] { --k: var(--ink); }
+.ktile { display: grid; place-items: center; width: 40px; height: 48px; border-radius: 20px 20px 3px 3px; background: var(--k); color: var(--bg); flex: none; }   /* ventana con arco */
+.ktile .icon { width: 22px; height: 22px; margin-top: 4px; }
+.ktile[data-done] { background: var(--mark); color: var(--on-mark); }
+.kname { display: block; font-size: var(--t-cap); font-weight: 600; line-height: 1.3; color: var(--k); }
+
+main.today .time { margin: 0 0 var(--sp4); }
+main.today .time button { min-height: 44px; }
+.tsum { margin: 0 0 var(--sp2); } .tsum b { font-size: var(--t-h2); font-weight: 650; }
+.tbar { display: flex; gap: 3px; margin: 0 0 var(--sp4); }
+.tbar span { flex: 1 1 0; min-width: 6px; text-align: center; font-size: var(--t-cap); font-variant-numeric: tabular-nums; color: var(--muted); }
+.tbar i { display: block; height: 14px; margin-bottom: 2px; background: var(--k); }
+.tbar span[data-done] i { background: var(--mark); }
+
+ol.sessions { list-style: none; padding: 0; margin: var(--sp4) 0 var(--sp5); display: grid; gap: var(--sp3); }
+.sessions li { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 14px; align-items: center; margin: 0; padding: 14px; border-radius: var(--r-l); border: 2px solid transparent; background: color-mix(in srgb, var(--k) 10%, var(--bg)); }
+.sessions li[data-state="now"] { border-color: var(--k); background: color-mix(in srgb, var(--k) 16%, var(--bg)); }
+.sessions li[data-state="done"] { background: none; border: 1px solid var(--line); padding: 11px 15px; }
+.sessions .stext { min-width: 0; display: flex; flex-direction: column; gap: 1px; color: var(--ink); text-decoration: none; }
+.sessions a.stext::after { content: ""; position: absolute; inset: 0; }   /* todo el bloque es el área de toque */
+.sessions .stext b { font-size: var(--t-h3); font-weight: 600; line-height: 1.25; }
+.sessions .stext small { font-size: var(--t-sm); line-height: 1.35; color: var(--muted); }
+.sessions li[data-state="done"] .kname { color: var(--muted); }
+.sessions .mins { font-size: var(--t-body); font-weight: 600; color: var(--ink); align-self: start; }
+.sessions li[data-state="done"] .mins { font-weight: 400; color: var(--muted); }
+
+ul.kinds, ol.klist { list-style: none; padding: 0; margin: 0 0 var(--sp3); }
+.kinds li, .klist li { display: flex; align-items: center; gap: var(--sp3); margin: 0; padding: 6px 0; }
+.kinds .ktile, .klist .ktile { width: 26px; height: 32px; border-radius: 13px 13px 2px 2px; } .kinds .ktile .icon, .klist .ktile .icon { width: 16px; height: 16px; margin-top: 2px; }
+.klist li { border-top: 1px solid var(--line); min-height: 48px; } .klist li:first-child { border-top: 0; } .klist b { font-weight: 450; } .klist .mins { margin-left: auto; }
+.later summary small { display: block; font-weight: 400; font-size: var(--t-sm); }
+
+/* módulo: cada etapa es un bloque con su cabecera de color */
+ol.tl { gap: var(--sp4); }
+.st, .st:last-child { grid-template-columns: 40px minmax(0, 1fr); gap: 0 14px; padding: 0 14px 14px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--k) 30%, var(--bg)); border-radius: var(--r-l); background: none; }
+ol.tl .st::before { display: block; position: static; width: auto; grid-area: 1 / 1 / 2 / 3; margin: 0 -14px; background: color-mix(in srgb, var(--k) 12%, var(--bg)); }   /* fondo de la cabecera: crece con el título */
+.st .ktile { grid-area: 1 / 1; align-self: center; position: relative; }
+.st .body { display: contents; } .st .body > .row { grid-area: 1 / 2; position: relative; margin: 0; padding: 12px 0; min-height: 72px; }
+.st .body > :not(.row) { grid-column: 1 / 3; min-width: 0; } .st .row + * { margin-top: var(--sp3); }
+.st[data-state="current"] { border: 2px solid var(--k); }
+.st .kt { min-width: 0; display: flex; flex-direction: column; } .st .kname { order: -1; } .st .h { align-items: center; } .st .h b { display: block; font-size: var(--t-h3); line-height: 1.2; font-weight: 600; }
+.st .h .mins { font-weight: 600; color: var(--ink); text-align: right; white-space: normal; flex: none; max-width: 45%; }
+ol.ustrip small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+
+/* Practicar: una sección por tipo */
+main.practice .kblock { margin: 0 0 var(--sp4); padding: 14px; border-radius: var(--r-l); background: color-mix(in srgb, var(--k) 9%, var(--bg)); }
+.kblock h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 var(--sp3); }
+.kblock > :last-child { margin-bottom: 0; }
+.kblock ul.rows { border-bottom: 0; border-color: color-mix(in srgb, var(--k) 25%, var(--bg)); } .kblock ul.rows li { border-color: color-mix(in srgb, var(--k) 25%, var(--bg)); }
+@media (max-width: 350px) { .sessions li { gap: 10px; padding: 12px 10px; } }

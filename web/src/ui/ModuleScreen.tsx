@@ -1,14 +1,15 @@
 import type { ReactNode } from "react";
 import type { ContentPack, ListeningLink } from "../content/load";
 import { STEP_LABEL, stepsFor } from "../state/course";
-import { MODULE_STEP_LABEL, MODULE_STEP_SECONDS, type ModuleNext, type ModuleStepId, type ModuleView, hablaMissing, audioKey, linksHeard, salidaKey, salidaMissing, textosMissing } from "../state/modules";
-import { stepSeconds } from "../state/steps";
-import type { Strand } from "../state/strands";
+import { MODULE_STEP_LABEL, type ModuleNext, type ModuleView, hablaMissing, audioKey, linksHeard, salidaKey, salidaMissing, textosMissing } from "../state/modules";
+import { KIND_LABEL, type SessionKind, STAGE_KIND } from "../state/kinds";
+import { lessonSeconds, moduleSeconds, stageSeconds, stepSeconds } from "../state/moduleTime";
 import { formatDuration, loadSamples, type Samples } from "../state/timing";
 import { moduleTeaches } from "../state/phraseLesson";
 import { toneOf } from "./kit/tone";
 import { houseOf, StreetScene } from "./kit/Street";
-import { Tag } from "./kit/Tag";
+import type { IconName } from "./kit/Icon";
+import { KindTile } from "./kit/Sessions";
 import { ModuleAudio } from "./ModuleAudio";
 
 const STATE_TEXT = { done: "hecho", current: "toca ahora", todo: "pendiente" } as const;
@@ -21,7 +22,7 @@ export function moduleAction(view: ModuleView, pack: ContentPack, samples: Sampl
     if (!u || !u.next) return null;
     return { href: `#/unidad/${u.unit.id}/${u.next}`, label: `${STEP_LABEL[u.next]}, ${formatDuration(stepSeconds(u.unit, u.next, pack, samples))}` };
   }
-  return { href: `#/modulo/${view.module.id}/${view.next}`, label: `${MODULE_STEP_LABEL[view.next]}, ${formatDuration(MODULE_STEP_SECONDS[view.next as ModuleStepId])}` };
+  return { href: `#/modulo/${view.module.id}/${view.next}`, label: `${MODULE_STEP_LABEL[view.next]}, ${formatDuration(stageSeconds(view, view.next, pack, samples))}` };
 }
 
 /** La primera unidad de sonidos (c y g): su módulo ofrece también la práctica de vocales y acento. */
@@ -64,17 +65,17 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
     const k = view.steps.findIndex((s) => s.id === id), s = view.steps[k];
     return !s.open && !s.done && !locked && k > 0 ? <small>Se abre cuando termines lo anterior.</small> : null;
   };
-  const time = (id: ModuleStepId) => `${formatDuration(MODULE_STEP_SECONDS[id])}${core(id)?.done ? " · repetir" : ""}`;
+  const time = (id: ModuleNext) => `${formatDuration(stageSeconds(view, id, pack, samples, !!core(id)?.done))}`;
   const texts = core("textos");
   const textCount = (module.extra_readings ?? []).length;
   const missing = salidaMissing(module, progress), talks = hablaMissing(module, progress).length;
 
-  type Stage = { id: string; title: string; strand: Strand; state: "done" | "current" | "todo"; href?: string; body: ReactNode };
+  type Stage = { id: string; title: string; kind: SessionKind; icon?: IconName; /** Duración, a la derecha del título. */ time?: string; state: "done" | "current" | "todo"; href?: string; body: ReactNode };
   const stages: (Stage | null)[] = [
-    { id: "entrada", title: MODULE_STEP_LABEL.entrada, strand: "entrada", state: stateOf("entrada"), href: core("entrada")!.open ? `#/modulo/${module.id}/entrada` : undefined, body: <><small>{time("entrada")}</small>{entry && <small lang="it">«{entry.title}»</small>}</> },
-    links ? { id: "escucha", title: "Escucha real", strand: "entrada", state: heard === links.listen.length ? "done" : "todo",   // «toca ahora» es uno solo: el paso del botón «Continuar»
+    { id: "entrada", title: MODULE_STEP_LABEL.entrada, kind: STAGE_KIND.entrada, state: stateOf("entrada"), href: core("entrada")!.open ? `#/modulo/${module.id}/entrada` : undefined, time: time("entrada"), body: <>{core("entrada")!.done && <small>Hecha. Puedes repetirla.</small>}{entry && <small lang="it">«{entry.title}»</small>}</> },
+    links ? { id: "escucha", title: "Escucha real", kind: "entender", time: "15 min cada uno", state: heard === links.listen.length ? "done" : "todo",   // «toca ahora» es uno solo: el paso del botón «Continuar»
       body: <><small>{heard} de {links.listen.length} {links.listen.length === 1 ? "audio" : "audios"} · se abren en internet</small><Links links={links.listen} module={module.id} mode="nuevo" done={progress.done} open={!locked} /></> } : null,
-    { id: "capsulas", title: MODULE_STEP_LABEL.capsulas, strand: "foco", state: stateOf("capsulas"), body: (
+    { id: "capsulas", title: MODULE_STEP_LABEL.capsulas, kind: STAGE_KIND.capsulas, state: stateOf("capsulas"), time: time("capsulas"), body: (
       <>
         <small>{view.units.length} {view.units.length === 1 ? "lección" : "lecciones"} · {capsulesDone} {capsulesDone === 1 ? "completa" : "completas"}{core("capsulas")!.done && capsulesDone < view.units.length ? " · aprobaste la prueba final sin hacerlas todas" : ""}</small>
         {waits("capsulas")}
@@ -90,14 +91,14 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
                   : <span className="cap-title">{u.unit.title}<span className="sr"> · bloqueada</span></span>}
                 {isNow && <a className="tap" href={`#/unidad/${u.unit.id}`}>Explicación</a>}
                 {u.state === "completed" ? <span className="mins"><span aria-hidden="true">✓</span><span className="sr">Completada</span></span>
-                  : isNow ? <span className="mins">{steps.filter((st) => u.progress.done[st]).length} de {steps.length}</span> : null}
+                  : isNow ? <span className="mins">{`${steps.filter((st) => u.progress.done[st]).length} de ${steps.length} pasos · ${formatDuration(lessonSeconds(u, pack, samples))}`}</span> : <span className="mins">{formatDuration(lessonSeconds(u, pack, samples))}</span>}
               </li>
             );
           })}
         </ul>
       </>
     ) },
-    texts || links ? { id: "textos", title: links ? (texts ? "Video y textos" : "Video") : MODULE_STEP_LABEL.textos, strand: "entrada", state: texts ? stateOf("textos") : seen > 0 ? "done" : "todo", href: texts?.open ? `#/modulo/${module.id}/textos` : undefined, body: (
+    texts || links ? { id: "textos", title: links ? (texts ? "Video y textos" : "Video") : MODULE_STEP_LABEL.textos, kind: "entender", icon: "biblioteca", time: texts ? time("textos") : undefined, state: texts ? stateOf("textos") : seen > 0 ? "done" : "todo", href: texts?.open ? `#/modulo/${module.id}/textos` : undefined, body: (
       <>
         {texts && <small>{texts.done ? "Textos para leer: hechos · repetir" : `Textos para leer: ${textCount - textosMissing(module, progress).length} de ${textCount}, dentro de este paso`}</small>}
         {texts && links && links.video.length > 0 && <small>Videos de internet:</small>}
@@ -105,19 +106,19 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
         {links && (links.video.length ? <Links links={links.video} module={module.id} mode="video" done={progress.done} open={!locked} /> : <small>{links.no_video_es}</small>)}
       </>
     ) } : null,
-    { id: "salida", title: MODULE_STEP_LABEL.salida, strand: "salida", state: stateOf("salida"), href: core("salida")!.open ? `#/modulo/${module.id}/salida` : undefined, body: (
+    { id: "salida", title: MODULE_STEP_LABEL.salida, kind: STAGE_KIND.salida, state: stateOf("salida"), time: time("salida"), href: core("salida")!.open ? `#/modulo/${module.id}/salida` : undefined, body: (
       <>
-        <small>{time("salida")}</small>
         {waits("salida")}
         {!core("salida")!.done && missing.length > 0 && <small>Falta: {missing.map((k) => (k === "habla" ? (talks === 1 ? "una práctica hablada" : `${talks} prácticas habladas`) : "un mensaje escrito")).join(" y ")}.{!missing.includes("habla") ? " Hablada ✓." : ""}{!missing.includes("escritura") ? " Escrita ✓." : ""}</small>}
       </>
     ) },
-    script ? { id: "pareja", title: "Con tu pareja", strand: "salida", state: together ? "done" : "todo", body: (
-      <><small>30 min por semana · {together ? `${together} ${together === 1 ? "sesión hecha" : "sesiones hechas"}` : "guion listo"}</small>{!locked && <a className="button" href={`#/pareja/${module.id}`}>Ver el guion</a>}</>
+    script ? { id: "pareja", title: "Con tu pareja", kind: "producir", icon: "pareja", time: "30 min", state: together ? "done" : "todo", body: (
+      <><small>Una vez por semana · {together ? `${together} ${together === 1 ? "sesión hecha" : "sesiones hechas"}` : "guion listo"}</small>{!locked && <a className="button" href={`#/pareja/${module.id}`}>Ver el guion</a>}</>
     ) } : null,
-    { id: "fluidez", title: MODULE_STEP_LABEL.fluidez, strand: "fluidez", state: stateOf("fluidez"), href: core("fluidez")!.open ? `#/modulo/${module.id}/fluidez` : undefined, body: <><small>Escúchalo y cuéntalo, tres veces cada uno · {time("fluidez")}</small>{waits("fluidez")}</> },
-    { id: "cierre", title: MODULE_STEP_LABEL.cierre, strand: "salida", state: stateOf("cierre"), href: core("cierre")!.open ? `#/modulo/${module.id}/cierre` : undefined, body: <><small>{time("cierre")}</small>{waits("cierre")}</> },
+    { id: "fluidez", title: MODULE_STEP_LABEL.fluidez, kind: STAGE_KIND.fluidez, state: stateOf("fluidez"), time: time("fluidez"), href: core("fluidez")!.open ? `#/modulo/${module.id}/fluidez` : undefined, body: <><small>Escúchalo y cuéntalo, tres veces cada uno</small>{waits("fluidez")}</> },
+    { id: "cierre", title: MODULE_STEP_LABEL.cierre, kind: STAGE_KIND.cierre, state: stateOf("cierre"), time: time("cierre"), href: core("cierre")!.open ? `#/modulo/${module.id}/cierre` : undefined, body: <><small>Frases mezcladas de todo el módulo</small>{waits("cierre")}</> },
   ];
+  const span = moduleSeconds(view, pack, samples);
   const t = moduleTeaches(module, pack);
   const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "lección" : "lecciones"}`].filter(Boolean).join(", ");
   const shown = stages.filter((s): s is Stage => !!s);
@@ -128,16 +129,17 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
       <header className="mhead">
         <small>{module.level} · Módulo {view.number}</small>
         <h1>{module.title}</h1>
-        <p>{view.state === "completed" ? "Módulo completado" : `${shown.filter((s) => s.state === "done").length} de ${shown.length} etapas hechas`}{links ? ` · ${links.weeks} ${links.weeks === 1 ? "semana" : "semanas"}` : ""}</p>
+        <p>{view.state === "completed" ? "Módulo completado" : `${shown.filter((s) => s.state === "done").length} de ${shown.length} etapas hechas`}</p>
+        {!view.byPlacement && <p className="legend">{view.state === "completed" ? `Dura ${formatDuration(span.total)}.` : `${span.left < span.total ? `Te quedan ${formatDuration(span.left)} de ${formatDuration(span.total)}` : `Dura ${formatDuration(span.total)}`}.${links ? ` Pensado para unas ${links.weeks} semanas, porque cada día también repasas y oyes audios.` : ""}`}</p>}
         <p className="teaches">Aquí aprendes: {teaches}.</p>
       </header>
       {locked && <p role="status">Este módulo se abre cuando completes el anterior.</p>}
       <ol className="tl" aria-label="Etapas del módulo">
         {shown.map((s) => {
-          const head = <span className="h"><b>{s.title}<span className="sr"> · {STATE_TEXT[s.state]}</span></b><Tag strand={s.strand} /></span>;
+          const head = <span className="h"><span className="kt"><b>{s.title}<span className="sr"> · {STATE_TEXT[s.state]}</span></b><span className="kname">{KIND_LABEL[s.kind]}</span></span>{s.time && <span className="mins">{s.time}</span>}</span>;
           return (
-            <li key={s.id} className="st" data-state={s.state}>
-              <span className="dot" aria-hidden="true">{s.state === "done" ? "✓" : ""}</span>
+            <li key={s.id} className="st" data-state={s.state} data-kind={s.kind}>
+              <KindTile kind={s.kind} icon={s.icon} done={s.state === "done"} />
               <div className="body">
                 {s.href ? <a className="row" href={s.href}>{head}</a> : <div className="row">{head}</div>}
                 {s.body}

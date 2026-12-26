@@ -70,13 +70,27 @@ describe("la semana tipo", () => {
     expect(run(dateAt(4), 75).rows.find((r) => r.id === "ia")!.minutes).toBe(25);
     expect(ids(run(dateAt(6), 75))).toEqual(["repaso", "pareja", "leccion", "escucha-facil"]);
   });
+  it("cada plan suma lo elegido o dice por qué no", () => {
+    for (let i = 0; i < 7; i++) for (const m of [15, 45, 75] as const) for (const u of [[], midway()]) {
+      const p = run(dateAt(i), m, { units: u, day: { reviewsDone: 19 } }), total = (p.spent ?? 0) + p.rows.reduce((n, r) => n + r.minutes, 0);
+      if (Math.abs(total - m) > 3) expect(p.timeNote, `${i} ${m} ${total}`).toBeTruthy(); else expect(p.timeNote).toBeUndefined();
+    }
+    expect(run(dateAt(6), 45).timeNote).toContain("domingos");
+  });
+  it("el día del examen no se le suma nada que no quepa, y se dice cuánto dura", () => {
+    const all = mods.filter((m) => m.level === "A1").flatMap((m) => [doneModule(m.id), ...m.units.map((u) => doneUnit(u))]);
+    const p = run(MONDAY, 15, { units: all });
+    expect(ids(p)).toEqual(["examen"]); expect(p.timeNote).toContain("45 min");
+    expect(ids(run(MONDAY, 45, { units: all }))).toEqual(["examen"]);
+    expect(run(MONDAY, 75, { units: all }).rows.reduce((n, r) => n + r.minutes, 0)).toBeLessThanOrEqual(75);
+  });
   it("ninguna fila se repite en ninguna combinación", () => {
     for (let i = 0; i < 7; i++) for (const m of [15, 45, 75] as const) for (const u of [[], midway()]) { const p = ids(run(dateAt(i), m, { units: u })); expect(new Set(p).size, `${i} ${m}`).toBe(p.length); expect(p.length).toBeGreaterThan(0); }
   });
   it("el primer día, sea cual sea, es entrar al módulo y después oír: la lección va antes del audio real, y no pide hablar ni escribir sin haber estudiado nada", () => {
-    for (let i = 0; i < 7; i++) expect(ids(run(dateAt(i), 45, { units: [], cards: [], days: [] }))).toEqual(["leccion", "escucha-nuevo"]);
+    for (let i = 0; i < 7; i++) expect(ids(run(dateAt(i), 45, { units: [], cards: [], days: [] }))).toEqual(["leccion", "sigue-u37", "escucha-nuevo"]);
     expect(run(MONDAY, 45, { units: [], cards: [], days: [] }).rows[0].href).toBe("#/modulo/m01/entrada");
-    expect(ids(run(MONDAY, 75, { units: [], cards: [], days: [] })).slice(0, 2)).toEqual(["leccion", "escucha-nuevo"]);
+    expect(ids(run(MONDAY, 75, { units: [], cards: [], days: [] })).slice(0, 3)).toEqual(["leccion", "sigue-u37", "escucha-nuevo"]);
   });
   it("recién abierto un módulo, se habla y se escucha sobre el anterior; con una lección hecha, sobre el nuevo", () => {
     const fresh = midway().slice(0, -1);

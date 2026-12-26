@@ -10,7 +10,7 @@ const plan = (over: Partial<TodayPlan> = {}, due = 0): TodayPlan => ({
   review: { due, newAvailable: 0, doneToday: 0, cap: 30, seconds: due * 30, filler: 0 },
   unit: null, module: null, route: { done: 0, total: 73 }, stepsToday: 0, ...over,
 });
-const row = (over: Partial<WeekRow>): WeekRow => ({ id: "repaso", label: "Repaso", subtitle: "Lo que toca recordar hoy", minutes: 8, href: "#/repaso", done: false, ...over });
+const row = (over: Partial<WeekRow>): WeekRow => ({ id: "repaso", kind: "repasar", label: "Repaso", subtitle: "Lo que toca recordar hoy", minutes: 8, href: "#/repaso", done: false, ...over });
 const ROWS = [row({}), row({ id: "escucha-nuevo", label: "Escucha", minutes: 15, href: "#/escucha/m02/m02-a1/nuevo" }), row({ id: "leccion", label: "Lección", minutes: 22, href: "#/unidad/u01/descubre" })];
 const week = (over: Partial<WeekPlan> = {}): WeekPlan => ({ minutes: 45, rows: ROWS, today: 2, focus: { id: "m02" } as WeekPlan["focus"], week: ["done", "todo", "today", "todo", "todo", "todo", "todo"], finished: [], ...over });
 const show = (p: TodayPlan, w: WeekPlan, over: Partial<Parameters<typeof TodayScreen>[0]> = {}) => render(<TodayScreen plan={p} today={w} onMinutes={() => undefined} {...over} />);
@@ -42,6 +42,21 @@ describe("Hoy: el plan del día", () => {
     show(plan(), week({ rows: [] }));
     expect(screen.getByText("Hoy no queda nada pendiente.")).toBeTruthy();
   });
+  it("dice cuánto suma, cómo se reparte y, si no es lo elegido, por qué", () => {
+    show(plan(), week({ rows: [{ ...ROWS[0], done: true }, ...ROWS.slice(1)], timeNote: "Son 5 min menos." }));
+    expect(document.querySelector(".tsum")!.textContent).toBe("45 min en 3 sesiones, te quedan 37");
+    expect(screen.getByRole("img", { name: /^Reparto del tiempo/ }).getAttribute("aria-label")).toContain("Repaso, 8 min, hecho; Escucha, 15 min");
+    expect(screen.getByText("Son 5 min menos.")).toBeTruthy();
+  });
+  it("lo ya hecho de una lección a medias cuenta en el total", () => {
+    show(plan(), week({ spent: 10 }));
+    expect(document.querySelector(".tsum")!.textContent).toBe("55 min en 3 sesiones, te quedan 45");
+  });
+  it("una sesión que se abre después de otra no es un enlace todavía", () => {
+    show(plan(), week({ rows: [...ROWS, row({ id: "sigue-u02", kind: "estudiar", label: "Otra", after: true })] }));
+    expect(screen.getByText("Otra").closest("a")).toBeNull();
+    expect(screen.getByText("Se abre al terminar la sesión anterior.")).toBeTruthy();
+  });
   it("explica por qué cambió el plan cuando faltaste", () => {
     show(plan(), week({ note: "Pasaron 3 días." }));
     expect(screen.getByText("Pasaron 3 días.")).toBeTruthy();
@@ -61,7 +76,7 @@ describe("Hoy: encabezado", () => {
   });
   it("después de lo de hoy dice qué queda del módulo, sin repetir lo que ya está en el plan", () => {
     show(plan({ place: { level: "A1", module: 3, modules: 12, title: "Presentarte", capsule: 2, capsules: 5, view: moduleView } }), week());
-    const later = within(screen.getByRole("list", { name: "Después, en este módulo" })).getAllByRole("listitem");
+    const later = within(screen.getByRole("list", { name: "Después, en este módulo", hidden: true })).getAllByRole("listitem", { hidden: true });
     expect(later.map((li) => li.querySelector("b")!.textContent)).toEqual(["La segunda", "Hablar y escribir"]);
   });
   it("pasado el plazo del módulo no cuenta semanas de atraso", () => {
