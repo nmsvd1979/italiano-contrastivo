@@ -143,7 +143,9 @@ function FullDictation({ sentence, taught, onAnswer }: { sentence: PackSentence;
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
   const { gloss } = useDiagnoseCtx();
   const slip = verdict === "wrong" && judgeDictation(value, sentence.it, (w) => !!gloss?.(w)) !== "wrong" ? lessonSlip(value, sentence.it, taught) : undefined;
-  const odd = verdict === "near" ? oddWord(strip(clean(value)), strip(clean(sentence.it))) : undefined;
+  // La palabra se cita como está en la frase: sin tildes enseñaba «cos'e» (docs/loop/ronda-19-principiante.md, I1).
+  const bare = verdict === "near" ? oddWord(strip(clean(value)), strip(clean(sentence.it))) : undefined, whole = (text: string, w: string) => clean(text).split(" ").find((x) => strip(x) === w) ?? w;
+  const odd = bare && [whole(value, bare[0]), whole(sentence.it, bare[1])];
   const note = verdict === null ? "" : [slip ? `«${slip[1][0].toUpperCase() + slip[1].slice(1)}» es justo lo que enseña esta lección: por eso no cuenta como acierto.` : odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : verdict === "accent" ? accentNote(value, sentence.it) : NOTE[verdict], verdict !== "wrong" ? earNote(value, sentence.it) : ""].filter(Boolean).join(" ");
   return (
     <section className="item">

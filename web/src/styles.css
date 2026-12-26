@@ -838,6 +838,8 @@ main.chat-ai { padding-bottom: 210px; }
 .chat-fixes .now { font-family: var(--serif); font-size: 18px; margin: 2px 0 6px; }
 
 /* Empareja: el error se dice con palabras, no solo con el color (revisión 2026-12-21). */
+/* «Inmediatamente» no cabía en media pantalla y sacaba «Continuar» de la vista (docs/loop/ronda-19-principiante.md, menor 1). */
+.match .options button { padding-inline: 12px; overflow-wrap: anywhere; hyphens: auto; }
 .match-miss { margin: var(--sp3) 0 0; color: var(--bad); font-weight: 600; }
 
 /* Cronómetro del examen: informa, no corta; en rojo al pasar el tiempo sugerido. */

@@ -124,7 +124,9 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
   };
   const finish = () => {
     if (!msgs.some((m) => m.who === "me")) { stopSay(); window.location.hash = back.href; return; }   // sin escribir nada no hay resumen ni minutos
-    if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); void finishChat(store, new Date()); }
+    if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current));
+      // Sin ninguna respuesta de la IA no hubo conversación: el paso de Hoy sigue pendiente (docs/loop/ronda-19-disenador.md, I1).
+      if (msgs.some((m) => m.who === "me" && m.seen)) void finishChat(store, new Date()); }
     stopSay(); setEnded(true);
   };
   const save = async (k: number, m: Extract<Msg, { who: "me" }>) => {
@@ -173,6 +175,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
           </section>
         )}
         {unseen > 0 && own.length === 0 && <p><small>La app tampoco reconoce errores ahí, pero solo conoce los más típicos: no significa que esté bien.</small></p>}
+        {unseen === mine.length && <p>En Hoy, «Hablar con la IA» sigue pendiente. Si la IA no vuelve, practica con un juego de roles, que no la necesita: <a className="tap" href="#/hablar">ver los juegos de roles</a>.</p>}
         <div className="actions-bottom">
           <a className="button primary block" href={back.href}>{back.label}</a>
         </div>

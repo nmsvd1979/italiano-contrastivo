@@ -50,6 +50,12 @@ const spaced = (said: string, before: string, after: string, isWord: (w: string)
   return said.trim() + (rest && !/\p{L}$/u.test(before) && !/['’]$/.test(said.trim()) && !isWord(answer + rest) ? " " : "");
 };
 
+/** «Buonasera a tutti» en el hueco de «___ a tutti»: escribió la frase entera; cuenta solo lo que va en el hueco (docs/loop/ronda-19-disenador.md, M2). */
+const gapOnly = (said: string, before: string, after: string): string => {
+  const s = said.trim(), b = before.trim(), end = after.trim().replace(/[.!?…]+$/u, "").trim(), low = s.toLowerCase().replace(/[.!?…]+$/u, "").trim();
+  if ((!b && !end) || !low.startsWith(b.toLowerCase()) || !low.endsWith(end.toLowerCase()) || low.length <= b.length + end.length) return said;
+  return s.slice(b.length, low.length - end.length).trim() || said;
+};
 /** «me», «te», «se» por «mi», «ti», «si»: el calco se nombra, en vez de contar letras. */
 const PRONOUN: Record<string, string> = { mi: "me", ti: "te", si: "se" };
 const pronounHint = (said: string, answer: string): string | undefined => {
@@ -61,7 +67,7 @@ const pronounHint = (said: string, answer: string): string | undefined => {
 const SALUTI = /^(?:ciao|salve|buon\s?giorno|buona\s?sera)$/i;
 
 export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct: boolean) => void }) {
-  const [value, setValue] = useState("");
+  const [typed, setValue] = useState("");
   const [result, setResult] = useState<boolean | null>(null);
   const [retried, setRetried] = useState(false);
   const [trato, setTrato] = useState<string>();   // el primer intento falló en el trato o en lo que enseña la lección: la pista lo dice
@@ -71,7 +77,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
   const before_said = (item as ClozeItem & { said_before?: string }).said_before;   // repaso de una corrección: tu frase, tal como la dijiste
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
-  const [before, after] = item.text.split("___");
+  const [before, after] = item.text.split("___"), value = gapAccepts(item.text, item.answers, typed, item.hint_es) ? typed : gapOnly(typed, before, after);
   /** «____ così» parecía de una sola palabra y pedía tres: se dice desde el principio. */
   const sizes = new Set(item.answers.map((a) => a.trim().split(/\s+/).length)), gap = Math.max(...sizes) < 2 ? undefined : sizes.size === 1 ? `En el hueco van ${[...sizes][0]} palabras.` : "En el hueco pueden ir varias palabras.";
   const best = nearest(value, item.answers), full = (a: string) => fillSegments(item.text, a).map((x) => x.text).join("");
@@ -90,7 +96,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
         {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p>{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a))) && <p className="es-line">{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a)))}</p>}</>}
         <p className="big" lang="it">
           {before}
-          <input lang="it" aria-label="Respuesta" value={value} disabled={result !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" size={Math.max(5, value.length + 1)}
+          <input lang="it" aria-label="Respuesta" value={result === null ? typed : value} disabled={result !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" size={Math.max(5, typed.length + 1)}
             onChange={(e) => setValue(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && result === null) check(); }} />
           {after}
         </p>

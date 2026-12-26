@@ -31,6 +31,7 @@ export const totalSeconds = (kinds: Kind[], samples: Samples = {}) => kinds.redu
 export function formatDuration(seconds: number): string {
   if (seconds < 20) return "menos de 1 min";
   if (seconds < 90) return `≈ ${Math.round(seconds / 10) * 10} s`;
+  if (seconds >= 5 * 3600) return `≈ ${Math.round(seconds / 3600)} h`;   // «≈ 1807 min» no se lee
   return `≈ ${Math.max(2, Math.round(seconds / 60))} min`;
 }
 

@@ -12,14 +12,15 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
   const [examen, setExamen] = useState("CILS A2");
   const [date, setDate] = useState(localDate(now));
   const [skills, setSkills] = useState<Record<string, string>>({});
-  const [saved, setSaved] = useState(false);
+  const [saved, setSaved] = useState(false), [missing, setMissing] = useState(false);
 
   const load = () => store.allLevels().then((all) => setRecords([...all].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id))));
   useEffect(() => { void load(); void store.allUnits().then((us) => setExams(us.flatMap((u) => (u.unitId.startsWith("hito:") && u.lastExam ? [{ level: u.unitId.slice(5), last: u.lastExam }] : [])))); }, [store]);
 
   const save = async () => {
     const given = Object.fromEntries(Object.entries(skills).filter(([, v]) => v && v !== "—"));
-    if (!Object.keys(given).length || !examen.trim()) return;
+    setMissing(!Object.keys(given).length || !examen.trim());
+    if (!Object.keys(given).length || !examen.trim()) { setSaved(false); return; }
     await store.putLevel({ id: `oficial-${date}-${Date.now()}`, date, kind: "oficial", examen: examen.trim(), skills: given });
     setSkills({});
     setSaved(true);
@@ -46,6 +47,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
           </label>
         ))}
         <button type="button" className="primary block" onClick={() => void save()}>Guardar resultado</button>
+        {missing && <p role="status">Falta algo: escribe el nombre del examen y elige el nivel de al menos una habilidad.</p>}
         {saved && <p className="muted" role="status">Guardado.</p>}
       </details>
 

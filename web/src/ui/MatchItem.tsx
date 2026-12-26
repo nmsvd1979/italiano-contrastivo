@@ -1,3 +1,4 @@
+import { reveal } from "./kit/reveal";
 import { useMemo, useState } from "react";
 import type { MatchSet } from "../state/match";
 import { Feedback } from "./kit/Feedback";
@@ -19,7 +20,7 @@ export function MatchItem({ set, onAnswer }: { set: MatchSet; onAnswer: (correct
   return (
     <div className="item">
       <div className="ask"><p className="es">Empareja cada palabra con su significado</p><p><small>Toca una palabra italiana y luego su significado.</small></p></div>
-      <div className="match" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+      <div className="match" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)", gap: 8 }}>
         <ul className="options" aria-label="Palabras en italiano">
           {set.pairs.map(([it], i) => <li key={it}><button type="button" lang="it" disabled={done.has(i) || finished} aria-pressed={sel === i} data-state={done.has(i) ? "correct" : undefined} onClick={() => { setSel(i); setWrong(null); }}>{it}</button></li>)}
         </ul>
@@ -27,7 +28,7 @@ export function MatchItem({ set, onAnswer }: { set: MatchSet; onAnswer: (correct
           {right.map((g) => <li key={g}><button type="button" disabled={glossDone.has(g) || finished || sel === null} data-state={glossDone.has(g) ? "correct" : wrong === g ? "wrong" : undefined} onClick={() => pick(g)}>{g}</button></li>)}
         </ul>
       </div>
-      {wrong !== null && sel !== null && <p className="match-miss" role="status">✗ «{wrong}» no es <span lang="it">{set.pairs[sel][0]}</span>. Prueba con otro significado.</p>}
+      {wrong !== null && sel !== null && <p ref={reveal} className="match-miss" role="status">✗ «{wrong}» no es <span lang="it">{set.pairs[sel][0]}</span>. Prueba con otro significado.</p>}
       {finished && <Feedback ok={!missed.size} noRule title={missed.size ? "Terminaste, con algún error" : undefined} extra={missed.size ? <><p className="why">Repasa {missed.size === 1 ? "esta palabra" : "estas palabras"}:</p><ul className="match-missed">{[...missed].map((i) => <li key={i}><b lang="it">{set.pairs[i][0]}</b>: {set.pairs[i][1]}</li>)}</ul></> : undefined} onContinue={() => onAnswer(!missed.size)} />}
     </div>
   );

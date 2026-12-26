@@ -91,6 +91,8 @@ export function applyTest(p: UnitProgress, correct: number, total: number, now: 
   if (ratio >= PASS_RATIO) {
     return { passed: true, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: { ...p.done, prueba: now.toISOString() }, completed: true, completedAt: now.toISOString(), mastery: p.mastery === "ubicacion" ? "ubicacion" : "prueba" } };
   }
+  // Una lección ya aprobada no vuelve a «Prueba · pendiente» por repetirla y fallar (docs/loop/ronda-19-disenador.md, M1).
+  if (p.completed) return { passed: false, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best } };
   const { practica: _a, practica2: _b, prueba: _t, ...rest } = p.done;  // hay que rehacer la práctica
   return { passed: false, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: rest, practica2Optional: false } };
 }
