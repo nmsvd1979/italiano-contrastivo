@@ -69,6 +69,7 @@ Detalles que los lectores anotaron y que no se corrigieron en su ronda. No cuent
 - **Ronda 23, diseñador (sin corregir):** la fila del examen en Ruta no muestra el último resultado; «Practicar sin IA» pierde la situación; «Terminar» en Conversar lleva a la página del módulo; «Ver ficha» no tiene vuelta; el guion se parte en «(-ción, -sión)»; el dictado fallado repite el mensaje; al ordenar no se muestra la frase limpia; la lista de verbos va sin significados; «Tu ritmo» dice «0 h por semana».
 - **Ronda 23, profesor (sin corregir):** «Ho detto ferma!» se explica como verbo; a «fattoria» responde con «ditta» y no con «azienda» (u104); «Mentre stavamo cenando» no se reconoce como equivalente; «le domeniche» recibe una explicación a medias; «insieme a te», «Sono preparato» y «L'inverno è in arrivo» salen como «no lo sé»; «una tavola» e «il medicamento» solo reciben el artículo; al ordenar se rechazan órdenes válidos («Si parlano molte lingue sulla Terra»).
 - **Ronda 23, huecos:** cerca de una de cada seis palabras equivocadas sigue saliendo como «Tu versión es distinta», sin restar, porque la app no sabe qué significa o el sitio admite varias clases de palabra.
+- **Pasada única (sin corregir):** a «a suo lato» le propone «al» y la frase es «accanto a lei»; una hora en cifras («Sono le 2:15») no recibe explicación propia.
 
 ## Por barrer
 - Contar en cada lección cuántas preguntas de la prueba se aprueban con una variante que evita lo enseñado (así salió el partitivo en la ronda 17).

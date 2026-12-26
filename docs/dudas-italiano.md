@@ -259,3 +259,13 @@ Escrito y juzgado por una IA, sin hablante nativo.
 - **«Quando sono stati giovani» y «è stato tardi»:** se dan como error solo si el español lleva «era» o «estaba».
 - **Género abierto:** «Quando mi sono svegliata» y otras 14 frases valen en femenino y en masculino porque el español no dice quién habla.
 - **Sin resolver:** «pronta» para «Estoy preparado» (el español lleva masculino); «Penso che è» en la lengua hablada.
+
+## Pasada única del loop (2026-12-26)
+Unas 2.000 respuestas nuevas aceptadas, propuestas por una IA y leídas por otras dos; ningún hablante nativo las vio.
+- **«Sta» para ubicar un lugar («Il bar sta di fronte al cinema», «Roma sta in Italia»):** no se añade. Se oye en parte de Italia, pero coincide con el calco de «estar» que la app enseña a evitar.
+- **«Già» detrás del participio («Hai mangiato già?»):** no se añade; la app enseña «Hai già mangiato?».
+- **«Sono dovuto andare» y «ho dovuto andare»:** se aceptan las dos.
+- **Género abierto, ahora como regla:** si el español no dice si quien habla es hombre o mujer, valen los dos («Sono arrivato / arrivata»). Si dice «cansado» o «solo», se pide el masculino.
+- **«Vorresti…?» y «potrei…?» por «¿quieres…?» y «¿puedo…?»:** ya no se llaman error de tiempo; la nota dice que son más corteses.
+- **«Sono di colore marrone»:** se acepta.
+- **Sin resolver:** «Non riesco a vivere senza te» (la norma pide «senza di te»); «Gli manca talento per essere attore», sin artículo; «vado al teatro» por «voy al teatro».

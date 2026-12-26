@@ -4,6 +4,16 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (101) — Loop terminado: pasada única por todas las lecciones (publicadas las rondas 18 a 23; esta, sin publicar)
+**Publicado:** rondas 18 a 23 (7dedc142), con permiso del usuario. Lo de esta entrada está solo en el Mac.
+**Hecho:** 13.738 respuestas contestadas por programa en las 127 lecciones, sin navegador y con un solo proceso. Detalle en `docs/loop/ronda-24.md`.
+**Corrección:** la app aceptaba 2.149 de 4.409 respuestas correctas y ahora 4.243. Cualquier frase con «tu eri…» salía mal: corregido. Valen los dos géneros si el español no lo dice («sono arrivato / arrivata»). `web/src/state/frequentErrors.ts` (nuevo) nombra errores que no se explicaban.
+**Contenido:** unas 2.050 respuestas aceptadas más, propuestas por una IA y leídas por otras dos.
+**Decisiones:** no se acepta «sta» para ubicar un lugar («il bar sta di fronte al cinema»), porque es el calco que la app enseña a evitar.
+**Comprobado:** web 4.154, raíz 29, Python 1.970, 150.000 frases reales sin avisos injustos nuevos, 30 pantallas a 375 px en claro y oscuro.
+**Ojo:** la app sin conexión pesa 16,99 MB y el tope de A1 y A2 es 17. Más contenido en esos niveles exige aligerar antes.
+**Pendiente:** permiso para publicar; decidir si la lección 33 se parte en dos; menores en `docs/loop/menores-pendientes.md`; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-26 (100) — Loop: ronda 23 corregida, ronda 24 sin empezar (rondas 18 a 23 sin publicar)
 **Hecho:** ronda 23 (1 grave, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-23.md`. Todas las pantallas de práctica suman minutos de estudio.
 **Corrección:** `web/src/state/gapFit.ts` (nuevo) dice por qué una palabra no va en un hueco o cuál falta en la frase. Las respuestas equivocadas tituladas «Tu versión es distinta» bajan de 30 % a 7 %; ese título ya no resta.
@@ -103,7 +113,7 @@ Registro de avances. Lo más reciente arriba.
 **Siguiente paso:** cerrar la ronda 10. El loop termina con dos rondas seguidas sin graves ni importantes; después, pedir permiso para desplegar el Worker y publicar.
 
 ## 2026-12-23 (85) — Loop hasta la mejor versión de A1–A2: seis rondas medidas y la séptima construida (sin publicar)
-**Pedido del usuario:** retomar el loop y seguir hasta terminar. Plan: `planes/2026-12-23-loop-mejor-version.md`. Termina con dos rondas seguidas sin nada grave ni importante según `docs/loop/vara.md`.
+**Pedido del usuario:** retomar el loop y seguir hasta terminar. Plan: `planes/terminados/2026-12-23-loop-mejor-version.md`. Termina con dos rondas seguidas sin nada grave ni importante según `docs/loop/vara.md`.
 **Hecho:** cada ronda la miden tres lectores simulados (principiante, profesor, diseñador) que no saben qué cambió. Graves e importantes en total: ronda 3, 3 y 10; ronda 4, 1 y 6; ronda 5, 2 y 3; ronda 6, 3 y 6. Detalle en `docs/loop/ronda-NN.md`.
 **Decisiones:** la app nombra sola los errores típicos y la IA no puede aprobar lo que la app sabe que está mal; si no reconoce ningún error y la IA no responde, dice «Tu versión es distinta» en vez de «no es así».
 **Sin probar:** iPhone, audios nuevos, hablante nativo. Los lectores son IA, no alumnos reales. El Worker cambiado está sin desplegar.
