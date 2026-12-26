@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (99) — Loop: ronda 22 corregida, ronda 23 en medición (rondas 18 a 22 sin publicar)
+**Hecho:** ronda 22 (0 graves, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-22.md`. «Hoy» solo pide repetir algo si hay registro de haberlo hecho.
+**Contenido:** tres IA leyeron las 2.000 preguntas de prueba de A1 y A2. Cambian 140 consignas, salen 19 frases, entran 27 y hay unas 275 ayudas nuevas. `glosas_ayuda.json` tiene `_tiempos`: ayudas que se muestran solo hasta la lección que enseña esa construcción.
+**Decisiones:** u88 («ne») deja de ser «solo reconocer»: pide escribir y tiene «Ahora tú». El sorteo de preguntas (`varied` en `web/src/state/steps.ts`) reparte también por familia de forma (avere, essere, artículo, imperfecto), para que una prueba no se apruebe usando siempre la misma.
+**Comprobado:** web 4.033, raíz 29, Python 1.970, 150.000 frases reales sin avisos injustos nuevos, compilación 16,82 MB (tope 17), pantallas cambiadas a 375 px en claro y oscuro.
+**Pendiente:** ronda 23 y siguientes hasta dos limpias; decidir si la lección 33 se parte en dos; permiso para publicar las rondas 18 a 22; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-26 (98) — Loop: ronda 21 corregida, ronda 22 en medición (rondas 18 a 21 sin publicar)
 **Hecho:** ronda 21 (2 graves, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-21.md`. La revisión del texto propio muestra cada error resaltado dentro de su frase (`reviewSpots` en `web/src/state/ownNotes.ts`).
 **Contenido:** 62 frases en u79, u83, u85, u88, u97 y u109 (19 de Tatoeba, 43 de la IA marcadas): su tabla enseñaba formas que ningún ejercicio pedía. Las formas están en `pipeline/exercises/promised.py`. A1 pierde «Vedrete che ho ragione» (u18 y u04): usa el futuro, que A1 no enseña.

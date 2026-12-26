@@ -242,3 +242,11 @@ Escrito y juzgado por una IA, sin hablante nativo.
 - **«È suonato il telefono»** se acepta junto a «ha suonato il telefono», que es lo que enseña la tabla de auxiliares. Treccani da «avere» para el sonido y «essere» cuando se anuncia algo; no menciona el teléfono.
 - **«Prendo mezzo chilo» sin «ne»** podría oírse en una tienda. Los ejercicios de «ne» usan solo números y «molte», donde la falta sí es un error.
 - **Pasado o imperfecto:** «Di solito sono andato a scuola a piedi» y «Non sono uscito perché sono stato stanco» se dan como inadecuadas. El juicio es de dos IA; no se encontró una fuente que trate frases así.
+
+## Ronda 22 del loop (2026-12-26)
+Escrito y juzgado por una IA, sin hablante nativo.
+- **«Pasado o imperfecto», cinco frases escritas por la IA** (`content/audits/2026-12-26-loop-ronda-22-contenido.json`): «Dormivo quando è suonato il telefono», «Mentre cucinavo, è arrivata Anna», «Ieri ho visto un film molto bello», «Mentre tornavo a casa, ha cominciato a piovere» y «Sabato ho visto Marco al mercato».
+- **«Mentre tornavo a casa, ha cominciato a piovere»:** con el tiempo se oyen «ha cominciato» y «è cominciato»; la app enseña «ha».
+- **«Andrò» y «Verrò» por «voy a ir»:** se aceptan las dos; «verrò» solo encaja si se va hacia quien escucha.
+- **«Le vedo tutti i sabati»** se acepta por «Le vedo ogni sabato».
+- **Sin resolver:** «vorrei avere un caffè» y «l'ufficio del dottore» por «consulta».
