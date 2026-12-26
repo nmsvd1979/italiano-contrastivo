@@ -36,7 +36,7 @@ export function VerbsScreen({ doc, store }: { doc?: VerbsDoc; store: Store }) {
   const [practice, setPractice] = useState<{ verbs: Verb[]; tense: AnyTense; seed: number } | null>(null);
   const [find, setFind] = useState("");
   useBackCloses(practice !== null, () => setPractice(null));
-  if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
+  if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver a Practicar</a></p></main>;
   if (practice) return <VerbDrill key={practice.seed} store={store} doc={doc} {...practice} onExit={() => setPractice(null)} onMore={() => setPractice({ ...practice, seed: practice.seed + 10 })} />;
   const verb = doc.verbs.find((v) => v.inf === open);
   const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), wanted = plain(find.trim());
@@ -44,7 +44,7 @@ export function VerbsScreen({ doc, store }: { doc?: VerbsDoc; store: Store }) {
   const matches = (v: Verb) => !wanted || plain(v.inf).includes(wanted) || plain(v.es).includes(wanted) || (wanted.length > 1 && (plain(v.participio) === wanted || Object.values(v.tenses).some((forms) => forms.some((f) => plain(f) === wanted))));
   return (
     <main>
-      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Practicar</a></p>
       <h1>Verbos</h1>
       <p>Los {doc.verbs.length} verbos más usados, conjugados. Toca uno para ver su tabla; después practica conjugando.</p>
       <p className="chips" role="group" aria-label="Tiempo">

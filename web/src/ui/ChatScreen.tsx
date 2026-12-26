@@ -34,7 +34,7 @@ let picked: string | undefined;   // la situación elegida en la lista: al termi
 function ChatPicker({ modules }: { modules: CourseModule[] }) {
   const levels = [...new Set(modules.map((m) => m.level))];
   return (
-    <main>
+    <main className="plain">
       <p><a className="tap" href="#/hablar" style={{ textDecoration: "none" }}>‹ Hablar</a></p>
       <h1>Conversar con la IA</h1>
       <p>Elige una situación. La IA hace de la otra persona, te contesta en italiano de tu nivel y te corrige cada mensaje.</p>

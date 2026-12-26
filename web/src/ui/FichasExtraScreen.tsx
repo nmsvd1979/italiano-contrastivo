@@ -12,7 +12,7 @@ export function FichasExtraScreen() {
   const player = usePlayer();
   return (
     <main>
-      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Practicar</a></p>
       <h1>Fichas útiles</h1>
       {data.fichas.map((f) => (
         <details key={f.id} className="ficha" aria-label={f.titulo}>

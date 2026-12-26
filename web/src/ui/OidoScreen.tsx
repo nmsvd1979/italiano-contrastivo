@@ -33,7 +33,7 @@ export function OidoScreen({ pack, store, seed: fixed }: { pack: ContentPack; st
   const trial = round[i];
   useEffect(() => { if (trial) void play(wordOf(trial), clipOf(trial)); }, [i, seed]);   // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (round.length === 0) return <main><p>Todavía no hay pares para entrenar el oído en este paquete.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
+  if (round.length === 0) return <main><p>Todavía no hay pares para entrenar el oído en este paquete.</p><p><a className="button" href="#/practicar">Volver a Practicar</a></p></main>;
   if (done) {
     const ok = results.filter((r) => r.ok).length;
     const weak = weakKinds(results), missed = [...new Map(results.filter((r) => !r.ok).map((r) => [`${r.trial.pair.a}|${r.trial.pair.b}`, r.trial])).values()];
@@ -43,10 +43,10 @@ export function OidoScreen({ pack, store, seed: fixed }: { pack: ContentPack; st
         <p>Distinguiste {ok} de {results.length}.</p>
         {weak.length === 1 ? <p>Para la próxima: {KIND_HINT[weak[0]] ?? weak[0]}.</p> : weak.length > 1 && <><p>Para la próxima:</p><ul className="tips">{weak.map((k) => <li key={k}>{(KIND_HINT[k] ?? k).replace(/^./, (c) => c.toUpperCase())}.</li>)}</ul></>}
         {missed.length > 0 && <section aria-label="Para repasar"><h2>Los pares que confundiste</h2>{missed.map((t) => <p key={t.pair.a} className="chips"><button type="button" lang="it" onClick={() => void play(t.pair.a, clipOf(t, "a"))}><Icon name="voz" /> {t.pair.a}</button><button type="button" lang="it" onClick={() => void play(t.pair.b, clipOf(t, "b"))}><Icon name="voz" /> {t.pair.b}</button></p>)}</section>}
-        <p><small>Las voces son sintéticas: solo se usan los pares en que la voz alarga de verdad la consonante doble (lo medimos). Con italiano real (en Práctica extra › Más italiano real) el oído se afina más.</small></p>
+        <p><small>Las voces son sintéticas: solo se usan los pares en que la voz alarga de verdad la consonante doble (lo medimos). Con italiano real (en Practicar › Más italiano real) el oído se afina más.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setSeed((n) => n + 1); setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
-          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Práctica extra</a>
+          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Practicar</a>
         </div>
       </main>
     );

@@ -28,7 +28,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
   // Cada sección aparece con su primer dato: el primer día esto eran cinco pantallas de ceros (docs/loop/ronda-01-disenador.md, I5).
   const waiting = [weak.evaluated === 0 && "lo que más te cuesta", trend.length === 0 && "lo que recuerdas al cabo de unas semanas", cal.studiedDays === 0 && "tu constancia", !(pace && pace.totalHours > 0) && "tu ritmo"].filter((x): x is string => !!x);
   return (
-    <main>
+    <main className="plain">
       <div className="top"><h1>Progreso</h1><a className="tap" href="#/ajustes">Ajustes</a></div>
       {can.total > 0 && (
         <section aria-label="Ya sabes hacer">
@@ -123,7 +123,6 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
       {pace && pace.totalHours > 0 && <PaceCard pace={pace} today={today} />}
       {cal.studiedDays > 0 && <WeekCard week={week} />}
       {waiting.length > 0 && <p className="note"><small>Cuando estudies unos días, aquí también verás {waiting.length > 1 ? `${waiting.slice(0, -1).join(", ")} y ${waiting.at(-1)}` : waiting[0]}.</small></p>}
-      <p><a className="tap" href="#/practicar">Práctica extra (opcional): hablar, escribir y repasar más</a></p>
       <p><a className="tap" href="#/acerca">Acerca de la app, licencias y revisión del contenido</a></p>
       {children}
     </main>

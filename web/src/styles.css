@@ -1079,7 +1079,6 @@ header.mhead p, header.mhead small { max-width: none; opacity: 1; color: var(--m
 main.today section { margin: 0 0 var(--sp6); }
 main.today h3 { font-size: 19px; margin: var(--sp5) 0 var(--sp1); }
 .time legend { font-weight: 400; color: var(--muted); }
-.time button { flex-direction: row; gap: 6px; min-height: 48px; }
 main.today .time button[aria-pressed="true"], main.today .wkstrip button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); }
 main.today .time button[aria-pressed="true"] { border-color: var(--accent); }
 
@@ -1161,7 +1160,7 @@ main.route .route-level h2 { font-size: 20px; color: var(--ink); }
 /* lectura: texto corrido; el que habla, encima */
 .reading.chat .line { max-width: 100%; align-self: stretch !important; align-items: stretch !important; }
 .reading.chat .line .bubble, .reading.chat .line[data-side="r"] .bubble { background: none; border: 0; border-radius: 0; padding: 0; }
-.reading.chat .speaker { margin: 0 0 0 52px; font-size: var(--t-sm); }
+.reading.chat .speaker { margin: 0 0 0 56px; font-size: var(--t-sm); }
 .reading .sentence, .sentence-tokens { font-size: 21px; line-height: 1.55; }
 .reading .bubble .mini { background: none; border-color: transparent; color: var(--muted); }
 .reading .line[data-playing="true"] .bubble { box-shadow: none; transform: none; }
@@ -1170,4 +1169,20 @@ main.route .route-level h2 { font-size: 20px; color: var(--ink); }
 .seg button, .listenbar .chip, .chips button, .speak button { border-radius: var(--r); }
 
 @media (min-width: 560px) { .street-hero, .street-band, .street-window, .street-row { width: 100%; margin-inline: 0; } }
-@media (max-width: 350px) { .house-names li { font-size: 14px; } .time button { flex-direction: column; gap: 0; } }
+@media (max-width: 350px) { .house-names li { font-size: 14px; } }
+
+/* listas y pantallas de consulta (tareas 12 y 13): secciones separadas por espacio y una línea, sin tarjetas dentro de tarjetas */
+main.plain > section { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; margin: var(--sp5) 0 var(--sp7); }
+main.plain > section > h2, main.plain > section > .top h2 { font-size: 23px; }
+main.plain > section > .top { margin-bottom: var(--sp1); }
+ul.rows { background: none; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 0; }
+ul.rows a { min-height: 60px; font-weight: 500; }
+ul.rows a small { font-weight: 400; font-size: var(--t-sm); margin-top: 1px; }
+ul.library { gap: 0; border-top: 1px solid var(--line); }
+ul.library > li { background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: var(--sp4) 0; }
+.library-today { border: 0; border-radius: var(--r-l); }
+main.plain details.how { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding-inline: 0; }
+main.plain details.how > summary { padding-inline: 0; }
+.fluency p:has(> span[lang="it"]) { margin: 0 0 var(--sp4); }
+.fluency p > .speaker { display: block; color: var(--muted); }
+.fluency p > span[lang="it"] { font-family: var(--serif); font-size: 21px; line-height: 1.5; }

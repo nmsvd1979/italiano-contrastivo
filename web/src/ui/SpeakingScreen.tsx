@@ -60,7 +60,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
   const hint = (after: string[]) => { const m = missingBefore(after, done); return m.length ? `Mejor después de: ${m.map(titleOf).join("; ")}.` : "Ya viste lo que necesita."; };
   return (
     <main>
-      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Practicar</a></p>
       <h1>Hablar</h1>
       <p>Oyes, hablas en voz alta y te autoevalúas. <strong>La app no mide tu pronunciación.</strong></p>
       <details className="how">
@@ -76,7 +76,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
         </>
       )}
       <h2>Conversar con la IA</h2>
-      <p><small>Una charla libre en una situación de la ruta: la IA te contesta en italiano de tu nivel y te corrige cada mensaje. Escribes o hablas.</small></p>
+      <p><small>Una charla libre en una situación del curso: la IA te contesta en italiano de tu nivel y te corrige cada mensaje. Escribes o hablas.</small></p>
       <p><a className="button block" href="#/conversar">Elegir una situación</a></p>
       <h2>Juegos de roles</h2>
       <p><small>Un diálogo real: la app dice una voz y tú respondes la otra, mirando solo el español.</small></p>
@@ -521,7 +521,7 @@ export function FluencyRun({ reading, store, onExit, onComplete, next }: { readi
     if (next.every(Boolean)) onComplete?.();
   };
   return (
-    <main>
+    <main className="fluency">
       <h1 lang="it">{reading.title}</h1>
       <p className="runner-meta">Pasada {pass + 1} de {PASSES.length}: {p.label} (×{p.rate})</p>
       <p>{p.help}</p>

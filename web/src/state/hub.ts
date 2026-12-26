@@ -4,4 +4,4 @@
  */
 let last = "#/";
 export const visited = (hash: string): void => { if (hash === "#/" || hash === "" || hash === "#") last = "#/"; else if (hash === "#/practicar") last = hash; };
-export const hub = (): { href: string; label: string } => (last === "#/practicar" ? { href: last, label: "Volver a Práctica extra" } : { href: "#/", label: "Volver al camino" });
+export const hub = (): { href: string; label: string } => (last === "#/practicar" ? { href: last, label: "Volver a Practicar" } : { href: "#/", label: "Volver al camino" });

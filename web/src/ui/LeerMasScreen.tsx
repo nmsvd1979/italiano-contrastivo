@@ -17,7 +17,7 @@ export function LeerMasScreen({ pack, store }: { pack: ContentPack; store: Store
   const done = readSummary(days), next = list.find((r) => !done.ids.has(r.id));
   return (
     <main>
-      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Practicar</a></p>
       <h1>Leer más</h1>
       <p>Lecturas cortas, por nivel y de la más corta a la más larga. Léelas sin traducir de entrada: la traducción de cada frase está si la necesitas.</p>
       {next && <p><a className="button primary block" href={`#/leer/${next.id}`}><span>{done.ids.size ? "Seguir con" : "Empezar por"} «<span lang="it">{next.title}</span>»</span></a></p>}
@@ -55,7 +55,7 @@ export function FreeReadingScreen({ pack, store, id }: { pack: ContentPack; stor
         <MissedAnswers items={lost} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 1 }} href="#/leer">Otra lectura</a>
-          <a className="button" style={{ flex: 1 }} href="#/practicar">Práctica extra</a>
+          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Practicar</a>
         </div>
       </main>
     );

@@ -27,10 +27,10 @@ describe("objetivos táctiles de al menos 44 px", () => {
   it.each(["a.tap", "details.how summary"])("%s mide ≥ 44 px", (sel) => {
     expect(minHeight(sel)).toBeGreaterThanOrEqual(44);
   });
-  it("Hablar y Escribir en Practicar son botones y los accesos de Progreso usan la clase tap", () => {
+  it("Hablar y Escribir en Practicar son filas de 60 px y los accesos de Progreso usan la clase tap", () => {
     render(<PracticeScreen review={{ due: 0, newAvailable: 0, doneToday: 0, cap: 30, seconds: 0, filler: 0 }} weak={[]} />);
-    expect(screen.getByText(/Juegos de roles/).closest("a")?.classList.contains("button")).toBe(true);
-    expect(screen.getByText(/Reconstruir un texto/).closest("a")?.classList.contains("button")).toBe(true);
+    expect(screen.getByText(/Juegos de roles/).closest("ul")?.classList.contains("rows")).toBe(true);
+    expect(screen.getByText(/Reconstruir un texto/).closest("ul")?.classList.contains("rows")).toBe(true);
   });
 });
 

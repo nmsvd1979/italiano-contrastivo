@@ -8,7 +8,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
   const pending = review.due + review.newAvailable;
   const available = pending + review.filler; // sin tarjetas vencidas aún hay práctica de recuperación en el repaso
   return (
-    <main>
+    <main className="plain">
       <h1>Practicar</h1>
       <p>Todo esto es opcional. Lo que toca hoy está en <a href="#/">Camino</a>.</p>
       <section aria-label="Repaso">
@@ -21,26 +21,34 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       </section>
       <section aria-label="Hablar">
         <div className="top"><h2>Hablar</h2><Tag strand="salida" /></div>
-        <p><a className="button block" href="#/hablar">Juegos de roles, tareas y frases</a></p>
-        <p><a className="button block" href="#/conversar">Conversar con la IA: charla libre sobre una situación, con tus errores explicados</a></p>
+        <ul className="rows">
+          <li><a href="#/hablar"><span>Juegos de roles, tareas y frases<small>Oyes, respondes en voz alta y te evalúas</small></span></a></li>
+          <li><a href="#/conversar"><span>Conversar con la IA<small>Charla libre sobre una situación, con tus errores explicados</small></span></a></li>
+        </ul>
       </section>
       <section aria-label="Escribir">
         <div className="top"><h2>Escribir</h2><Tag strand="salida" /></div>
-        <p><a className="button block" href="#/escribir">Reconstruir un texto y escribir el tuyo</a></p>
-        <p><a className="button block" href="#/transformar">Transformar frases: otra persona, otro tiempo</a></p>
+        <ul className="rows">
+          <li><a href="#/escribir"><span>Reconstruir un texto y escribir el tuyo<small>Lo lees, lo tapas y lo escribes de memoria</small></span></a></li>
+          <li><a href="#/transformar"><span>Transformar frases<small>La misma frase con otra persona o en otro tiempo</small></span></a></li>
+        </ul>
       </section>
       <section aria-label="Entrena el oído">
         <div className="top"><h2>Entrena el oído</h2><Tag strand="foco" /></div>
-        <p><a className="button block" href="#/oido">Consonantes simples y dobles: nono o nonno</a></p>
-        <p><a className="button block" href="#/acento">El acento que cambia: terapìa, no terápia</a></p>
+        <ul className="rows">
+          <li><a href="#/oido"><span>Consonantes simples y dobles<small>«nono» o «nonno»</small></span></a></li>
+          <li><a href="#/acento"><span>El acento que cambia<small>«terapìa», no «terápia»</small></span></a></li>
+        </ul>
       </section>
       <section aria-label="Leer más">
         <div className="top"><h2>Leer más</h2><Tag strand="entrada" /></div>
-        <p><a className="button block" href="#/leer">Lecturas cortas y fáciles, con contador de palabras</a></p>
-        <p><a className="button block" href="#/real">Italiano real: una propuesta para hoy</a></p>
-        <p><a className="button block" href="#/biblioteca">Más italiano real: videos, podcasts y lecturas de fuera de la app</a></p>
-        <p><a className="button block" href="#/verbos">Verbos: tablas de conjugación y práctica</a></p>
-        <p><a className="button block" href="#/fichas">Fichas útiles: género, italiano hablado, partitivo, neanche y «dice che…»</a></p>
+        <ul className="rows">
+          <li><a href="#/leer"><span>Lecturas cortas y fáciles<small>Con contador de palabras leídas</small></span></a></li>
+          <li><a href="#/real"><span>Italiano real<small>Una propuesta para hoy</small></span></a></li>
+          <li><a href="#/biblioteca"><span>Más italiano real<small>Videos, podcasts y lecturas de fuera de la app</small></span></a></li>
+          <li><a href="#/verbos"><span>Verbos<small>Tablas de conjugación y práctica</small></span></a></li>
+          <li><a href="#/fichas"><span>Fichas útiles<small>Género, italiano hablado, partitivo, neanche y «dice che…»</small></span></a></li>
+        </ul>
       </section>
       <section aria-label="Lo que más te cuesta">
         <div className="top"><h2>Lo que más te cuesta</h2><Tag strand="foco" /></div>

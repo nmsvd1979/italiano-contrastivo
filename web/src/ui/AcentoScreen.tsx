@@ -50,7 +50,7 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
   useEffect(() => { if (started && trial) say(trial.word); }, [i, started, seed]);   // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!started && round.length > 0) return <PreLesson heading="Antes de empezar" topics={ACENTO_INTRO} howto={ACENTO_HOWTO} onStart={() => setStarted(true)} exitHref="#/practicar" />;
-  if (round.length === 0) return <main><p>Todavía no hay palabras para entrenar el acento en este paquete.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
+  if (round.length === 0) return <main><p>Todavía no hay palabras para entrenar el acento en este paquete.</p><p><a className="button" href="#/practicar">Volver a Practicar</a></p></main>;
   if (done) {
     const ok = results.filter((r) => r.ok).length;
     const missed = [...new Map(results.filter((r) => !r.ok).map((r) => [r.trial.word.it, r.trial.word])).values()];
@@ -62,7 +62,7 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
         <p><small>La regla que más sirve: las palabras italianas en <span lang="it">-ìa</span> que vienen del griego (<span lang="it">terapìa, magìa, democrazìa</span>) acentúan la «i», aunque en español no. No todas: <span lang="it">commedia</span> y <span lang="it">tragedia</span> van como en español. La voz es sintética.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setSeed((n) => n + 1); setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
-          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Práctica extra</a>
+          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Practicar</a>
         </div>
       </main>
     );

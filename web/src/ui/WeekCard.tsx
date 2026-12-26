@@ -11,7 +11,7 @@ export const STRAND_GUIDE_MIN = Math.floor(WEEK_GUIDE_MIN / STRANDS.length / 5) 
 /** Dónde se completa cada hebra cuando va corta (plan de mejoras F.3). */
 const WHERE: Record<Strand, { href: string; label: string }> = {
   entrada: { href: "#/real", label: "Italiano real de hoy" },
-  foco: { href: "#/", label: "la ruta de Hoy" },
+  foco: { href: "#/", label: "el plan de hoy" },
   salida: { href: "#/hablar", label: "Hablar o Escribir" },
   fluidez: { href: "#/leer", label: "Lecturas fáciles" },
 };
