@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-25 (95) — Loop: ronda 17 publicada, ronda 18 corregida, ronda 19 en medición
+**Publicado:** con permiso del usuario, la versión de la ronda 17 (57eea294) y el Worker `italiano-corrector` (98b71bec; para volver atrás, 9ddf647e). La ronda 18 **no** está publicada: el permiso se pide de nuevo.
+**Hecho:** ronda 18 (3 graves, 11 importantes), todos corregidos. Detalle en `docs/loop/ronda-18.md`. Entran o cambian de lección 110 frases de vocabulario.
+**Decisiones:** en dictados y pruebas, una letra mal en lo que enseña la lección ya no se perdona (en las demás palabras, sí). La segunda versión de la prueba reparte formas y personas. `scripts/regenerar.sh` se detiene si un paso falla.
+**Comprobado:** web 3.878, raíz 29, Python 1.962, compilación 16,51 MB (tope 17), 150.000 frases reales de Tatoeba y las pantallas cambiadas a 375 px.
+**Pendiente:** ronda 19 y siguientes hasta dos limpias; decidir si la lección 33 se parte en dos; permiso para publicar la ronda 18; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-25 (94) — Loop: ronda 17 corregida, ronda 18 en medición (sin publicar)
 **Hecho:** ronda 17 (1 grave, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-17.md`. Unas 180 frases entran o cambian de lección para practicar formas que las tablas enseñaban y nadie preguntaba.
 **Decisiones:** en las lecciones del partitivo y de «stare» + gerundio, una frase correcta sin la forma pedida recibe primero un recordatorio y a la segunda no suma. Con «essere» vale «migliore». Los menores ya no alargan la ronda: van a `docs/loop/menores-pendientes.md` (el usuario pidió avanzar más rápido).

@@ -204,3 +204,13 @@ Sin hablante nativo.
 - **Los errores típicos de esas frases** (la versión equivocada que se corrige) los propuso la IA; no están medidos en alumnos.
 - **Explicaciones y equivalencias escritas por la IA:** cuándo va «fa», «da», «per», «tra» y «durante»; «è migliore» aceptado junto a «è meglio»; «qualche» + singular por «alcuni» + plural; «piani», «programmi» y «progetti» para «planes»; «merito» y «mi merito»; «come» causal corregido como «siccome»; «il caffè non è buono» y «è pessimo» para «El café está malo».
 - Menos seguras: «la mia sorella maggiore» frente a «mia sorella minore» (con un adjetivo se oyen las dos), los plurales invariables «i film» e «gli sport» (la «-s» se considera error) y «essere per» como calco de «estar por».
+
+## Ronda 18 del loop (2026-12-25)
+Escrito y juzgado por una IA, sin segunda revisión ni hablante nativo.
+- **El lugar del sujeto** («io», «tu», «lui»…): antes se aceptaba en cualquier sitio y «Mi io chiamo John» salía correcto. Ahora solo vale delante de su verbo o justo detrás, donde recalca («Vengo io domani»). Los que recalcan sin mucho sentido («Sono io stanco», «Mi chiamo io Laurie») se aceptan al ordenar, con un aviso y la frase guardada a la vista: no está claro cuáles diría un italiano.
+- **Comparar:** «di» para comparar a uno con otro («l'olio è più leggero dell'acqua»); «che» para dos cantidades, cualidades, acciones o lugares de uno mismo. Reemplaza a «entre dos cosas va che».
+- **10 alternativas nuevas** en `content/alt_revisadas.json`, casi todas con el tiempo delante («A volte correggere è più difficile che scrivere»).
+- **«Tan… como»:** se aceptan por igual «come», «quanto», «così… come» y «tanto… quanto».
+- **110 frases de vocabulario** (`content/audits/2026-12-25-loop-ronda-18-filas-vocab.json`): 14 las escribió la IA; las eligió y revisó una IA y las leyó otra vez la IA principal. Menos seguras: «Fa un bel tempo oggi» (real, pero lo corriente es «fa bel tempo»); «fa il sole» como error (se oye en registro informal o regional); «tanti» por «tantos», donde «molti» también sería razonable; «Per fortuna che c'è il sole».
+- **«Il» delante de un verbo** se explica como el pronombre «lo», solo con una lista cerrada de formas que no son también una cosa.
+- **«Haría», «podía», «era» sin sujeto:** si solo se acepta «io», la consigna lo dice. En «Tenía razón después de todo» y «La vi mientras cruzaba la calle» se aceptan las dos personas.

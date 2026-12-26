@@ -11,13 +11,34 @@ Detalles que los lectores anotaron y que no se corrigieron en su ronda. No cuent
 - **Lección 39:** «Ya soy demasiado viejo» → «Adesso sono…»; más fiel sería «Ormai sono…».
 - **Lección 17:** 27 palabras en un solo paso; la misma imagen para «madre» y «donna», «padre» y «uomo»; los mismos ejemplos en varios pasos.
 - **Lección 33:** la tabla de cinco verbos es larga. Partirla en dos cambia la ruta: decide el usuario.
+- **Lección 98 (ronda 18):** una opción de «Fíjate en la comparación» solo se distingue por la tilde («piu»), que no es de la comparación.
+- **Lección 98 (ronda 18):** el título «Más alto di me» mezcla los dos idiomas y «segundo término» suena a clase de gramática.
+- **Lección 98 (ronda 18):** en Palabras, al fallar escuchando, la respuesta es «la moda = la moda», sin decir qué palabra elegiste.
+- **Prueba de ubicación (ronda 18):** en el módulo 2 pide «Estoy regando las flores», una forma que se enseña en el módulo 5.
 
 ## Pantallas
 - El contador de «Palabras» (6/11) es del grupo y la barra es de todo el paso.
 - El recuadro de la fuente del texto queda sin espacio abajo; en «Ahora tú», la lista y el aviso final quedan pegados a lo que sigue.
 - El examen dice «Corregir con IA» y la sección se llama «Pedir una corrección completa».
 - Las cifras del reloj usan otra letra.
+- **Ronda 18, repaso de una tanda:** la barra queda llena desde «Repaso 1 / 12».
+- **Ronda 18, Escribir:** la cabecera no se pliega al escribir; lo que faltó y lo que sobró van del mismo color; la fuente dice dos veces lo mismo; la hoja en blanco no sugiere temas y dice «tu intermediario de Cloudflare».
+- **Ronda 18, «Volver»:** cambia de sitio y de forma en Hablar, Escribir y Biblioteca.
+- **Ronda 18, resultado de la ubicación:** «Tu mapa» es una lista con viñetas; podría usar la línea de módulos de Ruta.
+- **Ronda 18, Biblioteca:** tocar dos veces «10 min» suma 20 y no se puede deshacer; la flecha del selector queda pegada al borde.
+- **Ronda 18, Ruta y módulo:** espacio desigual entre título y texto; la línea «· 4 lecciones» empieza con el separador; «Soltura» lleva la etiqueta «Soltura».
+- **Ronda 18, dictado con huecos:** el punto final cae solo a otra línea.
+- **Ronda 18, lectura:** las preguntas en español salen con la letra reservada para el italiano.
+- **Ronda 18, Progreso:** 2 de 12 aparece como 16 % (es 17); lista tres temas difíciles y la tanda trabaja dos sin decirlo.
+- **Ronda 18, Escucha:** el botón principal es «Hecho · registrar 15 min» y abrir el audio es el secundario.
+- **Ronda 18, corrección:** «Mi versión también es correcta» queda tapado por «Continuar»; una pista cuenta el espacio como letra («de la» por «della»); a «preferiscono giocare che studiare» responde «Falta «ai»»; en Ejemplos, el significado correcto sale en rojo al fallar.
+- **Ronda 18, práctica:** las tres últimas del mismo día fueron idénticas, en el mismo orden.
+- **Ronda 18, vocabulario:** con «la compra» (español) por «la spesa» dice que quizá vale; «effettivo» pasa sin aviso en «Ahora tú»; dice que «grasie» es español.
+- **Ronda 18, explicaciones:** «faciamo» → «la forma de noi es faremo», sin decir que es futuro; a «sapiamo» le agrega «termina siempre en -iamo»; «piansero» explicado con «hanno pianto»; el párrafo de «doveresti» trae muchos verbos ajenos; «giocare al tennis» no dice que es «a tennis».
+- **Ronda 18, u107:** «Perciò» y «Per quello» por «per questo» necesitan el comodín; el hueco de «perché» avisa que pueden ir varias palabras.
 
 ## Por barrer
 - Contar en cada lección cuántas preguntas de la prueba se aprueban con una variante que evita lo enseñado (así salió el partitivo en la ronda 17).
 - Probar la palabra trampa de cada lección de vocabulario contra sus propias pruebas (así salieron «intervista» y «ufficio»).
+- Filas de tabla que siguen sin preguntarse: uscire (u104), pochi (u39), bianchi y bianche (u32), simpatici y simpatiche (u41), curiosa, sincera y simpatico (u82), tenda (u92) y los ordinales de u25 salvo primo, secondo, terza, quarto y ottavo. En u104, u30, u33 y u42 no caben más: `balance_by_word` cuenta en un solo grupo de 12 las frases sin palabra del tema; habría que contarlas por la forma preguntada.
+- `_AVERE_PP` toma «ha ventotto anni» por un pasado y descarta la frase.

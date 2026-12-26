@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-25 20:16
+Última actualización: 2026-12-25 22:16
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -58,8 +58,9 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 15 | Ronda 15: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 14 | sí | igual que la ronda 1 | hecha | Partida: c4387e6c. Medida: 1 grave y 8 importantes, corregidos, ver docs/loop/ronda-15.md. Comprobado: web 3.669, raíz 29, Python 1.889, compilación 16,03 MB, 150.000 frases italianas reales sin avisos nuevos. Sin comprobar: iPhone y audio |
 | 16 | Ronda 16: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 15 | sí | igual que la ronda 1 | hecha | Partida: 259c6375. Medida: 1 grave y 8 importantes, corregidos, ver docs/loop/ronda-16.md. Comprobado: web 3.763, raíz 29, Python 1.891, compilación 16,07 MB, 150.000 frases italianas reales sin avisos falsos nuevos. Sin comprobar: iPhone y audio |
 | 17 | Ronda 17: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 16 | sí | igual que la ronda 1 | hecha | Partida: 87c2ca36. Medida: 1 grave y 9 importantes, corregidos, ver docs/loop/ronda-17.md. Comprobado: web 3.801, raíz 29, Python 1.936, compilación 16,34 MB, 150.000 frases italianas reales sin avisos falsos nuevos. Sin comprobar: iPhone y audio |
-| 18 | Ronda 18: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 17 | sí | igual que la ronda 1 | en curso | |
-| 19 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 18 | no | igual que la ronda 1 | pendiente | |
+| 18 | Ronda 18: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 17 | sí | igual que la ronda 1 | hecha | Partida: 57eea294. Medida: 3 graves y 11 importantes, corregidos, ver docs/loop/ronda-18.md. Comprobado: web 3.878, raíz 29, Python 1.962, compilación 16,51 MB, 150.000 frases italianas reales sin avisos falsos nuevos. Sin comprobar: iPhone y audio |
+| 19 | Ronda 19: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 18 | sí | igual que la ronda 1 | en curso | |
+| 20 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 19 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -85,3 +86,5 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-25 18:28 · Ronda 16 medida (1 grave, 8 importantes; no limpia) y corregida. La sesión se cortó dos veces y se retomó. Empieza la ronda 17. Rondas limpias seguidas: 0. Nada publicado.
 - 2026-12-25 20:16 · El usuario pregunta por qué tarda tanto y pide avanzar más rápido «sin perjuicio de la calidad». Desde ahora los menores van a `docs/loop/menores-pendientes.md`, las pruebas completas se pasan una vez por ronda y lo que no se cruza se reparte en agentes. La meta no cambia.
 - 2026-12-25 20:16 · Ronda 17 medida (1 grave, 9 importantes; no limpia) y corregida. Empieza la ronda 18. Rondas limpias seguidas: 0. Nada publicado.
+- 2026-12-25 20:51 · El usuario autoriza publicar la app y actualizar el servicio de IA. Subida la versión de la ronda 17 (57eea294, 153 commits) y desplegado el Worker `italiano-corrector` (versión 98b71bec; la anterior, para volver atrás, es 9ddf647e). El permiso vale para esa versión: lo de la ronda 18 en adelante se vuelve a preguntar.
+- 2026-12-25 22:16 · Ronda 18 medida (3 graves, 11 importantes; no limpia) y corregida. Empieza la ronda 19. Rondas limpias seguidas: 0. Lo de esta ronda no está publicado.
