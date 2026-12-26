@@ -123,6 +123,7 @@ describe("Con tu pareja", () => {
     const store = memoryStore();
     await start({ ...store, putUnit: async () => { throw new Error("lleno"); } });
     fireEvent.click(screen.getByRole("button", { name: "Terminar ahora" }));
+    fireEvent.click(screen.getByRole("button", { name: "Sí" }));
     fireEvent.click(screen.getByRole("button", { name: "Guardar y volver a Hoy" }));
     expect((await screen.findByRole("alert")).textContent).toMatch(/No se pudo guardar/);
     expect(localStorage.length).toBe(1);

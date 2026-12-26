@@ -127,12 +127,13 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
     return (
       <div>
         <FocusHead progress={0.1 * upTo} exitHref={exitHref} />
-        <h2 lang="it">{reading.title}</h2>
+        {/* De oído, el título («un biglietto per Firenze») contestaba una pregunta (ronda 20, diseñador, m6). */}
+        {listenOnly ? <h2>Escucha y responde</h2> : <h2 lang="it">{reading.title}</h2>}
         {!hideTranslation && aboveLevel(reading, learnerLevel) && (
           <p className="note"><small>⚠ Texto de nivel {reading.level}, un poco por encima del tuyo: puede traer formas que todavía no viste. Usa la traducción de cada frase; no hace falta entenderlo todo.</small></p>
         )}
         <details className="how src">
-          <summary>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · fuente y traducción (IA, sin revisar por un nativo)</summary>
+          <summary>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"}{hideTranslation ? " · fuente" : " · fuente y traducción (IA, sin revisar por un nativo)"}</summary>
           <p><small>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · {reading.authored ? "Texto escrito por la IA (Claude) para esta app: no es de un libro ni lo revisó un nativo." : `${reading.source.book} (${reading.source.authors}), ${reading.source.license}.${reading.adapted ? " Texto adaptado: con recortes o correcciones menores." : ""}`}{hideTranslation ? "" : " Traducción al español: IA, sin revisar por un nativo."}</small></p>
         </details>
         {reading.table && <DocTable table={reading.table} />}

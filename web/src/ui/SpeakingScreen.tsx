@@ -321,8 +321,9 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
   const questions = (
     <ul className="library">
       {task.questions.map((q) => (
-        <li key={q.it}>
-          <button type="button" className="mini" aria-label={`Escuchar: ${q.it}`} onClick={() => void player(q.it)}><Icon name="voz" /></button> <span lang="it">{q.it}</span><br /><small>{q.es}</small>
+        <li key={q.it} className="askrow">
+          <button type="button" className="mini" aria-label={`Escuchar: ${q.it}`} onClick={() => void player(q.it)}><Icon name="voz" /></button>
+          <div><span lang="it">{q.it}</span><br /><small>{q.es}</small></div>
         </li>
       ))}
     </ul>

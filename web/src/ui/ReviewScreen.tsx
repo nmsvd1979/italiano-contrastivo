@@ -155,7 +155,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const missedOf = (): MissedLine => {
     if (verb && verbRefd && pack.verbs) { const p = verbPerson(card!.subject.ref, card!.fsrs.reps); return { it: `${pack.verbs.persons[p]} ${formsOf(verb, verbRefd.tense, pack.verbs.verbs)[p]}`, es: `${verb.inf}: ${verb.es}` }; }
     if (lexeme) return { it: withArticle(lexeme.form, lexeme.art), es: lexeme.gloss_es };
-    const base = fixItem ? (card!.payload as { item?: Item } | undefined)?.item : shownItem;
+    const base = fixItem ?? shownItem;
     return base ? missedLine(base, sentenceIndex) : { it: "", es: "" };
   };
   if (card && verbRefd && verb && pack.verbs) {

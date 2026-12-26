@@ -23,7 +23,7 @@ export function clozeHint(answer: string, said = ""): string {
   const a = answer.trim(), words = a.split(/\s+/), s = said.trim();
   // Si lo escrito ya cumple la pista («ricevito» por «ricevuto»), se dice dónde está la diferencia.
   if (words.length === 1 && a.length === 3 && s.length === 3 && s.toLowerCase() !== a.toLowerCase() && s[0].toLowerCase() === a[0].toLowerCase() && plain(s) !== plain(a)) return s[2].toLowerCase() === a[2].toLowerCase() ? "Empieza y termina bien: revisa la letra del medio." : "Empieza bien y tiene las letras justas: revisa el final.";   // «vas» por «vai»
-  if (words.length === 1 && a.length > 3 && s.length === a.length && s[0]?.toLowerCase() === a[0].toLowerCase()) return s.slice(-3).toLowerCase() === a.slice(-3).toLowerCase() ? "Empieza y termina bien: revisa las letras del medio." : "Empieza bien y tiene las letras justas: revisa el final.";
+  if (words.length === 1 && a.length > 3 && s.length === a.length && s[0]?.toLowerCase() === a[0].toLowerCase()) return s.slice(-2).toLowerCase() === a.slice(-2).toLowerCase() ? "Empieza y termina bien: revisa las letras del medio." : "Empieza bien y tiene las letras justas: revisa el final.";
   if (words.length > 1) {
     const mine = s.toLowerCase().split(/\s+/), good = a.toLowerCase().split(/\s+/);
     if ([...mine].sort().join(" ") === [...good].sort().join(" ")) return "Están todas las palabras: revisa el orden.";
@@ -71,7 +71,9 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const [typed, setValue] = useState("");
   const [result, setResult] = useState<boolean | null>(null);
   const [retried, setRetried] = useState(false);
-  const [trato, setTrato] = useState<string>();   // el primer intento falló en el trato o en lo que enseña la lección: la pista lo dice
+  // La pista es del primer intento y no cambia al escribir: recalculada con cada letra decía «Todavía no» de una respuesta ya corregida
+  // (docs/loop/ronda-20-disenador.md, I1).
+  const [first, setFirst] = useState<{ said: string; hint: string }>();
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
   const { verbs, tongue, gloss } = useDiagnoseCtx();
@@ -84,9 +86,11 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const best = nearest(value, item.answers), full = (a: string) => fillSegments(item.text, a).map((x) => x.text).join("");
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento en el momento (recordar con ayuda enseña más
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
+  const right = () => gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
+  const same = retried && value === first?.said;   // un doble toque no gasta el segundo intento
   const check = () => {
-    const ok = gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
-    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, best, item.text.replace("___", best), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: best, codes: item.target_error_codes, trap: card?.trap, verbs }))); return; }
+    const ok = right();
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setFirst({ said: value, hint: keepEndings(registerNote(value, best, item.text.replace("___", best), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: best, codes: item.target_error_codes, trap: card?.trap, verbs })) ?? pronounHint(value, best) ?? clozeHint(best, value)) }); return; }
     setResult(ok);
   };
   return (
@@ -98,19 +102,20 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
         <p className="big" lang="it">
           {before}
           <input lang="it" aria-label="Respuesta" value={result === null ? typed : value} disabled={result !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" size={Math.max(5, typed.length + 1)}
-            onChange={(e) => setValue(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && result === null) check(); }} />
+            onChange={(e) => setValue(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && !same && result === null) check(); }} />
           {after}
         </p>
         {gap && result === null && <p className="es-line"><small>{gap}</small></p>}
       </div>
       {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
-        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, best) ?? clozeHint(best, value))} Prueba otra vez.</p>
+        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {first?.hint} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={!value.trim()} onClick={check}>Comprobar</button>
-          {retried && <button type="button" className="block" onClick={() => setResult(false)}>Ver la respuesta</button>}
+          {/* Encima, para que «Comprobar» no se mueva de su sitio. Con la respuesta ya corregida cuenta como comprobarla (ronda 20, diseñador, I2). */}
+          {retried && <button type="button" className="block" onClick={() => setResult(right())}>Ver la respuesta</button>}
+          <button type="button" className="primary block" disabled={!value.trim() || same} onClick={check}>Comprobar</button>
         </div>
       ) : (
         <Feedback ok={result} heard={!!listen} exact={!!listen} gap cause={result || listen ? undefined : gapNote(item.text, item.answers, value, item.hint_es, gloss)} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}

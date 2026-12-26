@@ -7,6 +7,8 @@ import type { Achieved, Store } from "../state/store";
 import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+/** Menos que esto no cuenta como conversación: al empezar y terminar de inmediato decía «Hablaron 1 min» y dejaba la etapa hecha (docs/loop/ronda-20-disenador.md, m4). */
+const MIN_TALK = 120;
 const ANSWERS: [Achieved, string][] = [["no", "Todavía no"], ["ayuda", "Con ayuda"], ["si", "Sí"]];
 
 /** «Con tu pareja»: 30 minutos a la semana en italiano, con guion y reloj. Opcional: no abre ni cierra nada. Pantallas aprobadas el 2026-12-22. */
@@ -32,6 +34,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
     document.addEventListener("visibilitychange", tick);   // al desbloquear la pantalla, la hora correcta de inmediato
     return () => { clearInterval(t); document.removeEventListener("visibilitychange", tick); };
   }, [running]);
+  const [sure, setSure] = useState(false);
   const latest = useRef<{ s: Session | null; open: boolean }>({ s: null, open: false });
   latest.current = { s: session, open };
   useEffect(() => () => { const { s, open: was } = latest.current; if (was && s && s.since !== null && s.phase < PHASES) keepSession(moduleId, toggle(s, Date.now())); }, [moduleId]);   // salir con × pausa; bloquear la pantalla, no
@@ -41,6 +44,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
   const put = (s: Session | null) => { setSession(s); keepSession(moduleId, s); setNow(Date.now()); };
   const go = (to?: number) => { if (session) { put(advance(session, doc.parts[session.phase].minutes, Date.now(), to)); setMsg(""); window.scrollTo?.(0, 0); } };
 
+  const begin = () => { void store.allUnits().then((u) => { put(startSession(Date.now(), pairsThisTime(u, new Date()))); setOpen(true); }); };
   if (!session || !open) {
     return (
       <main className="focus pair module" data-tone={tone}>
@@ -64,11 +68,12 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
         <div className="actions-bottom">
           {session ? (
             <div className="dock">
-              <button type="button" onClick={() => put(null)}>Empezar de nuevo</button>
+              {/* Borra lo anotado: si hay correcciones, se pregunta antes; después empieza de una vez (ronda 20, diseñador, m5). */}
+              <button type="button" onClick={() => { if (session.notes.length && !sure) { setSure(true); return; } begin(); }}>{sure ? `Sí, borrar ${session.notes.length === 1 ? "la corrección" : `las ${session.notes.length} correcciones`}` : "Empezar de nuevo"}</button>
               <button type="button" className="primary" onClick={() => { put(session.since === null && session.phase < PHASES ? toggle(session, Date.now()) : session); setOpen(true); }}>Seguir donde quedaron</button>
             </div>
           ) : (
-            <button type="button" className="primary block" onClick={() => { void store.allUnits().then((u) => { put(startSession(Date.now(), pairsThisTime(u, new Date()))); setOpen(true); }); }}>Empezar</button>
+            <button type="button" className="primary block" onClick={begin}>Empezar</button>
           )}
         </div>
       </main>
@@ -83,6 +88,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
   );
 
   if (session.phase >= PHASES) {
+    const short = session.total < MIN_TALK && !session.notes.length && !achieved;
     const save = async () => {
       if (saving) return;
       setSaving(true); setMsg("");
@@ -94,7 +100,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
           const card = fixCard(fix, new Date());
           if (!have.has(card.id)) { await store.putCard(card); have.add(card.id); }
         }
-        await finishPartnerSession(store, moduleId, { at: new Date().toISOString(), seconds: session.total, ...(achieved ? { achieved } : {}) });
+        if (!short) await finishPartnerSession(store, moduleId, { at: new Date().toISOString(), seconds: session.total, ...(achieved ? { achieved } : {}) });
         keepSession(moduleId, null);
         window.location.hash = "#/";
       } catch { setSaving(false); setMsg("No se pudo guardar. Tus correcciones siguen aquí: inténtalo de nuevo."); }
@@ -102,8 +108,8 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
     return (
       <main className="focus pair" data-tone={tone}>
         {head}
-        <h1>Listo por esta semana</h1>
-        <p>Hablaron {Math.max(1, Math.round(session.total / 60))} min en italiano{session.notes.length ? " y ya tienes material para repasar" : ""}.</p>
+        <h1>{short ? "Terminaron antes" : "Listo por esta semana"}</h1>
+        <p>{short ? "Pasaron menos de 2 minutos: la etapa queda pendiente. Si hablaron sin el reloj, digan abajo cómo les fue y cuenta" : session.total < 60 ? "Hablaron menos de 1 min con el reloj" : `Hablaron ${Math.round(session.total / 60)} min en italiano`}{session.notes.length ? " y ya tienes material para repasar" : ""}.</p>
         <section aria-label="Correcciones">
           <h2>{session.notes.length ? "Van a tu repaso" : "Sin correcciones anotadas"}</h2>
           {session.notes.length ? (

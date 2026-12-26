@@ -537,10 +537,17 @@ svg.motif { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: r
 .dayring { width: 52px; height: 52px; flex: none; }
 .dayring-fg { transition: stroke-dasharray var(--dur-slow) var(--ease-out); }
 
+/* pregunta con su audio: el texto en su propia columna */
+ul.library > li.askrow { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--sp3); align-items: center; }
+
 /* plan como camino */
 ol.pathlist { list-style: none; padding: 0; margin: 0; }
 .pathlist li { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: var(--sp3); align-items: center; min-height: 56px; margin: 0; position: relative; }
-.pathlist li + li::before { content: ""; position: absolute; left: 13px; top: -28px; height: 56px; width: 2px; background: var(--line); }
+/* Dos tramos por fila, de círculo a borde: con filas de alto distinto un solo tramo asomaba por encima del primero (ronda 20, diseñador, m8). */
+.pathlist li::before { content: ""; position: absolute; left: 13px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+.pathlist li:first-child::before { top: 50%; }
+.pathlist li:last-child::before { bottom: 50%; }
+.pathlist li:only-child::before { display: none; }
 .pathlist .pdot { position: relative; z-index: 1; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line); background: var(--bg); display: flex; align-items: center; justify-content: center; font-size: 13px; color: var(--bg); }
 .pathlist li[data-state="done"] .pdot { background: var(--ok); border-color: var(--ok); }
 .pathlist li[data-state="now"] .pdot { border-color: var(--c, var(--accent)); box-shadow: 0 0 0 5px var(--cs, var(--accent-soft)); }
@@ -857,7 +864,6 @@ main.chat-ai { padding-bottom: 210px; }
 main.today .time button[aria-pressed="true"] { border-color: var(--c, var(--accent)); background: var(--cs, var(--accent-soft)); color: var(--ci, var(--ink)); }
 .time button[aria-pressed="true"] small { color: inherit; }
 main.today .pathlist li { padding: 6px 0; }
-main.today .pathlist li + li::before { top: -50%; height: 100%; }
 .wkstrip { display: flex; gap: 4px; margin: 0 0 var(--sp3); }
 .wkstrip button { flex: 1; min-width: 0; min-height: 52px; padding: 4px 0; flex-direction: column; gap: 4px; border-color: transparent; background: transparent; font-size: var(--t-cap); }
 .wkstrip i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--line); }
