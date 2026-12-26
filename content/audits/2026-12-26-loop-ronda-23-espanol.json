@@ -6,6 +6,18 @@
    "it": "Ho gli occhi azzurri.",
    "es": "Tengo los ojos azules.",
    "nota": "sin el artículo, el español no avisaba que en italiano hace falta (menor 1)"
+  },
+  {
+   "id": "s_2020796",
+   "it": "Sono così imbarazzato.",
+   "es": "Estoy tan avergonzado.",
+   "nota": "«così» es «tan», no «muy» (docs/loop/ronda-23-profesor.md, B4)"
+  },
+  {
+   "id": "s_2020799",
+   "it": "Sono così imbarazzata.",
+   "es": "Estoy tan avergonzada.",
+   "nota": "«così» es «tan», no «muy» (docs/loop/ronda-23-profesor.md, B4)"
   }
  ]
 }

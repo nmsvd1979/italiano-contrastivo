@@ -921,7 +921,8 @@
   "Ho provato a conoscere la mia anima."
  ],
  "s_10289179": [
-  "Non mangio mai prima di fare il jogging."
+  "Non mangio mai prima di fare il jogging.",
+  "Prima di fare jogging non mangio mai."
  ],
  "s_1035746": [
   "La sabbia scotta."
@@ -1068,7 +1069,8 @@
   "Non riesco a respirare col naso."
  ],
  "s_10708580": [
-  "Qui non si può vivere."
+  "Qui non si può vivere.",
+  "Non si può vivere qua."
  ],
  "s_10717138": [
   "Nel gruppo ci sono quaranta persone."
@@ -1140,7 +1142,9 @@
   "Quando lei era qui, la mattina nuotava."
  ],
  "s_10774510": [
-  "Parleremo dopo lezione."
+  "Parleremo dopo lezione.",
+  "Ne parleremo dopo la lezione.",
+  "Dopo la lezione parleremo."
  ],
  "s_10778973": [
   "Prendi il vocabolario dallo scaffale."
@@ -1411,14 +1415,22 @@
   "Dobbiamo prendere il bus?"
  ],
  "s_11035998": [
-  "Ho giocato a tennis dopo scuola."
+  "Ho giocato a tennis dopo scuola.",
+  "Dopo la scuola ho giocato a tennis."
  ],
  "s_11036020": [
-  "Sono liberi dopo la scuola?"
+  "Sono liberi dopo la scuola?",
+  "Siete libere dopo la scuola?",
+  "Sono libere dopo la scuola?",
+  "Siete liberi dopo scuola?"
  ],
  "s_11036021": [
   "Siete liberi dopo la scuola?",
-  "Sono libere dopo la scuola?"
+  "Sono libere dopo la scuola?",
+  "Sono liberi dopo la scuola?",
+  "Siete liberi dopo scuola?",
+  "Dopo la scuola siete liberi?",
+  "Sono libere dopo scuola?"
  ],
  "s_11039020": [
   "Sami conosce Layla dalle superiori."
@@ -1454,7 +1466,9 @@
  ],
  "s_1107151": [
   "Prendi questo medicinale dopo i pasti.",
-  "Prendi questo farmaco dopo i pasti."
+  "Prendi questo farmaco dopo i pasti.",
+  "Prendi questa medicina dopo mangiato.",
+  "Prendi questa medicina dopo aver mangiato."
  ],
  "s_11078608": [
   "È casa tua?"
@@ -1575,7 +1589,8 @@
   "Si parla il greco."
  ],
  "s_11251884": [
-  "Si parla tanto ma si fa poco."
+  "Si parla tanto ma si fa poco.",
+  "Si parla molto, però si fa poco."
  ],
  "s_11253985": [
   "Sono arrivata due settimane fa."
@@ -1594,7 +1609,10 @@
   "Secondo me è bel tempo."
  ],
  "s_1125787": [
-  "Devo farmi la barba prima di partire."
+  "Devo farmi la barba prima di partire.",
+  "Mi devo radere prima di partire.",
+  "Prima di partire devo radermi.",
+  "Mi devo fare la barba prima di partire."
  ],
  "s_11282512": [
   "La Terra è il pianeta azzurro."
@@ -1701,7 +1719,8 @@
   "Sognava e rideva mentre dormiva."
  ],
  "s_11458511": [
-  "Oggi giochiamo a baseball dopo il lavoro."
+  "Oggi giochiamo a baseball dopo il lavoro.",
+  "Oggi dopo il lavoro giochiamo a baseball."
  ],
  "s_11460685": [
   "La frase è incompleta."
@@ -1818,10 +1837,13 @@
   "Leggeva un libro mentre camminava."
  ],
  "s_11726364": [
-  "Non lasciarla uscire dopo il tramonto."
+  "Non lasciarla uscire dopo il tramonto.",
+  "Dopo il tramonto non farla uscire."
  ],
  "s_11726365": [
-  "Non lasciatela uscire dopo il tramonto."
+  "Non lasciatela uscire dopo il tramonto.",
+  "Non fatela uscire dopo il calar del sole.",
+  "Dopo il tramonto non fatela uscire."
  ],
  "s_11744933": [
   "Hai mani bellissime.",
@@ -2058,7 +2080,10 @@
   "Lei quando li ha visti per la prima volta?"
  ],
  "s_12139455": [
-  "Qui si vendono abiti e calzature."
+  "Qui si vendono abiti e calzature.",
+  "Qui si vendono vestiti e scarpe.",
+  "Si vendono vestiti e scarpe qui.",
+  "Qui si vendono abbigliamento e calzature."
  ],
  "s_12159041": [
   "In Spagna si mangia tanto pesce.",
@@ -2519,7 +2544,8 @@
   "Perché le iene stanno ridendo?"
  ],
  "s_12822531": [
-  "Si vende anche vino importato?"
+  "Si vende anche vino importato?",
+  "Si vende anche del vino importato?"
  ],
  "s_1282681": [
   "Dov'è la biglietteria?",
@@ -2788,7 +2814,8 @@
   "Ciò spiega perché la porta è aperta."
  ],
  "s_1316609": [
-  "Si è perso mentre camminava nel bosco."
+  "Si è perso mentre camminava nel bosco.",
+  "Si è persa mentre camminava nei boschi."
  ],
  "s_1316970": [
   "Un dollaro equivale a cento centesimi.",
@@ -2950,7 +2977,9 @@
  ],
  "s_13302376": [
   "Giocheranno a tennis dopo la scuola?",
-  "Dopo la scuola giocherete a tennis?"
+  "Dopo la scuola giocherete a tennis?",
+  "Dopo la scuola giocheranno a tennis?",
+  "Giocherete a tennis dopo scuola?"
  ],
  "s_13307972": [
   "Non mi ricordo più il suo nome.",
@@ -2968,7 +2997,8 @@
   "Puoi prestarmi una matita?"
  ],
  "s_1332311": [
-  "Dove si può giocare a biliardino?"
+  "Dove si può giocare a biliardino?",
+  "Dove si può giocare a calciobalilla?"
  ],
  "s_13326362": [
   "La lettera è nella busta.",
@@ -3130,7 +3160,10 @@
   "Ovviamente a me piace il golf."
  ],
  "s_13684125": [
-  "Dopo il sabato viene la domenica."
+  "Dopo il sabato viene la domenica.",
+  "La domenica viene dopo il sabato.",
+  "Dopo sabato viene domenica.",
+  "Dopo il sabato arriva la domenica."
  ],
  "s_13694648": [
   "Per me sono finite tutte le feste, il mio corpo malato non ce la fa più."
@@ -3331,7 +3364,8 @@
   "Gli ho chiesto consiglio."
  ],
  "s_14090453": [
-  "Si parla anche tedesco?"
+  "Si parla anche tedesco?",
+  "Si parla pure tedesco?"
  ],
  "s_14090538": [
   "Juan lavora per una ditta tedesca."
@@ -4076,7 +4110,8 @@
   "Esco alle 10."
  ],
  "s_1709939": [
-  "Che cosa si può dire?"
+  "Che cosa si può dire?",
+  "Che si può dire?"
  ],
  "s_1710297": [
   "Lei ha fame e sete."
@@ -4149,7 +4184,9 @@
   "Posso vedere la sua patente di guida?"
  ],
  "s_1739679": [
-  "Mi sono tagliata."
+  "Mi sono tagliata.",
+  "Io mi sono tagliata.",
+  "Mi sono tagliato."
  ],
  "s_1740705": [
   "Pratico sport quasi tutti i giorni.",
@@ -4261,7 +4298,9 @@
   "Cosa sta dicendo?"
  ],
  "s_1828184": [
-  "Mi lavo i denti dopo colazione."
+  "Mi lavo i denti dopo colazione.",
+  "Dopo colazione mi lavo i denti.",
+  "Dopo la colazione mi lavo i denti."
  ],
  "s_1828200": [
   "Mi spazzolo i denti ogni mattina."
@@ -4540,13 +4579,12 @@
   "È accaduto tre giorni fa."
  ],
  "s_2020796": [
-  "Sono molto imbarazzato."
+  "Mi vergogno così tanto.",
+  "Mi vergogno tanto."
  ],
  "s_2020799": [
-  "Sono molto imbarazzata.",
-  "Sono imbarazzatissima.",
-  "Mi vergogno molto.",
-  "Sono tanto imbarazzata."
+  "Mi vergogno così tanto.",
+  "Mi vergogno tanto."
  ],
  "s_2020811": [
   "Vado con Tom."
@@ -4661,7 +4699,8 @@
   "Nonostante sia giovane, è un ottimo medico."
  ],
  "s_2055860": [
-  "Giocheremo a palla dopo la scuola."
+  "Giocheremo a palla dopo la scuola.",
+  "Dopo la scuola giocheremo a pallone."
  ],
  "s_2056123": [
   "Due più due è quattro.",
@@ -4726,7 +4765,10 @@
   "In India ci sei mai stata?"
  ],
  "s_2126199": [
-  "Si parla catalano in Andorra."
+  "Si parla catalano in Andorra.",
+  "In Andorra si parla catalano.",
+  "Ad Andorra si parla catalano.",
+  "Ad Andorra si parla il catalano."
  ],
  "s_2126208": [
   "Tu parli catalano?"
@@ -4837,7 +4879,9 @@
   "Lui non vive nel mio quartiere."
  ],
  "s_2188967": [
-  "Si possono fare foto in questo edificio?"
+  "Si possono fare foto in questo edificio?",
+  "In questo edificio si possono fare foto?",
+  "Si possono scattare foto in questo edificio?"
  ],
  "s_2189399": [
   "Quanto ci vuole per arrivare a Chicago da qui?",
@@ -4845,7 +4889,8 @@
   "Da qui quanto ci vuole per arrivare a Chicago?"
  ],
  "s_2190066": [
-  "Ma si può davvero?"
+  "Ma si può davvero?",
+  "Però davvero si può?"
  ],
  "s_2190445": [
   "Tom sta arrivando."
@@ -5204,7 +5249,8 @@
   "Questo autobus può portare cinquanta persone."
  ],
  "s_2477604": [
-  "Si possono tenere le uova fuori dal frigorifero?"
+  "Si possono tenere le uova fuori dal frigorifero?",
+  "Le uova si possono tenere fuori dal frigo?"
  ],
  "s_2480549": [
   "È uno sbaglio."
@@ -5459,7 +5505,8 @@
   "Sono più rapido di voi."
  ],
  "s_2579896": [
-  "Prima di entrare, bussa."
+  "Prima di entrare, bussa.",
+  "Bussa alla porta prima di entrare."
  ],
  "s_2579900": [
   "Prima di entrare, bussate."
@@ -5500,7 +5547,8 @@
   "Mi sono tagliato mentre mi radevo."
  ],
  "s_2617550": [
-  "Mentre giocava a rugby si è fatto male."
+  "Mentre giocava a rugby si è fatto male.",
+  "Mentre giocava a rugby si è infortunata."
  ],
  "s_2617671": [
   "Tom è anche qui.",
@@ -5693,7 +5741,8 @@
   "Vogliono di più."
  ],
  "s_2732199": [
-  "Si vive solo una volta."
+  "Si vive solo una volta.",
+  "Si vive una sola volta."
  ],
  "s_2732828": [
   "Normalmente mi sveglio alle sei.",
@@ -5958,7 +6007,9 @@
   "Davanti a casa mia c'è un albero alto."
  ],
  "s_2855302": [
-  "Si può sentire l'odore di cioccolato da fuori!"
+  "Si può sentire l'odore di cioccolato da fuori!",
+  "Si può sentire l'odore del cioccolato da fuori!",
+  "Da fuori si può sentire l'odore di cioccolato!"
  ],
  "s_2858171": [
   "Tom ha una piantina.",
@@ -6377,7 +6428,9 @@
   "Il latte mi dà il mal di stomaco."
  ],
  "s_3111257": [
-  "Guarda la TV prima di studiare."
+  "Guarda la TV prima di studiare.",
+  "Guarda la tele prima di studiare.",
+  "Prima di studiare guarda la televisione."
  ],
  "s_3112004": [
   "Perché volevi parlarmi?",
@@ -6889,7 +6942,8 @@
   "Ci annoiamo qui senza di te!"
  ],
  "s_3425271": [
-  "Qui si può studiare."
+  "Qui si può studiare.",
+  "Si può studiare qua."
  ],
  "s_3425995": [
   "Per me Twitter è una perdita di tempo.",
@@ -7593,7 +7647,9 @@
   "Non ho tanti soldi."
  ],
  "s_373890": [
-  "Prima di parlare, pensa."
+  "Prima di parlare, pensa.",
+  "Pensaci prima di parlare.",
+  "Rifletti prima di parlare."
  ],
  "s_373933": [
   "Questo libro è il suo."
@@ -8377,7 +8433,9 @@
  ],
  "s_3884572": [
   "Legge dopo pranzo.",
-  "Lei legge dopo pranzo."
+  "Lei legge dopo pranzo.",
+  "Dopo pranzo legge.",
+  "Dopo pranzo lei legge."
  ],
  "s_388482": [
   "Qual è la valigia vostra?",
@@ -8534,7 +8592,11 @@
   "Ho dolore allo stomaco."
  ],
  "s_3960949": [
-  "Dopo il pranzo ho chiesto il conto."
+  "Dopo il pranzo ho chiesto il conto.",
+  "Ho chiesto il conto dopo il pasto.",
+  "Dopo mangiato ho chiesto il conto.",
+  "Dopo aver mangiato ho chiesto il conto.",
+  "Dopo pranzo ho chiesto il conto."
  ],
  "s_3966902": [
   "Il lenzuolo è sopra il letto.",
@@ -9305,7 +9367,10 @@
  ],
  "s_4581507": [
   "Sono stato alla stazione.",
-  "Sono stata alla stazione."
+  "Sono stata alla stazione.",
+  "Io sono stato in stazione.",
+  "Sono stato in stazione.",
+  "Sono stata in stazione."
  ],
  "s_4583120": [
   "Loro vivono al piano di sotto.",
@@ -9496,7 +9561,10 @@
   "Non è mio."
  ],
  "s_4717830": [
-  "È ritornato dopo il tramonto."
+  "È ritornato dopo il tramonto.",
+  "È tornata dopo il tramonto.",
+  "Dopo il tramonto è tornato.",
+  "È rientrato dopo il tramonto."
  ],
  "s_4721591": [
   "Non ascoltano."
@@ -9671,7 +9739,9 @@
  ],
  "s_4961522": [
   "Spesso gioco a tennis dopo la scuola.",
-  "Spesso io gioco a tennis dopo la scuola."
+  "Spesso io gioco a tennis dopo la scuola.",
+  "Gioco spesso a tennis dopo la scuola.",
+  "Dopo la scuola gioco spesso a tennis."
  ],
  "s_4973103": [
   "In generale, Tom ha ragione.",
@@ -9781,13 +9851,19 @@
   "Non mettete a rischio l'azienda."
  ],
  "s_5142817": [
-  "Chiudi la porta prima di andartene."
+  "Chiudi la porta prima di andartene.",
+  "Chiudi la porta prima di andare via.",
+  "Chiudi la porta prima di uscire.",
+  "Prima di andare via chiudi la porta."
  ],
  "s_5142819": [
-  "Chiudete la porta prima di andarvene."
+  "Chiudete la porta prima di andarvene.",
+  "Chiudete la porta prima di andare via.",
+  "Chiudete la porta prima di uscire."
  ],
  "s_5142951": [
-  "Pettinati prima di uscire."
+  "Pettinati prima di uscire.",
+  "Prima di uscire pettinati."
  ],
  "s_5142952": [
   "Pettinatevi prima di uscire."
@@ -10094,7 +10170,8 @@
   "Sono bellissime le rose blu."
  ],
  "s_5427161": [
-  "Giochiamo a pallacanestro dopo la scuola."
+  "Giochiamo a pallacanestro dopo la scuola.",
+  "Dopo la scuola giochiamo a basket."
  ],
  "s_5431724": [
   "Ho molta fame.",
@@ -10341,7 +10418,8 @@
  ],
  "s_5709276": [
   "Si parla francese in Canada?",
-  "In Canada si parla francese?"
+  "In Canada si parla francese?",
+  "In Canada si parla il francese?"
  ],
  "s_5709368": [
   "So che lei ama Tom."
@@ -11027,7 +11105,8 @@
   "Ha promesso che non arriverà più in ritardo."
  ],
  "s_6545824": [
-  "Si possono mangiare ostriche crude."
+  "Si possono mangiare ostriche crude.",
+  "Le ostriche crude si possono mangiare?"
  ],
  "s_6551171": [
   "Tom ti vuole bene."
@@ -11157,11 +11236,15 @@
  ],
  "s_664306": [
   "Il caffè viene dopo il pranzo.",
-  "Dopo il pasto viene il caffè."
+  "Dopo il pasto viene il caffè.",
+  "Il caffè viene dopo mangiato.",
+  "Il caffè viene dopo pranzo."
  ],
  "s_664308": [
   "Il caffè arriva dopo il pranzo.",
-  "Dopo il pasto arriva il caffè."
+  "Dopo il pasto arriva il caffè.",
+  "Il caffè arriva dopo mangiato.",
+  "Il caffè arriva dopo pranzo."
  ],
  "s_664362": [
   "Vuoi della zuppa?",
@@ -11440,7 +11523,9 @@
   "Mi annoia questo romanzo."
  ],
  "s_6988910": [
-  "Dopo la scuola faccio i miei compiti."
+  "Dopo la scuola faccio i miei compiti.",
+  "Faccio i compiti dopo la scuola.",
+  "Dopo la scuola faccio i compiti."
  ],
  "s_699743": [
   "Dalla doccia non esce acqua."
@@ -11583,7 +11668,11 @@
  ],
  "s_712888": [
   "Cosa fanno dopo la scuola?",
-  "Che cosa fanno dopo la scuola?"
+  "Che cosa fanno dopo la scuola?",
+  "Che fate dopo la scuola?",
+  "Cosa fate dopo scuola?",
+  "Dopo la scuola cosa fate?",
+  "Che cosa fate dopo la scuola?"
  ],
  "s_713222": [
   "Il ghiaccio nel mare Artico sta sparendo."
@@ -11774,7 +11863,9 @@
   "Quella bicicletta non è la sua."
  ],
  "s_726460": [
-  "Prima di pranzare mi lavo le mani."
+  "Prima di pranzare mi lavo le mani.",
+  "Mi lavo le mani prima di pranzo.",
+  "Prima di pranzo mi lavo le mani."
  ],
  "s_730313": [
   "La colazione è compresa nel prezzo?"
@@ -12851,7 +12942,11 @@
   "Qui c'è una quarantina di persone."
  ],
  "s_8819564": [
-  "Legge prima di andare a dormire."
+  "Legge prima di andare a dormire.",
+  "Leggi prima di dormire.",
+  "Legge prima di addormentarsi.",
+  "Prima di dormire legge.",
+  "Lui legge prima di dormire."
  ],
  "s_883307": [
   "Giocava a tennis tutte le domeniche."
@@ -13120,7 +13215,8 @@
  ],
  "s_940167": [
   "Si può cenare fra le nove e le dodici.",
-  "Si può cenare dalle nove alle dodici."
+  "Si può cenare dalle nove alle dodici.",
+  "Si può cenare tra le nove e mezzanotte."
  ],
  "s_941983": [
   "Devo annotare il suo indirizzo prima che me lo dimentichi.",
@@ -13248,11 +13344,13 @@
  ],
  "s_969524": [
   "Parliamo prima di litigare.",
-  "Parliamo prima di combattere."
+  "Parliamo prima di combattere.",
+  "Prima di litigare, parliamo."
  ],
  "s_969525": [
   "Parliamo prima di lottare.",
-  "Parliamo prima di litigare."
+  "Parliamo prima di litigare.",
+  "Prima di litigare, parliamo."
  ],
  "s_969555": [
   "Gli piace correre.",
@@ -13288,7 +13386,10 @@
   "Detesto la pubblicità."
  ],
  "s_9708708": [
-  "Ho matematica dopo l'intervallo."
+  "Ho matematica dopo l'intervallo.",
+  "Dopo la ricreazione ho matematica.",
+  "Ho lezione di matematica dopo la ricreazione.",
+  "Dopo l'intervallo ho matematica."
  ],
  "s_9709995": [
   "A me piace l'azienda.",
@@ -13299,7 +13400,8 @@
   "Mi piace l'azienda."
  ],
  "s_9712003": [
-  "Non bere troppo prima di andare a dormire."
+  "Non bere troppo prima di andare a dormire.",
+  "Prima di andare a letto non bere troppo."
  ],
  "s_9712353": [
   "Qualcuno è ancora sotto la doccia.",
@@ -13493,7 +13595,8 @@
  ],
  "s_997832": [
   "Dopo il lavoro vado dritto a casa.",
-  "Vado direttamente a casa dopo il lavoro."
+  "Vado direttamente a casa dopo il lavoro.",
+  "Vado dritto a casa dopo il lavoro."
  ],
  "s_997835": [
   "Lavoro come operaio in officina.",
@@ -18515,10 +18618,12 @@
  ],
  "s_1750832": [
   "Rifletti prima di agire!",
-  "Prima di agire, pensa!"
+  "Prima di agire, pensa!",
+  "Pensaci prima di agire!"
  ],
  "s_5142966": [
-  "Finiscila prima di andare a dormire."
+  "Finiscila prima di andare a dormire.",
+  "Terminala prima di andare a letto."
  ],
  "s_7247215": [
   "Sono sul punto di uscire."
@@ -18627,7 +18732,8 @@
   "Giochiamo a pallone!"
  ],
  "s_11036022": [
-  "È libera dopo la scuola?"
+  "È libera dopo la scuola?",
+  "È libero dopo scuola?"
  ],
  "s_4390187": [
   "Rimanete seduti!"
@@ -18646,7 +18752,8 @@
   "Credo di sì."
  ],
  "a_bb673895": [
-  "Proibito fumare."
+  "Proibito fumare.",
+  "È vietato fumare."
  ],
  "a_e8a46e08": [
   "Ieri si doveva partire molto presto."
@@ -19181,5 +19288,160 @@
  ],
  "s_4550": [
   "Mi è piaciuto questo film."
+ ],
+ "a_398db5eb": [
+  "Mentre tornavo a casa, è cominciato a piovere.",
+  "Mentre tornavo a casa, è iniziato a piovere.",
+  "Mentre tornavo a casa, ha iniziato a piovere."
+ ],
+ "a_c2536ab8": [
+  "Erano le otto quando siamo uscite."
+ ],
+ "s_381870": [
+  "Quando mi sono svegliata ero triste."
+ ],
+ "s_866992": [
+  "Quando mi sono svegliata stava nevicando."
+ ],
+ "s_999992": [
+  "Non sono mai stata in Spagna."
+ ],
+ "s_2128804": [
+  "Pioveva forte quando mi sono alzata stamattina."
+ ],
+ "s_3044542": [
+  "Quando sono arrivata qui non conoscevo nessuno."
+ ],
+ "s_836760": [
+  "Dopo aver guardato la TV sono andata a letto.",
+  "Sono andato a letto dopo aver guardato la televisione.",
+  "Dopo aver visto la televisione sono andato a letto.",
+  "Dopo aver guardato la televisione sono andata a dormire.",
+  "Dopo aver visto la TV sono andata a letto."
+ ],
+ "s_3472953": [
+  "Come mai non si è fermata?"
+ ],
+ "s_2513751": [
+  "Prima di correre impari a camminare.",
+  "Tu impari a camminare prima di correre."
+ ],
+ "s_1828174": [
+  "Mi lavo i denti dopo mangiato.",
+  "Dopo aver mangiato mi lavo i denti.",
+  "Mi spazzolo i denti dopo aver mangiato.",
+  "Dopo mangiato mi lavo i denti.",
+  "Mi lavo i denti dopo i pasti."
+ ],
+ "s_4106067": [
+  "Ti lavi le mani prima di mangiare?",
+  "Prima di mangiare ti lavi le mani?"
+ ],
+ "s_5142965": [
+  "Prima di andare a letto finitelo.",
+  "Finitelo prima di andare a dormire.",
+  "Terminatelo prima di andare a letto."
+ ],
+ "s_5142963": [
+  "Finiscilo prima di andare a dormire.",
+  "Terminalo prima di andare a letto."
+ ],
+ "s_5142812": [
+  "Prima di andare mangiamo."
+ ],
+ "s_14014143": [
+  "Sono uscite dopo aver pranzato.",
+  "Sono usciti dopo pranzo.",
+  "Dopo aver pranzato sono usciti.",
+  "Sono usciti dopo il pranzo."
+ ],
+ "s_384576": [
+  "A volte è indeciso prima di rispondere.",
+  "Qualche volta è indeciso prima di rispondere.",
+  "A volte è indecisa prima di rispondere."
+ ],
+ "s_12899550": [
+  "Domenica viene dopo sabato.",
+  "La domenica arriva dopo il sabato.",
+  "Dopo il sabato viene la domenica."
+ ],
+ "s_6166210": [
+  "Prima di rispondere ha esitato."
+ ],
+ "s_609553": [
+  "Non dimenticatevi di chiudere il gas prima di uscire.",
+  "Prima di uscire non dimenticate di chiudere il gas.",
+  "Non scordate di chiudere il gas prima di uscire."
+ ],
+ "s_1547634": [
+  "Dovreste mangiare qualcosa prima di andarvene.",
+  "Dovreste mangiare qualcosa prima di partire.",
+  "Dovreste mangiare qualcosa prima di andare via.",
+  "Dovreste mangiare qualcosa prima di uscire."
+ ],
+ "s_2055859": [
+  "Dopo la scuola giocheremo a calcio."
+ ],
+ "s_11036006": [
+  "Dopo la scuola giocava a baseball.",
+  "Lui giocava a baseball dopo la scuola."
+ ],
+ "s_1912813": [
+  "Prima di mangiare lavatevi le mani."
+ ],
+ "s_13418227": [
+  "Come lo si dice in coreano?",
+  "Come si dice questo in coreano?"
+ ],
+ "s_3371439": [
+  "Lo si può fare."
+ ],
+ "s_999824": [
+  "Non si compra la felicità."
+ ],
+ "s_4226312": [
+  "Sulla Terra quante lingue si parlano?"
+ ],
+ "s_2834912": [
+  "È vietato nuotare.",
+  "Proibito nuotare."
+ ],
+ "s_12705182": [
+  "Come si dice questo in russo?",
+  "Come si dice ciò in russo?",
+  "Come si dice in lingua russa?"
+ ],
+ "s_12938886": [
+  "Si parlano molte lingue sulla Terra.",
+  "Sulla Terra si parlano tante lingue."
+ ],
+ "s_13976557": [
+  "Non si vive di sola aria.",
+  "Non si vive solo di aria."
+ ],
+ "s_1880966": [
+  "Come si può avere successo senza una buona formazione?"
+ ],
+ "s_11036023": [
+  "È libero dopo la scuola?"
+ ],
+ "s_1750833": [
+  "Prima di agire, pensate!",
+  "Riflettete prima di agire!"
+ ],
+ "s_2513750": [
+  "Prima di correre imparate a camminare."
+ ],
+ "s_11036007": [
+  "Dopo la scuola ha giocato a baseball."
+ ],
+ "s_5898318": [
+  "Dopo la scuola giocheranno a baseball."
+ ],
+ "s_13302375": [
+  "Dopo la scuola giocherà a tennis?"
+ ],
+ "s_1471250": [
+  "Non si può avere ogni cosa."
  ]
 }

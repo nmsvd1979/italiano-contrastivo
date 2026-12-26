@@ -2972,13 +2972,13 @@
       "id": "u84",
       "level": "A2",
       "title": "Prima di + infinitivo, dopo + sustantivo",
-      "goal_es": "Reconocer prima di + infinitivo y dopo + sustantivo: prima di uscire, dopo cena.",
+      "goal_es": "Usar prima di + infinitivo y dopo + sustantivo: prima di uscire, dopo cena.",
       "codes": [
         "ERR_PRIMA_DI"
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
       "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato.\n\nTambién es correcto: dopo mangiato (coloquial); con un pronombre personal sí va «di»: dopo di me, dopo di te, dopo di lui.",
-      "productive": false,
+      "productive": true,
       "words": [
         {
           "form": "gioco",
@@ -3468,7 +3468,7 @@
         "ERR_DATE_ORARI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
+      "ficha_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
       "words": [
         {
           "form": "piano",
@@ -3512,13 +3512,13 @@
       "id": "u95",
       "level": "A2",
       "title": "«Si» impersonal y carteles",
-      "goal_es": "Reconocer «si» impersonal (si parla, si vendono) y los carteles (vietato, permesso).",
+      "goal_es": "Decir «se habla», «se puede», «se venden» con si, y leer los carteles (vietato, permesso).",
       "codes": [
         "ERR_SI_IMPERSONALE"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "ficha_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.\n\nError típico: *se dice, *se può → si dice, si può; vietato, permesso, obbligatorio, non + infinitivo en carteles.\n\nTambién es correcto: si è andati (impersonal en pasado).",
-      "productive": false,
+      "productive": true,
       "words": [
         {
           "form": "migliorare",

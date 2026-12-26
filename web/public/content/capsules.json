@@ -16202,54 +16202,57 @@
       },
       {
         "answers": [
-          "dopo la scuola"
+          "dopo i pasti",
+          "dopo mangiato",
+          "dopo aver mangiato",
+          "dopo ogni pasto"
         ],
-        "hint_es": "¿Están libres después de la escuela?",
-        "id": "it_cloze_s_11036021_ERR_PRIMA_DI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_11036021",
-        "target_error_codes": [
-          "ERR_PRIMA_DI"
-        ],
-        "text": "Siete libere ___?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "dopo",
-            "i",
-            "pasti",
-            "lavati",
-            "i",
-            "denti"
-          ]
-        ],
-        "answer": [
-          "lavati",
-          "i",
-          "denti",
-          "dopo",
-          "i",
-          "pasti"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_3757872_ERR_PRIMA_DI",
-        "prompt_es": "Ordena las palabras: «Lávate los dientes después de las comidas.»",
+        "hint_es": "Lávate los dientes después de las comidas.",
+        "id": "it_cloze_s_3757872_ERR_PRIMA_DI",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3757872",
         "target_error_codes": [
           "ERR_PRIMA_DI"
         ],
-        "tokens": [
-          "lavati",
-          "denti",
-          "pasti",
+        "text": "Lavati i denti ___.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "dopo",
+            "il",
+            "pasto",
+            "viene",
+            "il",
+            "caffè"
+          ]
+        ],
+        "answer": [
+          "il",
+          "caffè",
+          "viene",
           "dopo",
-          "i",
-          "i"
+          "il",
+          "pasto"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_664306_ERR_PRIMA_DI",
+        "prompt_es": "Ordena las palabras: «El café viene después de la comida.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_664306",
+        "target_error_codes": [
+          "ERR_PRIMA_DI"
+        ],
+        "tokens": [
+          "dopo",
+          "pasto",
+          "viene",
+          "caffè",
+          "il",
+          "il"
         ],
         "type": "reorder"
       }
@@ -16261,7 +16264,8 @@
     "trigger": {
       "accepted_it": [
         "È libero dopo la scuola?",
-        "È libera dopo la scuola?"
+        "È libera dopo la scuola?",
+        "È libero dopo scuola?"
       ],
       "id": "it_translate_s_11036022_ERR_PRIMA_DI",
       "requires_server": false,
@@ -17020,6 +17024,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "si",
+            "vive",
+            "una",
+            "sola",
+            "volta"
+          ]
+        ],
         "answer": [
           "si",
           "vive",
@@ -17131,7 +17144,10 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Come si dice in russo?"
+        "Come si dice in russo?",
+        "Come si dice questo in russo?",
+        "Come si dice ciò in russo?",
+        "Come si dice in lingua russa?"
       ],
       "id": "it_translate_s_12705182_ERR_SI_IMPERSONALE",
       "requires_server": false,
@@ -17817,7 +17833,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio."
+      "text_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio."
     },
     "id": "cap_err_date_orari",
     "retrieval": [

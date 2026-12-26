@@ -26924,14 +26924,14 @@
     "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
-    "es": "Estoy muy avergonzado.",
+    "es": "Estoy tan avergonzado.",
     "es_author": "IA (Claude)",
     "id": "s_2020796",
     "it": "Sono così imbarazzato.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -26948,14 +26948,14 @@
     "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
-    "es": "Estoy muy avergonzada.",
+    "es": "Estoy tan avergonzada.",
     "es_author": "IA (Claude)",
     "id": "s_2020799",
     "it": "Sono così imbarazzata.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -35511,29 +35511,6 @@
     "source_id": "3010777",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.9,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_VOC_TEMPO"
-    ],
-    "es": "Jack nació el diez de agosto.",
-    "es_author": "IA (Claude)",
-    "id": "s_3011657",
-    "it": "Jack è nato il dieci di agosto.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3011657",
-    "tag_rules": {
-      "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "llm"
   },

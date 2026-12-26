@@ -22207,29 +22207,6 @@
     ],
     "es": "Hoy es dos de enero.",
     "es_author": "IA (Claude)",
-    "id": "s_1547780",
-    "it": "Oggi è il due di gennaio.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1547780",
-    "tag_rules": {
-      "ERR_VOC_TEMPO": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_TEMPO"
-    ],
-    "es": "Hoy es dos de enero.",
-    "es_author": "IA (Claude)",
     "id": "s_1547782",
     "it": "Oggi è il due gennaio.",
     "license": "CC BY 2.0 FR",
@@ -88134,28 +88111,6 @@
     "source_id": "8162756",
     "tag_rules": {
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_TEMPO"
-    ],
-    "es": "Esta tarde tenemos una visita.",
-    "es_author": "Mazarilla",
-    "es_source_id": "559042",
-    "id": "s_8179957",
-    "it": "Abbiamo un visitatore questo pomeriggio.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "8179957",
-    "tag_rules": {
-      "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "direct"
   },

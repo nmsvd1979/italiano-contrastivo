@@ -6297,7 +6297,10 @@
    "Ejemplo"
   ],
   "lead": "«Antes de» más una acción es «prima di»: «prima di uscire». Con una cosa, «después de» es solo «dopo»: «dopo cena».",
-  "model": null,
+  "model": {
+   "es": "Antes de salir desayuno. Después de cenar veo una película.",
+   "it": "Prima di uscire faccio colazione. Dopo cena guardo un film."
+  },
   "rows": [
    [
     "antes de salir",
@@ -6330,7 +6333,7 @@
     "Dopo mangiato, un caffè!"
    ]
   ],
-  "say": null,
+  "say": "Cuenta qué haces antes de salir de casa y qué haces después de cenar.",
   "trap": {
    "right": "Mi lavo le mani prima di mangiare.",
    "wrong": "Mi lavo le mani prima mangiare."
@@ -6883,7 +6886,10 @@
    "Ejemplo"
   ],
   "lead": "El «se» de «se habla» y «se puede» es «si» en italiano: «si parla, si può».",
-  "model": null,
+  "model": {
+   "es": "En mi país se habla español. En mi barrio se puede comer bien.",
+   "it": "Nel mio paese si parla spagnolo. Nel mio quartiere si può mangiare bene."
+  },
   "rows": [
    [
     "se habla",
@@ -6921,7 +6927,7 @@
     "Non toccare"
    ]
   ],
-  "say": null,
+  "say": "Cuenta qué se habla en tu país y qué se puede hacer en tu barrio.",
   "trap": {
    "right": "Qui si parla italiano.",
    "wrong": "Qui se parla italiano."

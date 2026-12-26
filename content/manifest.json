@@ -17,7 +17,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 3,
     "Gloria7": 2,
-    "Guybrush88": 4806,
+    "Guybrush88": 4803,
     "Hachiko": 1,
     "Heracleum": 46,
     "IA (Claude)": 440,
@@ -301,7 +301,7 @@
     "ERR_VOC_SCIENZA": 73,
     "ERR_VOC_SCUOLA": 37,
     "ERR_VOC_SERVIZI": 38,
-    "ERR_VOC_TEMPO": 88,
+    "ERR_VOC_TEMPO": 85,
     "ERR_VOC_TEMPOLIBERO": 38,
     "ERR_VOC_TRASPORTI": 38,
     "ERR_VOC_UFFICI": 49,
@@ -372,17 +372,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 4143,
-    "A2": 3138,
+    "A1": 4141,
+    "A2": 3137,
     "B1": 192,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7457,
+    "llm-audit": 7454,
     "me": 23
   },
   "translation_kind": {
-    "direct": 2697,
-    "llm": 4783
+    "direct": 2696,
+    "llm": 4781
   }
 }

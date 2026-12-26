@@ -1,0 +1,18 @@
+{
+ "_nota": "Ronda 23: frases retiradas por el informe del profesor (docs/loop/ronda-23-profesor.md).",
+ "nuevas": [],
+ "rechazadas": [
+  {
+   "id": "s_1547780",
+   "nota": "fecha con «di», al revés de lo que enseña la lección; queda la misma sin «di» (s_1547782)"
+  },
+  {
+   "id": "s_3011657",
+   "nota": "fecha con «di», al revés de lo que enseña la lección; queda la misma sin «di» (s_1101806)"
+  },
+  {
+   "id": "s_8179957",
+   "nota": "«abbiamo un visitatore» suena poco natural para «tenemos una visita»"
+  }
+ ]
+}

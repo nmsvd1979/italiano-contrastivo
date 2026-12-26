@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "f6da30a7266a02a8e3c8d78287801095503407f3d44e305068380111bfef3e2b"   # 2026-12-26: 75 unidades A1. Ronda 22: consignas ambiguas, frases con construcciones no enseñadas y dos parentescos en la prueba del posesivo Antes: 2c6f0613…
+HUELLA_A1 = "12215596afdc4b2a4674908ae6620ba61cefbbb37648c2a0696149fa4bba3745"   # 2026-12-26: 75 unidades A1. Ronda 23: 18 respuestas válidas más (el género que la consigna no dice, «è cominciato»), «mi vergogno tanto» y ayudas nuevas Antes: f6da30a7…
 
 
 def _huella(course: dict) -> tuple[int, str]:

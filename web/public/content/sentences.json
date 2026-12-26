@@ -4001,7 +4001,10 @@
   },
   {
     "alt_ia": [
-      "Sono liberi dopo la scuola?"
+      "Sono liberi dopo la scuola?",
+      "Siete libere dopo la scuola?",
+      "Sono libere dopo la scuola?",
+      "Siete liberi dopo scuola?"
     ],
     "audio": "758ee4003a47",
     "author": "Guybrush88",
@@ -4017,7 +4020,11 @@
   {
     "alt_ia": [
       "Siete liberi dopo la scuola?",
-      "Sono libere dopo la scuola?"
+      "Sono libere dopo la scuola?",
+      "Sono liberi dopo la scuola?",
+      "Siete liberi dopo scuola?",
+      "Dopo la scuola siete liberi?",
+      "Sono libere dopo scuola?"
     ],
     "audio": "a1d9b8eab4f6",
     "author": "Guybrush88",
@@ -4032,7 +4039,8 @@
   },
   {
     "alt_ia": [
-      "È libera dopo la scuola?"
+      "È libera dopo la scuola?",
+      "È libero dopo scuola?"
     ],
     "audio": "adfd51af1a3f",
     "author": "Guybrush88",
@@ -4046,6 +4054,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È libero dopo la scuola?"
+    ],
     "audio": "9b4dbf2b5ac2",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -4161,7 +4172,9 @@
   {
     "alt_ia": [
       "Prendi questo medicinale dopo i pasti.",
-      "Prendi questo farmaco dopo i pasti."
+      "Prendi questo farmaco dopo i pasti.",
+      "Prendi questa medicina dopo mangiato.",
+      "Prendi questa medicina dopo aver mangiato."
     ],
     "audio": "efc1e116e2fc",
     "author": "Guybrush88",
@@ -4814,7 +4827,10 @@
   },
   {
     "alt_ia": [
-      "Devo farmi la barba prima di partire."
+      "Devo farmi la barba prima di partire.",
+      "Mi devo radere prima di partire.",
+      "Prima di partire devo radermi.",
+      "Mi devo fare la barba prima di partire."
     ],
     "audio": "e61f16ed676a",
     "author": "riccioberto",
@@ -5929,7 +5945,9 @@
   },
   {
     "alt_ia": [
-      "Non lasciatela uscire dopo il tramonto."
+      "Non lasciatela uscire dopo il tramonto.",
+      "Non fatela uscire dopo il calar del sole.",
+      "Dopo il tramonto non fatela uscire."
     ],
     "audio": "1662a29a6a3a",
     "author": "Guybrush88",
@@ -8367,6 +8385,11 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Come si dice questo in russo?",
+      "Come si dice ciò in russo?",
+      "Come si dice in lingua russa?"
+    ],
     "audio": "67208a3a8432",
     "author": "Adelpa",
     "cefr_estimate": "A1",
@@ -9007,6 +9030,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Domenica viene dopo sabato.",
+      "La domenica arriva dopo il sabato.",
+      "Dopo il sabato viene la domenica."
+    ],
     "audio": "a9c3a18d3e1c",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -10708,7 +10736,9 @@
   {
     "alt_ia": [
       "Giocheranno a tennis dopo la scuola?",
-      "Dopo la scuola giocherete a tennis?"
+      "Dopo la scuola giocherete a tennis?",
+      "Dopo la scuola giocheranno a tennis?",
+      "Giocherete a tennis dopo scuola?"
     ],
     "audio": "967e85483861",
     "author": "Guybrush88",
@@ -14036,21 +14066,6 @@
   },
   {
     "alt_ia": [
-      "Oggi è il 2 gennaio."
-    ],
-    "audio": "de670e133b1c",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Hoy es dos de enero.",
-    "es_author": "IA (Claude)",
-    "id": "s_1547780",
-    "it": "Oggi è il due di gennaio.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1547780",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
       "Oggi è il due di gennaio.",
       "Oggi è il 2 gennaio."
     ],
@@ -16130,7 +16145,8 @@
   {
     "alt_ia": [
       "Rifletti prima di agire!",
-      "Prima di agire, pensa!"
+      "Prima di agire, pensa!",
+      "Pensaci prima di agire!"
     ],
     "audio": "e254f3d836c7",
     "author": "Guybrush88",
@@ -16144,6 +16160,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di agire, pensate!",
+      "Riflettete prima di agire!"
+    ],
     "audio": "c56cfb03ca3a",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -16852,6 +16872,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di mangiare lavatevi le mani."
+    ],
     "audio": "d9e7172bbcb3",
     "author": "Shadd",
     "cefr_estimate": "A1",
@@ -20928,6 +20951,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di correre imparate a camminare."
+    ],
     "audio": "6416bdeaf3df",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -20940,6 +20966,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di correre impari a camminare.",
+      "Tu impari a camminare prima di correre."
+    ],
     "audio": "dd0fb1423ed9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -22303,7 +22333,8 @@
   },
   {
     "alt_ia": [
-      "Prima di entrare, bussa."
+      "Prima di entrare, bussa.",
+      "Bussa alla porta prima di entrare."
     ],
     "audio": "bb6dc8dd7dc0",
     "author": "Guybrush88",
@@ -26873,7 +26904,9 @@
   },
   {
     "alt_ia": [
-      "Guarda la TV prima di studiare."
+      "Guarda la TV prima di studiare.",
+      "Guarda la tele prima di studiare.",
+      "Prima di studiare guarda la televisione."
     ],
     "audio": "61710874f91f",
     "author": "Guybrush88",
@@ -32505,7 +32538,9 @@
   },
   {
     "alt_ia": [
-      "Prima di parlare, pensa."
+      "Prima di parlare, pensa.",
+      "Pensaci prima di parlare.",
+      "Rifletti prima di parlare."
     ],
     "audio": "94b8ff2cd817",
     "author": "Pharamp",
@@ -35962,7 +35997,9 @@
   {
     "alt_ia": [
       "Legge dopo pranzo.",
-      "Lei legge dopo pranzo."
+      "Lei legge dopo pranzo.",
+      "Dopo pranzo legge.",
+      "Dopo pranzo lei legge."
     ],
     "audio": "8578ac189687",
     "author": "Guybrush88",
@@ -40591,7 +40628,10 @@
   {
     "alt_ia": [
       "Sono stato alla stazione.",
-      "Sono stata alla stazione."
+      "Sono stata alla stazione.",
+      "Io sono stato in stazione.",
+      "Sono stato in stazione.",
+      "Sono stata in stazione."
     ],
     "audio": "94808e0812ad",
     "author": "Guybrush88",
@@ -42939,6 +42979,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di andare mangiamo."
+    ],
     "audio": "f9961d97ad06",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -42952,7 +42995,10 @@
   },
   {
     "alt_ia": [
-      "Chiudi la porta prima di andartene."
+      "Chiudi la porta prima di andartene.",
+      "Chiudi la porta prima di andare via.",
+      "Chiudi la porta prima di uscire.",
+      "Prima di andare via chiudi la porta."
     ],
     "audio": "fb91e13a8280",
     "author": "Guybrush88",
@@ -42967,7 +43013,9 @@
   },
   {
     "alt_ia": [
-      "Chiudete la porta prima di andarvene."
+      "Chiudete la porta prima di andarvene.",
+      "Chiudete la porta prima di andare via.",
+      "Chiudete la porta prima di uscire."
     ],
     "audio": "04bbb551f2e2",
     "author": "Guybrush88",
@@ -42982,7 +43030,8 @@
   },
   {
     "alt_ia": [
-      "Pettinati prima di uscire."
+      "Pettinati prima di uscire.",
+      "Prima di uscire pettinati."
     ],
     "audio": "c760f088ffc4",
     "author": "Guybrush88",
@@ -43011,6 +43060,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Finiscilo prima di andare a dormire.",
+      "Terminalo prima di andare a letto."
+    ],
     "audio": "ae221e527a15",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -43023,6 +43076,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di andare a letto finitelo.",
+      "Finitelo prima di andare a dormire.",
+      "Terminatelo prima di andare a letto."
+    ],
     "audio": "984c21f9b474",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -43036,7 +43094,8 @@
   },
   {
     "alt_ia": [
-      "Finiscila prima di andare a dormire."
+      "Finiscila prima di andare a dormire.",
+      "Terminala prima di andare a letto."
     ],
     "audio": "1be2a63aedf9",
     "author": "Guybrush88",
@@ -44694,7 +44753,8 @@
   },
   {
     "alt_ia": [
-      "Giochiamo a pallacanestro dopo la scuola."
+      "Giochiamo a pallacanestro dopo la scuola.",
+      "Dopo la scuola giochiamo a basket."
     ],
     "audio": "9da48ed2a08a",
     "author": "Guybrush88",
@@ -49078,7 +49138,9 @@
   {
     "alt_ia": [
       "Il caffè viene dopo il pranzo.",
-      "Dopo il pasto viene il caffè."
+      "Dopo il pasto viene il caffè.",
+      "Il caffè viene dopo mangiato.",
+      "Il caffè viene dopo pranzo."
     ],
     "audio": "750a86c009a6",
     "author": "Guybrush88",
@@ -49094,7 +49156,9 @@
   {
     "alt_ia": [
       "Il caffè arriva dopo il pranzo.",
-      "Dopo il pasto arriva il caffè."
+      "Dopo il pasto arriva il caffè.",
+      "Il caffè arriva dopo mangiato.",
+      "Il caffè arriva dopo pranzo."
     ],
     "audio": "816410b149b7",
     "author": "Guybrush88",
@@ -51120,7 +51184,11 @@
   {
     "alt_ia": [
       "Cosa fanno dopo la scuola?",
-      "Che cosa fanno dopo la scuola?"
+      "Che cosa fanno dopo la scuola?",
+      "Che fate dopo la scuola?",
+      "Cosa fate dopo scuola?",
+      "Dopo la scuola cosa fate?",
+      "Che cosa fate dopo la scuola?"
     ],
     "audio": "7b9cd7b6b36a",
     "author": "Guybrush88",
@@ -53804,23 +53872,6 @@
   },
   {
     "alt_ia": [
-      "Oggi pomeriggio abbiamo una visita.",
-      "Questo pomeriggio abbiamo un visitatore."
-    ],
-    "audio": "ccd3e7da7f5b",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Esta tarde tenemos una visita.",
-    "es_author": "Mazarilla",
-    "es_source_id": "559042",
-    "id": "s_8179957",
-    "it": "Abbiamo un visitatore questo pomeriggio.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "8179957",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
       "Per favore, compila questo modulo.",
       "Riempi questo modulo, per favore.",
       "Per piacere, compila questo modulo."
@@ -55389,7 +55440,11 @@
   },
   {
     "alt_ia": [
-      "Legge prima di andare a dormire."
+      "Legge prima di andare a dormire.",
+      "Leggi prima di dormire.",
+      "Legge prima di addormentarsi.",
+      "Prima di dormire legge.",
+      "Lui legge prima di dormire."
     ],
     "audio": "24fd6da57592",
     "author": "carlosalberto",
@@ -57003,7 +57058,8 @@
   {
     "alt_ia": [
       "Parliamo prima di litigare.",
-      "Parliamo prima di combattere."
+      "Parliamo prima di combattere.",
+      "Prima di litigare, parliamo."
     ],
     "audio": "eb7faf5a5fec",
     "author": "Guybrush88",
@@ -57019,7 +57075,8 @@
   {
     "alt_ia": [
       "Parliamo prima di lottare.",
-      "Parliamo prima di litigare."
+      "Parliamo prima di litigare.",
+      "Prima di litigare, parliamo."
     ],
     "audio": "04db8022f26c",
     "author": "Guybrush88",
@@ -57230,7 +57287,10 @@
   },
   {
     "alt_ia": [
-      "Ho matematica dopo l'intervallo."
+      "Ho matematica dopo l'intervallo.",
+      "Dopo la ricreazione ho matematica.",
+      "Ho lezione di matematica dopo la ricreazione.",
+      "Dopo l'intervallo ho matematica."
     ],
     "audio": "0593c907d529",
     "author": "Guybrush88",
@@ -59197,6 +59257,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Mentre tornavo a casa, è cominciato a piovere.",
+      "Mentre tornavo a casa, è iniziato a piovere.",
+      "Mentre tornavo a casa, ha iniziato a piovere."
+    ],
     "audio": "755c2e049504",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -61909,7 +61974,8 @@
   },
   {
     "alt_ia": [
-      "Proibito fumare."
+      "Proibito fumare.",
+      "È vietato fumare."
     ],
     "audio": "fbfb31ac21d4",
     "author": "IA (Claude)",
@@ -62042,6 +62108,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Erano le otto quando siamo uscite."
+    ],
     "audio": "94794e7fb3a0",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -63968,7 +64037,8 @@
   },
   {
     "alt_ia": [
-      "Non mangio mai prima di fare il jogging."
+      "Non mangio mai prima di fare il jogging.",
+      "Prima di fare jogging non mangio mai."
     ],
     "audio": "37366a3d885e",
     "author": "carlosalberto",
@@ -64330,7 +64400,8 @@
   },
   {
     "alt_ia": [
-      "Qui non si può vivere."
+      "Qui non si può vivere.",
+      "Non si può vivere qua."
     ],
     "audio": "2914bc2706d0",
     "author": "carlosalberto",
@@ -64624,7 +64695,9 @@
   },
   {
     "alt_ia": [
-      "Parleremo dopo lezione."
+      "Parleremo dopo lezione.",
+      "Ne parleremo dopo la lezione.",
+      "Dopo la lezione parleremo."
     ],
     "audio": "71fa6e2f991e",
     "author": "carlosalberto",
@@ -65232,7 +65305,8 @@
   },
   {
     "alt_ia": [
-      "Ho giocato a tennis dopo scuola."
+      "Ho giocato a tennis dopo scuola.",
+      "Dopo la scuola ho giocato a tennis."
     ],
     "audio": "5802f9d27d4b",
     "author": "Guybrush88",
@@ -65246,6 +65320,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dopo la scuola giocava a baseball.",
+      "Lui giocava a baseball dopo la scuola."
+    ],
     "audio": "2ed0ba1bc606",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -65258,6 +65336,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dopo la scuola ha giocato a baseball."
+    ],
     "audio": "081d36095f08",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -65666,7 +65747,8 @@
   },
   {
     "alt_ia": [
-      "Si parla tanto ma si fa poco."
+      "Si parla tanto ma si fa poco.",
+      "Si parla molto, però si fa poco."
     ],
     "audio": "6e51eec81aa3",
     "author": "carlosalberto",
@@ -66067,7 +66149,8 @@
   },
   {
     "alt_ia": [
-      "Oggi giochiamo a baseball dopo il lavoro."
+      "Oggi giochiamo a baseball dopo il lavoro.",
+      "Oggi dopo il lavoro giochiamo a baseball."
     ],
     "audio": "3d888be3e7a4",
     "author": "Guybrush88",
@@ -66622,7 +66705,8 @@
   },
   {
     "alt_ia": [
-      "Non lasciarla uscire dopo il tramonto."
+      "Non lasciarla uscire dopo il tramonto.",
+      "Dopo il tramonto non farla uscire."
     ],
     "audio": "6469c8d66679",
     "author": "Guybrush88",
@@ -67591,7 +67675,10 @@
   },
   {
     "alt_ia": [
-      "Qui si vendono abiti e calzature."
+      "Qui si vendono abiti e calzature.",
+      "Qui si vendono vestiti e scarpe.",
+      "Si vendono vestiti e scarpe qui.",
+      "Qui si vendono abbigliamento e calzature."
     ],
     "audio": "f128510480a8",
     "author": "carlosalberto",
@@ -68612,7 +68699,8 @@
   },
   {
     "alt_ia": [
-      "Si vende anche vino importato?"
+      "Si vende anche vino importato?",
+      "Si vende anche del vino importato?"
     ],
     "audio": "75f90569abae",
     "author": "Guybrush88",
@@ -68831,6 +68919,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Si parlano molte lingue sulla Terra.",
+      "Sulla Terra si parlano tante lingue."
+    ],
     "audio": "bda10dbb3a01",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69401,7 +69493,8 @@
   },
   {
     "alt_ia": [
-      "Si è perso mentre camminava nel bosco."
+      "Si è perso mentre camminava nel bosco.",
+      "Si è persa mentre camminava nei boschi."
     ],
     "audio": "ba59eddb93b9",
     "author": "Guybrush88",
@@ -69568,6 +69661,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dopo la scuola giocherà a tennis?"
+    ],
     "audio": "a8cb85a14ae7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69636,7 +69732,8 @@
   },
   {
     "alt_ia": [
-      "Dove si può giocare a biliardino?"
+      "Dove si può giocare a biliardino?",
+      "Dove si può giocare a calciobalilla?"
     ],
     "audio": "4f3db8d30ac7",
     "author": "Guybrush88",
@@ -69836,6 +69933,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Come lo si dice in coreano?",
+      "Come si dice questo in coreano?"
+    ],
     "audio": "1e29c857bbff",
     "author": "Adelpa",
     "cefr_estimate": "A2",
@@ -70223,7 +70324,10 @@
   },
   {
     "alt_ia": [
-      "Dopo il sabato viene la domenica."
+      "Dopo il sabato viene la domenica.",
+      "La domenica viene dopo il sabato.",
+      "Dopo sabato viene domenica.",
+      "Dopo il sabato arriva la domenica."
     ],
     "audio": "d127fd390f29",
     "author": "Guybrush88",
@@ -70514,6 +70618,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Non si vive di sola aria.",
+      "Non si vive solo di aria."
+    ],
     "audio": "f8fc01ce4e43",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
@@ -70697,6 +70805,12 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Sono uscite dopo aver pranzato.",
+      "Sono usciti dopo pranzo.",
+      "Dopo aver pranzato sono usciti.",
+      "Sono usciti dopo il pranzo."
+    ],
     "audio": "7c30b5f24eab",
     "author": "jacopofar",
     "cefr_estimate": "A2",
@@ -71028,7 +71142,8 @@
   },
   {
     "alt_ia": [
-      "Si parla anche tedesco?"
+      "Si parla anche tedesco?",
+      "Si parla pure tedesco?"
     ],
     "audio": "9e4a96c80241",
     "author": "Guybrush88",
@@ -71369,6 +71484,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Non si può avere ogni cosa."
+    ],
     "audio": "17bae67df1d8",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -72328,6 +72446,12 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dovreste mangiare qualcosa prima di andarvene.",
+      "Dovreste mangiare qualcosa prima di partire.",
+      "Dovreste mangiare qualcosa prima di andare via.",
+      "Dovreste mangiare qualcosa prima di uscire."
+    ],
     "audio": "b02ed75d38a4",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -73597,7 +73721,8 @@
   },
   {
     "alt_ia": [
-      "Che cosa si può dire?"
+      "Che cosa si può dire?",
+      "Che si può dire?"
     ],
     "audio": "778a63ab82f6",
     "author": "Guybrush88",
@@ -73771,7 +73896,9 @@
   },
   {
     "alt_ia": [
-      "Mi sono tagliata."
+      "Mi sono tagliata.",
+      "Io mi sono tagliata.",
+      "Mi sono tagliato."
     ],
     "audio": "0a9ee8f9cb6d",
     "author": "Guybrush88",
@@ -74144,6 +74271,13 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Mi lavo i denti dopo mangiato.",
+      "Dopo aver mangiato mi lavo i denti.",
+      "Mi spazzolo i denti dopo aver mangiato.",
+      "Dopo mangiato mi lavo i denti.",
+      "Mi lavo i denti dopo i pasti."
+    ],
     "audio": "9347c6775f3e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -74157,7 +74291,9 @@
   },
   {
     "alt_ia": [
-      "Mi lavo i denti dopo colazione."
+      "Mi lavo i denti dopo colazione.",
+      "Dopo colazione mi lavo i denti.",
+      "Dopo la colazione mi lavo i denti."
     ],
     "audio": "699ef916b616",
     "author": "Guybrush88",
@@ -74482,6 +74618,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Come si può avere successo senza una buona formazione?"
+    ],
     "audio": "2ee88d7743cb",
     "author": "sixtynine",
     "cefr_estimate": "A2",
@@ -75071,12 +75210,13 @@
   },
   {
     "alt_ia": [
-      "Sono molto imbarazzato."
+      "Mi vergogno così tanto.",
+      "Mi vergogno tanto."
     ],
     "audio": "2b7841665ce5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Estoy muy avergonzado.",
+    "es": "Estoy tan avergonzado.",
     "es_author": "IA (Claude)",
     "id": "s_2020796",
     "it": "Sono così imbarazzato.",
@@ -75086,15 +75226,13 @@
   },
   {
     "alt_ia": [
-      "Sono molto imbarazzata.",
-      "Sono imbarazzatissima.",
-      "Mi vergogno molto.",
-      "Sono tanto imbarazzata."
+      "Mi vergogno così tanto.",
+      "Mi vergogno tanto."
     ],
     "audio": "4e72e6e821ad",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Estoy muy avergonzada.",
+    "es": "Estoy tan avergonzada.",
     "es_author": "IA (Claude)",
     "id": "s_2020799",
     "it": "Sono così imbarazzata.",
@@ -75340,6 +75478,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Dopo la scuola giocheremo a calcio."
+    ],
     "audio": "ac22e3bbcc61",
     "author": "Sirio60",
     "cefr_estimate": "A2",
@@ -75353,7 +75494,8 @@
   },
   {
     "alt_ia": [
-      "Giocheremo a palla dopo la scuola."
+      "Giocheremo a palla dopo la scuola.",
+      "Dopo la scuola giocheremo a pallone."
     ],
     "audio": "524986df6fc8",
     "author": "Sirio60",
@@ -75548,7 +75690,10 @@
   },
   {
     "alt_ia": [
-      "Si parla catalano in Andorra."
+      "Si parla catalano in Andorra.",
+      "In Andorra si parla catalano.",
+      "Ad Andorra si parla catalano.",
+      "Ad Andorra si parla il catalano."
     ],
     "audio": "f4a63bf6867b",
     "author": "Guybrush88",
@@ -75562,6 +75707,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Pioveva forte quando mi sono alzata stamattina."
+    ],
     "audio": "73aa5f09b8df",
     "author": "Sirio60",
     "cefr_estimate": "A2",
@@ -75964,7 +76112,9 @@
   },
   {
     "alt_ia": [
-      "Si possono fare foto in questo edificio?"
+      "Si possono fare foto in questo edificio?",
+      "In questo edificio si possono fare foto?",
+      "Si possono scattare foto in questo edificio?"
     ],
     "audio": "99f30354f250",
     "author": "miccap",
@@ -75996,7 +76146,8 @@
   },
   {
     "alt_ia": [
-      "Ma si può davvero?"
+      "Ma si può davvero?",
+      "Però davvero si può?"
     ],
     "audio": "a16bc625f9ac",
     "author": "Guybrush88",
@@ -77340,7 +77491,8 @@
   },
   {
     "alt_ia": [
-      "Si possono tenere le uova fuori dal frigorifero?"
+      "Si possono tenere le uova fuori dal frigorifero?",
+      "Le uova si possono tenere fuori dal frigo?"
     ],
     "audio": "f29a53b03773",
     "author": "Guybrush88",
@@ -78448,7 +78600,8 @@
   },
   {
     "alt_ia": [
-      "Mentre giocava a rugby si è fatto male."
+      "Mentre giocava a rugby si è fatto male.",
+      "Mentre giocava a rugby si è infortunata."
     ],
     "audio": "50df25dc19f5",
     "author": "Guybrush88",
@@ -78974,7 +79127,8 @@
   },
   {
     "alt_ia": [
-      "Si vive solo una volta."
+      "Si vive solo una volta.",
+      "Si vive una sola volta."
     ],
     "audio": "7e5cc3139435",
     "author": "Guybrush88",
@@ -79643,6 +79797,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È vietato nuotare.",
+      "Proibito nuotare."
+    ],
     "audio": "6a3eeb2fde47",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -79844,7 +80002,9 @@
   },
   {
     "alt_ia": [
-      "Si può sentire l'odore di cioccolato da fuori!"
+      "Si può sentire l'odore di cioccolato da fuori!",
+      "Si può sentire l'odore del cioccolato da fuori!",
+      "Da fuori si può sentire l'odore di cioccolato!"
     ],
     "audio": "49381edb8682",
     "author": "Guybrush88",
@@ -80572,22 +80732,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Jack è nato il dieci agosto.",
-      "Jack è nato il 10 agosto."
-    ],
-    "audio": "d38639c07015",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Jack nació el diez de agosto.",
-    "es_author": "IA (Claude)",
-    "id": "s_3011657",
-    "it": "Jack è nato il dieci di agosto.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "3011657",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "f25c0c1766e6",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80731,6 +80875,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Quando sono arrivata qui non conoscevo nessuno."
+    ],
     "audio": "a7991956866a",
     "author": "rado",
     "cefr_estimate": "A2",
@@ -82137,6 +82284,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Lo si può fare."
+    ],
     "audio": "cda02eccd746",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -82350,7 +82500,8 @@
   },
   {
     "alt_ia": [
-      "Qui si può studiare."
+      "Qui si può studiare.",
+      "Si può studiare qua."
     ],
     "audio": "f03b9b47720d",
     "author": "Guybrush88",
@@ -82563,6 +82714,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Come mai non si è fermata?"
+    ],
     "audio": "5bea30304cea",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -85901,6 +86055,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Quando mi sono svegliata ero triste."
+    ],
     "audio": "a560a3ef6398",
     "author": "Pharamp",
     "cefr_estimate": "A2",
@@ -86255,6 +86412,11 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "A volte è indeciso prima di rispondere.",
+      "Qualche volta è indeciso prima di rispondere.",
+      "A volte è indecisa prima di rispondere."
+    ],
     "audio": "507650130ba7",
     "author": "Pharamp",
     "cefr_estimate": "A2",
@@ -86912,7 +87074,11 @@
   },
   {
     "alt_ia": [
-      "Dopo il pranzo ho chiesto il conto."
+      "Dopo il pranzo ho chiesto il conto.",
+      "Ho chiesto il conto dopo il pasto.",
+      "Dopo mangiato ho chiesto il conto.",
+      "Dopo aver mangiato ho chiesto il conto.",
+      "Dopo pranzo ho chiesto il conto."
     ],
     "audio": "68987f50dd1c",
     "author": "Guybrush88",
@@ -87793,6 +87959,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Ti lavi le mani prima di mangiare?",
+      "Prima di mangiare ti lavi le mani?"
+    ],
     "audio": "fadb4a36e9ee",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -88274,6 +88444,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Sulla Terra quante lingue si parlano?"
+    ],
     "audio": "1682ae0cf5f1",
     "author": "BEASY8",
     "cefr_estimate": "A2",
@@ -90247,7 +90420,10 @@
   },
   {
     "alt_ia": [
-      "È ritornato dopo il tramonto."
+      "È ritornato dopo il tramonto.",
+      "È tornata dopo il tramonto.",
+      "Dopo il tramonto è tornato.",
+      "È rientrato dopo il tramonto."
     ],
     "audio": "e2b70ec179b5",
     "author": "Guybrush88",
@@ -90935,7 +91111,9 @@
   {
     "alt_ia": [
       "Spesso gioco a tennis dopo la scuola.",
-      "Spesso io gioco a tennis dopo la scuola."
+      "Spesso io gioco a tennis dopo la scuola.",
+      "Gioco spesso a tennis dopo la scuola.",
+      "Dopo la scuola gioco spesso a tennis."
     ],
     "audio": "88bee9b6e290",
     "author": "Guybrush88",
@@ -93534,7 +93712,8 @@
   {
     "alt_ia": [
       "Si parla francese in Canada?",
-      "In Canada si parla francese?"
+      "In Canada si parla francese?",
+      "In Canada si parla il francese?"
     ],
     "audio": "e020cde3e008",
     "author": "Guybrush88",
@@ -94117,6 +94296,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Dopo la scuola giocheranno a baseball."
+    ],
     "audio": "9c69466ab778",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -94717,6 +94899,11 @@
     "alt": [
       "Non dimenticare di chiudere il gas prima di uscire."
     ],
+    "alt_ia": [
+      "Non dimenticatevi di chiudere il gas prima di uscire.",
+      "Prima di uscire non dimenticate di chiudere il gas.",
+      "Non scordate di chiudere il gas prima di uscire."
+    ],
     "audio": "91fff2e17e6d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -95135,6 +95322,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di rispondere ha esitato."
+    ],
     "audio": "0afd7e8fd3dc",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -96160,7 +96350,8 @@
   },
   {
     "alt_ia": [
-      "Si possono mangiare ostriche crude."
+      "Si possono mangiare ostriche crude.",
+      "Le ostriche crude si possono mangiare?"
     ],
     "audio": "8963a30a284d",
     "author": "Guybrush88",
@@ -97198,7 +97389,9 @@
   },
   {
     "alt_ia": [
-      "Dopo la scuola faccio i miei compiti."
+      "Dopo la scuola faccio i miei compiti.",
+      "Faccio i compiti dopo la scuola.",
+      "Dopo la scuola faccio i compiti."
     ],
     "audio": "060cf5ef6657",
     "author": "Guybrush88",
@@ -98062,7 +98255,9 @@
   },
   {
     "alt_ia": [
-      "Prima di pranzare mi lavo le mani."
+      "Prima di pranzare mi lavo le mani.",
+      "Mi lavo le mani prima di pranzo.",
+      "Prima di pranzo mi lavo le mani."
     ],
     "audio": "b7ebccbbc645",
     "author": "Guybrush88",
@@ -100066,6 +100261,13 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dopo aver guardato la TV sono andata a letto.",
+      "Sono andato a letto dopo aver guardato la televisione.",
+      "Dopo aver visto la televisione sono andato a letto.",
+      "Dopo aver guardato la televisione sono andata a dormire.",
+      "Dopo aver visto la TV sono andata a letto."
+    ],
     "audio": "4401b36100bb",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -100477,6 +100679,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Quando mi sono svegliata stava nevicando."
+    ],
     "audio": "7927eb2d629a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -101532,7 +101737,8 @@
   {
     "alt_ia": [
       "Si può cenare fra le nove e le dodici.",
-      "Si può cenare dalle nove alle dodici."
+      "Si può cenare dalle nove alle dodici.",
+      "Si può cenare tra le nove e mezzanotte."
     ],
     "audio": "2483f5bcafb5",
     "author": "riccioberto",
@@ -102099,7 +102305,8 @@
   },
   {
     "alt_ia": [
-      "Non bere troppo prima di andare a dormire."
+      "Non bere troppo prima di andare a dormire.",
+      "Prima di andare a letto non bere troppo."
     ],
     "audio": "711c47d2d94f",
     "author": "Guybrush88",
@@ -102631,7 +102838,8 @@
   {
     "alt_ia": [
       "Dopo il lavoro vado dritto a casa.",
-      "Vado direttamente a casa dopo il lavoro."
+      "Vado direttamente a casa dopo il lavoro.",
+      "Vado dritto a casa dopo il lavoro."
     ],
     "audio": "5baac8a6feb0",
     "author": "Guybrush88",
@@ -102739,6 +102947,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Non si compra la felicità."
+    ],
     "audio": "21f3be66265e",
     "author": "riccioberto",
     "cefr_estimate": "A2",
@@ -102752,6 +102963,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Non sono mai stata in Spagna."
+    ],
     "audio": "5161a859b668",
     "author": "Guybrush88",
     "cefr_estimate": "A2",

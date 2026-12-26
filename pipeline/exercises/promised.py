@@ -81,7 +81,7 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_PLURALE_CO_CA": (("psicologi", r"«\w+ogi»"), ("-ghi, -ghe", r"«\w+gh[ie]»"), ("-ci", _w("amici", "nemici", "greci", "simpatici", "classici")), ("bianchi", _w("bianchi", "stanchi", "pochi", "tedeschi")), ("-che", _w("amiche", "poche", "stanche", "bianche", "tedesche", "antiche"))),
     # Filas de la tabla que nadie preguntaba, A2 (ronda 16).
     "ERR_DOVERE_PASSATO": (("ho potuto", _w("potuto")), ("potevo", r"«potev\w+»"), ("ho voluto, volevo", r"«vol(?:uto|ev\w+)»")),
-    "ERR_PRIMA_DI": (("dopo aver mangiato", r"«dopo aver \w+»"),),
+    "ERR_PRIMA_DI": (("dopo aver mangiato", r"«dopo aver \w+»"), ("prima di uscire", r"«prima di \w+»"), ("dopo la scuola", r"«dopo (?!aver\b)[^»]+»")),
     "ERR_COMPARATIVO_IRREG": (("peggio", _w("peggio")), ("peggiore", _w("peggiore", "peggior"))),
     "ERR_INDEFINITI": (("niente di", r"«niente di \w+»"), ("dei", _w("dei"))),
     "ERR_SE_SI": (("anche se", r"\banche «se»"),),

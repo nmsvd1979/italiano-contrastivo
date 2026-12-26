@@ -180,7 +180,7 @@ def _by_form(items: list[dict], code: str) -> dict[str, list[dict]]:
 
 AT_LEAST = {"ERR_COMPARATIVE_DI": {"che": 2}, "ERR_COLLOCATION_CALQUE": {"rendersi conto": 2},
             # Con una de ocho se aprobaba usando siempre la otra forma (docs/loop/ronda-22-profesor.md, I4).
-            "ERR_PP_AUSILIARE": {"con avere": 3}, "ERR_PP_VS_IMPERFETTO": {"pasó": 3}, "ERR_POSSESSIVE_ARTICLE": {"parentesco sin artículo": 2}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
+            "ERR_PP_AUSILIARE": {"con avere": 3}, "ERR_PP_VS_IMPERFETTO": {"pasó": 3}, "ERR_POSSESSIVE_ARTICLE": {"parentesco sin artículo": 2}, "ERR_PRIMA_DI": {"prima di uscire": 3}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
 
 
 def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: list[dict] = (), sole: frozenset[str] = frozenset()) -> list[dict]:

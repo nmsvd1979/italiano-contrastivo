@@ -743,7 +743,7 @@
     "ERR_VOC_TEMPO": {
       "capsule": true,
       "reason": null,
-      "usable": 88
+      "usable": 85
     },
     "ERR_VOC_TEMPOLIBERO": {
       "capsule": true,
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 4143,
-    "A2": 3138,
+    "A1": 4141,
+    "A2": 3137,
     "B1": 192,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7457,
+    "llm-audit": 7454,
     "me": 23
   },
-  "sentences_used": 6867,
+  "sentences_used": 6864,
   "translation_kind": {
-    "direct": 2545,
-    "llm": 4322
+    "direct": 2544,
+    "llm": 4320
   }
 }

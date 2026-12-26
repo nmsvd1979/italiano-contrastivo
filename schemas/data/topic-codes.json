@@ -1208,7 +1208,7 @@
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.",
+    "explanation_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio.",
     "example_wrong": "Abito nel terzo piano.",
     "example_right": "Abito al terzo piano.",
     "detectors": [

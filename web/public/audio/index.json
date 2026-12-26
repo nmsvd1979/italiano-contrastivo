@@ -45283,6 +45283,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "996a85d15120",
+    "sha1": "996a85d15120be4252b070dd7144b4ffebfc4898",
+    "text": "Prima di uscire faccio colazione. Dopo cena guardo un film.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "997a5ec44256",
     "sha1": "997a5ec44256f43062d6b42742eaf2cbdfa5eec5",
     "text": "Merito la felicità.",
@@ -47855,6 +47862,13 @@
     "id": "a28bb3b4ef20",
     "sha1": "a28bb3b4ef20150e223d91ed06da3116724320ba",
     "text": "Avete dello shampoo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a292ff1c1556",
+    "sha1": "a292ff1c15560c7db2268ccea6dcb52d7b6e1389",
+    "text": "Nel mio paese si parla spagnolo. Nel mio quartiere si può mangiare bene.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -60067,13 +60081,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "ccd3e7da7f5b",
-    "sha1": "ccd3e7da7f5b42ac93e1c33c36d26c60724e57bd",
-    "text": "Abbiamo un visitatore questo pomeriggio.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "ccd5685735e3",
     "sha1": "ccd5685735e3156baa9da97c666e1e8f977566f2",
     "text": "francobollo",
@@ -61862,13 +61869,6 @@
     "id": "d3854797c96d",
     "sha1": "d3854797c96ddbce000720ff16fa8e7dbfa04797",
     "text": "brutto",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "d38639c07015",
-    "sha1": "d38639c07015ed15e8a78e0036dfc4229f0ffdd3",
-    "text": "Jack è nato il dieci di agosto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -64935,13 +64935,6 @@
     "id": "de5f277efd59",
     "sha1": "de5f277efd590a6bca36230f6b66518fd1116bdc",
     "text": "Ho molti amici in paesi stranieri.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "de670e133b1c",
-    "sha1": "de670e133b1cca64d5b250a9ee03809529f71bc6",
-    "text": "Oggi è il due di gennaio.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

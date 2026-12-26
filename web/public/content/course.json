@@ -6592,7 +6592,6 @@
           "s_4508978",
           "s_1132217",
           "s_12938278",
-          "s_8179957",
           "s_383745",
           "s_10231742",
           "s_2858225",
@@ -6606,6 +6605,7 @@
           "s_11426608",
           "s_1506238",
           "s_1828200",
+          "s_1488418",
           "s_13718438",
           "s_2917410",
           "s_11164857",
@@ -6619,7 +6619,6 @@
           "s_376573",
           "s_11869263",
           "s_9044465",
-          "s_1488418",
           "s_934324",
           "s_475672",
           "s_1324834",
@@ -6632,7 +6631,6 @@
           "s_11323798",
           "s_12883970",
           "s_1324835",
-          "s_1547780",
           "s_373709",
           "s_374043",
           "s_11033274",
@@ -6648,12 +6646,12 @@
         "escucha": [
           "a_530afabf",
           "s_387483",
-          "s_8179957",
-          "s_373708",
+          "s_383745",
+          "s_373712",
           "s_11164857",
           "s_376573",
-          "s_12129110",
-          "s_1547780"
+          "s_3252670",
+          "s_374043"
         ],
         "prueba": [
           "s_5511429",
@@ -19093,13 +19091,13 @@
       "id": "u84",
       "level": "A2",
       "title": "Prima di + infinitivo, dopo + sustantivo",
-      "goal_es": "Reconocer prima di + infinitivo y dopo + sustantivo: prima di uscire, dopo cena.",
+      "goal_es": "Usar prima di + infinitivo y dopo + sustantivo: prima di uscire, dopo cena.",
       "codes": [
         "ERR_PRIMA_DI"
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
       "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato.\n\nTambién es correcto: dopo mangiato (coloquial); con un pronombre personal sí va «di»: dopo di me, dopo di te, dopo di lui.",
-      "productive": false,
+      "productive": true,
       "words": [
         {
           "form": "gioco",
@@ -19162,99 +19160,111 @@
       "explanation_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.",
       "parts": {
         "descubre": [
+          "s_5142965",
+          "s_5142963",
           "s_11036022",
-          "s_3884572",
-          "s_836760",
-          "s_5142812"
+          "s_1750832"
         ],
         "practica": [
-          "s_11036022",
-          "s_3884572",
-          "s_836760",
-          "s_5142812",
-          "s_3757872",
-          "s_1828174",
           "s_5142965",
-          "s_2513749",
-          "s_5142951",
-          "s_664308",
-          "s_12899550",
+          "s_5142963",
+          "s_11036022",
           "s_1750832",
+          "s_5142812",
+          "s_14014143",
+          "s_3757872",
+          "s_664306",
+          "s_11726365",
+          "s_5142951",
           "s_2579896",
           "s_373890",
           "s_374410",
+          "s_2513749",
           "s_997832",
-          "s_11726364",
           "s_384576",
-          "s_9708708",
+          "s_3884572",
+          "s_12899550",
           "s_8819564",
           "s_3111257",
           "s_1125787",
+          "s_1828184",
           "s_10774510",
+          "s_836760",
           "s_12017554",
           "s_726460",
           "s_10289179",
           "s_712888",
           "s_5142817",
           "s_1107151",
-          "s_5142963",
-          "s_2513751",
+          "s_664308",
+          "s_11726364",
           "s_5142952",
-          "s_3960949",
-          "s_13684125",
           "s_1750833",
-          "s_2579900",
-          "s_8691595",
-          "s_4106067",
           "s_11458511",
-          "s_4717830",
           "s_6166210",
-          "s_11036020",
+          "s_6800728",
+          "s_5142966",
           "s_5142819",
           "s_3757873",
-          "s_9712003",
-          "s_2513750",
+          "s_3960949",
+          "s_4717830",
           "s_609553",
-          "s_6800728",
-          "s_1547634",
           "s_1137643",
+          "s_9712003",
+          "s_1547634",
           "s_5427161",
           "s_12757878",
-          "s_13302376",
-          "s_11036023",
-          "s_11036021",
-          "s_969524",
           "s_6988910",
+          "s_2055859",
+          "s_2055860",
+          "s_11036007",
+          "s_5898318",
+          "s_11036023",
+          "s_11036020",
+          "s_969525",
           "s_4961522",
           "s_13302375",
           "s_11036006",
           "s_11035998",
-          "s_2055859",
-          "s_2055860",
-          "s_5898318"
+          "s_2513750",
+          "s_2579900",
+          "s_1912813",
+          "s_8691595"
         ],
         "escucha": [
-          "s_11036022",
-          "s_5142951",
-          "s_11726364",
-          "s_726460",
+          "s_5142965",
+          "s_11726365",
+          "s_3884572",
+          "s_12017554",
+          "s_5142952",
           "s_3960949",
-          "s_6166210",
-          "s_1547634",
-          "s_6988910"
+          "s_6988910",
+          "s_4961522"
         ],
         "prueba": [
-          "s_664306",
-          "s_11726365",
-          "s_969525",
-          "s_5142966",
-          "s_1912813",
-          "s_1828184",
-          "s_11036007",
-          "s_14014143"
+          "s_11036021",
+          "s_9708708",
+          "s_969524",
+          "s_13302376",
+          "s_13684125",
+          "s_2513751",
+          "s_1828174",
+          "s_4106067"
         ]
       },
       "divergences": [
+        {
+          "id": "s_5142965",
+          "start": 9,
+          "end": 32,
+          "wrong": "prima de andare a letto"
+        },
+        {
+          "id": "s_5142963",
+          "start": 10,
+          "end": 33,
+          "wrong": "prima de andare a letto"
+        },
         {
           "id": "s_11036022",
           "start": 9,
@@ -19262,22 +19272,10 @@
           "wrong": "dopo de la scuola"
         },
         {
-          "id": "s_3884572",
-          "start": 10,
-          "end": 24,
-          "wrong": "dopo de il pranzo"
-        },
-        {
-          "id": "s_836760",
-          "start": 0,
-          "end": 18,
-          "wrong": "Dopo di guardare"
-        },
-        {
-          "id": "s_5142812",
-          "start": 9,
-          "end": 24,
-          "wrong": "prima andare"
+          "id": "s_1750832",
+          "start": 6,
+          "end": 20,
+          "wrong": "prima agire"
         }
       ]
     },
@@ -22361,7 +22359,7 @@
         "ERR_DATE_ORARI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
+      "ficha_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
       "words": [
         {
           "form": "piano",
@@ -22419,7 +22417,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.",
+      "explanation_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio.",
       "parts": {
         "descubre": [
           "s_635666",
@@ -22558,13 +22556,13 @@
       "id": "u95",
       "level": "A2",
       "title": "«Si» impersonal y carteles",
-      "goal_es": "Reconocer «si» impersonal (si parla, si vendono) y los carteles (vietato, permesso).",
+      "goal_es": "Decir «se habla», «se puede», «se venden» con si, y leer los carteles (vietato, permesso).",
       "codes": [
         "ERR_SI_IMPERSONALE"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "ficha_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.\n\nError típico: *se dice, *se può → si dice, si può; vietato, permesso, obbligatorio, non + infinitivo en carteles.\n\nTambién es correcto: si è andati (impersonal en pasado).",
-      "productive": false,
+      "productive": true,
       "words": [
         {
           "form": "migliorare",

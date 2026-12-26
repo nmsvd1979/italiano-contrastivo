@@ -713,8 +713,8 @@
      "id": "a2c11",
      "code": "ERR_PRIMA_DI",
      "title_es": "Prima di + infinitivo, dopo + sustantivo",
-     "scope": "A",
-     "productive": false,
+     "scope": "O",
+     "productive": true,
      "metodo": "variante a mano (dopo aver: solo reconocer)",
      "calco_es": "*prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato",
      "formas_validas_es": [
@@ -1084,15 +1084,15 @@
      "scope": "O",
      "productive": true,
      "metodo": "frases propias (el corpus tiene 0–22 frases)",
-     "calco_es": "*in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio)",
+     "calco_es": "*in 2020 → nel 2020; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio)",
      "nota_es": "Frases escritas por la IA marcadas authored, auditadas por un segundo agente (cupo previsto en el plan §5.4)."
     },
     {
      "id": "a2c24",
      "code": "ERR_SI_IMPERSONALE",
      "title_es": "«Si» impersonal y carteles",
-     "scope": "A",
-     "productive": false,
+     "scope": "O",
+     "productive": true,
      "metodo": "generador con guardas + variante a mano (sin «si deve»: es reflexivo)",
      "calco_es": "*se dice, *se può → si dice, si può; vietato, permesso, obbligatorio, non + infinitivo en carteles",
      "formas_validas_es": [
@@ -2476,7 +2476,7 @@
      "Lui si lava."
     ]
    },
-   "how_es": "a2c24 (solo reconocer)."
+   "how_es": "a2c24 (se pide escribir desde la ronda 23)."
   },
   {
    "id": "g25",
@@ -2596,7 +2596,7 @@
      "Il giorno prima di Natale."
     ]
    },
-   "how_es": "a2c11 (dopo aver… solo reconocer)."
+   "how_es": "a2c11 (se pide escribir desde la ronda 23)."
   },
   {
    "id": "g28",
@@ -3004,7 +3004,7 @@
      "Ho due fratelli."
     ]
    },
-   "how_es": "a2c16 (solo reconocer, presente)."
+   "how_es": "a2c16 (se pide escribir desde la ronda 22)."
   },
   {
    "id": "g38",

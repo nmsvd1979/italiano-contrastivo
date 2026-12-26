@@ -660,8 +660,11 @@
    "wrong": "Mi lavo le mani prima mangiare.",
    "right": "Mi lavo le mani prima di mangiare."
   },
-  "say": null,
-  "model": null
+  "say": "Cuenta qué haces antes de salir de casa y qué haces después de cenar.",
+  "model": {
+   "it": "Prima di uscire faccio colazione. Dopo cena guardo un film.",
+   "es": "Antes de salir desayuno. Después de cenar veo una película."
+  }
  },
  "u121": {
   "lead": "Para decir cómo te sientes usa «essere» y cambia el final: «sono stanco» si eres hombre, «sono stanca» si eres mujer.",
@@ -1575,8 +1578,11 @@
    "wrong": "Qui se parla italiano.",
    "right": "Qui si parla italiano."
   },
-  "say": null,
-  "model": null
+  "say": "Cuenta qué se habla en tu país y qué se puede hacer en tu barrio.",
+  "model": {
+   "it": "Nel mio paese si parla spagnolo. Nel mio quartiere si può mangiare bene.",
+   "es": "En mi país se habla español. En mi barrio se puede comer bien."
+  }
  },
  "u96": {
   "lead": "En oficinas hay palabras que engañan: «la patente» es la licencia de conducir y «la domanda» es una solicitud.",

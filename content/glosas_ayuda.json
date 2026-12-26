@@ -2721,7 +2721,9 @@
   "ho perso": "perdí",
   "mi mancano": "extraño a (varios)",
   "sto per": "estoy por, estoy a punto de",
-  "sta per": "está por, está a punto de"
+  "sta per": "está por, está a punto de",
+  "fine settimana": "fin de semana",
+  "sempre più": "cada vez más"
  },
  "cenare": "cenar",
  "colpa": "culpa",
@@ -2966,5 +2968,8 @@
     "andammo": "fuimos"
    }
   }
- ]
+ ],
+ "compleanno": "cumpleaños",
+ "leggilo": "léelo",
+ "luce": "luz"
 }
