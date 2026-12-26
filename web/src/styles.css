@@ -1188,3 +1188,4 @@ main.plain details.how > summary { padding-inline: 0; }
 .fluency p > span[lang="it"] { font-family: var(--serif); font-size: 21px; line-height: 1.5; }
 select { min-height: 44px; }
 .legend { font-size: var(--t-sm); line-height: 1.4; color: var(--muted); margin: 0 0 var(--sp2); }
+@media (max-width: 350px) { table.doc th, table.doc td { padding: 6px 5px; font-size: 14px; } }
