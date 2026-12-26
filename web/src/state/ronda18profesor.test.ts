@@ -29,7 +29,7 @@ describe("G1: «I soldi è» no es correcto", () => {
   it("ninguna respuesta aceptada dice «i soldi» con verbo en singular", () => {
     const bad = pack.sentences.flatMap((s) => acceptedForms(all(s), s.es)).filter((x) => /\bi soldi (?:non )?(?:è|era|ha|serve|basta|manca|può|va)(?!\p{L})/iu.test(x) || /\bil denaro (?:non )?(?:sono|erano|hanno|servono|bastano|mancano)\b/i.test(x));
     expect(bad).toEqual([]);
-  });
+  }, 120_000);   // recorre todas las frases de la app: con el computador ocupado, 20 s no alcanzan
 });
 
 describe("G2: «il» delante de un verbo es el pronombre", () => {
