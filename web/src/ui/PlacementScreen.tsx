@@ -2,10 +2,14 @@ import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useMemo, useState } from "react";
 import type { ContentPack, CourseModule, Unit } from "../content/load";
 import { blockItems, classifyModule, diagnosticItems, moduleUnits, shouldStopDiagnostic, unitsToMaster, type DiagBlock as Block, type DiagClass } from "../state/diagnostico";
+import { blockKey, clearPlacement, loadPlacement, savePlacement } from "../state/placementRun";
 import { placeUnits } from "../state/progress";
+import { clearRun } from "../state/runState";
 import { localDate, type Store } from "../state/store";
 import { fromItems, ItemRunner } from "./ItemRunner";
 
+/** En qué módulo vas y cuántos hay: contando también las lecciones que se revisan, el total crecía a mitad de la prueba (de 22 a 26). */
+const placeOf = (queue: Block[], idx: number) => { const mods = queue.filter((b) => b.kind === "modulo"); return { at: mods.findIndex((b) => b.module.id === queue[idx].module.id) + 1, total: mods.length }; };
 type Result = { mastered: Unit[]; start?: Unit; classes: { module: CourseModule; klass: DiagClass }[]; stopped: boolean };
 
 /** Módulos del curso, en la ruta, con sus unidades. */
@@ -23,17 +27,20 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   const [mastered, setMastered] = useState<Unit[]>([]);
   const [classes, setClasses] = useState<Result["classes"]>([]);
   const [result, setResult] = useState<Result | null>(null);
-  const [attempt, setAttempt] = useState(0);   // cuántas veces ya la terminaste: cada vez salen otras frases
+  const [attempt, setAttempt] = useState<number | null>(null);   // cuántas veces ya la terminaste: cada vez salen otras frases
   useTopOn(result ? "result" : started ? idx : "intro");
   useEffect(() => { void store.allLevels().then((all) => setAttempt(all.filter((l) => l.kind === "diagnostico").length)); }, [store]);
 
-  const list = useMemo(() => blockItems(queue.slice(0, idx + 1), pack, attempt), [queue, idx, pack, attempt]);
+  const list = useMemo(() => blockItems(queue.slice(0, idx + 1), pack, attempt ?? 0), [queue, idx, pack, attempt]);
+  const half = useMemo(() => (attempt === null || started ? null : loadPlacement(pack, attempt)), [pack, attempt, started]);
+  useEffect(() => { if (started && !result && queue.length) savePlacement({ queue, idx, mastered, classes }, attempt ?? 0); }, [started, result, queue, idx, mastered, classes, attempt]);
 
   /** Guarda al instante lo que se sabe (si sales a medias, no se pierde). */
   const keep = (units: Unit[]) => (units.length ? placeUnits(store, units, new Date()) : Promise.resolve());
 
   const finish = async (m: Unit[], cls: Result["classes"], stopped: boolean) => {
     const now = new Date();
+    clearPlacement();
     const count = (k: DiagClass) => cls.filter((c) => c.klass === k).length;
     void store.putLevel({ id: `diagnostico-${now.toISOString()}`, date: localDate(now), kind: "diagnostico", modules: { sabe: count("sabe"), a_medias: count("a_medias"), por_estudiar: count("por_estudiar") } });
     const done = new Set(m.map((u) => u.id));
@@ -73,34 +80,38 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
     );
   }
 
+  const begin = () => {
+    const blocks: Block[] = modules.filter((m) => diagnosticItems(m, pack).length > 0).map((module) => ({ kind: "modulo", module }));
+    if (!blocks.length) { void finish([], [], false); return; }
+    setQueue(blocks); setIdx(0); setMastered([]); setClasses([]);
+    setStarted(true);
+  };
   if (!started) {
     return (
       <main>
         <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Hoy</a></p>
         <h1>Qué sabes y qué no</h1>
         <p>Recorre los módulos con frases que todavía no viste. En cada módulo hay 6 preguntas: la mitad te pide <strong>escribir en italiano</strong>, así no se aciertan adivinando.</p>
-        <p>Si sabes 5 de 6, el módulo queda sabido. Si sale a medias, revisamos sus lecciones una por una. Tras tres módulos seguidos por estudiar, se detiene.</p>
+        <p>Si sabes 5 de 6, el módulo queda sabido. Si sale a medias, revisamos sus lecciones una por una. Tras tres módulos seguidos por estudiar, se detiene. Puedes salir y seguir después: se guarda 7 días.</p>
         <p><small>Mide lo que enseña esta app; no es tu nivel CEFR (para eso, un examen oficial de muestra).</small></p>
-        <div className="actions-bottom"><button type="button" className="primary block" onClick={() => {
-          const blocks: Block[] = modules.filter((m) => diagnosticItems(m, pack).length > 0).map((module) => ({ kind: "modulo", module }));
-          if (!blocks.length) { void finish([], [], false); return; }
-          setQueue(blocks);
-          setIdx(0);
-          setStarted(true);
-        }}>Empezar</button></div>
+        {half ? (
+          <div className="actions-bottom">
+            <button type="button" className="primary block" onClick={() => { setQueue(half.queue); setIdx(half.idx); setMastered(half.mastered); setClasses(half.classes); setStarted(true); }}>Seguir en el módulo {placeOf(half.queue, half.idx).at}</button>
+            <button type="button" className="block" onClick={() => { half.queue.forEach((_, k) => clearRun(blockKey(attempt ?? 0, k))); begin(); }}>Empezar de nuevo</button>
+          </div>
+        ) : <div className="actions-bottom"><button type="button" className="primary block" disabled={attempt === null} onClick={begin}>Empezar</button></div>}
       </main>
     );
   }
 
   if (!queue.length) return null;
   const cur = queue[idx];
-  // El total son los módulos: contando también las lecciones que se revisan, crecía a mitad de la prueba (de 22 a 26).
-  const mods = queue.filter((b) => b.kind === "modulo"), at = mods.findIndex((b) => b.module.id === cur.module.id) + 1;
+  const { at, total } = placeOf(queue, idx);
   const mine = queue.filter((b) => b.kind === "unidad" && b.module.id === cur.module.id);
   return (
     <main className="focus">
-      <p className="runner-meta">Módulo {at} de {mods.length} · {cur.kind === "modulo" ? cur.module.title : `lección ${mine.indexOf(cur) + 1} de ${mine.length}: ${cur.unit.title}`}</p>
-      <ItemRunner key={`${cur.kind}-${idx}`} items={fromItems(list)} exitHref="#/" track={false} onFinish={(r) => {
+      <p className="runner-meta">Módulo {at} de {total} · {cur.kind === "modulo" ? cur.module.title : `lección ${mine.indexOf(cur) + 1} de ${mine.length}: ${cur.unit.title}`}</p>
+      <ItemRunner key={`${cur.kind}-${idx}`} items={fromItems(list)} exitHref="#/" track={false} persistKey={blockKey(attempt ?? 0, idx)} onFinish={(r) => {
         if (cur.kind === "unidad") {
           const won = r.correct === r.total && r.total > 0;
           if (won) void keep([cur.unit]);

@@ -100,6 +100,7 @@ describe("diagnóstico «Qué sabes y qué no»", () => {
     const store = memoryStore();
     render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
     expect(screen.getByText(/Recorre los módulos/)).toBeTruthy();
+    await waitFor(() => expect((screen.getByText("Empezar") as HTMLButtonElement).disabled).toBe(false));   // espera a saber si hay una a medias
     fireEvent.click(screen.getByText("Empezar"));
     const first = pack.course.modules!.find((m) => m.units.length > 0)!;
     expect(await screen.findByText(new RegExp(first.title.slice(0, 12)))).toBeTruthy();
@@ -113,9 +114,11 @@ describe("diagnóstico: respuestas reales", () => {
     const { answerRight } = await import("../test/answerItem");
     const { diagnosticItems } = await import("../state/diagnostico");
     reserveParts(pack.course, pack.sentences);
+    localStorage.clear();   // la prueba anterior dejó una a medias
     const store = memoryStore();
     const first = pack.course.modules!.find((m) => m.units.length > 0)!;
     render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
+    await waitFor(() => expect((screen.getByText("Empezar") as HTMLButtonElement).disabled).toBe(false));   // espera a saber si hay una a medias
     fireEvent.click(screen.getByText("Empezar"));
     for (const item of diagnosticItems(first, pack)) await answerRight(item);
     await waitFor(async () => expect((await store.allUnits()).length).toBe(first.units.length));

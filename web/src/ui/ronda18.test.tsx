@@ -1,0 +1,53 @@
+/** Ronda 18 (docs/loop/ronda-18-*.md): el sujeto mal colocado y la prueba de ubicación a medias. */
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { impossibleOrder, sameClauses } from "../state/order";
+import { ownNotes } from "../state/ownNotes";
+import { memoryStore } from "../state/store";
+import { reserveParts } from "../content/load";
+import { typicalErrors } from "../state/typicalErrors";
+import { gradeWrite } from "../state/write";
+import { readPack } from "../test/realPack";
+import { Reorder, type ReorderItem } from "./items/Reorder";
+import { PlacementScreen } from "./PlacementScreen";
+
+const pack = readPack();
+reserveParts(pack.course, pack.sentences);   // igual que al cargar el contenido en la app
+beforeEach(() => localStorage.clear());
+afterEach(cleanup);
+const ok = (said: string, right: string, es: string) => gradeWrite(said, [right], es).result;
+
+describe("diseñador, G1: el sujeto mal colocado no es correcto", () => {
+  it.each([["Mi io chiamo John.", "Io mi chiamo John.", "Yo me llamo John."], ["Ci noi alziamo alle otto.", "Noi ci alziamo alle otto.", "Nosotros nos levantamos a las ocho."], ["Non io capisco l'inglese.", "Io non capisco l'inglese.", "Yo no entiendo inglés."],
+    ["Non voi dite mai che mi amate.", "Voi non dite mai che mi amate.", "Ustedes nunca dicen que me aman."], ["Vuole una nuova lui macchina.", "Lui vuole una nuova macchina.", "Él quiere un auto nuevo."], ["E lei siamo amiche.", "Io e lei siamo amiche.", "Ella y yo somos amigas."],
+    ["È lei andata a Chicago.", "Lei è andata a Chicago.", "Ella ha ido a Chicago."], ["So quello io che ho fatto.", "Io so quello che ho fatto.", "Yo sé lo que he hecho."]])("%s", (said, right, es) => expect(ok(said, right, es)).toBe("wrong"));
+  it.each([["Mi chiamo John.", "Io mi chiamo John.", "Yo me llamo John."], ["Solitamente io mi alzo alle otto.", "Solitamente mi alzo alle otto.", "Normalmente me levanto a las ocho."], ["Vengo io domani.", "Io vengo domani.", "Yo vengo mañana."], ["Tutti abbiamo sogni.", "Tutti noi abbiamo sogni.", "Todos tenemos sueños."],
+    ["Se piove, non verrà.", "Se piove, lui non verrà.", "Si llueve, él no vendrá."], ["Secondo me ha torto.", "Secondo me lui ha torto.", "En mi opinión, él se equivoca."], ["Parlate voi arabo?", "Voi parlate arabo?", "¿Ustedes hablan árabe?"]])("sí vale: %s", (said, right, es) => expect(ok(said, right, es)).toBe("ok"));
+  it("se explica, también en un texto propio, y no se puede dar por bueno", () => {
+    expect(typicalErrors("Mi io chiamo John.", "Io mi chiamo John.", ["Io mi chiamo John."], { es: "Yo me llamo John." })[0].text).toContain("«io» va delante de «mi»: «io mi chiamo»");
+    expect(ownNotes("Non io capisco l'inglese.").join(" ")).toContain("«io non capisco»"); expect(ownNotes("Non io, ma lui parla.")).toEqual([]);
+    expect(impossibleOrder(["Mi", "io", "chiamo", "John"], ["Io", "mi", "chiamo", "John"])).toBe(true); expect(impossibleOrder(["vuole", "una", "nuova", "lui", "macchina"], ["lui", "vuole", "una", "nuova", "macchina"])).toBe(true);
+  });
+  it("una coma en otro sitio tampoco vale", () => { expect(sameClauses(["tu", "ciao,", "sei", "Ana"], ["ciao,", "tu", "sei", "Ana"])).toBe(false); expect(sameClauses(["vengo", "io"], ["io", "vengo"])).toBe(true); });
+  it("al ordenar con énfasis se dice, y se ve la frase guardada", () => {
+    const item = { id: "o", type: "reorder", tokens: ["vivo", "io", "a", "Osaka"], answer: ["io", "vivo", "a", "Osaka"], end: ".", prompt_es: "Ordena las palabras: «Yo vivo en Osaka.»", requires_server: false, review_status: "validated" } as unknown as ReorderItem;
+    render(<Reorder item={item} onAnswer={() => undefined} />);
+    for (const t of item.tokens) fireEvent.click(screen.getAllByRole("button", { name: t }).at(-1)!);
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(document.body.textContent).toContain("Con «io» detrás del verbo recalcas quién lo hace"); expect(document.body.textContent).toContain("Io vivo a Osaka.");
+  });
+});
+
+describe("diseñador, I1: «Qué sabes y qué no» se retoma", () => {
+  it("al salir a medias ofrece seguir donde quedaste, o empezar de nuevo", async () => {
+    window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
+    const store = memoryStore(), open = () => render(<PlacementScreen pack={pack} store={store} />);
+    let view = open(); await waitFor(() => expect((screen.getByText("Empezar") as HTMLButtonElement).disabled).toBe(false));
+    fireEvent.click(screen.getByText("Empezar"));
+    for (let i = 0; i < 2; i++) { fireEvent.click(screen.getAllByText("No lo sé")[0]); fireEvent.click(screen.getByText("Continuar")); }
+    expect(document.body.textContent).toContain("3 / 6"); view.unmount();
+    view = open(); fireEvent.click(await screen.findByText(/Seguir en el módulo\s*1/));
+    expect(document.body.textContent).toContain("Retomado donde lo dejaste"); expect(document.body.textContent).toContain("3 / 6"); view.unmount();
+    open(); fireEvent.click(await screen.findByText("Empezar de nuevo")); expect(document.body.textContent).toContain("1 / 6");
+  });
+});
