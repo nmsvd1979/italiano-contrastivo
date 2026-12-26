@@ -30,10 +30,15 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       </li>
     );
   };
-  // Un solo botón grande en la ruta: el del primer módulo en curso (en modo de prueba todos están abiertos).
+  // Un solo botón grande: el del primer módulo en curso o, si no queda ninguno, el del examen (en modo de prueba todos están abiertos).
   const mainId = modules.find((m) => m.state === "current")?.module.id;
   // El nivel en curso se ve abierto; los demás, plegados.
-  const openLevel = modules.find((m) => m.state === "current")?.module.level ?? modules.find((m) => m.state !== "completed")?.module.level;
+  // Con todos los módulos de un nivel hechos y su examen sin aprobar, lo que toca es ese examen: el nivel siguiente todavía está cerrado.
+  const examLevel = pack.course.levels.find((l) => {
+    const mine = modules.filter((m) => m.module.level === l.id);
+    return l.milestone === true && mine.length > 0 && mine.every((m) => m.state === "completed") && !hito?.[hitoId(l.id)]?.completed;
+  })?.id;
+  const openLevel = modules.find((m) => m.state === "current")?.module.level ?? examLevel ?? modules.find((m) => m.state !== "completed")?.module.level;
   /** La calle de un nivel, de tres en tres casas; debajo de cada una, su nombre. */
   const street = (mine: ModuleView[]) => Array.from({ length: Math.ceil(mine.length / 3) }, (_, k) => mine.slice(3 * k, 3 * k + 3)).map((group) => (
     <li key={group[0].module.id} className="street-block">
@@ -181,6 +186,11 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
             );
           })}
         </details>
+      )}
+      {!main && examLevel && (
+        <div className="actions-bottom above-tabs">
+          <a className="button primary block" href={`#/hito/${examLevel}`}>Seguir con el examen de nivel {examLevel}</a>
+        </div>
       )}
       {main?.next && (
         <div className="actions-bottom above-tabs">

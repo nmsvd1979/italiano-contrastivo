@@ -29,11 +29,12 @@ describe("ruta rediseñada", () => {
     expect(screen.getByText((_, e) => e?.tagName === "SPAN" && !!e.textContent?.startsWith(`2. ${mods[1].title}`)).closest("a")).toBeNull();
     expect(screen.getByText((_, e) => e?.tagName === "SPAN" && !!e.textContent?.startsWith(`2. ${mods[1].title}`)).textContent).toContain("bloqueado");
   });
-  it("sin ningún módulo en curso no falla y muestra el examen de hito", () => {
+  it("con los módulos de A1 hechos y el examen sin aprobar, el botón y el nivel abierto son los del examen", () => {
     const v = moduleViews(pack.course, mods.flatMap((m) => m.units.map(placed)), false);
     expect(v.modules.filter((m) => m.module.level === "A1").every((m) => m.state === "completed")).toBe(true);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
-    expect(screen.queryByText(/^Seguir con/)).toBeNull();
+    expect(screen.getByText("Seguir con el examen de nivel A1").getAttribute("href")).toBe("#/hito/A1");
+    expect(screen.getByText("Examen de nivel A1").closest("details")).toBeNull();   // no queda escondido en un nivel plegado
     expect(screen.getByText("Examen de nivel A1").closest("a")?.getAttribute("href")).toBe("#/hito/A1");
   });
   it("el método y las horas de referencia siguen disponibles, plegados", () => {
