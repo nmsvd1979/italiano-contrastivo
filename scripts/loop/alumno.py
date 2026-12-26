@@ -115,6 +115,7 @@ class Alumno:
             ultimas = (ultimas + [hizo])[-6:]
             if self.hash() != inicio or (hasta and hasta()):
                 self.anota("tiempo", s=round(time.time() - t0, 1), acciones=n + 1); return n + 1
+            if hizo == "nada" and "podrás terminar en" in self.page.inner_text("main"): self.page.clock.run_for(5000); continue   # cronómetro de hablar: se adelanta el reloj
             t = self.page.inner_text("body") + "|".join(self.page.eval_on_selector_all("main input, main textarea", "e => e.map((x) => x.value + x.checked)"))
             quieto = quieto + 1 if t == antes else 0
             antes = t
@@ -174,12 +175,12 @@ def modulo(yo, m):
         e = yo.estado()
         if e.get("mod:" + mid, {}).get("completed"): return
         yo.ir("#/ruta")
-        boton = yo.page.locator(".mod-card a.button.primary")
+        boton = yo.page.locator(".actions-bottom a.button.primary")
         if boton.count() != 1:
-            yo.anota("FALLO", motivo="la Ruta no ofrece un único paso siguiente", cuantos=boton.count()); return
+            yo.anota("FALLO", motivo="el camino no ofrece un único paso siguiente", cuantos=boton.count()); return
         href = boton.first.get_attribute("href")
         if f"/{mid}" not in href:
-            yo.anota("FALLO", motivo=f"la Ruta manda a {href} y tocaba {mid}"); return
+            yo.anota("FALLO", motivo=f"el camino manda a {href} y tocaba {mid}"); return
         boton.first.click(); yo.page.wait_for_timeout(180)
         for _k in range(3):   # portada del módulo y portada de la lección: su botón principal
             h = yo.hash()
@@ -196,7 +197,7 @@ def modulo(yo, m):
                 yo.ir(x)
                 if yo.jugar(hasta=lambda: yo.page.locator("main.center").count() > 0) < 0: return
         elif mt and mt[1] == "fluidez":   # tiene pantallas centradas a mitad de camino: termina solo con su título
-            if yo.jugar(hasta=lambda: "Soltura completada" in yo.page.inner_text("main")) < 0: return
+            if yo.jugar(tope=1500, hasta=lambda: "Soltura completada" in yo.page.inner_text("main")) < 0: return
         elif mt and mt[1] == "salida":
             if not salida(yo, h): return
         elif mt and mt[1] == "cierre":
