@@ -50,6 +50,8 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const causes = cause ? [cause, ...found.filter((c) => isCertain(c) && !/^Artículo: con/.test(c) && c !== cause)] : found;
   // «Saccio che hai ragione», «deixa un messaggio»: si una palabra no sale en ningún sitio, se dice cuál (barrido de la ronda 19).
   const strange = partial && typeof said === "string" && diag.tongue ? [...new Set(said.replace(/(?<=[\p{L}\d,;:»] )\p{Lu}\p{L}*/gu, "").toLowerCase().match(/\p{L}{4,}/gu) ?? [])].filter((w) => diag.tongue!(w) !== "it" && !isItalian(w)).slice(0, 2) : [];
+  // «Vengo da Norvegia»: contaba como acierto con «puede ser un error que la app no reconoce», y no decía dónde mirar (docs/loop/ronda-24.md).
+  const hint = partial && !causes.length && !strange.length ? all.find((c) => !/^(?:Tu respuesta no se parece|También cambia|Orden|Son las mismas)/.test(c))?.replace(/ La app no (?:sabe si lo tuyo también vale|conoce «[^»]*»)\.$/, "") : undefined;
   const soft = !ok && !!differs && !causes.length;
   const askAi = !ok && !noAi && lang === "it" && !!es && !!speak && typeof said === "string" && !!said.trim() && !!loadAi();
   // A la vista va UNA explicación, la más concreta que haya (tu error → la regla → la IA). El resto queda en «¿Por qué?»: antes la hoja repetía lo
@@ -59,7 +61,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const vague = !ok && !!analysis && causes.length > 0 && !foldAnalysis;
   // «Cosa ne pensi?» por «Qual è la tua opinione?»: es otra frase y puede valer; la app no sabe que sea un error (docs/loop/ronda-19.md).
   /** Todo lo que se dice es que la app no sabe si vale: no se titula «No es así» (docs/loop/ronda-21-principiante.md, I2). */
-  const unknown = !ok && !exact /* en un ejercicio de elegir, la opción falsa es falsa (docs/loop/ronda-22-profesor.md, I1) */ && causes.length > 0 && causes.every((c) => /La app no sabe si lo tuyo también vale\.$|^La respuesta de la app lleva/.test(c) || (!!gap && /^Verbo: la respuesta de la app usa/.test(c)) /* «ci vediamo» por «ci incontriamo»: el texto no lo daba por malo y el título sí */);
+  const unknown = !ok && !exact /* en un ejercicio de elegir, la opción falsa es falsa (docs/loop/ronda-22-profesor.md, I1) */ && causes.length > 0 && causes.every((c) => /La app no sabe si lo tuyo también vale\.$|^La respuesta de la app lleva|es sobre todo de relatos escritos\.$/.test(c) || (!!gap && /^Verbo: la respuesta de la app usa/.test(c)) /* «ci vediamo» por «ci incontriamo»: el texto no lo daba por malo y el título sí */);
   const long = (t: unknown) => (typeof t === "string" ? t.trim().split(/\s+/).length : 0);
   const otherVersion = !ok && !mine && !partial && !title && (soft || (unknown && Math.abs(long(said) - long(target)) <= 2));   // ni acierto ni error seguro: signo y color neutros (docs/loop/ronda-21-disenador.md, menor 5)
   const otherSentence = unknown || (causes.length === 1 && /^Tu respuesta no se parece/.test(causes[0]));
@@ -76,6 +78,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
       <div>
         <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : otherVersion ? "≠" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : otherVersion ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
         {partial && said && <p className="why">{causes.length ? `Cuenta como acierto, pero el resto de la frase tiene ${causes.length > 1 ? `${causes.length} errores` : "un error"}:` : strange.length ? `Cuenta como acierto. La app no conoce «${strange.join("», «")}» como palabra italiana: mira la diferencia.` : "Cuenta como acierto. El resto no es como la frase que tiene la app: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
+        {hint && <p className="why">La diferencia: {keepEndings(hint)}</p>}
         {partial && said && answer && (
           <dl className="cmp">
             <dt>Escribiste</dt><dd lang={lang}>{said}</dd>

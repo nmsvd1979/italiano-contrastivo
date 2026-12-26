@@ -131,7 +131,7 @@ export function bothGenders(stored: readonly string[]): string[] {
 /** Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates. */
 export const acceptedForms = (stored: readonly string[], es?: string): string[] => { const all = bothGenders(stored); return [...all, ...all.flatMap((a) => equivalents(a, es).slice(1))]; };
 /** Terminaciones del imperfetto y del condicional que van con cada sujeto. */
-const WITH_SUBJECT: Record<string, RegExp> = { io: /(?:vo|rei|^ero)$/, tu: /(?:vi|resti)$/, lui: /(?:va|rebbe|^era)$/, lei: /(?:va|rebbe|^era)$/, noi: /(?:vamo|remmo)$/, voi: /(?:vate|reste)$/ };
+const WITH_SUBJECT: Record<string, RegExp> = { io: /(?:vo|rei|^ero)$/, tu: /(?:vi|resti|^eri)$/, lui: /(?:va|rebbe|^era)$/, lei: /(?:va|rebbe|^era)$/, noi: /(?:vamo|remmo)$/, voi: /(?:vate|reste)$/ };
 /**
  * «Hablaba» puede ser yo o él, así que se guardan «Parlavo…» y «Parlava…»; pero quien escribe «Io» ya eligió: «Io parlava» no vale por «Parlava»
  * (barrido de la ronda 8).
@@ -376,7 +376,7 @@ const usesVoi = (it: string): boolean =>
  */
 export function fitsHint(es: string, accepted: readonly string[]): string[] {
   const rest = accepted.slice(1);
-  return [...accepted.slice(0, 1), ...(personHint(es, accepted) === "(ustedes = voi)" && usesVoi(accepted[0]) ? rest.filter((x) => usesVoi(x) || /(?<!\p{L})vi(?!\p{L})/iu.test(x)) : rest)];
+  return [...accepted.slice(0, 1), ...(personHint(es, accepted) === "(ustedes = voi)" && usesVoi(accepted[0]) ? rest.filter((x) => usesVoi(x) || /^attent[ie] /iu.test(x) || /(?<!\p{L})vi(?!\p{L})/iu.test(x)) : rest)];
 }
 
 /** «Smetta di leggere» por «Deje de leer»: un pedido a «usted» que la consigna no aclara. «Piensas en mí» termina en -s, y es de tú. */
@@ -401,7 +401,7 @@ export function personHint(es: string, it: readonly string[]): string {
   if (/\busted\b/i.test(es)) return "(usted = Lei)";
   // «Piense en mí», «Puedo mostrarles los documentos»: el español no dice a quién y la respuesta sí (docs/loop/ronda-12-profesor.md, B2 y menor 1).
   if (/(?<!\p{L})(?:les(?=\s)|\p{L}+[aei]rles(?!\p{L}))/iu.test(es) && /(?<!\p{L})(?:vi|\p{L}+[aei]rvi)(?!\p{L})/iu.test(it[0] ?? "") && !/vosotr/i.test(es)) return "(les = a ustedes, voi)";
-  if (formalOrder(es, it[0] ?? "")) return "(usted = Lei)";
+  if (/[.!?…]\s*$/.test(es) && formalOrder(es, it[0] ?? "")) return "(usted = Lei)";   // «tarde» → «tardi» no es una orden
   // «¿Cómo están hoy?» puede ser «ellos» o «ustedes»: si la respuesta es de voi, se dice (revisión simulada 2026-12-22).
   if (it[0] && usesVoi(it[0]) && !/(?<!\p{L})vosotr[oa]s(?!\p{L})/iu.test(es)) return "(ustedes = voi)";
   // «Viven en una casa alquilada» y «No creo en su religión» también valen por ustedes y por ellos; si solo se acepta una lectura, se dice cuál

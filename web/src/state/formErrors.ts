@@ -58,7 +58,7 @@ function one(a: string[], b: string[], i: number, stops: ReadonlySet<number>): s
   if (n && BOTH_AUX.test(n) && (BE.has(r) || HAVE.has(r)) && (BE.has(w) || HAVE.has(w))) return undefined;
   if (BE.has(r) && STAY.has(w)) {
     if (p === "ci" || p === "c'") return `Verbo equivocado: «hay» es «c'è» o «ci sono», con «essere».`;
-    return n && !PLACE.test(n) && !/^dove?'?$/.test(p ?? "") ? `Verbo equivocado: «ser» y «estar» son casi siempre «essere»: «${r}», no «${w}».` : undefined;
+    return n && !PLACE.test(n) && !/^(?:simpatic|antipatic)[oaie]$|^(?:simpatici|antipatici|simpatiche|antipatiche)$/.test(n) && !/^dove?'?$/.test(p ?? "") ? `Verbo equivocado: «ser» y «estar» son casi siempre «essere»: «${r}», no «${w}».` : undefined;
   }
   if (HAVE.has(r) && HOLD.has(w)) return b.some((x) => /^(?:mano|mani|braccio|braccia)$/.test(x)) ? undefined : isPart(n) || (/^(?:già|ancora|mai|sempre|appena|solo)$/.test(n ?? "") && isPart(b[i + 2])) ? `Auxiliar: el pasado se hace con «avere»: «${r} ${n}», no «${w} ${n}».` : `Verbo equivocado: «tener» casi siempre es «avere»: «${r}», no «${w}». «Tenere» es sujetar o guardar algo.`;
   if (HAVE.has(r) && BE.has(w)) return isPart(n) ? `Auxiliar: este verbo hace el pasado con «avere»: «${r} ${n}», no «${w} ${n}».` : `Verbo equivocado: «tener» es «avere»: «${r}», no «${w}», que es de «essere» (ser).`;
@@ -75,7 +75,7 @@ function one(a: string[], b: string[], i: number, stops: ReadonlySet<number>): s
   }
   if (isInfinitive(r) && !isInfinitive(w) && (vw.some((v) => v.inf === r) || conjugate(w, "n") === r) && p && p !== "non") {
     const prep = /^(?:di|a|ad|da|per|senza|prima|invece)$/.test(p), modal = MODAL.test(p);
-    return (!nounOf(w) || modal || (prep && !/^(?:pranzo|cena|colazione)$/.test(w)) || (/^(?:vogl|vuo|vol|vorr)/.test(p) && DETS.has(n ?? ""))) && same(i - 1) ? `Forma del verbo: detrás de «${p}» va el infinitivo: «${r}», no «${w}».` : undefined;
+    return (!nounOf(w) || modal || (prep && !/^(?:pranzo|cena|colazione|passeggio|pesca|caccia|spasso)$/.test(w)) || (/^(?:vogl|vuo|vol|vorr)/.test(p) && DETS.has(n ?? ""))) && same(i - 1) ? `Forma del verbo: detrás de «${p}» va el infinitivo: «${r}», no «${w}».` : undefined;
   }
   // La misma persona no: «Non i conoscete» por «conosce». Solo si cambia de uno a varios, que el español sí dice.
   const person = vr.flatMap((x) => vw.filter((y) => y.inf === x.inf && y.tense === x.tense && y.person > 2 !== x.person > 2).map((y) => [x, y] as const))[0];
@@ -83,7 +83,7 @@ function one(a: string[], b: string[], i: number, stops: ReadonlySet<number>): s
   // Preposiciones que no se eligen.
   if (/^(?:a|ad|in|di|da)$/.test(w) && /^(?:a|ad|in|di|da)$/.test(r) && w[0] + (w === "da" || w === "di" || w === "in" ? w[1] : "") !== r[0] + (r === "da" || r === "di" || r === "in" ? r[1] : "") && n && same(i + 1)) {
     const base = r === "ad" ? "a" : r;
-    if (FIXED_WITH[base]?.split(" ").includes(n) && !(w === "di" && p && nounOf(p))) return `Preposición: se dice «${r} ${n}», siempre con «${r}».`;
+    if (FIXED_WITH[base]?.split(" ").includes(n) && !(w === "in" && n === "fretta") && !(w === "di" && p && nounOf(p))) return `Preposición: se dice «${r} ${n}», siempre con «${r}».`;
     if ((n === "che" && /^(?:ora|mese|anno|piano)$/.test(b[i + 2] ?? "")) || (p === "fino" && base === "a")) return `Preposición: se dice «${p === "fino" ? "fino a" : `${r} che ${b[i + 2]}`}».`;
     if (n === "quando" && r === "da") return "Preposición: «desde que» es «da quando».";
     const gov = p && same(i - 1) ? [verbForms(p).map((v) => v.inf), /^(?:riesc|riusc)/.test(p) ? ["riuscire"] : [], /^(?:andando|venendo|vado|vai|va|vanno)$/.test(p) ? ["andare"] : []].flat().find((x) => Object.hasOwn(NEEDS, x) && NEEDS[x] === base) : undefined;

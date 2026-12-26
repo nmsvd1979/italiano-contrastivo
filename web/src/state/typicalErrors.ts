@@ -11,6 +11,7 @@ import { tenseSwaps, tenseText, verbGroups } from "./tenses";
 import { distance, EITHER_PERSON, likeness, numberWord, wordsOf } from "./equivalents";
 import { ALSO_SPANISH, FALSE_FRIENDS, GROUPS, numberEs } from "./falseFriends";
 import { adjOf, GERUND_WHY, gerundFix, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms, type Gender, type Num } from "./lexicon";
+import { frequentErrors } from "./frequentErrors";
 import { lessonTraps } from "./lessonTraps";
 import { CITIES, SPANISH_PLACES } from "./places";
 import { spanishWays } from "./spanishWays";
@@ -291,7 +292,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       }
     }
     // «Quel studente», «sui alberi», «al aeroporto»: el género está bien y falla la forma.
-    if (d.set !== "four" && !(/^un'?$/.test(w) && EITHER_PERSON.test(next)) && !(next === "uno" && b.includes("primo")) && !GROUPS.at(-1)!.some(([m]) => m === next) && !(d.set === "un" && DETS.has(a[i - 1] ?? "")) && !(nounOf(next) && d.g && nounOf(next)!.g !== d.g) && w !== "una" && w !== "quella" && !/^(?:lo|gli|la|l'|uno|quello)$/.test(d.set === "def" && !d.prep ? w : "") && !has(w, next)) {
+    if (d.set !== "four" && !(w === "dai" && /^(?:mi|ti|ci|gli|le|lo|la|li|ne|tu|non)$/.test(a[i - 1] ?? "")) && !(/^un'?$/.test(w) && EITHER_PERSON.test(next)) && !(next === "uno" && b.includes("primo")) && !GROUPS.at(-1)!.some(([m]) => m === next) && !(d.set === "un" && DETS.has(a[i - 1] ?? "")) && !(nounOf(next) && d.g && nounOf(next)!.g !== d.g) && w !== "una" && w !== "quella" && !/^(?:lo|gli|la|l'|uno|quello)$/.test(d.set === "def" && !d.prep ? w : "") && !has(w, next)) {
       const good = d.g ? determiner(d, d.g, d.n, next) : undefined, sure = next !== "che" && !!nounOf(next) || !!adjOf(next) || (next !== "che" && has(good ?? "", next));
       if (good && good !== w && sure && (!/^(?:quello|uno|quelli)$/.test(w) || (!isVerbForm(next) && !!nounOf(next)) || has(good, next)) && !(d.g === "f" && !has(good, next)) && !/^i[aeou]/.test(next))
         say(d.set === "quel" ? "demo" : "allomorph", `Artículo: delante de «${next}» (${fits(next) === "v" ? "empieza por vocal" : fits(next) === "l" ? "empieza por s + consonante, z, gn o ps" : "empieza por consonante simple"}) va «${good}», no «${w}»: «${join(good, next)}».`, i, i, [good]);
@@ -369,7 +370,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (w === "gli" && r === "le" && !TOPICS.female.test(es)) continue;
     if (w === "le" && r === "gli" && !/(?<!\p{L})(?:él|ellos|padre|hermano|hijo|abuelo)(?!\p{L})/iu.test(es)) continue;
     const who: Record<string, string> = { ...CLIT_ES, le: r === "gli" || w === "gli" || !/^(?:lo|la|li|le)$/.test(r === "le" ? w : r) ? (/(?<!\p{L})(?:ella|señora|mamá|madre)(?!\p{L})/iu.test(es) ? "«a ella»" : "«a ella» o «a usted»") : r === "le" || w === "le" ? (/(?<!\p{L})las(?!\p{L})/u.test(es) ? "«las»" : /(?<!\p{L})(?:ella|señora|mamá|madre)(?!\p{L})/iu.test(es) ? "«a ella»" : "«a ella» o «a usted»") : CLIT_ES.le, mi: "«me»", ti: "«te»", ci: "«nos»", vi: "«os» o «les», de «voi»" };
-    if (esHas(/./)) say("pronoun", `Pronombre: va «${r}», que es ${who[r]}. «${cap(w)}» es ${who[w]}.`, i, i, [r]);
+    if (esHas(/./) && !(w === "vi" && /^(?:è|sono|era|erano|sarà|saranno)$/.test(a[i + 1] ?? ""))) say("pronoun", `Pronombre: va «${r}», que es ${who[r]}. «${cap(w)}» es ${who[w]}.`, i, i, [r]);
   }
   // «Me piace»: «a me piace» sí es italiano, por eso hay que mirar lo que va delante.
   for (let i = 0; i < a.length; i++) {
@@ -629,7 +630,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       if (formal[w] && b.includes(formal[w])) say("usted", `Trato: la consigna habla de usted: «${formal[w]}», no «${w}», que es para tú.`, i, i, [formal[w]]);
       else if (stuck && b.includes(stuck[2]) && b.includes(`${stuck[1]}i`)) say("usted", `Trato: la consigna habla de usted: «${stuck[2]} ${stuck[1]}i», no «${w}», que es para tú.`, i, i, [stuck[2], `${stuck[1]}i`]);
     }
-    if (/^(?:il|la|l'|i|le|gli)$/.test(w) && /^(?:nel|nella|nell'|nei|nelle|al|alla|sul|sulla|del|della|dal|dalla|degli|delle|tutt[ie]|questi|queste)$/.test(a[i - 1] ?? "") && !/^tutt/.test(a[i - 1]) && !isVerbForm(next) && !has(a[i - 1], w)) say("prep", `Sobra «${w}»: «${a[i - 1]}» ya lleva el artículo dentro.`.replace("«questi» ya lleva el artículo dentro", "con «questi» no va artículo").replace("«queste» ya lleva el artículo dentro", "con «queste» no va artículo"), i);
+    if (/^(?:il|la|l'|i|le|gli)$/.test(w) && /^(?:nel|nella|nell'|nei|nelle|al|alla|sul|sulla|del|della|dal|dalla|degli|delle|tutt[ie]|questi|queste)$/.test(a[i - 1] ?? "") && !/^tutt/.test(a[i - 1]) && !(/^quest[ie]$/.test(a[i - 1]) && /^(?:sono|erano)$/.test(a[i - 2] ?? "")) && !isVerbForm(next) && !has(a[i - 1], w)) say("prep", `Sobra «${w}»: «${a[i - 1]}» ya lleva el artículo dentro.`.replace("«questi» ya lleva el artículo dentro", "con «questi» no va artículo").replace("«queste» ya lleva el artículo dentro", "con «queste» no va artículo"), i);
     if (/^(?:più|meno)$/.test(w) && adjOf(next) && a[i + 2] === "che" && (/^(?:me|te|lui|lei|noi|voi|loro|il|la|i|gli|le|l')$/.test(a[i + 3] ?? "")) && b.some((x, j) => x === next && b[j - 1] === w && (b[j + 1] === "di" || DETS.get(b[j + 1])?.prep === "di")) && !has(next, "che")) { const j = b.indexOf(next); say("comparative", `Comparación: al comparar a uno con otro va «di», no «che»: «${w} ${next} ${join(b[j + 1], b[j + 2] ?? "")}».`, i + 2, i + 2, [b[j + 1]]); }
   }
   // «Più ragazze di ragazzi»: entre dos cosas, dos cualidades o dos acciones, «che» (docs/loop/ronda-16-profesor.md, I4).
@@ -708,7 +709,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const w = a[i];
     if (done.has(i) || anywhere(w)) continue;
     // La palabra buena puede estar en otra respuesta: «una direzione e-mail» se comparaba con «una e-mail» (docs/loop/ronda-19.md).
-    const ff = FALSE_FRIENDS.find(([it, , trigger, good]) => it.test(w) && esWord(trigger) && [b, ...all].some((ws) => ws.some((x) => good.test(x) && !a.includes(x))));
+    const ff = w === "polizia" && a[i - 1] === "di" ? undefined : FALSE_FRIENDS.find(([it, , trigger, good]) => it.test(w) && esWord(trigger) && [b, ...all].some((ws) => ws.some((x) => good.test(x) && !a.includes(x))));
     // «Las encontré» puede ser «le ho incontrate»: con «trovare» solo se corrige si se encuentra una cosa.
     if (ff && /^incontr/.test(w) && (!/^(?:un|una|un'|uno|il|la|l'|qualcosa)$/.test(a[i + 1] ?? "") || /encuentr\p{L}* (?:a|con) |encontr\p{L}* (?:a|con) /u.test(es))) continue;
     if (ff) { const good = [b, ...all].flat().find((x) => ff[3].test(x) && !a.includes(x))!, wrong = out.findIndex((o) => o.kind === "agr" && o.text.startsWith(`Concordancia: «${w}»`)); if (wrong >= 0) out.splice(wrong, 1); say("friend", `Falso amigo: «${w}» existe, pero es otra cosa (${ff[1]}). Aquí va «${good}».`, i, i, [good]); continue; }
@@ -789,6 +790,8 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (/^(?:è|era)$/.test(w) && next === "le" && HOUR.test(after) && b.includes("le") && b.some((x) => /^(?:sono|erano)$/.test(x))) say("hour", `Concordancia: la hora va en plural desde las dos: «${w === "è" ? "sono" : "erano"} le ${after}». Con «è» solo van «l'una», «mezzogiorno» y «mezzanotte».`, i, i, [w === "è" ? "sono" : "erano"]);
     if (/^(?:altro|altra)$/.test(w) && b[b.indexOf(w) + 1] === next && next && !DETS.has(a[i - 1] ?? "") && !/^(?:qualche|ogni|nessun\p{L}*|quest\p{L}*|quel\p{L}*|un\p{L}*|senza|quell['’]|un['’]|l['’]|\p{L}*['’])$/u.test(a[i - 1] ?? "") && b.some((x, j) => /^un(?:['’])?$/.test(x) && /^altr[oa]$/.test(b[j + 1] ?? "")) && !has(a[i - 1] ?? "", w)) say("article", `Falta el artículo: «otro» y «otra» llevan «un» en italiano: «${w === "altra" ? "un'altra" : "un altro"} ${next}».`, i, i, ["un", "un'"]);
   }
+  // Los más repetidos que quedaban sin nombre (docs/loop/ronda-24.md): solo donde ninguna regla de arriba dijo nada.
+  for (const t of frequentErrors(a, b, all, es)) if (!done.has(t.from) && !done.has(t.to)) say(t.kind, t.text, t.from, t.to, t.want);
 
   return out.some((x) => x.kind === "piace") && first ? out.filter((x) => first.test(x.text) || !same.some((r) => r.test(x.text))) : out;
 

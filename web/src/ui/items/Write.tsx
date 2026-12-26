@@ -114,16 +114,19 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     if (!(item.target_error_codes ?? []).some((c) => /SUBORDINAT|QUANDO_FUTURO/.test(c))) return undefined;
     return diagnose(said, ref, diag).find((c) => /detrás de «quando» no va/.test(c) || (/aquí va el infinitivo: «([^»]+)»/.test(c) && ref.toLowerCase().includes(`per ${/aquí va el infinitivo: «([^»]+)»/.exec(c)![1]}`)));
   };
-  const taughtSlip = (said: string) => {
+  // La misma frase se analiza varias veces al corregir y en cada pintado: se guarda el resultado mientras no cambie el ejercicio ni lo que se acepta.
+  const done = useMemo(() => new Map<string, unknown>(), [item, diag, card]);
+  const once = <T,>(name: string, f: (said: string) => T) => (said: string): T => { const k = `${name}|${said}`; if (!done.has(k)) done.set(k, f(said)); return done.get(k) as T; };
+  const taughtSlip = once("slip", (said) => {
     if (upsideDown(said)) return UPSIDE_DOWN;
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
     return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? afterSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? wideSlip(diagnose(said, closest(said, [item.accepted_it[0], ...accepted]), diag), item.target_error_codes, taughtWords, lacksLessonWord(said));
-  };
+  });
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
   /** «Ha tre.»: la palabra que no se sabía quedó fuera, y se daba por «otra versión» (docs/loop/ronda-23.md). */
   const skipped = (said: string) => leftOut(said, item.accepted_it, item.source_es, diag);
-  const known = (said: string) => !!lesson(said) || !!skipped(said) || detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isCertain);
+  const known = once("known", (said) => !!lesson(said) || !!skipped(said) || detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isCertain));
   /** Trae la forma de la lección y no le falta casi toda la frase («Grazie, tante» no es otra forma de decir «Solo estoy mirando, gracias»). */
   const enough = (said: string, right: string) => said.trim().split(/\s+/).length * 2 > right.trim().split(/\s+/).length;
   /** Tu frase se parece y la app no reconoce nada concreto que falle (ni siquiera una preposición o una palabra que falta): no puede afirmar que esté mal. */

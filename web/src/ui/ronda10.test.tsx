@@ -45,7 +45,7 @@ it.each([
 // Hallazgos del profesor (docs/loop/ronda-10-profesor.md).
 it("profesor G1: si solo la IA rechaza otra forma de decirlo, no se tacha y se puede aceptar", async () => {
   aiSaysWrong();
-  answer("Salgo a las cuatro.", "Vado via alle quattro.", { code: "ERR_DATE_ORARI" });
+  answer("Salgo a las cuatro.", "Alle quattro vado via da qui.", { code: "ERR_DATE_ORARI" });
   await screen.findByText("Tu versión es distinta");
   expect(await screen.findByRole("button", { name: /también es correcta/ })).toBeTruthy();
 });

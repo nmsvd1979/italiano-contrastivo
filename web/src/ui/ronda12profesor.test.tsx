@@ -65,7 +65,7 @@ describe("la prueba", () => {
     expect(ownNotes("Faccio la cena alle otto.")).toEqual([]);
     expect(diagnose("Faccio cena alle sette e un quarto.", "Io ceno alle sette e un quarto.")[0]).toContain("«Cenar» tiene verbo propio");
   });
-  it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u52", "¡La cena está lista!", "La cena è lista!", "«pronta»"], ["u43", "No tengo hambre.", "Non ho la fame.", "sin artículo"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
+  it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u52", "¡La cena está lista!", "La cena è lista!", "«pronta»"], ["u43", "No tengo hambre.", "Non ho la fame.", "se dice sin él"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
     "%s: cuenta, y nombra el error del resto (%s ← %s)", async (u, es, said, why) => { const r = await answer(u, es, said); expect(r.verdict).toBe("cuenta"); expect(r.text).toContain(why); });
 });
 

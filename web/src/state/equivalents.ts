@@ -1,4 +1,4 @@
-import { adjOf, conjugate, inflect, isVerbForm, nounOf, onlyVerb, verbForms } from "./lexicon";
+import { adjOf, conjugate, inflect, isInfinitive, isVerbForm, nounOf, onlyVerb, verbForms } from "./lexicon";
 /**
  * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
  * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
@@ -15,6 +15,8 @@ const TENS = ["", "", "venti", "trenta", "quaranta", "cinquanta", "sessanta", "s
 export const numberWord = (n: number): string => n < 20 ? UNITS[n] : n === 100 ? "cento" : n % 10 === 0 ? TENS[n / 10] : `${/^[18]$/.test(String(n % 10)) ? TENS[Math.floor(n / 10)].slice(0, -1) : TENS[Math.floor(n / 10)]}${n % 10 === 3 ? "tré" : UNITS[n % 10]}`;
 export const joinSpelling = (s: string): string =>
   s.replace(/(?<![\p{L}\d.,:])(\d{1,3})(?![\d\p{L}]|[.,:]\d)/gu, (m, d: string) => (+d >= 2 && +d <= 100 ? numberWord(+d) : m)).replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è")
+    .replace(/(?<!\p{L})([mts])['’](è|era)(?!\p{L})/giu, "$1i $2")   // «chi s'è sposato», «t'è piaciuta»
+    .replace(/(?<!\p{L})debbo(no)?(?!\p{L})/giu, (_m, more?: string) => (more ? "devono" : "devo"))   // «debbo» es otra forma de «devo», menos usada
     .replace(/(?<!\p{L})(men)u(?!['’\p{L}])/giu, "$1ù")   // «menu» y «menù» son la misma palabra (Treccani trae «menu»)
     .replace(/^(\s*)(d)ì(?=\s)/iu, "$1$2i'");   // «Dì la verità»: la orden de «dire» con acento es menos usada, no un error
 
@@ -376,9 +378,10 @@ export function equalTo(it: string, es: string): string[] {
 
 /** «Está cenando» también se dice en presente: «Ora cena». Antes unas frases lo aceptaban y otras no (docs/loop/ronda-12-profesor.md, menor 11). */
 const STARE_NOW = ["sto", "stai", "sta", "stiamo", "state", "stanno"];
+const OWN_PRESENT: Record<string, string[]> = { dicendo: ["dico", "dici", "dice", "diciamo", "dite", "dicono"], facendo: ["faccio", "fai", "fa", "facciamo", "fate", "fanno"] };
 export function presentOf(it: string, es: string): string | undefined {
   const m = /(?<!\p{L})(sto|stai|sta|stiamo|state|stanno)\s+(\p{L}+[ae]ndo)(?!\p{L})/iu.exec(it);
-  const verb = m && /(?<!\p{L})est(?:oy|ás|á|amos|áis|án)\s+\p{L}+ndo/iu.test(es) ? conjugate(m[2].toLowerCase(), `p${STARE_NOW.indexOf(m[1].toLowerCase())}`) : undefined;
+  const verb = m && /(?<!\p{L})est(?:oy|ás|á|amos|áis|án)\s+\p{L}+ndo/iu.test(es) ? OWN_PRESENT[m[2].toLowerCase()]?.[STARE_NOW.indexOf(m[1].toLowerCase())] ?? conjugate(m[2].toLowerCase(), `p${STARE_NOW.indexOf(m[1].toLowerCase())}`) : undefined;
   return m && verb ? it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + it.slice(m.index + m[0].length) : undefined;
 }
 /**
@@ -481,6 +484,50 @@ export function withQualche(it: string, es: string): string[] {
   const single = conjugate(verb[2].toLowerCase(), `${form.tense}2`);
   return single ? [`${m[1]}${word} ${one}${verb[1]}${single}${verb[3]}`] : [];
 }
+const FLIP: Record<string, string> = { o: "a", a: "o", i: "e", e: "i" };
+/** Verbos que hacen el pasado con «essere» y cambian con quien lo hace. No entran los que hablan de un suceso («è successo», «è piovuto»). */
+const GOES = "andat|venut|tornat|ritornat|arrivat|partit|uscit|entrat|rimast|restat|stat|nat|salit|sces|cadut|mort|cresciut|diventat|riuscit|scappat|piaciut";
+const WITH_BE = /^(?:andare|venire|tornare|ritornare|arrivare|partire|uscire|entrare|rimanere|restare|stare|salire|scendere|crescere|diventare|andarci|venirci|tornarci)$/;
+/** El español dice si es hombre o mujer, o hay alguien nombrado: entonces manda eso. */
+const SEX_ES = /(?<!\p{L})(?:él|ell[ao]s?|nosotr[ao]s|vosotr[ao]s|sol[ao]s?|junt[ao]s|mism[ao]s?|señor\p{L}*|chic[ao]s?|niñ[ao]s?|hombres?|mujer(?:es)?|papá|mamá|(?:cans|sent|ocup|cas|atasc|bloque|sorprend|enoj)[ai]d[ao]s?)(?!\p{L})/iu;
+const NO_ONE_BEFORE = /^(?:(?:io|non|ci|mi|si|vi|ne|me|se|ce|ieri|oggi|stamattina|stanotte|poi|già|perché|quando|dove|ma|e|forse|domenica|l['’]anno|la settimana|scors[oa]|anche)\s+)*$/iu;
+const AFTER_PAST = /^(?:a|ad|al|allo|alla|all['’].*|ai|agli|alle|in|nel|nello|nella|nell['’].*|nei|negli|nelle|di|del|della|dell['’].*|da|dal|dallo|dalla|dall['’].*|con|per|su|sul|sulla|tra|fra|fino|prima|dopo|ieri|oggi|stamattina|stanotte|sempre|spesso|molto|tanto|tardi|presto|subito|via|là|lì|qui|qua|bene|male|insieme|puntuale|puntuali|felice|felici|giovane|giovani|perché|quando|mentre|che|e|ma|tutt[oa])$/iu;
+/**
+ * «Llegué ayer» lo dice un hombre («sono arrivato») o una mujer («sono arrivata»): si el español no lo aclara, valen los dos. A quien no coincidía con
+ * la versión guardada se le decía «Terminación: «arrivato», no «arrivata»» (docs/loop/ronda-24.md). Con «è» y «sono» solo si no se nombra a nadie:
+ * de «è arrivato il treno» no sale «è arrivata il treno».
+ */
+export function eitherSex(it: string, es: string): string[] {
+  const m = new RegExp(`^(.*?)(?<!\\p{L})(sono|sei|è|siamo|siete)\\s+((?:(?:già|appena|sempre|mai|anche|più|proprio)\\s+)*)(\\p{L}{2,})([oaie])(?!\\p{L})(.*)$`, "isu").exec(it);
+  if (!m || SEX_ES.test(es) || /(?<!\p{L})(?:lui|lei|loro|chi|qualcuno|nessuno)(?!\p{L})/iu.test(m[1])) return [];
+  const [, before, be, mid, stem, end, after] = m, self = /(?<!\p{L})(?:mi|ti|ci|vi|si|me|te|ce|ve|se)(?:\s+(?:ne|lo|la|li|le))?\s+$/iu.test(before), next = /^\s+([\p{L}'’]+)/u.exec(after)?.[1].toLowerCase();
+  const plural = /^(?:siamo|siete)$/i.test(be) || (/^sono$/i.test(be) && /[ie]$/.test(end)), modal = /^(?:dovut|potut|volut)$/i.test(stem) && !!next && isInfinitive(next);
+  if (plural !== /[ie]/.test(end) || !(new RegExp(`^(?:${GOES})$`, "iu").test(stem) || modal || (self && adjOf(`${stem}o`.toLowerCase())?.kind === "P"))) return [];
+  if (self && /(?:lo|la|li|le)\s+$/iu.test(before)) return [];   // «me la sono mangiata»: el participio va con la cosa
+  const first = /^(?:sei|siamo|siete)$/i.test(be) || (/^sono$/i.test(be) && /(?<!\p{L})mi\s+$/iu.test(before)), thing = self && /^(?:il|lo|la|l['’].*|i|gli|le|un|una|uno)$/iu.test(next ?? "");
+  if (!first && !NO_ONE_BEFORE.test(before)) return [];
+  if (next && !modal && !AFTER_PAST.test(next) && !(adjOf(next) && !adjOf(next)!.g && !nounOf(next)) && !(first && thing) && !/^[^\p{L}]/u.test(after.trimStart())) return [];
+  if (/(?<!\p{L})(?:sono|sei|è|siamo|siete|era|ero)(?!\p{L})/iu.test(after)) return [];   // «mi sono alzato ed è uscito»: habría que cambiar los dos
+  return [`${before}${be} ${mid}${stem}${FLIP[end.toLowerCase()]}${after}`];
+}
+/**
+ * «Anna è dovuta tornare a casa» y «Anna ha dovuto tornare a casa»: con dovere, potere y volere delante de un verbo que va con «essere» valen los dos
+ * auxiliares. Se decía que «venire» va con «avere» (docs/loop/ronda-24.md).
+ */
+export function modalAux(it: string): string[] {
+  const HAVE = ["ho", "hai", "ha", "abbiamo", "avete", "hanno"], BE = ["sono", "sei", "è", "siamo", "siete", "sono"];
+  const m = /(?<!\p{L})(ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)\s+(dovut|potut|volut)([oaie])\s+(\p{L}+)(?!\p{L})/iu.exec(it);
+  if (!m || !WITH_BE.test(m[4].toLowerCase()) || /(?<!\p{L})(?:mi|ti|si|ci|vi|me|te|se|ce|ve|ne)\s+$/iu.test(it.slice(0, m.index))) return [];
+  const put = (aux: string, end: string) => it.slice(0, m.index) + capital(m[1], aux) + ` ${m[2]}${end} ${m[4]}` + it.slice(m.index + m[0].length), have = HAVE.indexOf(m[1].toLowerCase()), be = BE.indexOf(m[1].toLowerCase());
+  if (have >= 0) {
+    // «Mia moglie non è potuta venire»: con «essere» concuerda con quien lo hace. De un nombre propio no se sabe, y salía «Anna è dovuto tornare».
+    const who = it.slice(0, m.index).replace(/^.*[,;:]/u, ""), noun = who.match(/\p{L}+/gu)?.map((w) => nounOf(w.toLowerCase())?.g).find(Boolean);
+    const sex = /(?<!\p{L})lui(?!\p{L})/iu.test(who) ? "m" : /(?<!\p{L})lei(?!\p{L})/iu.test(who) ? "f" : noun;
+    if (!sex && !NO_ONE_BEFORE.test(who.trim() ? `${who.trim()} ` : "") && !/^(?:tu|noi|voi|loro)(?!\p{L})/iu.test(who.trim())) return [];
+    return (have > 2 ? ["i", "e"] : ["o", "a"]).filter((e) => !sex || /[oi]/.test(e) === (sex === "m")).map((e) => put(BE[have], e));
+  }
+  return [put(HAVE[be === 0 && /[ie]/.test(m[3]) ? 5 : be], "o")];
+}
 export function equivalents(it: string, es: string | undefined): string[] {
   const out = [it];
   if (!es) return out;
@@ -499,6 +546,9 @@ export function equivalents(it: string, es: string | undefined): string[] {
   for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es), ...withQualche(x, es));
   // «Posso aiutarti» = «ti posso aiutare»; «quest'orologio» = «questo orologio» (docs/loop/ronda-14.md, I).
   for (const x of [...out]) out.push(...climb(x), ...fullThis(x));
+  // Solo desde lo guardado: con las dos versiones ya puestas no hace falta más.
+  for (const x of [...out]) out.push(...eitherSex(x, es));
+  for (const x of [...out]) if (x === it) out.push(...modalAux(x));
   const usual = /^(È|Era|Sono) (generalmente|normalmente|probabilmente) (?=\p{Ll})/u.exec(it);   // «È generalmente difficile» = «Generalmente è difficile»
   if (usual) out.push(`${usual[2][0].toUpperCase()}${usual[2].slice(1)} ${usual[1].toLowerCase()} ${it.slice(usual[0].length)}`);
   for (let i = 0; i < out.length && out.length < MAX; i++) {
@@ -530,11 +580,13 @@ export function gapAccepts(text: string, answers: readonly string[], value: stri
   if (/^\s*\d+\s*$/.test(value) && !answers.some((a) => /\d/.test(a))) return false;   // si lo que falta es el número, se pide en palabras
   const mine = fill(value);
   // «Tu sei arrivato» en el hueco de «sei»: el sujeto se puede decir. Solo donde cabe, y si la persona es la del verbo (barrido de la ronda 19).
-  const own = /^(io|tu|noi|voi|loro)\s+((\p{L}+).*)$/iu.exec(value.trim()), before = text.split("___")[0];
-  if (own && es && /(?:^|(?<!\p{L})(?:perché|quando|che|e|ma|se|mentre)\s|,\s)$/iu.test(before) && !answers.some((a) => /^(?:io|tu|lui|lei|noi|voi|loro)\s/i.test(a)) && !(own[3].toLowerCase() === "sono" && !/(?<!\p{L})(?:yo|soy|estoy|fui|tuve|estuve)(?!\p{L})/iu.test(es))) {
-    const who = { io: 0, tu: 1, noi: 3, voi: 4, loro: 5 }[own[1].toLowerCase()];
-    const verb = own[3].toLowerCase(), short = [/^(?:ho|sono|sto)$/, /^(?:hai|sei|stai)$/, /^$/, /^(?:abbiamo|siamo|stiamo)$/, /^(?:avete|siete|state)$/, /^(?:hanno|stanno)$/][who!];
-    if ((short.test(verb) || verbForms(verb).some((v) => v.person === who && v.tense !== "s")) && gapAccepts(text, answers, own[2], es)) return true;
+  const own = /^(io|tu|lui|lei|noi|voi|loro)\s+((?:(?:non|mi|ti|si|ci|vi|ne|lo|la|li|le|gli)\s+)*(\p{L}+).*)$/iu.exec(value.trim()), before = text.split("___")[0];
+  if (own && es && /(?:^|(?<!\p{L})(?:perché|quando|che|e|ma|se|mentre)\s|[,.?!]\s)$/iu.test(before) && !answers.every((a) => /^(?:io|tu|lui|lei|noi|voi|loro)\s/i.test(a)) && !(own[3].toLowerCase() === "sono" && /^io$/i.test(own[1]) && !/(?<!\p{L})(?:yo|me|soy|estoy|fui|tuve|estuve)(?!\p{L})/iu.test(es))
+    && !(/^lui$/i.test(own[1]) && /(?<!\p{L})(?:ella|usted)(?!\p{L})/iu.test(es)) && !(/^lei$/i.test(own[1]) && /(?<!\p{L})él(?!\p{L})/iu.test(es))) {
+    const who = { io: 0, tu: 1, lui: 2, lei: 2, noi: 3, voi: 4, loro: 5 }[own[1].toLowerCase()]!;
+    const verb = own[3].toLowerCase(), short = [/^(?:ho|sono|sto|vado|devo|posso|voglio|so)$/, /^(?:hai|sei|stai|vai|devi|puoi|vuoi|sai)$/, /^(?:ha|è|sta|va|deve|può|vuole|sa)$/, /^(?:abbiamo|siamo|stiamo|\p{L}+iamo)$/u, /^(?:avete|siete|state|andate|dovete|potete|volete|sapete)$/, /^(?:hanno|sono|stanno|vanno|devono|possono|vogliono|sanno)$/];
+    const was = [/(?:[aei]vo|^ero)$/, /(?:[aei]vi|^eri)$/, /(?:[aei]va|^era)$/, /(?:vamo)$/, /(?:vate)$/, /(?:[aei]vano|^erano)$/];
+    if ((short[who].test(verb) || was[who].test(verb) || verbForms(verb).some((v) => v.person === who && v.tense !== "s")) && gapAccepts(text, answers, own[2], es)) return true;
   }
   return answers.some((a) => equivalents(text.replace("___", () => a.trim()), es).some((s) => normal(s) === mine));
 }

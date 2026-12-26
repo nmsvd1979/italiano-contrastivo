@@ -7,8 +7,9 @@
  * «concuerda en género y número», y era el trato. Una causa falsa enseña mal: ante la duda se dice qué va y qué no, sin porqué.
  */
 import { menteFix } from "./adverbs";
-import { closeness, closest, distance, EITHER_PERSON, formal, likeness, NEAR_ENOUGH, wordsOf } from "./equivalents";
+import { closeness, closest, distance, EITHER_PERSON, formal, likeness, modalAux, NEAR_ENOUGH, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
+import { REMOTE } from "./frequentErrors";
 import { BOTH_AUX, formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
 import { clearPerson, otherClitic } from "./otherPerson";
@@ -270,6 +271,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       // «Quando sono stati giovani», «è stato tardi»: «sono» ahí no es presente, es la mitad del pasado (docs/loop/ronda-23-profesor.md, I1).
       const past = x.inf === "essere" ? /^stat[oaie]$/ : x.inf === "avere" ? /^avut[oaie]$/ : undefined;
       if (x.tense === "presente" && y.tense === "imperfetto" && past?.test(at.mineNext ?? "")) return /(?<!\p{L})(?:era[ns]?|éramos|estaba\p{L}*|estábamos|había\p{L}*|tenía\p{L}*)(?!\p{L})/iu.test(ctx.es ?? "") ? `Tiempo verbal: «${w} ${at.mineNext}» es passato prossimo: algo que pasó y terminó. Aquí se dice cómo era todo en ese momento, y eso va en imperfetto: «${r}».` : `La respuesta de la app dice «${r}»: cómo eran las cosas. «${w} ${at.mineNext}» es algo que pasó y terminó.`;
+      // «Vorresti un caffè?» por «vuoi»: es lo mismo dicho con más cortesía, y se llamaba error (docs/loop/ronda-24.md).
+      if (x.tense === "condizionale" && y.tense === "presente" && /^(?:volere|potere)$/.test(y.inf)) return `La respuesta de la app dice «${r}». «${w}» es el condicional de «${y.inf}», más cortés.${UNSURE}`;
       if (x.tense !== y.tense) return `Tiempo verbal: «${w}» es ${TENSE_ES[x.tense]} de «${y.inf}»; aquí va ${TENSE_ES[y.tense]}: «${r}».`;
       // «Lasci un messaggio» por «lascia»: se dice qué es cada una, sin suponer si la frase cuenta algo o lo pide.
       if (!at.prev && maybeImperative(x, at) && maybeImperative(y, at) && x.person !== y.person) { const [tu, lui] = x.person === 1 ? [w, r] : [r, w]; if (/^(?:vai|fai|dai|stai)$/.test(tu)) return `Las dos son de «${y.inf}» (${y.es}): «${tu}» es de tú y también la orden a un amigo; «${lui}» es de él o ella. Aquí va «${r}».`; return `Las dos son de «${y.inf}» (${y.es}): «${lui}» es de él o ella y también la orden a un amigo (tú); «${tu}» es de tú y también la orden a usted (Lei). Aquí va «${r}».`; }
@@ -281,7 +284,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     // «Vengo a Kyoto» por «vado»: con la persona a la que se va («vengo con te») sí es «venire».
     if (hw?.some((x) => x.inf === "venire" && hr.some((y) => y.inf === "andare" && y.person === x.person)) && /(?<!\p{L})(?:voy|vas|va|vamos|van)(?!\p{L})/iu.test(ctx.es ?? "") && !/(?<!\p{L})(?:contigo|conmigo|consigo|ti|tu|tus|usted|ustedes)(?!\p{L})/iu.test(ctx.es ?? "")) return `Significado: «${w}» es de «venire» (venir). «Ir» es «andare»: «${r}».`;
     const aux = (h?: VerbHit[]) => h?.find((x) => x.inf === "essere" || x.inf === "avere")?.inf;
-    if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext && /^(?:dov|pot|vol)ut[oaie]$/.test(next) && isInfinitive(at.after ?? "")) return `Auxiliar: con «${next.replace(/ut[oaie]$/, "ere")}» manda el verbo que sigue: «${at.after}» va con «${aux(hr)}», así que es «${r} ${next} ${at.after}».`;
+    if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext && /^(?:dov|pot|vol)ut[oaie]$/.test(next) && isInfinitive(at.after ?? "")) return modalAux(`${r} ${next} ${at.after}`).length ? `La respuesta de la app dice «${r} ${next} ${at.after}». Con «${at.after}» valen «essere» y «avere».${ctx.tongue ? UNSURE : ""}` : `Auxiliar: con «${next.replace(/ut[oaie]$/, "ere")}» manda el verbo que sigue: «${at.after}» va con «${aux(hr)}», así que es «${r} ${next} ${at.after}».`;
     // «È cominciato a piovere» también se dice: estos verbos van con los dos (docs/loop/ronda-23-profesor.md, G1).
     if (next && aux(hw) && aux(hr) && aux(hw) !== aux(hr) && after && at.kinNext && BOTH_AUX.test(next)) return /^(?:cominciat|iniziat|finit|terminat|cambiat|passat|migliorat|aumentat|continuat)/.test(next) ? `Auxiliar: este verbo va con «essere» si algo empieza, acaba o cambia solo, y con «avere» si alguien lo hace. Aquí la respuesta de la app dice «${r} ${next}».` : `La respuesta de la app dice «${r} ${next}». Este verbo forma el pasado con los dos, «essere» y «avere», según el sentido.${ctx.tongue ? UNSURE : ""}`;
     if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext) return `Auxiliar: este verbo forma el pasado con «${aux(hr)}», no con «${aux(hw)}». Va «${r} ${next}».`;
@@ -316,7 +319,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   }
   if (stem >= 4 && w.replace(/h?[aeio]$/, "") === r.replace(/h?[aeio]$/, "")) return `Terminación: «${r}», no «${w}».`;   // matematiche / matematica, amichi / amici
   if (w === `e${r}` && /^s[^aeiouàèéìòù]/.test(r)) return `Ortografía: aquí no se pone «e» antes de «s» + consonante, como en español: «${r}», no «${w}».`;
-  if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && ctx.tongue?.(w) !== "it" && (w.slice(-1) === r.slice(-1) || /[áíóú]$/.test(w)) && distance(w.replace("ñ", "gn"), r) <= (r.length >= 8 ? 2 : 1)) { const why = menteFix(w); return `Ortografía: se escribe «${r}» (escribiste «${w}»).${why?.good === r ? ` ${why.why}` : ""}`; }
+  const pastForm = REMOTE.test(w) && adjOf(r)?.kind === "P";   // «comprammo» por «abbiamo comprato» es otro pasado, no una falta
+  if (r.length >= 5 && w[0] === r[0] && !hw && !pastForm && !ctx.gloss?.(w) && ctx.tongue?.(w) !== "it" && (w.slice(-1) === r.slice(-1) || /[áíóú]$/.test(w)) && distance(w.replace("ñ", "gn"), r) <= (r.length >= 8 ? 2 : 1)) { const why = menteFix(w); return `Ortografía: se escribe «${r}» (escribiste «${w}»).${why?.good === r ? ` ${why.why}` : ""}`; }
   return undefined;
 }
 /** Solo cambia una «h» detrás de «c» o «g». Si lo escrito es otra palabra italiana («cuochi» y «cuoci»), no se afirma nada. */
@@ -564,6 +568,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
   const explain = (g: Gap): Note => { const text = causeOf(g.del[0], g.ins[0], place(g), ctx);
     // «Qualche bravo psicologo» por «bravi psicologi»: con «qualche» el singular está bien (docs/loop/ronda-19.md).
     if (text && /^Terminación/.test(text) && a.slice(Math.max(0, g.i - 2), g.i).includes("qualche") && !b.includes("qualche")) return { text: `La respuesta de la app usa el plural, «${g.ins[0]}». Con «qualche» va el singular, como lo escribiste.`, maybe: g.del[0], of: g.del };
+    if (text && /^Terminación/.test(text) && a[g.i - 1] === "colore") return differs(g);   // «sono di colore marrone»: el color no cambia
     return !text ? differs(g) : /^(?:Verbo:|Preposición: la respuesta|La respuesta)/.test(text) ? { text, maybe: g.del[0], of: g.del } : { text, of: g.del }; };
 
   for (const h of hunks) {

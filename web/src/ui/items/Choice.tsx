@@ -20,6 +20,8 @@ const WHY: Record<string, string> = {
 
 /** Errores que lo son por su forma: la frase falsa no es italiano, se pueda o no traducir. */
 const FORM_KINDS = new Set(["l1_calque", "omission", "morphological", "hypercorrection"]);
+/** Aquí la frase falsa también es italiano, con otro sentido: «Ti manco tanto» es «me extrañas», «Noi chiamiamo Anna», «Non vorrà molto». Decide el español. */
+const SENSE_CODES = new Set(["ERR_MANCARE", "ERR_CHIAMARSI", "ERR_CLITIC_CI"]);
 
 export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correct: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null);
@@ -34,7 +36,7 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
   // Si todas las falsas son errores de forma («Vado a Londra» / «Vado in Londra»), la traducción no hace falta para decidir y a veces
   // delata la respuesta («Voy a Londres»): se muestra al responder, en la hoja. Si alguna falsa es italiano válido con otro sentido (otra palabra,
   // otro tiempo), el español es lo que decide y se muestra desde el principio.
-  const formOnly = item.options.every((o) => o.correct || FORM_KINDS.has(o.distractor_kind ?? ""));
+  const formOnly = !item.target_error_codes?.some((c) => SENSE_CODES.has(c)) && item.options.every((o) => o.correct || FORM_KINDS.has(o.distractor_kind ?? ""));
   const showEs = !!es && !formOnly;   // si se guardó por eso, sale en «Significa» de la hoja
   const chosen = answered ? item.options[picked] : null;
   return (

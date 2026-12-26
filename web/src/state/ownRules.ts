@@ -186,7 +186,7 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<!\\p{L})(\\p{Ll}+)(?=(\\s+)(\\p{Ll}+)(?![\\p{L}'’]))", "gu")) {
     const w = m[3], at = m.index + m[1].length + m[2].length;
     const n = pureNoun(m[1]), adj = adjOf(w);
-    if (!n?.n || adj?.kind !== "A" || FIXED.test(w) || DETS.has(w) || persons(w).length > 0 || isInfinitive(w) || /^(?:prim[ao]|dopo|fino|pure|dire|insieme|ros[ao]|blu|viola|dispari|pari|viv[oaie]|null[ao]|niente|spesso|poco|andata|divers[ei]|pers[eio])$/.test(w) || /(?<!\p{L})(?:a|ad|in|di|da|con|per|su|tra|fra)\s+$/iu.test(text.slice(0, m.index)) || (!EVERYDAY.test(w) && tagsOf(w).some((t) => !/^A/.test(t)))) continue;
+    if (!n?.n || adj?.kind !== "A" || FIXED.test(w) || DETS.has(w) || persons(w).length > 0 || isInfinitive(w) || /^(?:prim[ao]|dopo|fino|pure|dire|insieme|ros[ao]|blu|viola|dispari|pari|viv[oaie]|null[ao]|nessun[oa]|niente|spesso|poco|andata|divers[ei]|pers[eio])$/.test(w) || /(?<!\p{L})(?:a|ad|in|di|da|con|per|su|tra|fra)\s+$/iu.test(text.slice(0, m.index)) || (!EVERYDAY.test(w) && tagsOf(w).some((t) => !/^A/.test(t)))) continue;
     if ((!adj.g || adj.g === n.g) && (!adj.n || adj.n === n.n)) continue;
     const good = inflect(w, `A${n.g}${n.n}`);
     if (good && good !== w) add(at, w, good, `Va con «${m[1]}», que es ${KIND(n.g, n.n)}.`);

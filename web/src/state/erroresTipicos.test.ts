@@ -143,13 +143,15 @@ it("ninguna oración del paquete recibe un error, aunque se compare con sus otra
   // «Le he pedido que venga (a él…)» guarda también «le ho chiesto»: ahí la nota sobre «gli» es cierta.
   // «Mi svegliai» vale por «Me desperté», y es cierto que ese pasado es el de las novelas (ronda 14).
   // «Non riuscii a trovare…»: lo mismo con «riuscii» (ronda 19).
+  // «La respuesta de la app dice «ha parlato»…, «parlò» es el passato remoto»: cierto, y no dice que esté mal (ronda 24). Se mira aparte que de verdad lo sea.
   // «En quince minutos» puede ser «in» (lo que tarda) o «tra» (dentro de): la app guarda las dos (ronda 17).
   for (const s of pack.sentences.filter((x) => x.id !== "s_6141494" && x.id !== "s_5345809" && x.id !== "s_3564817" && x.id !== "s_1337135")) {
     const forms = [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])];
     for (const x of forms) {
       const others = forms.filter((y) => y !== x);
       const found = [...(others.length ? typicalErrors(x, closest(x, others), others, { ...tables, es: s.es }) : []).map((t) => t.text), ...diagnose(x, x, { ...tables, es: s.es, accepted: forms })];
-      if (found.length) bad.push(`${s.id} ${x} → ${found[0]}`);
+      const wrong = found.filter((t) => { const past = /«(\p{L}+)» es el passato remoto/u.exec(t)?.[1]; return !past || /^(?:così|può|però)$/iu.test(past); });
+      if (wrong.length) bad.push(`${s.id} ${x} → ${wrong[0]}`);
     }
   }
   expect(bad).toEqual([]);
