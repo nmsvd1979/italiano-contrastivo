@@ -1283,7 +1283,8 @@
       },
       {
         "answers": [
-          "i tuoi"
+          "i tuoi",
+          "i"
         ],
         "hint_es": "Haz tus tareas.",
         "id": "it_cloze_s_1084099_ERR_POSSESSIVE_ARTICLE",
@@ -2089,7 +2090,12 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tu stai lì."
+        "Tu stai lì.",
+        "Tu resti lì.",
+        "Tu rimani lì.",
+        "Rimani lì.",
+        "Resti lì.",
+        "Tu stai là."
       ],
       "id": "it_translate_s_2584087_ERR_PRESENT_IRREGULAR",
       "requires_server": false,
@@ -5157,6 +5163,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "per",
+            "te",
+            "ho",
+            "un",
+            "regalo"
+          ]
+        ],
         "answer": [
           "ho",
           "un",
@@ -5506,6 +5521,13 @@
       },
       {
         "alt_answers": [
+          [
+            "quando",
+            "dormo,",
+            "tutto",
+            "va",
+            "bene"
+          ],
           [
             "va",
             "tutto",
@@ -6168,7 +6190,8 @@
       },
       {
         "answers": [
-          "bel"
+          "bel",
+          "bellissimo"
         ],
         "hint_es": "Tienes un perro hermoso.",
         "id": "it_cloze_s_5651359_ERR_VOC_AGGETTIVI",
@@ -13808,7 +13831,8 @@
       "accepted_it": [
         "Ma le piace!",
         "Però le piace!",
-        "Ma gli piace!"
+        "Ma gli piace!",
+        "Ma a lui piace!"
       ],
       "id": "it_translate_s_5276996_ERR_CLITIC_DIRECT_INDIRECT",
       "requires_server": false,
