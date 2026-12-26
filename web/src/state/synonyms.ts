@@ -6,6 +6,7 @@
  * que otra lección enseña a distinguir (largo / lungo, burro, dirección…). Con artículo si la palabra es un sustantivo.
  */
 const SETS: Record<string, string[]> = {
+  quel: ["quello"], quei: ["quelli", "quegli"], quegli: ["quelli", "quei"],   // «aquellos», sin nada detrás, también es «quelli» (docs/loop/ronda-21-profesor.md, I2)
   film: ["la pellicola"], cuscino: ["il guanciale"], complimenti: ["congratulazioni", "felicitazioni"], prego: ["di niente", "di nulla"], arrivederci: ["arrivederla"], grazie: ["grazie mille", "mille grazie", "molte grazie"], scusi: ["mi scusi"], scusa: ["scusami"], buonasera: ["buon pomeriggio"],
   cellulare: ["il telefonino", "il telefono cellulare"], sacchetto: ["la busta"], foto: ["la fotografia"], fotografia: ["la foto"], gomma: ["la gomma da cancellare"], lingua: ["l'idioma"], arancione: ["arancio"],
   magro: ["snello"], magra: ["snella"], gentile: ["cortese"], errore: ["lo sbaglio"], bugia: ["la menzogna"], gioia: ["l'allegria"],

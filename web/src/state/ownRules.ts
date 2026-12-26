@@ -161,12 +161,12 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   };
   // «Questa zaino», «molte libri», «uno panino»: el determinante concuerda con lo que viene detrás.
   for (const m of all("(?<![\\p{L}'’])(\\p{L}+)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) {
-    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|del|al|dal|nel|sul|dei|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined) ?? (thing(m[1], w, m.index, m.index + m[0].length + /^\s+\p{L}+/u.exec(text.slice(m.index + m[0].length))![0].length) ? nounOf(w) : undefined) ?? thingAfter(m[1], det, w);
+    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|del|al|dal|nel|sul|dei|quest[oaie]|quel|quell[oae]|quei|quegli|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined) ?? (thing(m[1], w, m.index, m.index + m[0].length + /^\s+\p{L}+/u.exec(text.slice(m.index + m[0].length))![0].length) ? nounOf(w) : undefined) ?? (det?.set === "quel" ? (SURE_NOUN.test(w) || /^amic(?:o|a|i|he)$/.test(w) ? nounOf(w) : HE_THING.test(w) ? { g: "m" as const, n: "s" as const } : SHE_THING.test(w) ? { g: "f" as const, n: "s" as const } : undefined) : undefined) ?? thingAfter(m[1], det, w);
     if (!det?.g || !det.n || !n?.n || det.stem === "tutt" || (det.g === "m" && det.n === "s" && /^(?:molt|tant|poc|tropp|quant|altr)/.test(lower(m[1])))) continue;
     if (lower(m[1]) === "uno" && n.g === "m" && n.n === "s" && !/^(?:s[^aeiou]|z|gn|ps|pn|x|y|i[aeou])/.test(w)) { add(m.index, m[1], "un", "«Uno» solo va delante de s + consonante, z, gn o ps."); continue; }
     if (det.g === n.g && det.n === n.n) {
       // «Gli gatti», «lo armadio», «dello amico»: el artículo es del género bueno, pero no el que pide el sonido que sigue.
-      const right = det.set === "four" || /^(?:h|j|w|x|y|pn|ch(?:ef|alet|oc)|i[aeou]|[iu]$)/.test(w) || (det.set === "un" && n.g === "f") ? undefined : determiner(det, n.g, n.n, w);
+      const right = det.set === "four" || (det.set === "quel" && (n.g === "f" || w === "aspetto")) /* «quella informazione» vale sin apóstrofo; «per quello aspetto» es de «aspettare» */ || /^(?:h|j|w|x|y|pn|ch(?:ef|alet|oc)|i[aeou]|[iu]$)/.test(w) || (det.set === "un" && n.g === "f") ? undefined : determiner(det, n.g, n.n, w);
       if (right && right !== lower(m[1])) add(m.index, `${m[1]} ${w}`, /'$/.test(right) ? right + w : `${right} ${w}`, `Delante de «${w}» ${/^[aeiouàèéìòù]/.test(w) ? "(empieza por vocal)" : /^(?:s[^aeiou]|z|gn|ps)/.test(w) ? "(empieza por s + consonante, z, gn o ps)" : "(empieza por consonante simple)"} va «${right}».`);
       continue;
     }

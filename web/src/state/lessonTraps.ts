@@ -3,7 +3,9 @@
  * error» y ofrecía darlos por buenos, o contaban como acierto porque la palabra pedida estaba en la frase. Igual que en typicalErrors.ts, solo se
  * nombra lo que la respuesta aceptada confirma.
  */
+import { KIN } from "../writing/detect";
 import { adjOf, isInfinitive, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
+import { CITIES, COUNTRIES } from "./places";
 
 export type Trap = { kind: string; text: string; from: number; to: number; want: string[] };
 
@@ -21,6 +23,14 @@ const QUANT = /^(?:molt|tant|tropp)[oaie]$/, SURE_NOUN = /^(?:fame|sete|sonno|fr
 const join = (...ws: string[]) => ws.join(" ").replace(/' /g, "'");
 
 /** Una cosa, un animal o un nombre propio detrás de «al»: a quién va dirigido. */
+/** Alguien a quien se le da o se le dice algo: «a Marco», «a mia madre», «al gatto». «A volte», «a scuola» y «alle otto» no son nadie (docs/loop/ronda-21-profesor.md, G1). */
+const SOMEONE = /^(?:ragazz|amic|bambin|bimb|signor|professor|dottor|medic|maestr|colleg|vicin|client|camerier|uom[oi]|uomini|donn|gente|person|figli|cugin|nonn|student|insegnant|cap[oi]$|direttor|commess|poliziott|ospit|genitor|parent|fidanzat|mogli|marit|tutt[ie]$|lui$|lei$|loro$|gatt|can[ei]$)/;
+const someone = (a: readonly string[], k: number, es: string): boolean => {
+  const w = /^(?:mi|tu|su|nostr|vostr)[oaie]$|^(?:miei|tuoi|suoi)$/.test(a[k] ?? "") ? a[k + 1] ?? "" : a[k] ?? "", name = `${(w[0] ?? "").toUpperCase()}${w.slice(1)}`;
+  return w.length > 1 && (KIN.has(w) || SOMEONE.test(w) || (new RegExp(`(?<!\\p{L})a ${w}(?!\\p{L})`, "u").test(es) && (!nounOf(w)?.n || /^(?:marco|luca|rosa|andrea|franco|chiara|serena|marina|angela)$/.test(w)) && !CITIES.test(name) && !COUNTRIES.test(name)));   // un nombre propio está igual en la consigna: «a Marco»
+};
+/** A estos verbos se les dice a quién. A «vedere» o «chiamare», no. */
+const GIVES = /^(?:d(?:o|ai|à|iamo|ate|anno|avo|avi|ava|aremo|arò|arà|ic\p{L}+)|(?:scriv|telefon|parl|chied|rispond|regal|port|mand|compr|insegn|spieg|mostr|prest|raccont|serv|sembr|offr|cucin|prepar|present|augur|consigl|invi)\p{L}*)$/u;
 const nounOrName = (w = ""): boolean => !!nounOf(w) || (!isVerbForm(w) && !isInfinitive(w) && !adjOf(w) && w.length > 2);
 /** `a`: lo escrito; `b`: la respuesta más parecida; `all`: todas las aceptadas, en palabras; `es`: la consigna en minúsculas. */
 const BODY = /^(?:man[oi]|dent[ei]|capelli|facci[ae]|viso|testa|piedi?|occhi[o]?|bocca|gamb[ae]|bracci[ao]|collo|nas[oi]|orecchi[oe]?)$/;
@@ -133,8 +143,8 @@ export function lessonTraps(a: readonly string[], b: readonly string[], all: rea
     // «Anche me piace», «Susan piacciono i gatti»: falta la «a» de la persona.
     if (/^piac(?:e|ciono|eva|evano|erebbe)$/.test(w) && i > 0) { const k = a[i - 1] === "non" ? i - 2 : i - 1, who = a[k] ?? ""; if (who && !(k === 0 && /^(?:me|te)$/.test(who)) && a[k - 1] !== "a" && has("a", who, ...a.slice(k + 1, i + 1)) && !all.some((x) => x.some((y, j) => y === who && x[j - 1] !== "a" && x.slice(j + 1, j + 1 + i - k).join() === a.slice(k + 1, i + 1).join()))) say("piace", `Falta la «a»: lo que gusta, le gusta «a» alguien: «${/^(?:anche|neanche|nemmeno|solo)$/.test(a[k - 1] ?? "") ? `${a[k - 1]} ` : ""}a ${/^(?:me|te|lui|lei|noi|voi|loro)$/.test(who) ? who : who[0].toUpperCase() + who.slice(1)} ${w}».`, k, k, ["a"]); }
     // «Dagli un po' di carne al gatto»: la persona se dice una sola vez.
-    { const glued = /^(da|di|dà)(?:gli|lle)$/.exec(w)?.[1], alone = /^(?:gli|le)$/.test(w) && isVerb(next) && !nounOf(next) && !/^piac/.test(next), who = a.findIndex((x, k) => /^(?:a|ad|al|allo|alla|all'|ai|agli|alle)$/.test(x) && k !== i && has(x, a[k + 1] ?? "")); 
-      if ((glued || alone) && who >= 0 && !all.some((x) => x.some((y) => y === w)) && nounOrName(a[who + 1])) say("extra-clitic", `Sobra «${glued ? w.slice(-3).replace("lle", "le") : w}»: en italiano la persona se dice una sola vez: «${join(a[who], a[who + 1])}» ya dice a quién.${glued ? ` Aquí basta «${glued === "di" ? "di'" : "dai"}».` : ""}`, i, i, glued ? [glued === "di" ? "di'" : "dai", "da'", "dì"] : []); }
+    { const glued = /^(da|di|dà)(?:gli|lle)$/.exec(w)?.[1], alone = /^(?:gli|le)$/.test(w) && isVerb(next) && (!nounOf(next) || GIVES.test(next)) && !/^piac/.test(next), who = a.findIndex((x, k) => /^(?:a|ad|al|allo|alla|all'|ai|agli|alle)$/.test(x) && k !== i && has(x, a[k + 1] ?? "")); 
+      if ((glued || alone) && who >= 0 && !all.some((x) => x.some((y) => y === w)) && (glued || GIVES.test(next)) && someone(a, who + 1, es)) say("extra-clitic", `Sobra «${glued ? w.slice(-3).replace("lle", "le") : w}»: en italiano la persona se dice una sola vez: «${join(a[who], /^(?:mi|tu|su|nostr|vostr)[oaie]$|^(?:miei|tuoi|suoi)$/.test(a[who + 1]) ? `${a[who + 1]} ${a[who + 2]}` : a[who + 1])}» ya dice a quién.${glued ? ` Aquí basta «${glued === "di" ? "di'" : "dai"}».` : ""}`, i, i, glued ? [glued === "di" ? "di'" : "dai", "da'", "dì"] : []); }
     // «Io stava in montagna»
     if (w === "io") { const k = /^(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/.test(next) ? i + 2 : i + 1, v = a[k] ?? "", good = v === "era" ? "ero" : /^\p{L}+[aei]va$/u.test(v) && verbForms(v).some((x) => x.tense === "i") ? `${v.slice(0, -1)}o` : ""; if (good && !all.some((x) => x.includes(v))) say("imperf-io", `Conjugación: con «io», este pasado termina en «-o»: «io ${good}», no «io ${v}».${b.includes(good) || v !== "stava" || !b.includes("ero") ? "" : " Y para decir dónde estabas va «ero»."}`, k, k, [good, ...(b.includes("ero") && v === "stava" ? ["ero"] : [])]); }
     // «Sì, già vado!»: a quien te llama se le dice «arrivo».

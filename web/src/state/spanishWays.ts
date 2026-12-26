@@ -57,6 +57,10 @@ export function spanishWays({ a, b, es, say, at, anywhere, has }: WaysCtx): void
     const stuck = /^(?:mi|ti|ci|lo|la|gli)$/.test(w) && i === 0 ? b[0] : "";
     if (stuck && stuck.length > 4 && !anywhere(w) && (stuck.endsWith(w)) && nextIsSame(next, stuck, w)) say("imp-pron", `Pronombre: para pedirle algo a un amigo, el pronombre va detrás del verbo y pegado: «${stuck}», no «${w} ${next}».`, 0, 1, [stuck]);
     if (w === "buonanotte" && b.includes("buonasera")) say("conto", "Expresión: «buonanotte» se dice solo al despedirse, antes de ir a dormir. Al llegar, de noche también, es «buonasera».", i, i, ["buonasera"]);
+    // Y al revés, que es la confusión de la primera lección (docs/loop/ronda-21-disenador.md, menor 1).
+    if (w === "buonasera" && b.includes("buonanotte") && !anywhere(w)) say("conto", "Expresión: «buonasera» es para saludar, desde la tarde. Al despedirse de noche, para ir a dormir, es «buonanotte».", i, i, ["buonanotte"]);
+    if (w === "buongiorno" && b.includes("buonanotte") && !anywhere(w)) say("conto", "Expresión: «buongiorno» es para saludar de día. Al despedirse de noche, para ir a dormir, es «buonanotte».", i, i, ["buonanotte"]);
+    if (w === "buongiorno" && b.includes("buonasera") && !anywhere(w) && /noche|tarde/.test(es)) say("conto", "Expresión: «buongiorno» se dice de día. Desde media tarde y de noche, al saludar, es «buonasera».", i, i, ["buonasera"]);
     if (w === "notte" && a[i - 1] === "buona" && b.includes("buonasera")) say("conto", "Expresión: «buonanotte» se dice solo al despedirse, antes de ir a dormir. Al llegar, de noche también, es «buonasera».", i - 1, i, ["buonasera"]);
     // «Veniti qui!»: la forma de «voi» termina en «-te».
     if (/[aei]ti$/.test(w) && r === `${w.slice(0, -1)}e` && /\(ustedes\)|(?<!\p{L})(?:ustedes|vosotros)(?!\p{L})|(?:en|an|nse)(?!\p{L})/u.test(es) && !anywhere(w) && !a.some((x) => BE.includes(x)) && !b.some((x) => /^(?:siete|siamo|avete)$/.test(x))) say("voi-te", `Forma del verbo: con «voi» termina en «-te»: «${r}», no «${w}».`, i, i, [r]);

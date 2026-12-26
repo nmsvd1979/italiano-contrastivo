@@ -65,6 +65,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   /** Lo que la consigna pide usar, y si ya se te recordó o se corrigió por no llevarlo. */
   const asks = ASKED.find(([code, form]) => (item.target_error_codes ?? []).includes(code) && form.test(item.accepted_it[0]));
   const [reminded, setReminded] = useState<"" | "once" | "missed">("");
+  /** Práctica sin IA que consultar: si lo de la lección está bien y la app no reconoce ningún error, cuenta como en la prueba, en vez de una cruz roja a «comincia» por «inizia» (docs/loop/ronda-21-principiante.md, I2). */
+  const [lenient, setLenient] = useState(false);
   // «La camisa» → «camicia»: el artículo es lo que enseña la lección de palabras. Omitirlo daba «¡Correcto!» y ponerlo mal era un fallo, así que
   // convenía no ponerlo (docs/loop/ronda-20-principiante.md, I1). Se recuerda una vez, sin castigo; si vuelve a faltar, no cuenta.
   const wantsArticle = item.id.startsWith("word_") && ARTICLE.test(item.accepted_it[0]) && /^(?:el|la|los|las) /i.test(item.source_es);
@@ -147,7 +149,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
   /** La forma de la lección en la versión con la que se te compara («Gli piace» si no escribiste «Le piace»). */
   const formIn = (best: string) => targetIn(best, item.accepted_it[0], item.target);
-  const themeOk = !!run.theme && !fix && !spellingSlip(value, graded?.best ?? "", item.target_error_codes) && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
+  const themeOk = (!!run.theme || lenient) && !fix && !spellingSlip(value, graded?.best ?? "", item.target_error_codes) && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const graded_ = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !vetoed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
   /**
@@ -244,6 +246,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       if (!reminded) { setReminded("once"); return; }
       setReminded("missed"); setGraded({ result: "wrong", best: item.accepted_it[0], only: true }); return;
     }
+    let offline = !loadAi();
     if (g.result === "wrong" && judges) {
       setJudging(true);
       const said = value;
@@ -255,11 +258,12 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         setAi({ verdict });
         if (accepted) { run.onOverride?.(); setOverride(true); setGraded(g); }
         return accepted;
-      }, (e) => { if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return false; });
+      }, (e) => { if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return "sin-ia" as const; });
       const accepted = await Promise.race([opinion, new Promise<"tarda">((r) => setTimeout(() => r("tarda"), AI_WAIT_MS))]);
       if (!alive.current) return;
       setJudging(false);
       if (accepted === true) return;
+      offline = accepted === "sin-ia";
       if (accepted === "tarda") setAi({ busy: true });
     }
     // La forma de la lección está, la app no reconoce ningún error y no se pudo preguntar a la IA: no se dice «todavía no» de algo que puede estar
@@ -267,6 +271,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     // Lo mismo si se le preguntó a la IA y no contestó: la app no sabe si está mal, así que no lo afirma (docs/loop/ronda-06-profesor.md, I3).
     // Tampoco basta con que la IA vea un error: marcó 1 de cada 3 frases que estaban bien, y tachó «Ha un naso appuntito» (docs/loop/ronda-10-principiante.md, G1).
     const unsure = g.result === "wrong" && !fix && !known(value) && (showsTarget(value, g.best, formIn(g.best), item.target_error_codes) || (judges && noIdea(value, g.best)));
+    setLenient(!!unsure && offline && !budget);
     if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried && !unsure) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
   };

@@ -5,6 +5,7 @@
  * Cada aviso trae una sugerencia que deja la frase corregida al reemplazar el tramo; "" solo cuando hay que borrar (la «a» personal).
  */
 import { inflect, isItalian, nounOf, onlyVerb } from "../state/lexicon";
+import { PEOPLE } from "../state/places";
 import explanations from "./explanations.json";
 
 export type WritingError = {
@@ -28,6 +29,11 @@ const COUNTRIES = "Italia|Spagna|Francia|Germania|Cile|Argentina|Messico|Inghilt
 const PLACES = `(?:${CITIES}|${COUNTRIES})`;
 const POSS_KIN = "(?:mia|mio|tua|tuo|sua|suo|nostra|nostro|vostra|vostro)";
 const PEOPLE_VERBS = "[Vv]edo|[Vv]edi|[Vv]ede|[Cc]onosco|[Cc]onosci|[Cc]onosce|[Aa]mo|[Aa]mi|[Aa]ma|[Aa]spetto|[Aa]spetti|[Aa]spetta|[Cc]erco|[Cc]erchi|[Cc]erca|[Cc]hiamo|[Cc]hiami|[Cc]hiama";
+/** Las demás personas, el infinitivo y el pasado: «vado a vedere a mia nonna» (docs/loop/ronda-21-disenador.md, I1). Sin «invito», «aiuto», «saluto» ni «visita», que también son nombres. */
+const MORE_PEOPLE_VERBS = "(?:ved|conosc)(?:ere|iamo|ete|ono|evo|evi|eva|evamo|evate|evano)|(?:am|aspett|cerc|chiam|incontr|salut|invit|visit|aiut|ringrazi)(?:are|iamo|hiamo|ate|ano|avo|avi|ava|avamo|avate|avano)|incontr[oia]|visit[oi]|salut[a]|invita|aiuta|ringrazi[oa]?";
+const PAST_PEOPLE = "(?:visto|conosciuto|incontrato|chiamato|aspettato|cercato|salutato|invitato|ringraziato|aiutato|visitato|amato)";
+/** «Faccio vedere a Marco le foto» es enseñárselas y «ci vediamo a Natale» es una fecha: ahí la «a» está bien. */
+const NOT_PERSONAL = /(?:(?<!\p{L})(?:far|fare|faccio|fai|fa|facciamo|fate|fanno|fatto|farò|farai|farà|faremo|farete|faranno|facendo|facevo|faceva|farei|farebbe|lascio|lasciare|lascia|far(?:mi|ti|lo|la|gli|le|ci|vi|li)|ci|vi|si|mi|ti)|\p{L}+(?:arci|erci|irci|arsi|ersi))\s+$/iu;
 export const KIN = new Set(["padre", "madre", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "marito", "moglie", "cugino", "cugina", "nipote", "papà", "mamma", "famiglia", "genero", "nuora", "suocero", "suocera", "cognato", "cognata", "patrigno", "matrigna", "bisnonno", "bisnonna"]);
 /** Familiares escritos con una sola consonante: «nono», «mama», «fratelo» (docs/loop/ronda-11-profesor.md, G2). */
 export const KIN_ONE = new Map([...KIN].map((w) => [w.replace(/([^aeiou])\1/g, "$1"), w] as const).filter(([one, w]) => one !== w));
@@ -143,6 +149,8 @@ const RULES: Rule[] = [
   {
     code: "ERR_PERSONAL_A",
     run: (t) => all(new RegExp(`${B}(?:${PEOPLE_VERBS}|(?:[Hh]o|[Hh]ai|[Hh]a|[Aa]bbiamo|[Aa]vete|[Hh]anno)\\s+(?:visto|conosciuto|incontrato|chiamato|aspettato|cercato|salutato|invitato|ringraziato))\\s+(a)\\s+(?:(?=\\p{Lu})(?!${PLACES}${E})|(?=${POSS_KIN}\\s+(${L}+)))`, "dgu"), t)
+      .concat(all(new RegExp(`${B}(?:${MORE_PEOPLE_VERBS}|(?:ho|hai|ha|abbiamo|avete|hanno|aver)\\s+${PAST_PEOPLE})\\s+(a)\\s+(?:(?=${PEOPLE}${E})|(?=(?:${POSS_KIN})\\s+(${L}+)))`, "dgu"), t.replace(/(?:^|[.!?]\s+)\p{Lu}/gu, (x) => x.toLowerCase())).filter((m) => !NOT_PERSONAL.test(t.slice(0, m.index))))
+      .filter((m, i, ms) => ms.findIndex((x) => span(x, 1)[0] === span(m, 1)[0]) === i)
       .filter((m) => m[2] === undefined || KIN.has(m[2].toLowerCase()))
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1] + 1, suggestion: "" })),
   },

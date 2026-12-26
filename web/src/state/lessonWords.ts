@@ -3,7 +3,7 @@ import { synonymsOf } from "./synonyms";
 import { sameSense, shortGloss } from "./wordLesson";
 
 /** Cada palabra de una lección de vocabulario con su significado: las de su tabla («olla, sartén» ↔ «la pentola, la padella») y las de su lista. */
-export function lessonWords(unit: { codes: string[]; card?: { rows: readonly (readonly (string | null | undefined)[])[] }; words?: Unit["words"] }): Map<string, string[]> {
+export function lessonWords(unit: { codes: string[]; card?: { head?: readonly string[]; rows: readonly (readonly (string | null | undefined)[])[] }; words?: Unit["words"] }): Map<string, string[]> {
   const out = new Map<string, string[]>(), add = (it: string, es: string) => {
     const k = it.trim().toLowerCase().replace(/^(?:il|lo|la|i|gli|le|un|uno|una)\s+|^(?:l|un)'/, ""), g = es.trim();
     if (!/^\p{L}{3,}$/u.test(k) || !g) return;
@@ -12,8 +12,11 @@ export function lessonWords(unit: { codes: string[]; card?: { rows: readonly (re
   };
   if (!unit.codes[0]?.startsWith("ERR_VOC_")) return out;
   for (const w of unit.words ?? []) if (w.gloss) add(w.form, shortGloss(w.gloss));
-  for (const r of unit.card?.rows ?? []) {
-    const es = (r[0] ?? "").split(/,\s*/), it = (r[1] ?? "").split(/,\s*/);
+  // En la de los saludos, la primera columna dice cuándo («De día») y el significado va en la tercera (docs/loop/ronda-21-disenador.md, menor 2).
+  const head = unit.card?.head, at = Math.max(0, head?.indexOf("Significa") ?? 0);
+  const glossed = !head || at > 0 || /^(?:Español|Color|Para decir)$/.test(head[0]);   // «Para lavarte» o «Termina en -o» no son la traducción de nada
+  if (glossed) for (const r of unit.card?.rows ?? []) {
+    const es = (r[at] ?? "").split(/,\s*/), it = (r[1] ?? "").split(/,\s*/);
     if (es.length === it.length) it.forEach((x, i) => add(x, es[i]));
   }
   return out;

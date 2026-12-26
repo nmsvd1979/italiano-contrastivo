@@ -10,3 +10,5 @@ export const SPANISH_PLACES: Record<string, string> = {
   milán: "Milano", venecia: "Venezia", nápoles: "Napoli", turín: "Torino", bolonia: "Bologna", génova: "Genova", parís: "Parigi", berlín: "Berlino", moscú: "Mosca", viena: "Vienna", atenas: "Atene", lisboa: "Lisbona", bruselas: "Bruxelles", ginebra: "Ginevra", praga: "Praga", sicilia: "Sicilia", cerdeña: "Sardegna", florencia: "Firenze", sevilla: "Siviglia",
 };
 for (const [es, it] of Object.entries(SPANISH_PLACES)) if (es === it.toLowerCase()) delete SPANISH_PLACES[es];
+/** Nombres de persona frecuentes: «Vengo da un paese» empieza igual que «Maria da un libro», y ahí «da» está bien. */
+export const PEOPLE = "(?:Anna|Ana|Maria|Marta|Laura|Sofia|Giulia|Rosa|Paola|Carla|Sara|Elena|Francesca|Chiara|Lucia|Silvia|Monica|Claudia|Luisa|Daniela|Martina|Valentina|Roberta|Barbara|Angela|Teresa|Camila|Alessandra|Federica|Elisa|Giovanna|Cristina|Patrizia|Serena|Ilaria|Marina|Mary|Marco|Luca|Paolo|Giovanni|Mario|Luigi|Carlo|Andrea|Matteo|Francesco|Antonio|Giuseppe|Pietro|Davide|Stefano|Roberto|Alessandro|Lorenzo|Simone|Tom|Pedro|Juan|Luis|Carlos|Diego|Pablo|Camilla)";

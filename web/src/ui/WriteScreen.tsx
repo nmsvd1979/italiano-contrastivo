@@ -1,9 +1,8 @@
 import { useMemo, useState, type ReactNode } from "react";
 import type { ContentPack } from "../content/load";
-import type { WritingError } from "../writing/detect";
 import { loadDraft, ownTextProblem, PROBLEM_ES, saveDraft } from "../state/ownText";
 import type { Store } from "../state/store";
-import { extraSlips, reviewErrors } from "../state/ownNotes";
+import { extraSlips, reviewErrors, reviewSpots } from "../state/ownNotes";
 import { italianOf, tongueOf } from "./kit/RulesContext";
 import { loadAi } from "../state/ai";
 import { CorrectionPanel } from "./CorrectionPanel";
@@ -55,11 +54,11 @@ export function OwnText({ store, prompt_es, message, checklist, find, onChecked,
   const [draft] = useState(() => (draftKey ? loadDraft(draftKey) : null));
   const [text, setText] = useState(draft?.text ?? "");
   const problem = useMemo(() => (pack ? ownTextProblem(text, pack) : looksSpanish(text) ? "español" as const : null), [text, pack]);
-  const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: reviewErrors(draft.text, pack?.verbs) } : null));
+  const [checked, setChecked] = useState<{ text: string } | null>(() => (draft?.sent ? { text: draft.text } : null));
   const about = useMemo(() => (pack && "course" in pack && "lexemes" in pack ? { tongue: tongueOf(pack as ContentPack), italian: italianOf(pack as ContentPack) } : {}), [pack]);
-  const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs, about) : []), [checked, pack, about]);
+  const review = useMemo(() => (checked ? reviewSpots(checked.text, pack?.verbs, about) : []), [checked, pack, about]);
   const absent = checked && !problem ? (find ?? []).filter(([, re]) => !new RegExp(`(?<!\\p{L})(?:${re})(?!\\p{L})`, "iu").test(checked.text)).map(([name]) => name) : [];
-  const counts = !!onChecked && !!checked && wordCount(checked.text) >= minWords && !problem, slips = checked ? checked.errors.length + extra.length : 0;
+  const counts = !!onChecked && !!checked && wordCount(checked.text) >= minWords && !problem, slips = review.reduce((n, g) => n + Math.max(1, g.spots.length), 0);
   return (
     <section className="own-text">
       {message && (
@@ -77,7 +76,7 @@ export function OwnText({ store, prompt_es, message, checklist, find, onChecked,
       : <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que {loadAi() ? "toques «Corregir con IA» (va a tu intermediario de Cloudflare) o " : ""}lo copies para pedir una corrección.</p>}
       <label htmlFor="write-text">Tu texto en italiano</label>
       <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); if (draftKey) saveDraft(draftKey, { text: e.target.value }); setChecked(null); onReviewed?.(null); }} />
-      {!(exam && checked) && <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = reviewErrors(text, pack?.verbs); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length + extraSlips(text, pack?.verbs, about).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>}
+      {!(exam && checked) && <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { setChecked({ text }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: reviewErrors(text, pack?.verbs).length + extraSlips(text, pack?.verbs, about).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>}
       {(onChecked || onReviewed) && problem && <p role="status"><small>{PROBLEM_ES[problem]}</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {counts && <p className="note" role="status"><strong>Este paso queda hecho.</strong> {slips > 0 ? `Pero la app ve ${slips === 1 ? "un error" : `${slips} errores`}, y puede haber más que no reconoce: arréglalo${slips === 1 ? "" : "s"} arriba y vuelve a tocar «Revisar».` : "La app no comprueba si hiciste todo lo que pide la consigna: repásalo tú."}</p>}
@@ -85,20 +84,16 @@ export function OwnText({ store, prompt_es, message, checklist, find, onChecked,
       {checked && afterSent}
       {checked && (
         <section aria-live="polite" style={{ marginTop: 16 }}>
-          {checked.errors.length + extra.length === 0 ? (
+          {review.length === 0 ? (
             <p><strong>Revisión limitada: no te puedo decir si está bien.</strong> Solo busco los errores más típicos del español y en tu texto no vi ninguno de ellos. La gramática en general no la reviso: para eso {loadAi() ? "usa «Corregir con IA»" : "pide una corrección más abajo"}.</p>
           ) : (
-            <ul>
-              {checked.errors.map((e) => (
-                <li key={`${e.code}-${e.start}`}>
-                  <strong lang="it">«{e.found.trim()}»</strong>{e.suggestion ? <> → <strong lang="it">{e.suggestion}</strong></> : <> → bórralo</>}
-                  <p>{e.message}</p>
-                </li>
-              ))}
-              {extra.map((e) => (
-                <li key={e.note}>
-                  {e.found && <><strong lang="it">«{e.found}»</strong> → <strong lang="it">{e.good}</strong></>}
-                  <p>{e.found ? e.note.replace(/^Escribiste «[^»]*»: se dice «[^»]*»\. /, "") : e.note}</p>
+            <ul className="own-slips">
+              {review.map((g, i) => (
+                <li key={i}>
+                  {g.spots.map((s, k) => (
+                    <p key={k} lang="it" className="spot">«{s.before}<mark>{s.bad}</mark>{s.after}»{s.fixed !== undefined && <><br />→ <strong>{s.fixed}</strong></>}</p>
+                  ))}
+                  <p>{g.why}</p>
                 </li>
               ))}
             </ul>

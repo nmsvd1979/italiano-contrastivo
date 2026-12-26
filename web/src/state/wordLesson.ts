@@ -17,7 +17,7 @@ export type LessonStep =
   | { kind: "listen"; word: Word; options: string[] };   // solo la oyes: eliges cuál es
 
 /** Sin la aclaración entre paréntesis («largo = ancho (no es «largo»…)»): para opciones cortas. */
-export const shortGloss = (g: string): string => g.replace(/\s*\((?:no |eso ).*\)$/, "");
+export const shortGloss = (g: string): string => g.replace(/\s*\((?:no |eso |(?:di|a|in|da) [^):]+: ).*\)$/, "");
 
 /** Grupos de hasta `size` palabras; el último no queda con una o dos sueltas (se reparten). */
 export function lessonGroups(words: Word[], size = GROUP_SIZE): Word[][] {

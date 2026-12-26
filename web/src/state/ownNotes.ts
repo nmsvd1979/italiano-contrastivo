@@ -96,12 +96,38 @@ const patternSlips = (text: string, verbs?: VerbsDoc, codes?: readonly string[])
 /** El detector, sin lo que un patrón explica mejor: «in mia opinione» es «secondo me», no «nella mia opinione». */
 export const reviewErrors = (text: string, verbs?: VerbsDoc) => { const sure = [...patternSlips(text, verbs), ...findSlips(text, verbs, false).filter((s) => s.start !== undefined && /^(?:accanto|di fronte|davanti|intorno|di fianco)\s/iu.test(text.slice(s.start)))];   // «davanti di il» es «davanti al», no «davanti del»
   return detectErrors(text).filter((e) => !sure.some((s) => s.start! < e.end && e.start < s.end!)); };
-/** Lo mismo para la revisión de un texto propio: lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. */
-export const extraSlips = (text: string, verbs?: VerbsDoc, /** Con las palabras de la app se reconocen también las españolas («amigos»). */ about: OwnContext = {}): { note: string; found?: string; good?: string }[] => {
+/** Lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. Un mismo error en dos sitios sale dos veces. */
+const moreSlips = (text: string, verbs?: VerbsDoc, about: OwnContext = {}): Slip[] => {
   const seen = reviewErrors(text, verbs), out: Slip[] = [];
-  for (const s of [...patternSlips(text, verbs), ...freeSlips(text, verbs, about), ...findSlips(text, verbs, false), ...spanishWords(text, about, verbs)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
-  return out.map((s) => ({ note: s.note, found: s.start === undefined ? undefined : text.slice(s.start, s.end), good: s.good }));
+  for (const s of [...patternSlips(text, verbs), ...freeSlips(text, verbs, about), ...findSlips(text, verbs, false), ...spanishWords(text, about, verbs)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => (s.start === undefined || o.start === undefined ? o.note === s.note : s.start < o.end! && o.start < s.end!))) out.push(s);
+  return out;
 };
+/** Lo mismo para la revisión de un texto propio, con cada explicación una sola vez. */
+export const extraSlips = (text: string, verbs?: VerbsDoc, /** Con las palabras de la app se reconocen también las españolas («amigos»). */ about: OwnContext = {}): { note: string; found?: string; good?: string }[] =>
+  moreSlips(text, verbs, about).filter((s, i, all) => all.findIndex((o) => o.note === s.note) === i).map((s) => ({ note: s.note, found: s.start === undefined ? undefined : text.slice(s.start, s.end), good: s.good }));
+
+/** Un error dentro de su trozo de frase: lo de antes, lo que falla y lo de después, y el trozo ya corregido si se sabe. */
+export type Spot = { before: string; bad: string; after: string; fixed?: string };
+/** Con una sola palabra no se sabía cuál de las seis «a» del texto sobraba (docs/loop/ronda-21-disenador.md, I1): se muestra con las de al lado. */
+export function spotOf(text: string, start: number, end: number, good?: string): Spot {
+  while (/\s/.test(text[end - 1] ?? "") && end > start) end--;   // «a » → «a»: el espacio no se resalta
+  const before = /(?:[\p{L}\d'’-]+[ \t]+){0,2}[\p{L}\d'’-]*$/u.exec(text.slice(0, start))![0], after = /^[\p{L}\d'’-]*(?:[ \t]+[\p{L}\d'’-]+){0,2}/u.exec(text.slice(end))![0], bad = text.slice(start, end);
+  const fixed = good === undefined ? undefined : `${before}${good.trim()}${/['’]$/.test(good.trim()) || !good.trim() ? after.trimStart() : after}`.replace(/\s+/g, " ").trim();
+  return { before, bad, after, ...(fixed === undefined ? {} : { fixed }) };
+}
+/** Todo lo que la app ve en un texto propio, en el orden en que se escribió: cada explicación una vez, con todos los sitios donde pasa. */
+export function reviewSpots(text: string, verbs?: VerbsDoc, about: OwnContext = {}): { why: string; spots: Spot[] }[] {
+  const found = [
+    ...reviewErrors(text, verbs).map((e) => ({ why: e.message, start: e.start as number | undefined, end: e.end as number | undefined, good: e.suggestion as string | undefined })),
+    ...moreSlips(text, verbs, about).map((s) => ({ why: s.start === undefined ? s.note : s.note.replace(/^Escribiste «[^»]*»: se dice «[^»]*»\. /, ""), start: s.start, end: s.end, good: s.good })),
+  ].sort((a, b) => (a.start ?? 1e9) - (b.start ?? 1e9));
+  const out: { why: string; spots: Spot[] }[] = [];
+  for (const f of found) {
+    const group = out.find((g) => g.why === f.why) ?? (out.push({ why: f.why, spots: [] }), out.at(-1)!);
+    if (f.start !== undefined) group.spots.push(spotOf(text, f.start, f.end!, f.good));
+  }
+  return out;
+}
 /** El «No digas» de la tarjeta, copiado en el texto propio: lo que cambia entre las dos frases, con una palabra a cada lado. */
 export function trapFinder(trap?: { wrong: string; right: string } | null): (text: readonly string[]) => string | undefined {
   if (!trap) return () => undefined;
@@ -264,9 +290,11 @@ export function slipsIn(said: string, accepted: readonly string[], verbs?: Verbs
   // Y los de las reglas generales («non capo», «dame il numero», «no sentiamo»), solo si el arreglo es lo que dice una respuesta (menores 6 y 7).
   const patterns = general ? ownPatterns(said, { verbs }) : [];
   // «In mia opinione» es «secondo me»: el patrón lo explica mejor que «falta el artículo».
-  const found = findSlips(said, verbs).filter((s) => s.code !== "ERR_POSSESSIVE_ARTICLE" || !patterns.some((p) => s.start !== undefined && s.start < p.start + p.bad.length && p.start < s.end!)), more = !general ? [] : [...patterns, ...ownRules(said, verbs).filter((r) => !patterns.some((p) => p.start < r.start + r.bad.length && r.start < p.start + p.bad.length))].filter((r) => { const rest = said.slice(r.start + r.bad.length).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", before = said.slice(0, r.start).match(/[\p{L}'’]+\s+$/u)?.[0] ?? ""; return !found.some((s) => s.start !== undefined && s.start < r.start + r.bad.length && r.start < s.end!) && (has(wordsOf(r.good + rest)) || (!rest && has(wordsOf(before + r.good)))); })
+  const found = findSlips(said, verbs).filter((s) => s.code !== "ERR_POSSESSIVE_ARTICLE" || !patterns.some((p) => s.start !== undefined && s.start < p.start + p.bad.length && p.start < s.end!)), more = !general ? [] : [...patterns, ...ownRules(said, verbs).filter((r) => !patterns.some((p) => p.start < r.start + r.bad.length && r.start < p.start + p.bad.length))].filter((r) => { const rest = said.slice(r.start + r.bad.length).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", before = said.slice(0, r.start).match(/[\p{L}'’]+\s+$/u)?.[0] ?? ""; return !found.some((s) => s.start !== undefined && s.start < r.start + r.bad.length && r.start < s.end!) && (has(wordsOf(r.good + rest)) || (/^c['’]e?r?[èa]/iu.test(r.good) && has(wordsOf(r.good))) || (!rest && has(wordsOf(before + r.good)))); })
     .map((r): Slip => ({ note: `Escribiste «${pair(said, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
-  return [...found, ...more].map((s) => (theirs && s.good === "sto" ? { ...s, good: "stanno", note: s.note.replace("«sto»", "«stanno»").replace("sto parlando", "stanno parlando") } : s)).flatMap(({ note, start, end, good, code }) => {
+  // «Non lo piace»: decía «gli piace» y enseguida «aquí va «le», no «gli»» (docs/loop/ronda-21-profesor.md, I3). Con la respuesta a la vista, se dice la que lleva.
+  const whom = (s: Slip): Slip => { const g = /^(gli|le)( (?:piac|dispiac|telefon).*)$/iu.exec(s.good ?? ""), other = g && `${/^gli$/i.test(g[1]) ? "le" : "gli"}${g[2]}`; return !other || has(wordsOf(s.good!)) || !has(wordsOf(other)) ? s : { ...s, good: other, note: s.note.replace(`«${s.good}»`, `«${other}»`) }; };
+  return [...found, ...more].map(whom).map((s) => (theirs && s.good === "sto" ? { ...s, good: "stanno", note: s.note.replace("«sto»", "«stanno»").replace("sto parlando", "stanno parlando") } : s)).flatMap(({ note, start, end, good, code }) => {
     if (start === undefined || end === undefined || good === undefined || code === "ERR_CE_AGREEMENT") return [];   // «c'erano un castello»: con la respuesta a la vista, typicalErrors dice además si es uno o varios
     const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];
     if (!more.some((m) => m.note === note) && has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];

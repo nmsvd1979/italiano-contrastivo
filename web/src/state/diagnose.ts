@@ -198,7 +198,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     if (r === "l'" && /^(?:lo|la)$/.test(w) && /^(?:ho|hai|ha|abbiamo|avete|hanno|avev\p{L}+)$/u.test(next)) return `Pronombre: delante de «${next}», «lo» y «la» se escriben casi siempre «l'»: «l'${next}».`;
     if (r === "l'" && /^(?:il|lo|la)$/.test(w)) return `Artículo: delante de vocal, «il», «lo» y «la» se vuelven «l'»: «l'${next}».`;
     if (r === "gli") return `Artículo: en masculino plural, delante de ${/^[aeiouàèéìòù]/.test(next) ? "vocal" : "s + consonante, z, gn o ps"} va «gli»: «gli ${next}», no «${w}».`;
-    return `Artículo: delante de «${next}» va «${r}», no «${w}». Depende del género, del número y de cómo empieza la palabra.`;
+    return `Artículo: delante de «${next}» va «${r}», no «${w}». ${articleWhy(w, r, next)}`;
   }
   // Tras «accanto», «di fronte», «davanti»… va siempre «a»: esto se sabe sin preguntar a la IA (docs/loop/ronda-04-profesor.md, G1).
   if (after && PREPS.has(r) && PREPS.has(w) && prepBase(r) === "a" && prepBase(w) === "di" && /^(accanto|fronte|davanti|fianco|intorno|attorno|vicino)$/.test(prev ?? "") && !(prev === "fianco" && at.prev2 === "a"))
@@ -383,6 +383,14 @@ export function lessonError(said: string, { target, codes, trap, verbs }: Slip):
 /** Con el pronombre delante o pegado al infinitivo es la misma frase: «ti stavo per scrivere» = «stavo per scriverti». */
 const attached = (s: string): string => s.replace(new RegExp(`(?<!\\p{L})(${CLITIC})\\s+((?:\\p{L}+\\s+){1,3}?\\p{L}*[aeiu]r)e(?!\\p{L})`, "iu"), (_m, c: string, rest: string) => rest + c.toLowerCase());
 
+/** Cuál de las tres cosas falló: el número, el género o cómo empieza la palabra. Antes se nombraban siempre las tres (docs/loop/ronda-21-profesor.md, menor 3). */
+function articleWhy(w: string, r: string, next: string): string {
+  const many = (x: string) => /^(?:i|gli|le)$/.test(x), fem = (x: string) => /^(?:la|le|una|un')$/.test(x), masc = (x: string) => /^(?:il|lo|i|gli|un|uno)$/.test(x);
+  if (many(w) !== many(r)) return `Aquí hace falta el ${many(r) ? "plural" : "singular"}.`;
+  if (w === "un'") return "«Un'», con apóstrofo, va solo con femeninos que empiezan por vocal.";
+  if ((fem(w) && masc(r)) || (masc(w) && fem(r))) return `Aquí hace falta el ${fem(r) ? "femenino" : "masculino"}.`;
+  return /^(?:s[^aeiouàèéìòù]|z|gn|ps|x|y)/.test(next) ? "La palabra empieza por s + consonante, z, gn o ps." : /^[aeiouàèéìòù]/.test(next) ? "La palabra empieza por vocal." : "La palabra empieza por consonante simple.";
+}
 /** Una causa segura, un hecho (falta, sobra) o una diferencia que puede ser válida. De esta última se guardan las palabras, por si hay que resumirla. */
 type Note = { text: string; maybe?: string; /** Las palabras tuyas de las que habla. */ of?: string[] };
 

@@ -148,6 +148,8 @@ function lessonRow(plan: TodayPlan, day: DayProgress, pack: ContentPack, samples
   const touched = !unit || !studied.length || studied.some((id) => at(id) <= at(unit.view.unit.id)) || studied.length < (day.stepsDone ?? []).length;
   // Un día de solo prueba final no es «Lección ✓»: se dice lo que fue (docs/loop/ronda-17-disenador.md, menor 5).
   const only = (day.stepsDone ?? []).filter((k) => /^(?:u\d+|mod):/.test(k)), tests = only.length > 0 && only.every((k) => /^mod:\w+:cierre$/.test(k));
+  const entry = only.length > 0 && only.every((k) => /^mod:\w+:entrada$/.test(k));   // con solo la Entrada hecha tampoco (docs/loop/ronda-21-disenador.md, menor 3)
+  if (entry && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Entrada", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
   if (tests && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Prueba final", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
   if (spent > 0 && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Lección", subtitle: touched ? "Hecho hoy" : "Tu tiempo de lección de hoy ya está", minutes: min(spent), href, done: true };
   const fit: typeof steps = [];

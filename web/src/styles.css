@@ -695,6 +695,10 @@ ul.pareja button { flex: none; min-height: 44px; }
 .feedback .fb-icon { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 16px; font-weight: 800; line-height: 1; color: var(--bg); }
 .feedback[data-state="wrong"] .fb-icon { background: var(--bad); }
 .feedback[data-state="correct"] .fb-icon { background: var(--ok); color: var(--bg); }
+/* «Tu versión es distinta»: la app no sabe que esté mal, así que no lleva el color del error. */
+.feedback[data-unsure] { border-color: var(--mark); }
+.feedback[data-unsure] .head { color: var(--ink); }
+.feedback[data-unsure] .fb-icon { background: var(--mark); color: var(--on-mark); }
 .feedback dl.cmp { padding: var(--sp3); border-radius: var(--r-s, 12px); background: color-mix(in srgb, var(--bad) 7%, var(--card)); }
 .feedback dl.cmp dd.answer { color: var(--ink); }
 .feedback .fb-es { display: flex; gap: var(--sp2); align-items: baseline; padding: var(--sp2) var(--sp3); border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); font-size: var(--t-sm); line-height: 1.4; }
@@ -1063,6 +1067,9 @@ main.center section[aria-label="Lo que más fallaste"] { width: 100%; text-align
 /* Ronda 14: «Volver» no va pegado al botón principal; lo propio de un texto entregado se lee como una sola hoja, no como tarjetas dentro de tarjetas. */
 .back { margin-top: var(--sp6); }
 .own-text section { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: var(--sp4) 0 0; margin: var(--sp4) 0 0; }
+.own-slips { padding-left: 0; list-style: none; }
+.own-slips li + li { border-top: 1px solid var(--line); margin-top: var(--sp3); padding-top: var(--sp3); }
+.own-slips .spot { margin: 0 0 var(--sp2); }
 .own-text details.ficha { margin-top: var(--sp4); }
 .own-text details.ficha section:first-of-type { border-top: 0; margin-top: 0; }
 .rubric .time button { min-height: 48px; }

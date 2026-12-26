@@ -371,8 +371,8 @@ describe("WriteScreen", () => {
     const box = screen.getByLabelText("Tu texto en italiano");
     fireEvent.change(box, { target: { value: "Ho andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
-    expect(screen.getByText("«Ho andato»")).toBeTruthy();
-    expect(screen.getByText("Sono andato")).toBeTruthy();
+    expect(document.querySelector(".own-slips mark")!.textContent).toBe("Ho andato");   // el error, dentro de su frase (docs/loop/ronda-21-disenador.md, I1)
+    expect(screen.getByText("Sono andato a casa")).toBeTruthy();
     expect(screen.getByText(/ir, venir, quedarse o cambiar/)).toBeTruthy();
     fireEvent.change(box, { target: { value: "Sono andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));

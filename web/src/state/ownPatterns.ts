@@ -1,7 +1,8 @@
 import { KIN } from "../writing/detect";
+import { EITHER_PERSON } from "./equivalents";
 import { adjOf, conjugate, inflect, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
 import { NOT_SURE, type Rule } from "./ownRules";
-import { CITY_NAMES } from "./places";
+import { CITY_NAMES, PEOPLE } from "./places";
 import { spanishInfinitive } from "./spanish";
 import { formsOf, type AnyTense, type VerbsDoc } from "./verbs";
 import { verbIndex } from "./verbForms";
@@ -34,8 +35,6 @@ const GAMES = "(?:calcio|tennis|pallavolo|basket|pallacanestro|carte|scacchi|gol
 const NATIONS = /^(?:italian|spagnol|cilen|argentin|messican|colombian|peruvian|american|ingles|frances|tedesc|russ|cines|giappones|portoghes|brasilian|venezuelan|ecuadorian|bolivian|uruguaian|cuban|grec|svizzer|arab)(?:h?[oaie])$/i;
 const DATES = /^(?:Lunedì|Martedì|Mercoledì|Giovedì|Venerdì|Sabato|Gennaio|Febbraio|Marzo|Aprile|Maggio|Giugno|Luglio|Agosto|Settembre|Ottobre|Novembre|Dicembre)$/;
 
-/** Nombres de persona frecuentes: «Vengo da un paese» empieza igual que «Maria da un libro», y ahí «da» está bien. */
-const PEOPLE = "(?:Anna|Ana|Maria|Marta|Laura|Sofia|Giulia|Rosa|Paola|Carla|Sara|Elena|Francesca|Chiara|Lucia|Silvia|Monica|Claudia|Luisa|Daniela|Martina|Valentina|Roberta|Barbara|Angela|Teresa|Camila|Alessandra|Federica|Elisa|Giovanna|Cristina|Patrizia|Serena|Ilaria|Marina|Mary|Marco|Luca|Paolo|Giovanni|Mario|Luigi|Carlo|Andrea|Matteo|Francesco|Antonio|Giuseppe|Pietro|Davide|Stefano|Roberto|Alessandro|Lorenzo|Simone|Tom|Pedro|Juan|Luis|Carlos|Diego|Pablo|Camilla)";
 const DA = "«Da» es la preposición («vengo da Roma»); el verbo «dare» lleva acento: «lui dà».";
 /** Cosas de todos los días: delante de ellas, «mi», «tu» y «su» sueltos son el posesivo español. Con otras («mi porti», «tu cosa») no se afirma. */
 const COMMON = /^(?:cas|cos'|libr|gatt|can|zain|bors|macchin|cellular|camer|stanz|amic|indirizz|numer|compleann|paes|scuol|uffici|nom|cognom|vestit|scarp|camici|giacc|chiav|orologi|biciclett|citt|quartier|colleg|professor|dottor|appartament|computer|valigi|bigliett|passaport|sold|ragazz)[oaieà]?h?[ei]?$|^(?:lavoro|telefono|famiglia)$/;
@@ -132,6 +131,8 @@ function findPatterns(text: string, { verbs, codes = [] }: PatternCtx): Rule[] {
   const inf = (w: string) => isInfinitive(lower(w)) && !/^(?:altare|mare|cuore|amore|fiore|sapore|colore)$/i.test(w);
   on(`${B}(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:avuto|tenuto)\\s+che(?=\\s+${INF}${E})`, (m) => (inf(m[2]) ? `${m[1]} dovuto` : undefined), "«Tuve que» es «ho dovuto»: «avere che» no existe.");
   on(`(?<!(?<!\\p{L})(?:cosa|cos['’]|niente|nulla|altro|quello)\\s)${B}(${Object.keys(MUST).join("|")})\\s+che(?=\\s+${INF}${E})`, (m) => (inf(m[2]) ? (/^ha$/i.test(m[1]) && /(?:^|[.!?]\s*)$/.test(before(m)) ? "bisogna" : MUST[lower(m[1])]) : undefined), (m) => (/^ha$/i.test(m[1]) ? "«Hay que» es «bisogna», y «tiene que», «deve»." : "«Tener que» es «dovere»: «avere che» no existe."));
+  // «Ci era un gatto», «ci è latte?»: delante de una cosa se juntan. «Ci è piaciuto» y «ci era vicino» no (docs/loop/ronda-21-profesor.md, G2).
+  on(`(?<![\\p{L}'’]|(?<!\\p{L})(?:me|te|se|ve|glie)\\s)ci\\s+(è|era|erano)(?=\\s+(\\p{L}+))`, (m) => { const w = lower(m[2]); return /^(?:un|una|uno|il|lo|la|i|gli|le|del|dello|della|dei|degli|delle|due|tre|molt[oaie]|tant[oaie]|qualcosa|qualcuno)$/.test(w) ? (lower(m[1]) === "è" && /^(?:un|una|uno|molt[oa]|tant[oa]|il|la)$/.test(w) ? undefined : `c'${lower(m[1])}`) : noun(w) && !adjOf(w) && !hits(w).length ? `c'${lower(m[1])}` : undefined; }, "«Hay» y «había» se escriben juntos: «c'è», «c'era», «c'erano».");
   on(`${B}(?:hay\\s+que|c['’]è\\s+(?:che|da)|ci\\s+è\\s+che)(?=\\s+${INF}${E})`, (m) => (inf(m[1]) && !/da$/i.test(m[0]) ? "bisogna" : undefined), "«Hay que» no se dice con «c'è»: es «bisogna» + infinitivo.");
   on(`${B}bisogna\\s+(?:di|che|a)(?=\\s+${INF}${E})`, (m) => (inf(m[1]) ? "bisogna" : undefined), "«Bisogna» va pegado al infinitivo, sin nada en medio: «bisogna prenotare».");
   on(`(?<=^|[.!?,]\\s*|(?<!\\p{L})(?:e|ma|non|poi)\\s)bisogno(?=\\s+${INF}${E})`, (m) => (inf(m[1]) ? "bisogna" : undefined), "«Hay que» es «bisogna»; «bisogno» va en «ho bisogno di».");
@@ -232,6 +233,9 @@ function findPatterns(text: string, { verbs, codes = [] }: PatternCtx): Rule[] {
     if (p === "vicino" && /^\s*casa/i.test(after(m)) && /(?:un|mio|tuo|il)\s+$/i.test(before(m))) return undefined;
     return `${word} ${a}`;
   }, "Estas expresiones de lugar piden «a»: «vicino a», «accanto a», «di fronte a», «in fondo a».");
+  // «Al lato c'è un supermercato», «vive al mio lato» (docs/loop/ronda-21-principiante.md, I1).
+  on(`${B}al\\s+lato(?=\\s*(?:[.,;!?]|$)|\\s+(?:c['’]è|ci\\s+sono|e)${E})`, "accanto", "«Al lado», sin decir de qué, es «accanto»: «accanto c'è un bar».");
+  on(`${B}al\\s+(?:lato\\s+)?(mio|tuo|suo|nostro|vostro)\\s+lato${E}|${B}al\\s+lato\\s+(mio|tuo|suo|nostro|vostro)${E}`, (m) => `accanto a ${({ mio: "me", tuo: "te", suo: "lui", nostro: "noi", vostro: "voi" } as Record<string, string>)[lower(m[1] ?? m[2])]}`, "«A mi lado» es «accanto a me» o «di fianco a me».");
   on(`(?<!(?<!\\p{L})(?:di|al|per)\\s+)${B}(sotto|sopra)\\s+(della|del|dello|dei|delle|degli|dell['’])(?!\\p{L})(?!\\s+(?:calzini|vestiti|fogli|libri|giornali|cuscini|coperte|sassi|foglie|carte)${E})`, (m) => `${m[1]} ${({ della: "la", del: "il", dello: "lo", dei: "i", delle: "le", degli: "gli", "dell'": "l'" } as Record<string, string>)[lower(m[2]).replace("’", "'")]}`, "«Sotto» y «sopra» van sin «di»: «sotto la sedia».");
   on(`(?<=${B}nat[oaie]\\s+)in(?=\\s+\\d{4})`, "nel", "Con el año va «nel»: «nel 1998».");
   on(`(?<=${B}(?:abit\\p{L}+|viv\\p{L}+|è|sono)\\s+)(?:in|nel)\\s+((?:primo|secondo|terzo|quarto|quinto|ultimo)\\s+piano)${E}`, (m) => `al ${m[1]}`, "El piso va con «al»: «al secondo piano».");
@@ -321,8 +325,9 @@ function findPatterns(text: string, { verbs, codes = [] }: PatternCtx): Rule[] {
   on(`${B}(la|una|il|un)\\s+(mi|tu|su)([oa])\\s+(?=(\\p{L}+))`, (m) => { const n = noun(m[4]); return !n || n.n !== "s" || adjOf(lower(m[4])) || (n.g === "f") === /a/i.test(m[3]) ? undefined : `${n.g === "f" ? (/^u/i.test(m[1]) ? "una" : "la") : /^u/i.test(m[1]) ? "un" : "il"} ${m[2]}${n.g === "f" ? "a" : "o"} `; }, "El artículo y el posesivo llevan el género de la cosa.");
   on(`(?<=${B}(?:dai|dammi|lascia|lasciami|scrivi|scrivimi|manda)\\s+)(tuo|tua)\\s+(?=(\\p{L}+))`, (m) => (isKin(m[2]) || !noun(m[2]) ? undefined : `${/a$/i.test(m[1]) ? "la" : "il"} ${m[1]} `), "Delante de «mio», «tuo», «suo» va el artículo.");
   on(`${B}quelli\\s+(?=(\\p{L}+))`, (m) => { const n = noun(m[1]); return n?.n === "p" && n.g === "m" && !(adjOf(lower(m[1])) && !/^(?:amici)$/i.test(m[1])) && (!hits(m[1]).length || /^(?:libri|gatti|giorni|tavoli|quaderni)$/i.test(m[1])) ? (/^(?:s[^aeiou]|z|gn|ps|[aeiou])/i.test(m[1]) ? "quegli " : "quei ") : undefined; }, "«Quelli» va solo, sin nombre detrás. Delante de la cosa es «quei», y «quegli» ante vocal, s + consonante o z.");
+  on(`${B}que(i|gli)\\s+(?=(sono|erano|saranno|hanno)${E})`, "quelli ", "«Quei» y «quegli» van delante de un nombre («quei libri»). Solos son «quelli».");
   // --- Artículo «un» y sus formas, y la hora.
-  on(`${B}un['’]\\s?(?=(\\p{L}+))`, (m) => { const n = noun(m[1]); return n?.g === "m" && n.n !== "p" && !adjOf(lower(m[1])) ? (/^(?:s[^aeiou]|z|gn|ps)/i.test(m[1]) ? "uno " : "un ") : undefined; }, "«Un'», con apóstrofo, es solo para el femenino: «un amico», «un'amica».");
+  on(`${B}un['’]\\s?(?=(\\p{L}+))`, (m) => { const n = noun(m[1]); return !EITHER_PERSON.test(lower(m[1])) && ((n?.g === "m" && n.n !== "p" && !adjOf(lower(m[1]))) || (adjOf(lower(m[1]))?.g === "m" && adjOf(lower(m[1]))?.n === "s" && n?.g !== "f")) ? (/^(?:s[^aeiou]|z|gn|ps)/i.test(m[1]) ? "uno " : "un ") : undefined; }, "«Un'», con apóstrofo, es solo para el femenino: «un amico», «un'amica».");
   on(`${B}una\\s+(?=(?:amica|altra|ora|idea|isola|arancia|aranciata|insalata|email|agenda|uscita|entrata)${E})`, "un'", "Delante de vocal, «una» se apostrofa: «un'amica».");
   on(`(?<=${B}(?:Le|le|delle|mie|due|tre|queste)\\s+chiavi[?,.!]?\\s*)li(?=\\s+(?:ho|hai|ha|abbiamo|avete|hanno)\\s)`, "le", "«Le chiavi» es femenino: «le ho messe».");
   on(`${B}un\\s+(?=(altra|amica|ora|idea|insalata|arancia|aranciata|acqua|isola|estate|uscita|entrata|agenda|azienda|email|app)${E})`, "un'", "En femenino, delante de vocal, «un'» lleva apóstrofo.");

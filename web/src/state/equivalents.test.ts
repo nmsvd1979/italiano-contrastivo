@@ -52,7 +52,7 @@ describe("las reglas dependen del español y del lugar", () => {
   it("no toca lo que no equivale: sino, vocativo, una hora, tanto… cuanto", () => {
     expect(equivalents("Lui non è alto, ma basso.", "Él no es alto, sino bajo.")).toHaveLength(1);
     expect(equivalents("Prego, dottore, si accomodi.", "Pase, doctor. (usted)")).toHaveLength(1);
-    expect(equivalents("Torno fra un'ora.", "Vuelvo en una hora.")).toEqual(["Torno fra un'ora.", "Torno tra un'ora."]);
+    expect(equivalents("Torno fra un'ora.", "Vuelvo en una hora.")).toEqual(["Torno fra un'ora.", "Torno tra un'ora.", "Ritorno fra un'ora.", "Ritorno tra un'ora."]);   // «ora» de hora nunca pasa a «adesso»
     expect(equivalents("Perché non prendiamo un taxi?", "¿Por qué no tomamos un taxi?")).toHaveLength(1);   // propuesta, no pregunta
   });
   it("sin español (de oído) solo vale lo que se oyó", () => {

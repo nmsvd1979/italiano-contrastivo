@@ -169,11 +169,11 @@ describe("si la IA no responde, no se dice «todavía no» de algo que puede est
     fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: text } });
     fireEvent.click(screen.getByText("Comprobar"));
   };
-  it("otro orden con la forma de la lección: se muestra la diferencia y se puede aceptar", async () => {
+  it("otro orden con la forma de la lección: cuenta y se muestra la diferencia (docs/loop/ronda-21-principiante.md, I2)", async () => {
     await write("Per favore, guardate davanti a voi.");
-    expect(await screen.findByText("Tu versión es distinta")).toBeTruthy();
+    expect(await screen.findByText("Lo de la lección está bien")).toBeTruthy();
     expect(screen.queryByText(/Todavía no/)).toBeNull();
-    expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
+    expect(document.body.textContent).toContain("Cuenta como acierto");
   });
   it("con el error de la lección sigue dando una pista", async () => {
     await write("Guardate davanti di voi, per favore.");

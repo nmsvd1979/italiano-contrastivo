@@ -57,7 +57,11 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const foldAnalysis = !ok && !!analysis && causes.length > 0 && isCertain(causes[0]);   // sin causa segura, lo de la IA explica mejor y va a la vista
   const vague = !ok && !!analysis && causes.length > 0 && !foldAnalysis;
   // «Cosa ne pensi?» por «Qual è la tua opinione?»: es otra frase y puede valer; la app no sabe que sea un error (docs/loop/ronda-19.md).
-  const otherSentence = causes.length === 1 && /^Tu respuesta no se parece/.test(causes[0]);
+  /** Todo lo que se dice es que la app no sabe si vale: no se titula «No es así» (docs/loop/ronda-21-principiante.md, I2). */
+  const unknown = !ok && causes.length > 0 && causes.every((c) => /La app no sabe si lo tuyo también vale\.$|^La respuesta de la app lleva/.test(c));
+  const long = (t: unknown) => (typeof t === "string" ? t.trim().split(/\s+/).length : 0);
+  const otherVersion = !ok && !mine && !partial && !title && (soft || (unknown && Math.abs(long(said) - long(target)) <= 2));   // ni acierto ni error seguro: signo y color neutros (docs/loop/ronda-21-disenador.md, menor 5)
+  const otherSentence = unknown || (causes.length === 1 && /^Tu respuesta no se parece/.test(causes[0]));
   const reasons = !ok && (foldAnalysis || causes.length > 1 || (causes.length > 0 && !!(why || rule)) || (!!card && !!rule) || (askAi && !!(causes.length || rule || why)));
   const folded = reasons && !noRule || (noRule && causes.length > 1);
   const ficha = !ok && run.fichaHref ? <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a> : null;   // sin nada que explicar no se esconde tras «¿Por qué?»
@@ -67,9 +71,9 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const head = useRef<HTMLParagraphElement>(null);
   useEffect(() => { head.current?.focus({ preventScroll: true }); }, []);
   return (
-    <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
+    <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"} data-unsure={otherVersion || undefined}>
       <div>
-        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
+        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : otherVersion ? "≠" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : otherVersion ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
         {partial && said && <p className="why">{causes.length ? `Cuenta como acierto, pero el resto de la frase tiene ${causes.length > 1 ? `${causes.length} errores` : "un error"}:` : strange.length ? `Cuenta como acierto. La app no conoce «${strange.join("», «")}» como palabra italiana: mira la diferencia.` : "Cuenta como acierto. El resto no es como la frase que tiene la app: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
         {partial && said && answer && (
           <dl className="cmp">
@@ -80,8 +84,8 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
         {ok && !partial && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">
-            <dt>{lang === "es" ? "Elegiste" : "Dijiste"}</dt><dd lang={lang}>{soft ? said : lang === "it" && !orderOnly && typeof said === "string" ? <Struck said={said} right={right ?? speak} /> : <del>{said}</del>}</dd>
-            <dt>{soft ? "Guardada" : lang === "es" ? "Significa" : "Se dice"}</dt><dd lang={lang} className="answer">{answer}</dd>
+            <dt>{lang === "es" ? "Elegiste" : "Dijiste"}</dt><dd lang={lang}>{soft || otherVersion ? said : lang === "it" && !orderOnly && typeof said === "string" ? <Struck said={said} right={right ?? speak} /> : <del>{said}</del>}</dd>
+            <dt>{soft || otherVersion ? "Guardada" : lang === "es" ? "Significa" : "Se dice"}</dt><dd lang={lang} className="answer">{answer}</dd>
           </dl>
         )}
         {!ok && !said && answer && <p className="answer" lang={lang}>{answer}</p>}

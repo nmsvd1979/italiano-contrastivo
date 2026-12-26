@@ -221,11 +221,42 @@ const RULES: Rule[] = [
   { es: /\bhabía que\b/i, sets: [["bisognava", "occorreva", "era necessario"]] },
   { es: /\bhabrá que\b/i, sets: [["bisognerà", "occorrerà", "sarà necessario"]] },
   { es: /\balgun[oa]s\b/i, sets: [["dei", "alcuni"], ["degli", "alcuni"], ["delle", "alcune"]], when: (c) => c.to.startsWith("alcun") && /\b(?:ho|hai|ha|abbiamo|avete|hanno|sono|ancora|vorrei|voglio|compro)\s+$/i.test(c.before) },
+  // Del barrido de sinónimos de la ronda 21: 130 pares corrientes probados en todas las frases. Van al final para no quitarles sitio a las demás.
+  { es: /(?<!\p{L})(?:s[oó]lo|solamente|únicamente|apenas)(?!\p{L})/iu, sets: [["solo", "soltanto", "solamente"]], when: (c) => /^\s+\p{L}/u.test(c.after) && !/(?<!\p{L})(?:da|un|uno|il|lo|sento|senti|sente|sentono|sto|stai|sta|viv\p{L}+)\s+$/iu.test(c.before) && !/(?<!\p{L})(?:est\p{L}+|sient\p{L}+|viv\p{L}+|viaj\p{L}+) sol[oa]/iu.test(c.es) },
+  { es: /(?<!\p{L})(?:padre|papá)(?!\p{L})/iu, sets: ["mio", "tuo", "suo", "nostro", "vostro"].map((p) => [`${p} padre`, `${p} papà`, `il ${p} papà`]), when: (c) => !/(?<!\p{L})il\s+$/iu.test(c.before) && !(/^il /.test(c.to) && /(?<!\p{L})(?:di|a|da|in|su)\s+$/iu.test(c.before)) },
+  { es: /(?<!\p{L})(?:madre|mamá)(?!\p{L})/iu, sets: ["mia", "tua", "sua", "nostra", "vostra"].map((p) => [`${p} madre`, `${p} mamma`, `la ${p} mamma`]), when: (c) => !/(?<!\p{L})la\s+$/iu.test(c.before) && !(/^la /.test(c.to) && /(?<!\p{L})(?:di|a|da|in|su)\s+$/iu.test(c.before)) },
+  { es: /(?<!\p{L})(?:autob[uú]s|bus)(?!\p{L})/iu, sets: [["l'autobus", "il bus"], ["un autobus", "un bus"], ["dell'autobus", "del bus"], ["all'autobus", "al bus"], ["sull'autobus", "sul bus"], ["nell'autobus", "nel bus"], ["quest'autobus", "questo bus"], ["questo autobus", "questo bus"], ["in autobus", "in bus"]] },
+  { es: /(?<!\p{L})(?:autobuses|buses)(?!\p{L})/iu, sets: [["gli autobus", "i bus"], ["degli autobus", "dei bus"]] },
+  { es: /(?:termin|acab|finaliz)/iu, sets: [["finire", "terminare"], ["finito", "terminato"], ["finita", "terminata"], ["finiti", "terminati"], ["finisco", "termino"], ["finisce", "termina"], ["finiscono", "terminano"], ["finirò", "terminerò"], ["finirà", "terminerà"]], when: (c) => !/^\s+con(?!\p{L})/iu.test(c.after) },
+  { es: /(?:volv|vuelv|vuelt|regres)/iu, sets: ["tornare", "torno", "torni", "torna", "torniamo", "tornate", "tornano", "tornato", "tornata", "tornati", "tornerò", "tornerai", "tornerà", "torneremo", "torneranno"].map((x) => [x, `ri${x}`]) },
+  { es: /(?:entend|entiend|comprend)/iu, sets: [["capire", "comprendere"], ["capisco", "comprendo"], ["capisci", "comprendi"], ["capisce", "comprende"], ["capiamo", "comprendiamo"], ["capiscono", "comprendono"]] },
+  { es: /(?:enseguida|en seguida|de inmediato|inmediatamente|ahora mismo)/iu, sets: [["subito", "immediatamente"]] },
+  { es: /(?:de verdad|realmente|verdaderamente|en serio)/iu, sets: [["davvero", "veramente"]] },
+  { es: /\bdinero\b/iu, sets: ["mio miei", "tuo tuoi", "suo suoi", "nostro nostri", "vostro vostri"].map((x) => x.split(" ")).map(([s, p]) => [`i ${p} soldi`, `il ${s} denaro`]), when: (c) => !VERB_AFTER(c.after) && !/(?:ono|è)\s+$/iu.test(c.before) },
+  { es: /(?:\bmand|envi|envíe)/iu, sets: [["mandare", "inviare"], ["mandato", "inviato"], ["mandata", "inviata"], ["mando", "invio"], ["mandi", "invii"], ["manda", "invia"], ["mandami", "inviami"], ["mandano", "inviano"]] },
+  { es: /(?<!\p{L})us[aoeé]|utiliz/iu, sets: ["usare", "usarlo", "usarla", "usi", "usa", "usiamo", "usate", "usano", "usando"].map((x) => [x, `utilizz${x.slice(2)}`]) },
+  { es: /(?<!\p{L})(?:allí|allá|ahí)(?!\p{L})/iu, sets: [["lì", "là"]], when: (c) => !/(?<!\p{L})(?:al di|qui e|qua e)\s+$/iu.test(c.before) },
+  { es: /(?<!\p{L})avi[oó]n(?:es)?(?!\p{L})/iu, sets: [["aereo", "aeroplano"], ["aerei", "aeroplani"]] },
+  { es: /(?<!\p{L})(?:error(?:es)?|equivocaci(?:ón|ones))(?!\p{L})/iu, sets: [["un errore", "uno sbaglio"], ["l'errore", "lo sbaglio"], ["dell'errore", "dello sbaglio"], ["nessun errore", "nessuno sbaglio"], ["mio errore", "mio sbaglio"], ["tuo errore", "tuo sbaglio"], ["suo errore", "suo sbaglio"], ["questo errore", "questo sbaglio"], ["errori", "sbagli"]] },
+  { es: /enferm/iu, sets: [["malato", "ammalato"], ["malata", "ammalata"], ["malati", "ammalati"]], when: (c) => !/(?<!\p{L})(?:mi|ti|si|ci|vi)\s+(?:sono|sei|è|siamo|siete)\s+$/iu.test(c.before) },
+  { es: /rápid|deprisa|de prisa/iu, sets: [["velocemente", "rapidamente"]] },
+  { es: /rápid|deprisa|de prisa/iu, sets: [["veloce", "velocemente", "rapidamente"]], when: (c) => /(?:corr|parl|guid|cammin|mang|lavor)\p{L}*\s+(?:(?:molto|più|così|troppo)\s+)?$/iu.test(c.before) },
+  { es: /(?<!\p{L})profesor(?!\p{L})/iu, sets: [["un insegnante", "un professore"], ["l'insegnante", "il professore"], ["mio insegnante", "mio professore"], ["tuo insegnante", "tuo professore"], ["suo insegnante", "suo professore"], ["nostro insegnante", "nostro professore"], ["come insegnante", "come professore"], ["è insegnante", "è professore"]] },
+  { es: /(?<!\p{L})profesora(?!\p{L})/iu, sets: [["un'insegnante", "una professoressa"], ["l'insegnante", "la professoressa"], ["mia insegnante", "mia professoressa"], ["tua insegnante", "tua professoressa"], ["sua insegnante", "sua professoressa"], ["nostra insegnante", "nostra professoressa"], ["questa insegnante", "questa professoressa"]] },
+  { es: /(?:cada mañana|todas las mañanas)/iu, sets: [["ogni mattina", "ogni mattino"]] },
+  { es: /por la mañana/iu, sets: [["di mattina", "la mattina", "al mattino"]] },
+  { es: /de la mañana/iu, sets: [["del mattino", "di mattina"]] },
+  { es: /también/iu, sets: [["anche", "pure"]], when: (c) => !/^\s+se(?!\p{L})/iu.test(c.after) },
+  { es: /./, sets: [["insieme", "assieme"]] },
+  // El teléfono «ha suonato» o «è suonato»: se dicen los dos (docs/loop/ronda-21-profesor.md, menor 8; sin fuente que lo confirme, ver docs/dudas-italiano.md).
+  { es: /(?:son[óo]|suen|sonad)/iu, sets: [["ha suonato", "è suonato"]], when: (c) => /^\s+il (?:telefono|cellulare|campanello)/iu.test(c.after) || /(?<!\p{L})il (?:telefono|cellulare|campanello)\s+$/iu.test(c.before) },
+  { es: /(?:son[óo]|suen|sonad)/iu, sets: [["ha suonato", "è suonata"]], when: (c) => /^\s+la (?:sveglia|campana|campanella)/iu.test(c.after) || /(?<!\p{L})la (?:sveglia|campana|campanella)\s+$/iu.test(c.before) },
+  { es: /\bcalle\b/iu, sets: [["prima strada", "prima via"], ["seconda strada", "seconda via"], ["terza strada", "terza via"], ["questa strada", "questa via"], ["fondo alla strada", "fondo alla via"], ["fine della strada", "fine della via"]] },
 ];
 
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const capital = (like: string, s: string) => (/^\p{Lu}(?!\p{Lu})/u.test(like) ? s[0].toUpperCase() + s.slice(1) : s);
-const MAX = 24;
+const MAX = 40;
 
 /**
  * «Una macchina nuova» y «una nuova macchina»: nuovo, piccolo y bellissimo van a los dos lados sin cambiar lo que se entiende en A1–A2. Solo
@@ -261,6 +292,21 @@ export function adverbOrder(it: string): string | undefined {
   const aux = "(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)", part = "\\p{Ll}+[ts][oaie]", adv = /\?\s*$/.test(it) || /(?<!\p{L})non(?!\p{L}).*(?<!\p{L})mai(?!\p{L})/iu.test(it) ? "(?:sempre|mai)" : "sempre";
   const a = new RegExp(`(?<!\\p{L})(${aux}) (${adv}) (${part})(?!\\p{L})`, "iu"), b = new RegExp(`(?<!\\p{L})(${aux}) (${part}) (${adv})(?!\\p{L})`, "iu");
   return a.test(it) ? it.replace(a, "$1 $3 $2") : b.test(it) ? it.replace(b, "$1 $3 $2") : undefined;
+}
+
+/** «Comincia» e «inizia» son lo mismo, y se rechazaba uno según cuál estuviera guardado (docs/loop/ronda-21-principiante.md, I2). «L'inizio» es la cosa. */
+export function begin(it: string): string[] {
+  const swap = (re: RegExp, to: (m: string) => string) => (re.test(it) ? [it.replace(re, (m) => (/^\p{Lu}/u.test(m) ? to(m)[0].toUpperCase() + to(m).slice(1) : to(m)))] : []);
+  return [
+    ...swap(/(?<!\p{L})cominc(?:i(?:[aoò]|amo|ate|ano|are|ando|at[oaie]|av\p{L}+|arono)?|er\p{L}+)(?!\p{L})/iu, (m) => m.toLowerCase().replace(/^comincer/, "inizier").replace(/^cominci/, "inizi")),
+    ...swap(/(?<!['’]\s?|(?<!\p{L})(?:un|di|gli|dagli|agli)\s)(?<!\p{L})inizi(?:[aoò]|amo|ate|ano|are|ando|at[oaie]|av\p{L}+|arono|er\p{L}+)?(?!\p{L})/iu, (m) => m.toLowerCase().replace(/^inizier/, "comincer").replace(/^inizi/, "cominci")),
+  ];
+}
+/** «Sotto il tavolo» y «sotto al tavolo»; «in fondo al corridoio» y «alla fine del corridoio» (docs/loop/ronda-21-principiante.md, I2). */
+export function under(it: string): string[] {
+  const a = it.replace(/(?<!\p{L})(sotto) (?:(il|lo|la|i|gli|le)(?!\p{L})|l['’])/iu, (_, s: string, d = "") => `${s} ${({ il: "al", lo: "allo", la: "alla", i: "ai", gli: "agli", le: "alle" } as Record<string, string>)[d.toLowerCase()] ?? "all'"}`);
+  const b = it.replace(/(?<!\p{L})(in) fondo (al|alla) (corridoio|strada|via|sala)(?!\p{L})/iu, (_, i: string, d: string, n: string) => `${i === "In" ? "Alla" : "alla"} fine de${d.slice(1)} ${n}`);
+  return [a, b].filter((x) => x !== it);
 }
 
 /** «Non ho ancora mangiato», «ancora non ho mangiato» y «non ho mangiato ancora» son corrientes. */
@@ -383,12 +429,17 @@ export function asJob(it: string, es: string): string[] {
   return [...new Set((both && !she && !he ? [false, true] : [fem]).map(art))].map((x) => it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + ` ${x}${job}` + it.slice(m.index + m[0].length));
 }
 const MODAL = "(?:poss(?:o|iamo|ono)|puoi|può|potete|pot(?:rei|resti|rebbe|remmo|reste|rebbero|evo|eva)|vogli(?:o|amo|ono)|vuoi|vuole|volete|vorr(?:ei|esti|ebbe|emmo|este|ebbero)|dev(?:o|i|e|ono)|dobbiamo|dovete|dovr(?:ei|esti|ebbe|emmo|este|ebbero)|sai|sa|so)";
-/** El pronombre va pegado al infinitivo o delante del modal: las dos valen. */
+const STARE = "(?:sto|stai|sta|stiamo|state|stanno|stav(?:o|i|a|amo|ate|ano))";
+/** El pronombre va pegado al infinitivo (o al gerundio) o delante del primer verbo: «lo stavo per usare» = «stavo per usarlo» (docs/loop/ronda-21-profesor.md, I1). */
 function climb(it: string): string[] {
-  const m = new RegExp(`(?<![\\p{L}'’])(${MODAL})\\s+(\\p{L}+[aei]r)(mi|ti|ci|vi|lo|la|li|le|gli)(?!\\p{L})`, "iu").exec(it);
-  if (!m || /^(?:sembra|pare)/i.test(it)) return [];
-  const first = /^\p{Lu}/u.test(m[1]), c = first ? m[3][0].toUpperCase() + m[3].slice(1) : m[3];
-  return [`${it.slice(0, m.index)}${c} ${first ? m[1][0].toLowerCase() + m[1].slice(1) : m[1]} ${m[2]}e${it.slice(m.index + m[0].length)}`];
+  if (/^(?:sembra|pare)/i.test(it)) return [];
+  const swap = (at: number, len: number, was: string, now: string) => `${it.slice(0, at)}${/^\p{Lu}/u.test(was) ? now[0].toUpperCase() + now.slice(1) : now}${it.slice(at + len)}`, low = (x: string) => x[0].toLowerCase() + x.slice(1);
+  const down = new RegExp(`(?<![\\p{L}'’])(${MODAL}|${STARE}(?=\\s+per\\s))(\\s+per)?\\s+(\\p{L}+[aei]r|(?:di|por|tradur|produr))(mi|ti|ci|vi|lo|la|li|le|gli)(?!\\p{L})`, "iu").exec(it);
+  if (down) return [swap(down.index, down[0].length, down[1], `${down[4]} ${low(down[1])}${down[2] ?? ""} ${down[3]}${/(?:di|por|tradur|produr)$/.test(down[3]) && !/[aei]r$/.test(down[3]) ? "re" : "e"}`)];
+  const running = new RegExp(`(?<![\\p{L}'’])(${STARE})\\s+(\\p{L}+[ae]ndo)(mi|ti|ci|vi|lo|la|li|le|gli)(?!\\p{L})`, "iu").exec(it);
+  if (running) return [swap(running.index, running[0].length, running[1], `${running[3]} ${low(running[1])} ${running[2]}`)];
+  const up = new RegExp(`(?<![\\p{L}'’])(?<!(?<!\\p{L})(?:me|te|se|ce|ve|glie|mi|ti|ci|vi)\\s)(mi|ti|ci|vi|lo|la|li|le|gli)\\s+(?:(${MODAL}|${STARE}(?=\\s+per\\s))(\\s+per)?\\s+(\\p{L}+[aei]r)e|(${STARE})\\s+(\\p{L}+[ae]ndo))(?!\\p{L})`, "iu").exec(it);
+  return up ? [swap(up.index, up[0].length, up[1], `${low(up[2] ?? up[5])}${up[3] ?? ""} ${up[4] ?? up[6]}${up[1].toLowerCase()}`)] : [];
 }
 const fullThis = (it: string): string[] => { const m = /(?<!\p{L})([Qq]uest)['’](\p{L}+)/u.exec(it), n = m && nounOf(m[2].toLowerCase()); return m && n?.g ? [`${it.slice(0, m.index)}${m[1]}${n.g === "f" ? "a" : "o"} ${it.slice(m.index + m[1].length + 1)}`] : []; };
 /**
@@ -422,7 +473,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   out.push(...clauseOrder(it), ...equalTo(it, es));
   const adverb = adverbOrder(it);
   if (adverb) out.push(adverb);
-  out.push(...notYet(it), ...crowd(it, es));
+  out.push(...notYet(it), ...crowd(it, es), ...begin(it), ...under(it));
   const present = presentOf(it, es);
   if (present) out.push(present);
   out.push(...quandoTense(it, es));
@@ -530,6 +581,8 @@ export const asClose = (mine: string, main: string, other: string): boolean => {
 };
 /** La respuesta más parecida a lo escrito; la primera gana los empates. */
 export const closest = (mine: string, all: readonly string[]): string => {
+  // «Ci è un gatto» es «c'è» sin juntar: comparado con «vi è», que también valía, se explicaba «vi» como «os» (docs/loop/ronda-21-profesor.md, G2).
+  if (/(?<!\p{L})ci\s+(?:è|e|era|erano)(?!\p{L})/iu.test(mine)) { const there = all.filter((x) => /(?<!\p{L})c['’](?:è|era|erano)(?!\p{L})/iu.test(x)); if (there.length && there.length < all.length) return closest(mine, there); }
   let best = all[0], top = -1;
   for (const x of all) { const n = closeness(mine, x); if (n > top + 1e-9 && !(top >= 0 && asClose(mine, all[0], x))) { best = x; top = n; } }
   return samePerson(mine, best, all);

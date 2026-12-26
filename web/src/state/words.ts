@@ -69,7 +69,7 @@ export type Sieve = "transparente" | "regular" | "opaca";
 export const SIEVE_LABEL: Record<Sieve, string> = { transparente: "se parece al español", regular: "casi como en español", opaca: "hay que aprenderla" };
 /** Correspondencias regulares español → italiano (las etiquetas las fija pipeline/vocab/sieves.json). */
 /** El significado tal como se pregunta en español. «El bolsillo (no es «tasca»)» avisa de la palabra española al leer italiano; pero al pedir «la tasca» decía que no era la respuesta. */
-export const askGloss = (gloss: string): string => gloss.replace(/\s*\(no (?:es|son) «.*\)$/, "");
+export const askGloss = (gloss: string): string => gloss.replace(/\s*\((?:no (?:es|son) «|(?:di|a|in|da) [^):]+: ).*\)$/, "");
 export const RULE_TEXT: Record<string, string> = {
   "cion-zione": "-ción → -zione", "dad-ta": "-dad → -tà", "ch-tt": "ch → tt (noche → notte)", "ll-chi": "ll → chi (llave → chiave)", "ll-pi": "ll → pi (llano → piano)",
   "fl-fi": "fl → fi (flor → fiore)", "pl-pi": "pl → pi", "ie-e": "ie → e (tierra → terra)", "ue-o": "ue → o (puerta → porta)", "ue-uo": "ue → uo (fuego → fuoco)",
