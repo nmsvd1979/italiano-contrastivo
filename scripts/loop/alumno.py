@@ -68,8 +68,9 @@ JUGAR = r"""({ mal, texto }) => {
   }
   const chk = all('main input[type=checkbox]').find((c) => !c.checked && !/Tapar/.test(c.closest('label')?.innerText || '')); if (chk) { chk.click(); return 'marca'; }
   const rad = all('main input[type=radio]').filter((r) => !document.querySelector(`input[name="${r.name}"]:checked`))[0]; if (rad) { rad.click(); return 'marca'; }
+  const si = all('main button, main [role=radio], main label').find((b) => txt(b) === 'Sì' && !b.closest('fieldset, li, div').querySelector('[aria-pressed=true], [aria-checked=true], :checked')); if (si) return tap(si, 'la pareja: sì');
   const bien = btn(/^Bien$/); if (bien) return tap(bien, 'se evalúa: bien');
-  const mains = all('main button.primary, main a.button.primary, .actions-bottom button.primary').filter((b) => !/IA|Corregir/.test(txt(b))), main = mains.find((b) => !/^Escuchar/.test(txt(b))) || mains[0];
+  const mains = all('main button.primary, main a.button.primary, .actions-bottom button.primary').filter((b) => txt(b) && !/IA|Corregir/.test(txt(b))), main = mains.find((b) => !/^Escuchar/.test(txt(b))) || mains[0];
   if (main) return tap(main, 'principal:' + txt(main).slice(0, 50));
   if (seguir) return tap(seguir, 'sigue');
   if (opts.length) return tap(opts[Math.floor(Math.random() * opts.length)], 'elige al azar');
@@ -133,7 +134,7 @@ class Alumno:
 
 def main():
     from playwright.sync_api import sync_playwright
-    p = argparse.ArgumentParser(); p.add_argument("salida"); p.add_argument("--hasta", default=""); p.add_argument("--desde", default="", help="da por completados los módulos anteriores"); p.add_argument("--fotos", default=""); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("salida"); p.add_argument("--hasta", default=""); p.add_argument("--desde", default="", help="da por completados los módulos anteriores; «examen» los da todos y va al último examen"); p.add_argument("--fotos", default=""); a = p.parse_args()
     curso = json.load(open(C + "course.json"))
     if a.fotos: os.makedirs(a.fotos, exist_ok=True)
     t0 = time.time()
@@ -148,7 +149,7 @@ def main():
         page.goto(URL); page.wait_for_selector("main h1", timeout=30000)
         nivel, previos = None, []
         if a.desde:
-            previos = curso["modules"][:[m["id"] for m in curso["modules"]].index(a.desde)]; siembra(yo, previos); nivel = previos[-1]["level"]
+            previos = curso["modules"][:([m["id"] for m in curso["modules"]] + ["examen"]).index(a.desde)]; siembra(yo, previos); nivel = previos[-1]["level"]
         for m in curso["modules"]:
             mid = m["id"]
             if m in previos: continue
@@ -175,6 +176,7 @@ def siembra(yo, modulos):
     """Avance ya hecho, para retomar un recorrido largo sin repetirlo."""
     at = "2026-12-20T10:00:00.000Z"; fila = lambda i, pasos: {"unitId": i, "done": {k: at for k in pasos}, "testBest": 1, "completed": True, "completedAt": at, "tries": 1}
     filas = [fila(u, ["descubre", "palabras", "lectura", "capsula", "practica", "dilo", "prueba"]) for m in modulos for u in m["units"]] + [fila("mod:" + m["id"], ["entrada", "textos", "salida", "fluidez", "cierre"]) for m in modulos]
+    filas += [fila("hito:" + n, []) for n in sorted({m["level"] for m in modulos} - {modulos[-1]["level"]})]   # los exámenes de los niveles anteriores
     yo.page.evaluate("""async (rows) => { for (const d of await indexedDB.databases()) { const db = await new Promise((r) => { const q = indexedDB.open(d.name); q.onsuccess = () => r(q.result); }); const st = [...db.objectStoreNames].find((n) => /unit/i.test(n)); if (st) { const t = db.transaction(st, 'readwrite'); for (const x of rows) t.objectStore(st).put(x); await new Promise((r) => (t.oncomplete = r)); } db.close(); } }""", filas)
     yo.page.reload(); yo.page.wait_for_selector("main h1")
 
@@ -278,7 +280,7 @@ def examen(yo, nivel):
     link = yo.page.locator(f"a[href='#/hito/{nivel}']")
     if not link.count(): yo.anota("FALLO", motivo=f"la Ruta no abre el examen {nivel}"); return
     link.first.click(); yo.page.wait_for_timeout(250)
-    texto = "Cara Anna, ti scrivo da Santiago. Sabato scorso sono andata al mare con la mia famiglia e abbiamo mangiato il pesce in un ristorante. Il tempo era bello e la gente era simpatica. La prossima settimana vorrei venire a Firenze, perché ho una settimana di vacanza. Possiamo andare al museo insieme? Un abbraccio, Ana"
+    texto = "Cara Anna, ti scrivo da Santiago. Sabato scorso sono andata al mare con la mia famiglia e abbiamo mangiato il pesce in un ristorante. Il tempo era bello e la gente era simpatica. La prossima settimana vorrei venire a Firenze, perché ho una settimana di vacanza. Possiamo andare al museo insieme? La sera, poi, vorrei mangiare una pizza vicino al fiume e parlare con te, perché non ti vedo da molto tempo. Scrivimi presto. Un abbraccio, Ana"
     yo.jugar(tope=900, texto=texto, hasta=lambda: re.search(r"Nivel A\d completado|Todavía no", yo.page.inner_text("main h1") if yo.page.locator("main h1").count() else "") is not None)
     t = yo.page.inner_text("main")
     yo.anota("examen", nivel=nivel, pantalla=t[:900])
