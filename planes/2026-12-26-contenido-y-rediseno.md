@@ -1,6 +1,6 @@
 # Plan: contenido A1–A2 de punta a punta y rediseño completo
 Estado: activo
-Última actualización: 2026-12-26 14:41
+Última actualización: 2026-12-26 15:15
 Objetivo: comprobar que A1 y A2 se pueden estudiar de cero al examen con contenido correcto, y rediseñar la app para que oriente, se lea bien y dé ganas de volver.
 Terminado cuando: las tareas 1 a 14 están «hecha», la 15 está publicada con permiso del usuario, y pasan `npm test`, `npm run typecheck` y `npm --prefix web run build`.
 Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-26).
@@ -23,22 +23,22 @@ Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-2
 Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino → lección → ejercicio; barra Camino, Practicar y Progreso; cada módulo es un lugar de Italia con color y dibujo propios; el lugar cobra vida al avanzar; meta semanal que no se pierde; lectura grande y explicaciones en trozos cortos.
 
 ## Preguntas para el usuario
-- T7 · ¿Se aprueba «La calle al atardecer» (`fuente-2.html`)? · Define toda la construcción (tareas 8 a 14).
+- (vacío)
 
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 1 | Recorrido real sin modo de prueba, de cero al examen A2: reprobar, repetir, repasos y copia | scripts/loop/, web/src/test/ | - | sí | se llega al final sin bloqueos | en curso | Módulos 1 a 3 completos con la versión nueva, 0 fallos (reprobar, repetir, repaso a 3 días y copia incluidos); corre el resto hasta el examen A2 |
+| 1 | Recorrido real sin modo de prueba, de cero al examen A2: reprobar, repetir, repasos y copia | scripts/loop/, web/src/test/ | - | sí | se llega al final sin bloqueos | en curso | Módulos 1 a 3 completos con la versión nueva, 0 fallos (reprobar, repetir, repaso a 3 días y copia incluidos). El corte en m04 fue del guion (se le acababan las acciones con el cronómetro de hablar), no de la app. Corre de nuevo entero con el diseño nuevo |
 | 2 | Materiales: requisitos de CILS y PLIDA y fuentes contra lo que se enseña, practica y evalúa | docs/ | - | sí | tabla por requisito, huecos y fuentes no leídas | hecha | docs/materiales-a1-a2.md · b94d47ed. Único hueco: g26 de A2 se enseña, pero su prueba no trae la forma |
 | 3 | Lectura completa por dos lectores IA independientes | docs/ | - | sí | todo leído; desacuerdos a docs/dudas-italiano.md | hecha | Seis tramos, dos lectores IA y un tercero; dos más leyeron lo corregido, 0 graves. Desacuerdos en docs/dudas-italiano.md · 64d16547 |
 | 4 | Corregir en bloque y partir `u111` | content/, schemas/data/, pipeline/, scripts/autorales.py, web/src/state/ | 1, 2, 3 | no | una prueba por tipo de falla; progreso de `u111` conservado | hecha | Raíz 29, web 4.172, Python 2.006, tipos y compilación bien; 16,55 MB de 17 · 64d16547 |
 | 5 | Cierre de contenido | docs/ | 4 | no | recorrido y respuestas de lo cambiado sin fallas graves ni importantes | pendiente | Falta que termine el recorrido de la tarea 1 |
 | 6 | Referencias de diseño de otras apps | docs/ | - | sí | qué se toma, qué se descarta y por qué, con fuente | hecha | docs/referencias-diseno-2026-12-26.md · 7de4bcdf |
-| 7 | Dos direcciones visuales navegables con contenido real | docs/maquetas/ | 5, 6 | no | el usuario elige | bloqueada | Maquetas A y B hechas en docs/maquetas/2026-12-26-rediseno · 7de4bcdf. Falta que el usuario elija |
-| 8 | Guía de diseño de la elegida | DESIGN.md | 7 | no | aprobada por el usuario | pendiente | |
-| 9 | Base visual | web/src/styles.css, web/src/ui/kit/ | 8 | no | contraste y pruebas | pendiente | |
-| 10 | Inicio y camino únicos | TodayScreen, RouteScreen, ModuleScreen, TabBar, App.tsx | 9 | no | pruebas y capturas vistas por el usuario | pendiente | |
-| 11 | Lección y ejercicios | StepScreen, ItemRunner, items/, Feedback, RuleCard | 9 | no | pruebas y capturas vistas por el usuario | pendiente | |
+| 7 | Dos direcciones visuales navegables con contenido real | docs/maquetas/ | 5, 6 | no | el usuario elige | hecha | Aprobada la tercera, «La calle al atardecer» («Así si, dale nomas») · 4cc407d0 |
+| 8 | Guía de diseño de la elegida | DESIGN.md | 7 | no | aprobada por el usuario | hecha | Escribe la dirección ya aprobada en la maqueta · 9b8a4805 |
+| 9 | Base visual | web/src/styles.css, web/src/ui/kit/ | 8 | no | contraste y pruebas | hecha | Pruebas de contraste y de piezas; 16,65 MB de 17 · 9b8a4805 |
+| 10 | Inicio y camino únicos | TodayScreen, RouteScreen, ModuleScreen, TabBar, App.tsx | 9 | no | pruebas y capturas vistas por el usuario | en curso | Hecho y probado · 9b8a4805; falta que el usuario vea las capturas |
+| 11 | Lección y ejercicios | StepScreen, ItemRunner, items/, Feedback, RuleCard | 9 | no | pruebas y capturas vistas por el usuario | en curso | Hecho y probado · 9b8a4805; falta que el usuario vea las capturas |
 | 12 | Lectura, diálogos y escucha | ReadingStep, ListeningScreen | 9 | no | pruebas y capturas | pendiente | |
 | 13 | Practicar, Progreso, repaso, examen, pareja y ajustes | web/src/ui/ | 10, 11 | no | pruebas y capturas | pendiente | |
 | 14 | Revisión completa y arreglos | web/src/ | 10 a 13 | no | recorrido real, `recorrer.py --jugar` en claro, oscuro y 320 px, copia antigua, orientación | pendiente | |
@@ -48,3 +48,4 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 - 2026-12-26 11:34 · El usuario aprueba el plan. Se empieza por las tareas 1, 2 y 3. Commit de partida a1480cc5.
 - 2026-12-26 14:26 · Contenido corregido y guardado en commits locales (sin publicar). Tareas 2, 3, 4 y 6 hechas. Las maquetas esperan la elección del usuario; el recorrido completo sigue corriendo.
 - 2026-12-26 14:41 · El usuario pide un tono menos infantil. Tercera maqueta: la calle como fachadas al atardecer y las lecciones en lista. Espera su visto bueno.
+- 2026-12-26 15:15 · El usuario aprueba «La calle al atardecer». Tareas 8 y 9 hechas; 10 y 11 construidas, a la espera de que vea las capturas reales. Sin publicar.
