@@ -829,6 +829,90 @@
    "wrong": "diventava",
    "kind": "tense_mismatch",
    "audit2": "ok"
+  },
+  {
+   "it": "Dormivo quando è suonato il telefono.",
+   "correct": "è suonato",
+   "wrong": "suonava",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mentre cucinavo, è arrivata Anna.",
+   "correct": "è arrivata",
+   "wrong": "arrivava",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ieri ho visto un film molto bello.",
+   "correct": "ho visto",
+   "wrong": "vedevo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mentre tornavo a casa, ha cominciato a piovere.",
+   "correct": "ha cominciato",
+   "wrong": "cominciava",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Sabato ho visto Marco al mercato.",
+   "correct": "ho visto",
+   "wrong": "vedevo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quando mi sono svegliato ero triste.",
+   "correct": "mi sono svegliato",
+   "wrong": "mi svegliavo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Si sono sposati quando erano ancora giovani.",
+   "correct": "Si sono sposati",
+   "wrong": "Si sposavano",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Stavo scrivendo una lettera quando è arrivato.",
+   "correct": "è arrivato",
+   "wrong": "arrivava",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quando mi sono svegliato stava nevicando.",
+   "correct": "mi sono svegliato",
+   "wrong": "mi svegliavo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Pioveva forte quando mi sono alzato stamattina.",
+   "correct": "mi sono alzato",
+   "wrong": "mi alzavo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quando sono arrivato qui non conoscevo nessuno.",
+   "correct": "sono arrivato",
+   "wrong": "arrivavo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Stavo uscendo di casa quando Tom mi ha telefonato.",
+   "correct": "ha telefonato",
+   "wrong": "telefonava",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_PRIMA_DI": [

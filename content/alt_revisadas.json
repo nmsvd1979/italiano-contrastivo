@@ -910,7 +910,8 @@
  "s_10254991": [
   "Siamo della stessa altezza: 1,60 metri.",
   "Abbiamo la stessa altezza: un metro e sessanta.",
-  "Abbiamo la stessa statura: un metro e sessanta."
+  "Abbiamo la stessa statura: un metro e sessanta.",
+  "Siamo della stessa altezza: un metro sessanta."
  ],
  "s_10269492": [
   "Dammi un panino.",
@@ -1055,9 +1056,6 @@
  "s_1067268": [
   "La loro bicicletta è blu.",
   "La sua bicicletta è azzurra."
- ],
- "s_1067464": [
-  "Loro sono d'accordo?"
  ],
  "s_1067466": [
   "Lei è d'accordo?",
@@ -1493,9 +1491,7 @@
   "Lei ha la febbre?"
  ],
  "s_1114020": [
-  "Un'ora fa l'ho incontrata.",
-  "Mi sono incontrato con lei un'ora fa.",
-  "Mi sono incontrata con lei un'ora fa."
+  "Un'ora fa l'ho incontrata."
  ],
  "s_1114021": [
   "L'ho incontrata un'ora fa.",
@@ -2352,7 +2348,8 @@
  ],
  "s_1257658": [
   "Non ho l'auto.",
-  "Non ho macchina."
+  "Non ho macchina.",
+  "Non ho una macchina."
  ],
  "s_1258226": [
   "Lui sta nuotando adesso."
@@ -2598,10 +2595,6 @@
   "Non le piace il caffè."
  ],
  "s_1299369": [
-  "A lei non piace il caffè.",
-  "Non le piace il caffè.",
-  "A lei il caffè non piace.",
-  "Il caffè non le piace.",
   "A lui il caffè non piace.",
   "Il caffè non gli piace."
  ],
@@ -2758,14 +2751,9 @@
   "Amo il succo di mela."
  ],
  "s_1313570": [
-  "Il bambino tira una pietra.",
-  "Il bambino lancia un sasso.",
-  "Il bambino tira un sasso.",
-  "Il bambino lancia una pietra.",
-  "Il bambino sta tirando una pietra.",
-  "Il bambino getta una pietra.",
-  "Il bimbo tira un sasso.",
-  "Il bambino getta un sasso."
+  "Il ragazzo lancia una pietra.",
+  "Il ragazzo tira un sasso.",
+  "Il ragazzo lancia un sasso."
  ],
  "s_1314389": [
   "Sono d'accordo con il loro piano.",
@@ -3136,9 +3124,6 @@
  "s_13593538": [
   "Nuotano i pesci."
  ],
- "s_13646401": [
-  "Non gli piace essere al centro dell'attenzione."
- ],
  "s_13661785": [
   "Naturalmente mi piace il golf.",
   "Il golf ovviamente mi piace.",
@@ -3299,9 +3284,7 @@
   "Già sento l'odore salato dell'oceano."
  ],
  "s_14034627": [
-  "Ho fatto quello che ho voluto.",
   "Ho fatto ciò che volevo.",
-  "Ho fatto ciò che ho voluto.",
   "Ho fatto quel che volevo."
  ],
  "s_14036523": [
@@ -3637,9 +3620,6 @@
  "s_1528510": [
   "Questa parola si usa ancora.",
   "Questa parola è ancora usata."
- ],
- "s_1530299": [
-  "Anita pulisce la vasca."
  ],
  "s_1535149": [
   "Ogni tanto lo vedo al club.",
@@ -4393,7 +4373,6 @@
   "È chiaro che ha ragione."
  ],
  "s_1923128": [
-  "Io ero tra le montagne.",
   "Io mi trovavo in montagna."
  ],
  "s_1931400": [
@@ -5146,7 +5125,8 @@
   "Voglio gli occhi azzurri!",
   "Io voglio gli occhi azzurri!",
   "Voglio occhi azzurri!",
-  "Voglio avere gli occhi azzurri!"
+  "Voglio avere gli occhi azzurri!",
+  "Io voglio occhi blu!"
  ],
  "s_2440715": [
   "So ciò che ho fatto.",
@@ -5943,12 +5923,7 @@
   "Si sono date la mano."
  ],
  "s_2848375": [
-  "Possiamo dire che è morto felice.",
-  "Possiamo dire che lui è morto felice.",
-  "Possiamo dire che è morta felice.",
-  "Possiamo affermare che è morto felice.",
-  "Si può dire che è morta felice.",
-  "Possiamo dire che sia morto felice."
+  "Si può dire che è morta felice."
  ],
  "s_2848423": [
   "Nessun problema da riportare.",
@@ -6414,10 +6389,7 @@
   "Loro vogliono cambiare la legge."
  ],
  "s_3112133": [
-  "Non gli piace.",
   "A lei non piace.",
-  "A lui non piace.",
-  "Questo non gli piace.",
   "Questo non le piace."
  ],
  "s_3122330": [
@@ -6650,9 +6622,6 @@
   "Chiaramente non è vero.",
   "Non è vero, ovviamente.",
   "Non è vero ovviamente."
- ],
- "s_3268598": [
-  "Si è seduto accanto a me."
  ],
  "s_3275563": [
   "In che direzione va questa via?",
@@ -6989,9 +6958,6 @@
   "Hai letto male quel che ho scritto.",
   "Quello che ho scritto l'hai letto male."
  ],
- "s_3441884": [
-  "Sei una grande amica!"
- ],
  "s_3471001": [
   "Tom conosce Mary piuttosto bene."
  ],
@@ -7316,9 +7282,6 @@
   "L'ho trovato mentre stavo tornando a casa.",
   "Mentre tornavo a casa, l'ho trovato.",
   "L'ho incontrato mentre ritornavo a casa."
- ],
- "s_3589968": [
-  "A che ora si alzano?"
  ],
  "s_3590212": [
   "Dimmi che cosa fare."
@@ -7673,9 +7636,7 @@
   "Sono nativo di Tokyo."
  ],
  "s_374438": [
-  "Le piace vivere a Tokyo.",
-  "A lui piace vivere a Tokyo.",
-  "A lei piace vivere a Tokyo."
+  "A lui piace vivere a Tokyo."
  ],
  "s_374453": [
   "È nata a Osaka."
@@ -8330,7 +8291,8 @@
   "Sto cercando il mio cellulare."
  ],
  "s_386190": [
-  "Affronta la vita con il sorriso!"
+  "Affronta la vita con il sorriso!",
+  "Affronta la vita con un sorriso!"
  ],
  "s_386199": [
   "È un libro sulle stelle.",
@@ -8662,8 +8624,7 @@
   "Questo libro è il tuo."
  ],
  "s_4029869": [
-  "Ha cominciato dieci minuti fa.",
-  "È cominciato dieci minuti fa."
+  "Ha cominciato dieci minuti fa."
  ],
  "s_4029870": [
   "Ha iniziato dieci minuti fa.",
@@ -9032,9 +8993,6 @@
  ],
  "s_428065": [
   "Sei il mio miglior amico."
- ],
- "s_4297945": [
-  "Questo è perché sei una ragazza."
  ],
  "s_430326": [
   "John suonava la chitarra mentre i suoi amici cantavano.",
@@ -10080,8 +10038,7 @@
   "Ha cercato di imparare il francese."
  ],
  "s_535851": [
-  "Le dà tutto ciò che chiede.",
-  "Lui gli dà tutto quello che chiede."
+  "Le dà tutto ciò che chiede."
  ],
  "s_5358869": [
   "Tom adora sciare."
@@ -11016,14 +10973,10 @@
   "Su di noi si può sempre contare."
  ],
  "s_646997": [
-  "Le manca la disciplina.",
   "Gli manca disciplina.",
   "Ha bisogno di disciplina.",
   "A lui manca la disciplina.",
-  "Le manca disciplina.",
-  "A lei manca la disciplina.",
-  "Gli serve disciplina.",
-  "Le serve disciplina."
+  "Gli serve disciplina."
  ],
  "s_6470087": [
   "Qualcuno mi ha rubato l'orologio.",
@@ -11427,9 +11380,6 @@
  "s_6920256": [
   "Dovresti chiedergli consiglio.",
   "Dovresti chiedere consiglio a lui."
- ],
- "s_6921480": [
-  "È così timido come un topolino."
  ],
  "s_6923447": [
   "Tom stava seduto accanto a Mary.",
@@ -12518,16 +12468,16 @@
   "È bravissimo nel suo lavoro."
  ],
  "s_826519": [
-  "Si è seduta accanto a me.",
-  "Si è seduto di fianco a me."
+  "Si è seduta accanto a me."
  ],
  "s_8267458": [
   "Non dovrebbero andare fuori.",
   "Loro non dovrebbero uscire."
  ],
  "s_8267467": [
-  "Sono già troppo anziano per camminare.",
-  "Sono già troppo vecchio per camminare."
+  "Ora sono troppo anziano per camminare.",
+  "Adesso sono troppo vecchio per camminare.",
+  "Ora sono troppo vecchio per camminare."
  ],
  "s_8272134": [
   "Le piace leggere libri.",
@@ -12735,10 +12685,6 @@
  ],
  "s_8552820": [
   "Sto aiutandoti."
- ],
- "s_8552821": [
-  "Li sto aiutando.",
-  "Sto aiutandoli."
  ],
  "s_858099": [
   "A me piace il calcio.",
@@ -13577,7 +13523,7 @@
   "Tu sei coraggiosa."
  ],
  "s_5283993": [
-  "Tu sei coraggioso."
+  "Sei coraggiosa."
  ],
  "s_1113277": [
   "Sono dovuta andare a casa a piedi.",
@@ -14676,9 +14622,6 @@
   "Quando è triste lui lo fa.",
   "Quando è triste lei lo fa."
  ],
- "s_853744": [
-  "Le devo molto perché mi ha salvato la vita."
- ],
  "a_05950e96": [
   "Pensateci bene quando dovrete scegliere.",
   "Quando dovete scegliere, pensateci bene.",
@@ -15439,14 +15382,12 @@
  ],
  "s_3591306": [
   "Vi posso mostrare i documenti.",
-  "Posso mostrare loro i documenti.",
   "Posso farvi vedere i documenti.",
   "Vi posso far vedere i documenti."
  ],
  "s_3591307": [
   "Posso farle vedere i documenti.",
   "Le posso mostrare i documenti.",
-  "Posso mostrargli i documenti.",
   "Le posso far vedere i documenti."
  ],
  "s_378112": [
@@ -16886,9 +16827,7 @@
   "Perché loro non possono farla?",
   "Perché non la possono fare?",
   "Perché non riescono a farla?",
-  "Perché non riescono a farla loro?",
-  "Perché non potete farla?",
-  "Perché non la potete fare?"
+  "Perché non riescono a farla loro?"
  ],
  "s_3892600": [
   "Dov'è che le hai nascoste?"
@@ -17129,10 +17068,6 @@
  ],
  "s_4967056": [
   "A mezzogiorno si sveglia."
- ],
- "s_1687366": [
-  "Io non ti voglio bene.",
-  "Non ti voglio bene."
  ],
  "s_4146480": [
   "Lei non ti comprende.",
@@ -18910,7 +18845,6 @@
  "s_5055807": [
   "Loro non danno nulla."
  ],
- "s_5055809": [],
  "s_357983": [
   "Che età ha quel cane?"
  ],
@@ -18968,7 +18902,6 @@
   "Può farmi uno sconto?",
   "Mi fa uno sconto?"
  ],
- "s_4798271": [],
  "s_4636055": [
   "Per te ho un regalo."
  ],
@@ -19113,7 +19046,8 @@
   "Ci sono tanti hotel in centro."
  ],
  "a_32c9a15f": [
-  "Conosci qualche bravo psicologo?"
+  "Conosci qualche bravo psicologo?",
+  "Conosci bravi psicologi?"
  ],
  "s_1490002": [
   "Il teatro è una noia."
@@ -19122,10 +19056,12 @@
   "Ogni tanto andiamo a pescare."
  ],
  "s_723293": [
-  "Preferisco sciare a nuotare."
+  "Preferisco sciare a nuotare.",
+  "Mi piace più sciare che nuotare."
  ],
  "s_3103067": [
-  "Questa è la peggior cosa che tu possa fare!"
+  "Questa è la peggior cosa che tu possa fare!",
+  "Questa è la peggior cosa che puoi fare!"
  ],
  "s_7023043": [
   "Non vedo nulla di speciale."
@@ -19204,5 +19140,46 @@
  "s_6738414": [
   "Sta piovendo da ieri.",
   "È da ieri che piove."
+ ],
+ "a_e1ab9228": [
+  "Quando sarai in vacanza, finalmente ti riposerai."
+ ],
+ "s_1004020": [
+  "Verrò quando finirò i compiti.",
+  "Andrò quando avrò finito i compiti.",
+  "Andrò quando finirò i compiti."
+ ],
+ "s_1073098": [
+  "Quant'è l'affitto di questa stanza?"
+ ],
+ "s_13976560": [
+  "Per questo lei voleva stare con lui."
+ ],
+ "s_2056513": [
+  "Io dovevo andare negli Stati Uniti."
+ ],
+ "s_3579049": [
+  "Olivia e Emma sono amiche."
+ ],
+ "s_375029": [
+  "Non ci sono nuvole nel cielo."
+ ],
+ "s_382388": [
+  "Hai un dizionario di inglese?"
+ ],
+ "s_3967015": [
+  "Va a fare una passeggiata?"
+ ],
+ "s_426480": [
+  "Vuoi pepe sopra?"
+ ],
+ "s_5692460": [
+  "È un viaggio lungo."
+ ],
+ "s_950274": [
+  "Un fiume largo attraversa la città."
+ ],
+ "s_4550": [
+  "Mi è piaciuto questo film."
  ]
 }

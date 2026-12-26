@@ -176,20 +176,21 @@
     "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
-    "es": "Me he sentido como un tonto.",
-    "es_author": "saverius",
-    "es_source_id": "10251170",
+    "es": "Me he sentido un tonto.",
+    "es_author": "IA (Claude)",
     "id": "s_10249854",
     "it": "Mi sono sentito uno sciocco.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "10249854",
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -1517,7 +1518,7 @@
     "error_codes": [
       "ERR_SE_SI"
     ],
-    "es": "Si están aquí, quiere decir que les importa.",
+    "es": "Si ustedes están aquí, quiere decir que les importa.",
     "es_author": "IA (Claude)",
     "id": "s_2473292",
     "it": "Se siete qui, vuol dire che vi importa.",
@@ -1590,7 +1591,7 @@
     "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
-    "es": "No saben lo que se están perdiendo.",
+    "es": "Ustedes no saben lo que se están perdiendo.",
     "es_author": "IA (Claude)",
     "id": "s_2565804",
     "it": "Non sapete cosa vi state perdendo.",
@@ -1810,20 +1811,21 @@
     "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
-    "es": "Se dieron un apretón de manos.",
-    "es_author": "roimg3",
-    "es_source_id": "883750",
+    "es": "Se dieron la mano.",
+    "es_author": "IA (Claude)",
     "id": "s_2846987",
     "it": "Si sono dati la mano.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2846987",
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -3096,7 +3098,7 @@
     "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
-    "es": "Vaya a echar un vistazo. (usted)",
+    "es": "Vaya a dar un vistazo. (usted)",
     "es_author": "IA (Claude)",
     "id": "s_4315799",
     "it": "Vada a dare un'occhiata.",
@@ -3242,29 +3244,6 @@
       "ERR_PRONOMINAL_VERB": "verbo_pronominale"
     },
     "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.9,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_IMPERFETTO_FORMA"
-    ],
-    "es": "Esta es la ciudad de la que te hablaba.",
-    "es_author": "IA (Claude)",
-    "id": "s_4628",
-    "it": "Ecco la città di cui ti parlavo.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4628",
-    "tag_rules": {
-      "ERR_IMPERFETTO_FORMA": "capsule_calque"
-    },
-    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -3645,29 +3624,6 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
-      "ERR_PARTICIPLE_AGREEMENT"
-    ],
-    "es": "Les pagaron, ¿verdad?",
-    "es_author": "IA (Claude)",
-    "id": "s_5805500",
-    "it": "Siete stati pagati, vero?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5805500",
-    "tag_rules": {
-      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.6,
-    "cefr_estimate": "B1",
-    "error_codes": [
       "ERR_CLITIC_CE_NE",
       "ERR_C_G_PALATAL"
     ],
@@ -3772,7 +3728,7 @@
     "error_codes": [
       "ERR_TENERE_AVERE"
     ],
-    "es": "Él teme decirles a sus padres que es homosexual.",
+    "es": "Él tiene miedo de decirles a sus padres que es homosexual.",
     "es_author": "IA (Claude)",
     "id": "s_5962421",
     "it": "Lui ha paura di dire ai suoi genitori che è omosessuale.",
@@ -4031,7 +3987,7 @@
     "error_codes": [
       "ERR_STARE_PER"
     ],
-    "es": "La paciencia de ellos estaba a punto de agotarse.",
+    "es": "La paciencia de ellos estaba a punto de acabarse.",
     "es_author": "IA (Claude)",
     "id": "s_623373",
     "it": "La loro pazienza stava per finire.",
@@ -4456,29 +4412,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "wuiwie",
-    "cefr_confidence": 0.9,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_IMPERFETTO_FORMA"
-    ],
-    "es": "Ella cantaba una canción cuyo nombre no sé.",
-    "es_author": "IA (Claude)",
-    "id": "s_7823087",
-    "it": "Lei cantava una canzone di cui non so il nome.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7823087",
-    "tag_rules": {
-      "ERR_IMPERFETTO_FORMA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
@@ -4665,29 +4598,6 @@
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "accento_finale",
       "ERR_PRONOMINAL_VERB": "verbo_pronominale"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.9,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_SAPERE_CONOSCERE"
-    ],
-    "es": "Jane se saltó las preguntas que no sabía responder.",
-    "es_author": "IA (Claude)",
-    "id": "s_894715",
-    "it": "Jane ha saltato le domande a cui non sapeva rispondere.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "894715",
-    "tag_rules": {
-      "ERR_SAPERE_CONOSCERE": "capsule_calque"
     },
     "translation_kind": "llm"
   },

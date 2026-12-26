@@ -888,11 +888,11 @@
      "id": "a2c16",
      "code": "ERR_CLITIC_NE",
      "title_es": "Ne de cantidad",
-     "scope": "A",
-     "productive": false,
+     "scope": "O",
+     "productive": true,
      "metodo": "variante a mano + frases propias (el corpus da pocas válidas)",
      "calco_es": "*Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre",
-     "existe": "error-codes.json (nivel B2 hoy: se reclasifica a A2, solo reconocer)"
+     "existe": "error-codes.json (nivel B2 hoy: se reclasifica a A2; se pide escribir desde la ronda 22)"
     }
    ],
    "codes": [

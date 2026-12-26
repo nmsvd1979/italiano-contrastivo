@@ -3416,11 +3416,6 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Guardate tutti alla lavagna.",
-    "wrong": "Guardate tutti a la lavagna."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il forno è vicino alla macelleria.",
     "wrong": "Il forno è vicino a la macelleria."
   },
@@ -4040,9 +4035,24 @@
     "wrong": "Sono d'accordo su il programma."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Sabato ho visto Marco al mercato.",
+    "wrong": "Sabato ho visto a Marco al mercato."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sabato ho visto Marco al mercato.",
+    "wrong": "Sabato ho visto Marco a il mercato."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Allo sportello bisogna fare la fila.",
     "wrong": "A lo sportello bisogna fare la fila."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Mentre cucinavo, è arrivata Anna.",
+    "wrong": "Mentre cucinavo, ha arrivata Anna."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4463,11 +4473,6 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Non controllano le loro emozioni.",
     "wrong": "Non controllano loro emozioni."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Hai preso della pizza?",
-    "wrong": "Hai preso di la pizza?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5115,6 +5120,11 @@
     "wrong": "È due anni più giovane che me."
   },
   {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Ho fame perché non ho pranzato.",
+    "wrong": "Tengo fame perché non ho pranzato."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un McDonald's qua vicino?",
     "wrong": "Ci sono un McDonald's qua vicino?"
@@ -5128,11 +5138,6 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "C'è pochissima acqua nel tuo caffè.",
     "wrong": "C'è pochissima acqua in il tuo caffè."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "La mia sorella maggiore ha i capelli che le cadono sulle spalle.",
-    "wrong": "La mia sorella maggiore ha i capelli che le cadono su le spalle."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -5443,11 +5448,6 @@
     "code": "ERR_TENERE_AVERE",
     "correct": "Se avete fame, allora mangiate.",
     "wrong": "Se tenete fame, allora mangiate."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Non andare nella mia stanza.",
-    "wrong": "Non andare in la mia stanza."
   },
   {
     "code": "ERR_PERSONAL_A",
@@ -6836,6 +6836,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo cenato al ristorante.",
+    "wrong": "Abbiamo cenato a il ristorante."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "All'improvviso ho sentito un urlo.",
     "wrong": "A l'improvviso ho sentito un urlo."
   },
@@ -7178,6 +7183,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Ha finalmente pagato il suo affitto.",
     "wrong": "Ha finalmente pagato suo affitto."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Stavo scrivendo una lettera quando è arrivato.",
+    "wrong": "Stavo scrivendo una lettera quando ha arrivato."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

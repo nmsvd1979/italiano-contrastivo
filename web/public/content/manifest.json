@@ -138,7 +138,7 @@
     "ERR_ARTICLE_ALLOMORPH": {
       "capsule": true,
       "reason": null,
-      "usable": 53
+      "usable": 52
     },
     "ERR_AUX_ESSERE": {
       "capsule": true,
@@ -238,7 +238,7 @@
     "ERR_DATE_ORARI": {
       "capsule": true,
       "reason": null,
-      "usable": 86
+      "usable": 85
     },
     "ERR_DOVERE_PASSATO": {
       "capsule": true,
@@ -298,7 +298,7 @@
     "ERR_IMPERFETTO_FORMA": {
       "capsule": true,
       "reason": null,
-      "usable": 56
+      "usable": 53
     },
     "ERR_INDEFINITE_ARTICLE": {
       "capsule": true,
@@ -308,7 +308,7 @@
     "ERR_INDEFINITI": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 46
     },
     "ERR_MANCARE": {
       "capsule": true,
@@ -333,7 +333,7 @@
     "ERR_PARTICIPLE_AGREEMENT": {
       "capsule": true,
       "reason": null,
-      "usable": 77
+      "usable": 75
     },
     "ERR_PARTICIPLE_AGREEMENT_CLITIC": {
       "capsule": true,
@@ -358,7 +358,7 @@
     "ERR_PLURALE_CO_CA": {
       "capsule": true,
       "reason": null,
-      "usable": 59
+      "usable": 58
     },
     "ERR_PLURAL_FORMA": {
       "capsule": true,
@@ -378,22 +378,22 @@
     "ERR_PP_AUSILIARE": {
       "capsule": true,
       "reason": null,
-      "usable": 42
+      "usable": 57
     },
     "ERR_PP_PARTICIPI_IRREG": {
       "capsule": true,
       "reason": null,
-      "usable": 41
+      "usable": 40
     },
     "ERR_PP_VS_IMPERFETTO": {
       "capsule": true,
       "reason": null,
-      "usable": 40
+      "usable": 52
     },
     "ERR_PREP_ARTICLE_CONTRACTION": {
       "capsule": true,
       "reason": null,
-      "usable": 46
+      "usable": 43
     },
     "ERR_PREP_FIXED_GOV": {
       "capsule": true,
@@ -468,7 +468,7 @@
     "ERR_SAPERE_CONOSCERE": {
       "capsule": true,
       "reason": null,
-      "usable": 101
+      "usable": 100
     },
     "ERR_SC_PALATAL": {
       "capsule": true,
@@ -628,7 +628,7 @@
     "ERR_VOC_EMOZIONI": {
       "capsule": true,
       "reason": null,
-      "usable": 161
+      "usable": 160
     },
     "ERR_VOC_FALSI_CASA": {
       "capsule": true,
@@ -713,7 +713,7 @@
     "ERR_VOC_QUANTITA": {
       "capsule": true,
       "reason": null,
-      "usable": 57
+      "usable": 56
     },
     "ERR_VOC_SALUTE": {
       "capsule": true,
@@ -763,12 +763,12 @@
     "ERR_VOC_VIAGGIO": {
       "capsule": true,
       "reason": null,
-      "usable": 67
+      "usable": 66
     },
     "ERR_VOC_VORREI": {
       "capsule": true,
       "reason": null,
-      "usable": 70
+      "usable": 69
     }
   },
   "item_files": {
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 4146,
-    "A2": 3123,
-    "B1": 196,
+    "A1": 4143,
+    "A2": 3138,
+    "B1": 192,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7448,
-    "me": 24
+    "llm-audit": 7457,
+    "me": 23
   },
-  "sentences_used": 6859,
+  "sentences_used": 6867,
   "translation_kind": {
-    "direct": 2636,
-    "llm": 4223
+    "direct": 2546,
+    "llm": 4321
   }
 }

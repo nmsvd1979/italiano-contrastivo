@@ -1067,8 +1067,8 @@
    "corona": "corona"
   },
   "s_2719440": {
-   "hai distrutto": "has destruido",
-   "nemici": "enemigos"
+   "nemici": "enemigos",
+   "hai distrutto": "has destruido a (en italiano va sin «a»)"
   },
   "s_1687767": {
    "uova": "huevos (l'uovo, le uova: femenino en plural)",
@@ -1146,8 +1146,7 @@
    "ha stretto la mano": "dio la mano"
   },
   "s_3009687": {
-   "gestita": "dirigida",
-   "straniero": "extranjero"
+   "gestita da uno straniero": "dirigida por un extranjero"
   },
   "s_1397432": {
    "fulmini": "rayos"
@@ -1155,7 +1154,7 @@
   "s_2268212": {
    "edificio": "edificio",
    "uscite": "salidas",
-   "lati": "lados"
+   "su tutti i lati": "por todos lados"
   },
   "s_3881917": {
    "visitatori": "visitantes"
@@ -1214,8 +1213,7 @@
    "liscia": "lisa"
   },
   "s_1343993": {
-   "crede": "cree",
-   "babbo natale": "Papá Noel"
+   "crede a babbo natale": "cree en Papá Noel"
   },
   "s_610158": {
    "si è rotta": "se rompió"
@@ -1236,7 +1234,7 @@
    "cara": "cara (de precio)"
   },
   "s_2771720": {
-   "ci rimane": "nos queda"
+   "ci rimane solo": "solo nos queda"
   },
   "s_3377406": {
    "mi sposo": "me caso"
@@ -1329,9 +1327,6 @@
    "sognare": "soñar",
    "stavo sognando": null
   },
-  "s_7823087": {
-   "di cui": "de la que, cuyo"
-  },
   "s_2987087": {
    "fare un esempio": "dar un ejemplo",
    "farci un esempio": null
@@ -1346,7 +1341,8 @@
    "scelga": "elija (usted)"
   },
   "s_7063016": {
-   "riesce": "logra"
+   "riesce": "logra",
+   "riuscire": "lograr"
   },
   "s_13593538": {
    "pesci": "peces"
@@ -1370,13 +1366,15 @@
    "posta in arrivo": "correo recibido"
   },
   "s_2729180": {
-   "vicini": "vecinos"
+   "vicini": "vecinos",
+   "conosco": "conozco a (en italiano va sin «a»)"
   },
   "s_383014": {
    "sono": "es (la hora)"
   },
   "s_390103": {
-   "hai": "tienes"
+   "hai": "tienes",
+   "forse": "quizás, puede que"
   },
   "s_5994731": {
    "bravi": "buenos (en lo que hacen)"
@@ -1392,7 +1390,7 @@
    "fa": "es"
   },
   "s_890913": {
-   "provo": "trato (de)"
+   "provo sempre a dire": "siempre trato de decir"
   },
   "s_9708151": {
    "ora": "ahora"
@@ -1407,7 +1405,7 @@
    "marce": "podridas"
   },
   "s_3110654": {
-   "fa": "da"
+   "mi fa venire il mal di stomaco": "me da dolor de estómago"
   },
   "s_380223": {
    "sul": "sobre el, sobre la",
@@ -1426,7 +1424,7 @@
    "avete": "tienen"
   },
   "s_2023101": {
-   "hai": null
+   "hai": "tienes"
   },
   "s_3497075": {
    "entrata": null,
@@ -1525,7 +1523,7 @@
    "mi manca": null
   },
   "s_2556097": {
-   "mi manca": null
+   "mi manca": "extraño a"
   },
   "s_3261850": {
    "mi manca": null
@@ -1577,7 +1575,8 @@
    "correggimi": "corrígeme"
   },
   "s_626875": {
-   "rende meglio": "se ve mejor"
+   "rende meglio": "se ve mejor",
+   "da lontano": "de lejos"
   },
   "s_511140": {
    "aiutarti": "ayudarte"
@@ -1628,6 +1627,7 @@
    "eletto": "elegido"
   },
   "s_4854685": {
+   "cerchi": "intente (usted)",
    "calmarsi": "calmarse"
   },
   "s_753310": {
@@ -1722,7 +1722,7 @@
    "su": "sobre, de"
   },
   "s_5528080": {
-   "su": "sobre, de"
+   "su di lui": "de él, sobre él"
   },
   "s_5528082": {
    "su": "sobre, de"
@@ -1832,9 +1832,6 @@
   "s_1465885": {
    "per fortuna": "menos mal"
   },
-  "s_4628": {
-   "ecco": "esta es, aquí está"
-  },
   "s_1250598": {
    "così": "tan"
   },
@@ -1854,16 +1851,816 @@
    "proprio": "propio"
   },
   "s_1523832": {
-   "riesci": "puedes, logras"
+   "riesci a venire": "puedes venir"
   },
   "s_1068375": {
-   "riesco": "puedo, logro"
+   "riesco a respirare": "puedo respirar",
+   "naso": "nariz"
   },
   "s_11254135": {
    "uscita": "de uscire: salir"
   },
   "s_946738": {
    "lavoro": "trabajo"
+  },
+  "s_3608286": {
+   "sto solo guardando": "solo estoy mirando"
+  },
+  "a_1eedce25": {
+   "a domani": "hasta mañana"
+  },
+  "s_578277": {
+   "può ripetere": "puede repetir"
+  },
+  "s_1020293": {
+   "la tua pagina web": "tu página web"
+  },
+  "s_2023103": {
+   "ha": "tiene"
+  },
+  "s_13300838": {
+   "ha": "tiene",
+   "donna": "mujer"
+  },
+  "s_3429301": {
+   "pigri": "perezosos"
+  },
+  "s_5326816": {
+   "forti": "fuertes"
+  },
+  "s_1082986": {
+   "paura degli orsi": "miedo a los osos"
+  },
+  "s_1828153": {
+   "raffaella": "Rafaela"
+  },
+  "s_1113245": {
+   "ci insegna": "nos enseña"
+  },
+  "s_671770": {
+   "vengo dall'italia": "vengo de Italia"
+  },
+  "s_1003044": {
+   "dieci lingue": "diez lenguas"
+  },
+  "s_4477263": {
+   "gli animali": "a los animales"
+  },
+  "s_6931409": {
+   "ho solo": "solo tengo"
+  },
+  "s_1517186": {
+   "meno un quarto": "menos cuarto"
+  },
+  "s_1708375": {
+   "meno un quarto": "menos cuarto"
+  },
+  "s_8963222": {
+   "più di": "más de"
+  },
+  "s_757576": {
+   "tra": "entre"
+  },
+  "s_634494": {
+   "toglierti": "quitarte",
+   "nella stanza": "al cuarto"
+  },
+  "s_766243": {
+   "con la punta fine": "de punta fina"
+  },
+  "s_8376999": {
+   "odio": "odio a (en italiano va sin «a»)"
+  },
+  "s_5348174": {
+   "amo": "amo a (en italiano va sin «a»)"
+  },
+  "s_4002039": {
+   "questa è": "esto es"
+  },
+  "s_1451609": {
+   "a boston": "en Boston"
+  },
+  "s_3675477": {
+   "ama": "ama a (en italiano va sin «a»)"
+  },
+  "s_984709": {
+   "sugli alberi": "en los árboles"
+  },
+  "s_3627155": {
+   "riusciamo a vedere": "podemos ver"
+  },
+  "s_4484720": {
+   "sulla": "en la (sobre la)"
+  },
+  "s_995972": {
+   "non mi piace": "no me gusta",
+   "quando": "cuando"
+  },
+  "s_646997": {
+   "gli manca": "a él le falta"
+  },
+  "s_1583717": {
+   "non sa di niente": "no sabe a nada"
+  },
+  "s_379708": {
+   "a": "de la (con un número de página, sin artículo)"
+  },
+  "s_11879149": {
+   "a che": "en qué"
+  },
+  "s_3298648": {
+   "ascolta": "escucha a (en italiano va sin «a»)"
+  },
+  "s_7713808": {
+   "riesco a sopportare": "puedo soportar a (en italiano, sin «a» delante de la persona)"
+  },
+  "s_2395367": {
+   "con il suo amico": "con su amigo"
+  },
+  "s_547094": {
+   "che": "qué",
+   "simpatico": "tan simpático (sin «tan»)"
+  },
+  "s_1669726": {
+   "migliore": "mejor"
+  },
+  "s_993178": {
+   "migliore": "mejor"
+  },
+  "s_2719442": {
+   "ha distrutto": "ha destruido a (en italiano va sin «a»)"
+  },
+  "s_600300": {
+   "migliore della mia": "mejor que la mía"
+  },
+  "s_423380": {
+   "all'ospedale": "al hospital"
+  },
+  "s_5403465": {
+   "dico sempre": "siempre digo"
+  },
+  "s_1008571": {
+   "già": "ya (va después del verbo)"
+  },
+  "s_3585112": {
+   "vero?": "¿verdad?"
+  },
+  "s_2792294": {
+   "amo": "amo a (en italiano va sin «a»)"
+  },
+  "s_977112": {
+   "sono morte nell'incendio": "murieron en el incendio"
+  },
+  "s_350634": {
+   "non viziare": "no malcríes a"
+  },
+  "s_3567020": {
+   "ancora": "aún, todavía (va después del verbo)"
+  },
+  "s_2019957": {
+   "a tokyo": "en Tokio"
+  },
+  "s_534944": {
+   "a new york": "en Nueva York"
+  },
+  "s_5786757": {
+   "mai": "nunca (non + verbo + mai)"
+  },
+  "s_1073661": {
+   "vicino a casa mia": "cerca de mi casa"
+  },
+  "s_3360944": {
+   "a boston": "en Boston",
+   "da": "desde"
+  },
+  "s_1851498": {
+   "ottavo piano": "octavo piso"
+  },
+  "s_2706126": {
+   "quante e-mail": "cuántos correos",
+   "scrivi": "escribes"
+  },
+  "s_4507467": {
+   "la registrazione": "el registro"
+  },
+  "s_1828202": {
+   "lavo i denti": "cepillo los dientes"
+  },
+  "s_867346": {
+   "mai": "nunca (non + verbo + mai)"
+  },
+  "s_715180": {
+   "sempre prima di me": "siempre antes que yo"
+  },
+  "s_929106": {
+   "prima di me": "antes que yo"
+  },
+  "s_1656354": {
+   "a letto": "en la cama"
+  },
+  "s_630472": {
+   "fuori servizio": "fuera de servicio"
+  },
+  "s_622207": {
+   "qualcosa da bere": "algo para tomar"
+  },
+  "s_1189443": {
+   "in palestra": "en el gimnasio"
+  },
+  "s_1916691": {
+   "a teatro": "al teatro"
+  },
+  "s_5020653": {
+   "tutti noi": "todos (nosotros)",
+   "errori": "errores (aquí con «fare»)"
+  },
+  "s_520740": {
+   "a scuola": "a la escuela"
+  },
+  "s_5243730": {
+   "raramente la domenica": "rara vez los domingos"
+  },
+  "s_7161408": {
+   "raramente la domenica": "rara vez los domingos"
+  },
+  "s_3349880": {
+   "qualcosa di diverso": "algo distinto"
+  },
+  "s_2722184": {
+   "della pizza": "pizza (algo de pizza)"
+  },
+  "s_399112": {
+   "lunedì prossimo": "el próximo lunes",
+   "festa": "feriado"
+  },
+  "s_6830490": {
+   "anch'io": "yo también"
+  },
+  "s_2571151": {
+   "sapere di più": "saber más"
+  },
+  "s_3010961": {
+   "non c'è": "no está (no se encuentra aquí)"
+  },
+  "s_4619": {
+   "fare il": "darme un"
+  },
+  "s_3776429": {
+   "mia": "mi (aquí va detrás)"
+  },
+  "s_897647": {
+   "ti consiglio di tornare": "te aconsejo que vuelvas"
+  },
+  "s_425879": {
+   "sulla scrivania": "sobre el escritorio"
+  },
+  "s_4433": {
+   "della gioventù": "juvenil",
+   "qui vicino": "cerca de aquí",
+   "ostello": "albergue"
+  },
+  "s_7139492": {
+   "dalla cima di": "desde lo alto de"
+  },
+  "s_374491": {
+   "a": "en la (sin artículo)"
+  },
+  "s_1708367": {
+   "degli autobus": "de buses"
+  },
+  "s_380459": {
+   "a": "a la (sin artículo)"
+  },
+  "s_3156435": {
+   "oggi pomeriggio": "esta tarde",
+   "dal dentista": "al dentista"
+  },
+  "s_6986778": {
+   "volete": "quieren (ustedes)",
+   "nei paesi bassi": "a los Países Bajos"
+  },
+  "s_4574": {
+   "tutte le strade portano": "todos los caminos llevan"
+  },
+  "s_704976": {
+   "riesci a": "puedes, logras"
+  },
+  "s_3537415": {
+   "è in rapida crescita": "está creciendo rápido"
+  },
+  "s_4583120": {
+   "al piano di": "en el piso de"
+  },
+  "s_7750493": {
+   "si può sedere": "puede sentarse",
+   "accanto a me": "a mi lado"
+  },
+  "s_11229822": {
+   "si trova a": "está al"
+  },
+  "s_3061525": {
+   "ad": "al"
+  },
+  "s_2917306": {
+   "non ho più una": "ya no tengo"
+  },
+  "s_1332784": {
+   "me": "mí"
+  },
+  "s_4070688": {
+   "me": "mí"
+  },
+  "s_861971": {
+   "solo": "solo (sin compañía)"
+  },
+  "s_4269068": {
+   "stai": "quédate"
+  },
+  "s_12400777": {
+   "congela": "se congela"
+  },
+  "s_3590886": {
+   "non può ancora": "todavía no puede"
+  },
+  "s_2559223": {
+   "delle vitamine": "unas vitaminas"
+  },
+  "s_3860754": {
+   "aiutando": "ayudando a (sin «a»)"
+  },
+  "s_5654821": {
+   "dal": "de (con un país: viene dal…)"
+  },
+  "s_2196048": {
+   "adoro": "me encanta",
+   "il melone": "melón"
+  },
+  "s_1310084": {
+   "a colazione": "en el desayuno"
+  },
+  "s_4864166": {
+   "invece dello": "en vez de"
+  },
+  "s_521083": {
+   "mi sta bene": "me queda bien"
+  },
+  "s_2134732": {
+   "come me": "como yo",
+   "ha bisogno di": "necesita"
+  },
+  "s_1538317": {
+   "occhiali da sole": "lentes de sol"
+  },
+  "s_781154": {
+   "da fare": "que hacer"
+  },
+  "s_1081780": {
+   "da fare": "que hacer"
+  },
+  "s_1867236": {
+   "mi serve": "necesito"
+  },
+  "s_3034529": {
+   "su tutto il corpo": "en todo el cuerpo"
+  },
+  "s_603428": {
+   "dipende da": "depende de"
+  },
+  "s_4593": {
+   "non mi aspetto niente da": "no espero nada de"
+  },
+  "s_5991606": {
+   "vuole da": "quiere de"
+  },
+  "s_441368": {
+   "senza di": "sin (delante de un pronombre)"
+  },
+  "a_a8755d59": {
+   "il lunedì": "los lunes"
+  },
+  "s_8797485": {
+   "all'angolo": "en la esquina"
+  },
+  "s_3158946": {
+   "sono già andato in": "ya fui a"
+  },
+  "s_13381185": {
+   "il dna": "ADN",
+   "contenere": "contener"
+  },
+  "s_1300584": {
+   "ha male ai": "le duelen los"
+  },
+  "s_2268811": {
+   "mi fanno ancora male": "todavía me duelen"
+  },
+  "s_4525894": {
+   "mi fa male": "me duele"
+  },
+  "s_375783": {
+   "fuori moda": "fuera de moda"
+  },
+  "s_8258572": {
+   "bravo": "bueno (en lo que hace)"
+  },
+  "s_479753": {
+   "contento del": "contento con el"
+  },
+  "s_3451880": {
+   "preoccupato di perdere": "preocupado por perder"
+  },
+  "s_3747611": {
+   "non ho affatto": "no tengo en absoluto"
+  },
+  "s_995710": {
+   "non toccate": "no toquen"
+  },
+  "s_3420531": {
+   "sulla": "en la, sobre la"
+  },
+  "s_2218530": {
+   "di rispondere alle mie domande": "responder mis preguntas"
+  },
+  "s_682810": {
+   "hai letto": "leíste, has leído"
+  },
+  "s_1152788": {
+   "in città": "a la ciudad"
+  },
+  "s_350270": {
+   "prima del solito": "más pronto de lo habitual"
+  },
+  "s_7670813": {
+   "in chiesa": "a la iglesia",
+   "domenica scorsa": "el domingo pasado"
+  },
+  "s_2552683": {
+   "in classe": "a clase"
+  },
+  "s_5703857": {
+   "di sbrigarsi": "que se den prisa"
+  },
+  "s_1720986": {
+   "qualcosa di utile": "algo útil"
+  },
+  "s_1329353": {
+   "lascia entrare il cane": "deja entrar al perro"
+  },
+  "s_2995384": {
+   "aprire": "abrir"
+  },
+  "s_9272101": {
+   "onesti": "honestos"
+  },
+  "s_5706959": {
+   "fallire": "fracasar"
+  },
+  "s_12256594": {
+   "da mangiare al": "de comer al"
+  },
+  "s_4179094": {
+   "dimostrare": "demostrar"
+  },
+  "s_4517672": {
+   "la donna laggiù": "a la mujer de allá"
+  },
+  "s_3236499": {
+   "alla": "en la"
+  },
+  "s_374495": {
+   "mi serve": "necesito"
+  },
+  "s_8247926": {
+   "chiamando la": "llamando a la (sin «a»)"
+  },
+  "s_1283382": {
+   "chiamare la": "llamar a la (sin «a»)"
+  },
+  "s_3961214": {
+   "dalle": "dale (a ella)"
+  },
+  "s_2458148": {
+   "in servizio": "de servicio"
+  },
+  "s_859423": {
+   "ad alta voce": "en voz alta"
+  },
+  "s_1131858": {
+   "di continuare a studiare": "continuar estudiando"
+  },
+  "a_f314df57": {
+   "al bar": "en el bar"
+  },
+  "s_5370728": {
+   "il raffreddore": "el resfriado (prendere il raffreddore: resfriarse)"
+  },
+  "s_791112": {
+   "sul giornale": "en el periódico"
+  },
+  "s_4639": {
+   "riuscito a": "conseguido, logrado"
+  },
+  "s_2102525": {
+   "mai": "alguna vez (va antes del participio)"
+  },
+  "s_1350098": {
+   "esserci": "haber"
+  },
+  "s_6067788": {
+   "a vederlo": "en verlo"
+  },
+  "s_3472953": {
+   "come mai": "cómo es que",
+   "fermato": "parado, detenido"
+  },
+  "s_10513528": {
+   "prima di lui": "antes que él"
+  },
+  "s_1152789": {
+   "in città": "a la ciudad"
+  },
+  "a_46b4037e": {
+   "è in ritardo": "lleva retraso"
+  },
+  "s_2041917": {
+   "di essere da solo": "que estaba solo"
+  },
+  "s_1923128": {
+   "in montagna": "en la montaña"
+  },
+  "s_1607362": {
+   "a quei tempi": "en esa época"
+  },
+  "s_1012837": {
+   "ero curioso di sapere": "tenía curiosidad por saber"
+  },
+  "s_1574231": {
+   "dei bei quadri": "bellos cuadros",
+   "su quel muro": "en aquella pared"
+  },
+  "s_7496433": {
+   "una volta": "antiguamente, antes"
+  },
+  "s_1794215": {
+   "l'ho vista": "la vi"
+  },
+  "s_1114021": {
+   "l'ho conosciuta": "la conocí"
+  },
+  "s_644661": {
+   "all'estero": "en el extranjero"
+  },
+  "s_14054458": {
+   "farsi degli": "hacer (amigos)"
+  },
+  "s_1712673": {
+   "a cosa servono": "para qué sirven"
+  },
+  "s_3512161": {
+   "crollato": "derrumbado",
+   "all'improvviso": "de repente"
+  },
+  "a_eecd520a": {
+   "dalla nonna": "en casa de la abuela"
+  },
+  "s_3589620": {
+   "l'ho incontrato": "lo encontré"
+  },
+  "s_716387": {
+   "l'ho sentita": "la oí"
+  },
+  "s_7904212": {
+   "l'ho incontrata": "la encontré"
+  },
+  "s_842576": {
+   "l'ho incontrata": "la encontré"
+  },
+  "s_7904213": {
+   "l'ho conosciuta": "la conocí"
+  },
+  "s_2615881": {
+   "rasarsi": "afeitarse"
+  },
+  "s_1316609": {
+   "nei boschi": "por el bosque"
+  },
+  "s_664306": {
+   "pasto": "comida (desayuno, almuerzo o cena)"
+  },
+  "s_11726365": {
+   "non fatela uscire": "no la dejen salir",
+   "tramonto": "puesta de sol"
+  },
+  "s_3555321": {
+   "api": "abejas"
+  },
+  "s_4230242": {
+   "difficile da credere": "difícil de creer"
+  },
+  "s_2506978": {
+   "cosa ne dici di uscire": "qué te parece si salimos"
+  },
+  "s_11708777": {
+   "non fare cadere": "no dejar caer"
+  },
+  "s_2742699": {
+   "si deve": "hay que"
+  },
+  "s_2790813": {
+   "qualche hamburger": "algunas hamburguesas"
+  },
+  "s_3509684": {
+   "si stanca": "se cansa"
+  },
+  "s_2917018": {
+   "soddisfatto della": "satisfecho con"
+  },
+  "s_3423543": {
+   "nemmeno": "ni siquiera"
+  },
+  "s_967672": {
+   "penso a": "pienso en"
+  },
+  "a_4b95a559": {
+   "chiederò": "pediré"
+  },
+  "s_1689790": {
+   "da quando": "desde que"
+  },
+  "s_3800021": {
+   "da quando": "desde que"
+  },
+  "s_3652667": {
+   "rendere": "hacer, volver"
+  },
+  "s_2860260": {
+   "in qualche modo": "de algún modo"
+  },
+  "s_4854683": {
+   "cerca di": "intenta"
+  },
+  "s_4346837": {
+   "dare la colpa": "echar la culpa"
+  },
+  "s_13970884": {
+   "concentrarsi": "enfocarse",
+   "sul": "en el (sobre el)"
+  },
+  "s_8394690": {
+   "da solo": "solo (sin ayuda)"
+  },
+  "s_3892604": {
+   "nascosto": "escondido"
+  },
+  "s_1750942": {
+   "più giovane": "menor"
+  },
+  "s_692924": {
+   "da fare": "que hacer"
+  },
+  "s_7713761": {
+   "non ti do la colpa": "no te culpo"
+  },
+  "s_475599": {
+   "credere a": "creer"
+  },
+  "s_3003176": {
+   "quinto piano": "quinto piso"
+  },
+  "s_4180606": {
+   "ottavo piano": "octavo piso"
+  },
+  "s_1283470": {
+   "terzo piano": "tercer piso"
+  },
+  "s_422372": {
+   "quarto piano": "cuarto piso"
+  },
+  "s_7633795": {
+   "secondo piano": "segundo piso"
+  },
+  "s_2676740": {
+   "in basso": "abajo"
+  },
+  "s_1760952": {
+   "non ho bisogno del": "no necesito"
+  },
+  "s_1545933": {
+   "ho bisogno della": "necesito"
+  },
+  "s_9706717": {
+   "firmerò": "firmaré"
+  },
+  "s_3361105": {
+   "gli stati uniti sono": "Estados Unidos es"
+  },
+  "s_3546260": {
+   "smettere di fumare": "dejar el tabaco"
+  },
+  "s_1765949": {
+   "l'elenco": "la lista",
+   "all'infinito": "hasta el infinito"
+  },
+  "s_350547": {
+   "anche se piove": "aunque llueva"
+  },
+  "s_2737820": {
+   "ne": "de eso"
+  },
+  "s_3508837": {
+   "le dà fastidio": "le molesta"
+  },
+  "s_11721543": {
+   "hai bisogno di me": "me necesitas"
+  },
+  "s_3537787": {
+   "non mi aspetti": "no me espere (usted)"
+  },
+  "s_703615": {
+   "posso prestartene una": "te puedo prestar uno"
+  },
+  "a_e63b95aa": {
+   "sono in ritardo": "llego tarde"
+  },
+  "s_4852645": {
+   "saggio": "ensayo"
+  },
+  "s_6287236": {
+   "loro di unirsi a noi": "a ellos que se unan a nosotros"
+  },
+  "s_1517852": {
+   "mettere in ordine": "ordenar"
+  },
+  "s_2056123": {
+   "fa quattro": "es cuatro"
+  },
+  "s_2147623": {
+   "fa otto": "es ocho"
+  },
+  "s_988513": {
+   "fare": "hacer"
+  },
+  "s_3779013": {
+   "su questo": "a este"
+  },
+  "s_2028577": {
+   "un volo per": "un vuelo a"
+  },
+  "s_654537": {
+   "essere": "ser, estar (aquí: llegar)",
+   "di nuovo": "otra vez, volver a"
+  },
+  "s_381803": {
+   "in classe": "a clase"
+  },
+  "s_5946802": {
+   "ecco": "aquí está"
+  },
+  "s_1504725": {
+   "il buon senso": "sentido común"
+  },
+  "a_8b45e0ba": {
+   "in questura": "a la jefatura de policía"
+  },
+  "a_e51576ee": {
+   "compilare": "llenar",
+   "in stampatello": "con letra de imprenta"
+  },
+  "a_e3e4f760": {
+   "di più": "más"
+  },
+  "s_11608116": {
+   "su questo": "en esto"
+  },
+  "s_5030936": {
+   "andato via": "ido (sei andato via = te fuiste)"
+  },
+  "s_2162042": {
+   "felice di": "feliz de"
+  },
+  "s_3757596": {
+   "contento del mio": "contento con mi"
+  },
+  "s_2942364": {
+   "vado d'accordo": "me llevo bien"
+  },
+  "s_6545843": {
+   "quanto sono preoccupato": "lo preocupado que estoy"
+  },
+  "a_7e4121a6": {
+   "la pizza vera": "la pizza de verdad"
+  },
+  "a_80754a20": {
+   "da parte mia": "de mi parte"
+  },
+  "a_289e3626": {
+   "ti piacerà": "te va a caer bien"
+  },
+  "a_2bd1e889": {
+   "una casa mia": "una casa propia"
+  },
+  "a_c918b34c": {
+   "finito": "terminado"
   }
  },
  "_expresiones": {
@@ -2067,6 +2864,91 @@
     "sarò": "seré, estaré",
     "tornerà": "volverá",
     "vedrete": "verán (ustedes)"
+   }
+  },
+  {
+   "hasta": "u03",
+   "nota": "hay: c'è, ci sono",
+   "formas": {
+    "c'è": "hay",
+    "ci sono": "hay (varios)"
+   }
+  },
+  {
+   "hasta": "u44",
+   "nota": "mi piace",
+   "formas": {
+    "mi piace": "me gusta",
+    "mi piacciono": "me gustan",
+    "ti piace": "te gusta",
+    "ti piacciono": "te gustan",
+    "gli piace": "a él le gusta",
+    "le piace": "a ella le gusta",
+    "a lui piace": "a él le gusta",
+    "a lei piace": "a ella le gusta",
+    "a lei piacciono": "a ella le gustan",
+    "a loro piacciono": "a ellos les gustan",
+    "a loro piace": "a ellos les gusta"
+   }
+  },
+  {
+   "hasta": "u01",
+   "nota": "posesivo con artículo",
+   "formas": {
+    "il mio": "mi",
+    "il tuo": "tu",
+    "il suo": "su",
+    "il nostro": "nuestro",
+    "il vostro": "su (de ustedes)",
+    "la mia": "mi",
+    "la tua": "tu",
+    "la sua": "su",
+    "la nostra": "nuestra",
+    "la vostra": "su (de ustedes)",
+    "i miei": "mis",
+    "i tuoi": "tus",
+    "i suoi": "sus",
+    "i nostri": "nuestros",
+    "i vostri": "sus (de ustedes)",
+    "le mie": "mis",
+    "le tue": "tus",
+    "le sue": "sus",
+    "le nostre": "nuestras",
+    "le vostre": "sus (de ustedes)",
+    "il loro": "su (de ellos)",
+    "la loro": "su (de ellos)",
+    "i loro": "sus (de ellos)",
+    "le loro": "sus (de ellos)"
+   }
+  },
+  {
+   "hasta": "u61",
+   "nota": "pronombres tras preposición",
+   "formas": {
+    "con me": "conmigo",
+    "con te": "contigo",
+    "per me": "para mí",
+    "per te": "para ti",
+    "per noi": "para nosotros",
+    "di me": "de mí",
+    "a te": "a ti",
+    "da te": "de ti",
+    "da me": "de mí"
+   }
+  },
+  {
+   "hasta": "u117",
+   "nota": "anche se",
+   "formas": {
+    "anche se": "aunque"
+   }
+  },
+  {
+   "hasta": "u91",
+   "nota": "quello che",
+   "formas": {
+    "quello che": "lo que",
+    "ciò che": "lo que"
    }
   },
   {

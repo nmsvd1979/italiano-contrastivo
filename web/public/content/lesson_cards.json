@@ -6500,7 +6500,10 @@
    "Ejemplo"
   ],
   "lead": "Si dices una cantidad sin repetir la cosa, añade «ne» antes del verbo: «tengo dos» es «ne ho due».",
-  "model": null,
+  "model": {
+   "es": "¿Cuántos hermanos tengo? Tengo dos. Y de cafés tomo tres al día.",
+   "it": "Quanti fratelli ho? Ne ho due. E di caffè ne bevo tre al giorno."
+  },
   "rows": [
    [
     "tengo dos (hermanos)",
@@ -6533,7 +6536,7 @@
     "Mele? Ne ho comprate tre."
    ]
   ],
-  "say": null,
+  "say": "Contesta con una cantidad, sin repetir la cosa: ¿cuántos hermanos tienes?, ¿cuántos cafés tomas al día?",
   "trap": {
    "right": "Quante sorelle hai? Ne ho due.",
    "wrong": "Quante sorelle hai? Ho due."

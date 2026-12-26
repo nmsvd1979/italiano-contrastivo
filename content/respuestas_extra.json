@@ -312,9 +312,6 @@
  "it_cloze_s_6612148_ERR_COMPARATIVO_IRREG": [
   "miglior"
  ],
- "it_cloze_s_1098101_ERR_INDEFINITI": [
-  "alcun"
- ],
  "it_cloze_s_1720986_ERR_INDEFINITI": [
   "d'"
  ],
@@ -519,10 +516,6 @@
  ],
  "it_cloze_s_1438876_ERR_PARTICIPLE_AGREEMENT": [
   "andate via"
- ],
- "it_cloze_s_1689002_ERR_VOC_ACCORDO": [
-  "Chiaramente",
-  "Certo che"
  ],
  "it_cloze_s_2711123_ERR_STARE_PER": [
   "sono sul punto di"

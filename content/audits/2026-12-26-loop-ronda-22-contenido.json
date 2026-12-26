@@ -1,0 +1,269 @@
+{
+ "_nota": "Ronda 22: lecciones que se aprobaban usando siempre la misma forma (u76 con «essere», u83 con el imperfecto) y frases de prueba que pedían construcciones no enseñadas (docs/loop/ronda-22-profesor.md, I4; ronda-22-principiante.md, I1). Frases reales de Tatoeba y cinco escritas por la IA; revisadas por un auditor IA independiente, no por un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Dormivo quando è suonato il telefono.",
+   "es": "Yo dormía cuando sonó el teléfono."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Mentre cucinavo, è arrivata Anna.",
+   "es": "Mientras yo cocinaba, llegó Anna."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Ieri ho visto un film molto bello.",
+   "es": "Ayer vi una película muy linda."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Mentre tornavo a casa, ha cominciato a piovere.",
+   "es": "Mientras volvía a casa, empezó a llover."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Sabato ho visto Marco al mercato.",
+   "es": "El sábado vi a Marco en el mercado."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_380184",
+   "nivel": "A2",
+   "it": "La famiglia ha cenato insieme.",
+   "es": "La familia cenó junta."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_757497",
+   "nivel": "A2",
+   "it": "Abbiamo giocato a calcio ieri.",
+   "es": "Ayer jugamos al fútbol."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_13302433",
+   "nivel": "A2",
+   "it": "Non ho mai giocato a tennis.",
+   "es": "Nunca he jugado al tenis."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_335155",
+   "nivel": "A2",
+   "it": "Ho dormito troppo.",
+   "es": "Dormí demasiado."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_616095",
+   "nivel": "A2",
+   "it": "Abbiamo cenato al ristorante.",
+   "es": "Cenamos en el restaurante."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_1763991",
+   "nivel": "A2",
+   "it": "Ho fame perché non ho pranzato.",
+   "es": "Tengo hambre porque no almorcé."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_2581334",
+   "nivel": "A2",
+   "it": "Ho viaggiato per l'Europa.",
+   "es": "Viajé por Europa."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_978348",
+   "nivel": "A2",
+   "it": "Ha viaggiato in tutto il mondo.",
+   "es": "Viajó por todo el mundo."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_2416986",
+   "nivel": "A2",
+   "it": "Hai mai nuotato in un lago?",
+   "es": "¿Has nadado alguna vez en un lago?"
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_622239",
+   "nivel": "A2",
+   "it": "Perché non hai ballato con lui?",
+   "es": "¿Por qué no bailaste con él?"
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_1086387",
+   "nivel": "A2",
+   "it": "Chi ha telefonato?",
+   "es": "¿Quién llamó por teléfono?"
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_396595",
+   "nivel": "A2",
+   "it": "Non ho dormito bene la notte scorsa.",
+   "es": "La noche pasada no dormí bien."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_5767932",
+   "nivel": "A2",
+   "it": "Abbiamo camminato per circa sei chilometri.",
+   "es": "Caminamos unos seis kilómetros."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_621180",
+   "nivel": "A2",
+   "it": "Abbiamo viaggiato a piedi.",
+   "es": "Viajamos a pie."
+  },
+  {
+   "codigo": "ERR_PP_AUSILIARE",
+   "id": "s_4651893",
+   "nivel": "A2",
+   "it": "Con chi avete pranzato?",
+   "es": "¿Con quién almorzaron ustedes?"
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_381870",
+   "nivel": "A2",
+   "it": "Quando mi sono svegliato ero triste.",
+   "es": "Cuando me desperté estaba triste."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_425522",
+   "nivel": "A2",
+   "it": "Si sono sposati quando erano ancora giovani.",
+   "es": "Se casaron cuando aún eran jóvenes."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_756439",
+   "nivel": "A2",
+   "it": "Stavo scrivendo una lettera quando è arrivato.",
+   "es": "Yo estaba escribiendo una carta cuando él llegó."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_866992",
+   "nivel": "A2",
+   "it": "Quando mi sono svegliato stava nevicando.",
+   "es": "Cuando me desperté estaba nevando."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_2128804",
+   "nivel": "A2",
+   "it": "Pioveva forte quando mi sono alzato stamattina.",
+   "es": "Llovía con fuerza cuando me levanté esta mañana."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_3044542",
+   "nivel": "A2",
+   "it": "Quando sono arrivato qui non conoscevo nessuno.",
+   "es": "Cuando llegué aquí no conocía a nadie."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "id": "s_1073048",
+   "nivel": "A2",
+   "it": "Stavo uscendo di casa quando Tom mi ha telefonato.",
+   "es": "Estaba saliendo de casa cuando Tom me llamó por teléfono."
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_992691",
+   "nota": "pide «con cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_1098101",
+   "nota": "pide «con cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_2092833",
+   "nota": "pide «in cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_2830634",
+   "nota": "pide «per cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_4628",
+   "nota": "pide «di cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_7823087",
+   "nota": "pide «di cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_894715",
+   "nota": "pide «a cui», que A1 y A2 no enseñan"
+  },
+  {
+   "id": "s_4073980",
+   "nota": "el «lo» de «Non lo sapevo che…» es del habla y el español no lo pide"
+  },
+  {
+   "id": "s_797199",
+   "nota": "Singular en español y plural en italiano; «rendono» sin ayuda, «uomini» irregular y «a» personal: demasiado para esta lección"
+  },
+  {
+   "id": "s_989905",
+   "nota": "Lección 44. «Hacia» lleva a «verso la lavagna», y lo más corriente es «guardate la lavagna»; «guardare alla lavagna» me suena poco natural (duda: no soy nativo)."
+  },
+  {
+   "id": "s_2527205",
+   "nota": "Lección 44. El mandato negativo (non + infinitivo) se enseña en la 71, y «a mi cuarto» lleva a «alla mia stanza», no a «nella»."
+  },
+  {
+   "id": "s_1802972",
+   "nota": "Lección 44. La frase italiana está construida de otro modo («ha i capelli che le cadono sulle spalle»); no sale de «el cabello le llega hasta los hombros»."
+  },
+  {
+   "id": "s_2443442",
+   "nota": "Lección 51. «Vorrei avere un caffè» parece calco del inglés; lo natural es «Vorrei (prendere) un caffè», y es a lo que lleva «tomar»."
+  },
+  {
+   "id": "s_1486564",
+   "nota": "Lección 58. «Meglio» se enseña en la 99 y el orden, con el sujeto al final, no sale del español."
+  },
+  {
+   "id": "s_12311832",
+   "nota": "Lección 76. «Compraste» lleva a «Hai comprato», correcto; no se practica «preso»."
+  },
+  {
+   "id": "s_945974",
+   "nota": "Lección 79. El «Ya» de la consigna no está en la guardada, y «abbastanza a lungo» no sale de «bastante tiempo»."
+  },
+  {
+   "id": "s_5805500",
+   "nota": "Lección 79. Pide la pasiva («siete stati pagati»), que no se enseña; «les pagaron» lleva a «vi hanno pagato»."
+  },
+  {
+   "id": "s_6206877",
+   "nota": "futuro (u97) y expresión «mettere in imbarazzo» no enseñados, y no se sabe que es «ustedes»; la ayuda tendría que dar la frase entera"
+  },
+  {
+   "id": "s_2414781",
+   "nota": "«ufficio del dottore» suena a calco del inglés (se diría «studio» o «ambulatorio»; no soy nativo) y «al secondo piano» no se enseña"
+  }
+ ]
+}

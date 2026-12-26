@@ -1133,8 +1133,11 @@
    "wrong": "Quante sorelle hai? Ho due.",
    "right": "Quante sorelle hai? Ne ho due."
   },
-  "say": null,
-  "model": null
+  "say": "Contesta con una cantidad, sin repetir la cosa: ¿cuántos hermanos tienes?, ¿cuántos cafés tomas al día?",
+  "model": {
+   "it": "Quanti fratelli ho? Ne ho due. E di caffè ne bevo tre al giorno.",
+   "es": "¿Cuántos hermanos tengo? Tengo dos. Y de cafés tomo tres al día."
+  }
  },
  "u11": {
   "lead": "«Más alto que yo» se dice «più alto di me»: si comparas a uno con otro, «que» es «di».",

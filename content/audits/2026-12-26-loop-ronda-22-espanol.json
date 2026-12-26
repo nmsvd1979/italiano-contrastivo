@@ -1,0 +1,845 @@
+{
+ "_nota": "Ronda 22: consignas de prueba que llevaban a otra frase italiana correcta o no decían de quién se habla. Propuestas por tres lectores IA que leyeron las 2.000 preguntas de prueba, revisadas una por una y por un auditor IA aparte; sin nativo. El auditor marcó 12 detalles menores, corregidos después; esas correcciones ya no volvieron a pasar por él.",
+ "veredictos": [
+  {
+   "id": "s_3778384",
+   "it": "Scusi, dove si trova la spiaggia?",
+   "es": "Disculpe, ¿dónde se encuentra la playa?",
+   "nota": "«¿Dónde está?» lleva a «dov'è la spiaggia?», correcta y enseñada en la misma prueba"
+  },
+  {
+   "id": "s_5704041",
+   "it": "Quel mammifero enorme si chiama elefante.",
+   "es": "Ese mamífero enorme se llama elefante.",
+   "nota": "«Ese enorme mamífero» lleva a poner «enorme» antes («Quell'enorme mammifero»)"
+  },
+  {
+   "id": "s_4297945",
+   "it": "È perché tu sei una ragazza.",
+   "es": "Es porque tú eres una chica.",
+   "nota": "«Eso es porque» lleva a «Questo è perché»; el italiano no tiene «eso»"
+  },
+  {
+   "id": "s_1132479",
+   "it": "Si parla l'inglese a Singapore.",
+   "es": "Se habla el inglés en Singapur.",
+   "nota": "«hablan» lleva a «A Singapore parlano inglese», correcta; además «a Singapore» (no «in») no tiene ayuda"
+  },
+  {
+   "id": "s_13297887",
+   "it": "Loro amano cantare.",
+   "es": "Ellos aman cantar.",
+   "nota": "«les encanta» no lleva a «amano» sino a «A loro piace»"
+  },
+  {
+   "id": "s_2575149",
+   "it": "Io amo il francese.",
+   "es": "Yo amo el francés.",
+   "nota": "«Me encanta» no lleva a «amo» sino a «Mi piace»"
+  },
+  {
+   "id": "s_2001704",
+   "it": "Io amo questo lavoro.",
+   "es": "Yo amo este trabajo.",
+   "nota": "«Me encanta» no lleva a «amo» sino a «Mi piace»"
+  },
+  {
+   "id": "s_5073572",
+   "it": "Io amo questa musica romantica.",
+   "es": "Yo amo esta música romántica.",
+   "nota": "«Me encanta» no lleva a «amo» sino a «Mi piace»"
+  },
+  {
+   "id": "s_374219",
+   "it": "Il gatto beve il latte.",
+   "es": "El gato bebe la leche.",
+   "nota": "«bebe leche» lleva a «beve latte», correcta, y el artículo es justo lo que mide la lección"
+  },
+  {
+   "id": "s_2830534",
+   "it": "Devi tenerti pulite le scarpe.",
+   "es": "Debes mantener limpios los zapatos.",
+   "nota": "sin el «te», que en español suena raro (auditor de la ronda 22)"
+  },
+  {
+   "id": "s_3235351",
+   "it": "Juan è uno studente.",
+   "es": "Juan es un estudiante.",
+   "nota": "«es alumno» lleva a «è studente» sin artículo, correcta, y el artículo es lo que mide la lección"
+  },
+  {
+   "id": "s_388789",
+   "it": "Ha un'esperienza professionale?",
+   "es": "¿Tiene una experiencia profesional?",
+   "nota": "Sin «una» en español sale «Ha esperienza professionale?», correcta, y se pierde el «un'» de la lección"
+  },
+  {
+   "id": "s_388788",
+   "it": "Avete un'esperienza professionale?",
+   "es": "¿Ustedes tienen una experiencia profesional?",
+   "nota": "Sin «una» sale «Avete esperienza professionale?», correcta; además «tienen» puede ser «hanno»"
+  },
+  {
+   "id": "s_3236013",
+   "it": "Usiamo gli articoli più in spagnolo che in altre lingue.",
+   "es": "Usamos los artículos más en español que en otros idiomas.",
+   "nota": "El orden del español lleva a «In spagnolo usiamo gli articoli più che in altre lingue», correcta"
+  },
+  {
+   "id": "s_3755903",
+   "it": "A me piace fare foto.",
+   "es": "A mí me gusta sacar fotos.",
+   "nota": "La consigna lleva a «Mi piace fare foto», correcta (es la respuesta de s_756441)"
+  },
+  {
+   "id": "s_6617781",
+   "it": "Questo tavolo non è sporco?",
+   "es": "¿Esta mesa no está sucia?",
+   "nota": "El orden del español lleva a «Non è sporco questo tavolo?», correcta"
+  },
+  {
+   "id": "s_2433370",
+   "it": "A me piace il blu.",
+   "es": "A mí me gusta el azul.",
+   "nota": "La consigna lleva a «Mi piace il blu», correcta"
+  },
+  {
+   "id": "s_945591",
+   "it": "È il tuo dovere studiare.",
+   "es": "Es tu deber estudiar.",
+   "nota": "El orden del español lleva a «Il tuo dovere è studiare», correcta"
+  },
+  {
+   "id": "s_1834618",
+   "it": "È difficile capire la sua teoria.",
+   "es": "Es difícil entender su teoría.",
+   "nota": "«es difícil de entender» lleva a «La sua teoria è difficile da capire», correcta"
+  },
+  {
+   "id": "s_384502",
+   "it": "Ho bisogno di un tuo consiglio.",
+   "es": "Necesito un consejo tuyo.",
+   "nota": "«tu consejo» lleva a «Ho bisogno del tuo consiglio», correcta"
+  },
+  {
+   "id": "s_1687366",
+   "it": "Non ti amo.",
+   "es": "No te amo.",
+   "nota": "«No te quiero» puede llevar a «Non ti voglio»"
+  },
+  {
+   "id": "s_3768550",
+   "it": "Non potete andare a casa fino alle due e mezza.",
+   "es": "Ustedes no pueden ir a casa hasta las dos y media.",
+   "nota": "«pueden» puede ser ellos («Non possono») y «irse» lleva a un reflexivo"
+  },
+  {
+   "id": "s_3589968",
+   "it": "A che ora vi alzate?",
+   "es": "¿A qué hora se levantan ustedes?",
+   "nota": "«se levantan» puede ser ellos: «A che ora si alzano?»"
+  },
+  {
+   "id": "s_868631",
+   "it": "Torno a casa presto ogni giorno.",
+   "es": "Vuelvo a casa temprano cada día.",
+   "nota": "La consigna lleva a empezar por «Ogni giorno» o «Tutti i giorni», igual de natural"
+  },
+  {
+   "id": "s_948023",
+   "it": "Oggi lei si sente male.",
+   "es": "Hoy ella se siente mal.",
+   "nota": "El orden del español lleva a «Lei si sente male oggi», correcta"
+  },
+  {
+   "id": "s_389490",
+   "it": "Ho bisogno di fare una doccia.",
+   "es": "Necesito darme una ducha.",
+   "nota": "«Necesito una ducha» lleva a «Ho bisogno di una doccia», correcta"
+  },
+  {
+   "id": "s_1530299",
+   "it": "Anita lava la vasca.",
+   "es": "Anita lava la tina.",
+   "nota": "«limpia» lleva a «pulisce», que es otro verbo"
+  },
+  {
+   "id": "s_8552821",
+   "it": "Vi sto aiutando.",
+   "es": "Los estoy ayudando a ustedes.",
+   "nota": "«Los» lleva a «Li sto aiutando»; nada indica que sea «a ustedes»"
+  },
+  {
+   "id": "s_4739616",
+   "it": "Non ho una chitarra.",
+   "es": "No tengo una guitarra.",
+   "nota": "El español va sin artículo y el italiano dice «una chitarra»"
+  },
+  {
+   "id": "s_1547493",
+   "it": "Non sa suonare la chitarra.",
+   "es": "Él no sabe tocar la guitarra.",
+   "nota": "«tocar guitarra» sin artículo; el italiano pide «la»"
+  },
+  {
+   "id": "s_1689002",
+   "it": "Naturalmente sto scherzando!",
+   "es": "¡Naturalmente estoy bromeando!",
+   "nota": "Misma consigna que s_5452977, cuya respuesta es «Certo che sto scherzando»"
+  },
+  {
+   "id": "s_1067464",
+   "it": "Siete d'accordo?",
+   "es": "¿Están ustedes de acuerdo?",
+   "nota": "«Están» puede ser ellos: «Sono d'accordo?»"
+  },
+  {
+   "id": "s_712887",
+   "it": "Cosa fai dopo la scuola?",
+   "es": "¿Qué haces después de la escuela?",
+   "nota": "«después de clase» lleva a «dopo la lezione», correcta"
+  },
+  {
+   "id": "s_1002616",
+   "it": "Abitiamo nei dintorni della scuola.",
+   "es": "Vivimos en los alrededores de la escuela.",
+   "nota": "«cerca de la escuela» lleva a «vicino alla scuola», correcta"
+  },
+  {
+   "id": "s_375345",
+   "it": "Roma è in Italia.",
+   "es": "Roma está en Italia.",
+   "nota": "«queda» lleva a «si trova», también correcta"
+  },
+  {
+   "id": "s_5697264",
+   "it": "Domani finalmente mia moglie viene in Italia!",
+   "es": "Mañana, por fin, mi mujer viene a Italia.",
+   "nota": "El orden del español lleva a «viene mia moglie in Italia», correcta"
+  },
+  {
+   "id": "s_3787018",
+   "it": "La luna si trova dietro le nuvole.",
+   "es": "La luna se encuentra detrás de las nubes.",
+   "nota": "Lección 45. «Está» lleva a «La luna è dietro le nuvole», igual de correcto."
+  },
+  {
+   "id": "s_1299369",
+   "it": "A lui non piace il caffè.",
+   "es": "A él no le gusta el café.",
+   "nota": "Lección 49. «No le gusta» puede ser él, ella o usted; el alumno no puede saber que es «a lui». «Non gli piace il caffè» también debería valer."
+  },
+  {
+   "id": "s_868697",
+   "it": "Lei ha paura dei tuoni.",
+   "es": "Ella les tiene miedo a los truenos.",
+   "nota": "Lección 52. «Le dan miedo los truenos» lleva a «Le fanno paura i tuoni», correcto."
+  },
+  {
+   "id": "s_5962421",
+   "it": "Lui ha paura di dire ai suoi genitori che è omosessuale.",
+   "es": "Él tiene miedo de decirles a sus padres que es homosexual.",
+   "nota": "Lección 52. «Teme» lleva a «teme di dire», correcto; la lección practica «ha paura»."
+  },
+  {
+   "id": "s_2399430",
+   "it": "Ha paura di perdere influenza e attenzione.",
+   "es": "Ella tiene miedo de perder influencia y atención.",
+   "nota": "Lección 52. «Teme» lleva a «teme di perdere», correcto; la lección practica «ha paura»."
+  },
+  {
+   "id": "s_3363404",
+   "it": "È solo istinto protettivo.",
+   "es": "Es solo instinto protector.",
+   "nota": "Lección 53. «Instinto de protección» lleva a «istinto di protezione», correcto."
+  },
+  {
+   "id": "s_2887453",
+   "it": "La gente qui è molto accogliente.",
+   "es": "La gente aquí es muy acogedora.",
+   "nota": "Lección 53. «La gente de aquí» lleva a «La gente di qui», correcto."
+  },
+  {
+   "id": "s_5542567",
+   "it": "Questo ha un buon sapore.",
+   "es": "Esto tiene un buen sabor.",
+   "nota": "Lección 55. El español no lleva «un» y el italiano sí lo necesita."
+  },
+  {
+   "id": "s_1274677",
+   "it": "Questa minestra ha un buon sapore.",
+   "es": "Esta sopa tiene un buen sabor.",
+   "nota": "Lección 55. El español no lleva «un» y el italiano sí lo necesita."
+  },
+  {
+   "id": "s_6470087",
+   "it": "Qualcuno ha rubato il mio orologio.",
+   "es": "Alguien ha robado mi reloj.",
+   "nota": "Lección 56. «Me ha robado el reloj» lleva a «mi ha rubato l'orologio», correcto."
+  },
+  {
+   "id": "s_2198626",
+   "it": "Questo mese ho pochi soldi.",
+   "es": "Este mes tengo poco dinero.",
+   "nota": "Lección 57. «Estoy escaso de dinero» no lleva a «ho pochi soldi»."
+  },
+  {
+   "id": "s_2810520",
+   "it": "Il prezzo della benzina sta aumentando.",
+   "es": "El precio de la gasolina está aumentando.",
+   "nota": "Lección 57. «Sube» lleva al presente («sale», «aumenta»); la guardada usa stare + gerundio."
+  },
+  {
+   "id": "s_8267467",
+   "it": "Adesso sono troppo anziano per camminare.",
+   "es": "Ahora soy demasiado viejo para caminar.",
+   "nota": "Lección 58. «Ya» lleva a «già» u «ormai», no a «adesso»."
+  },
+  {
+   "id": "s_941194",
+   "it": "Ci sono delle frasi che tutti conoscono.",
+   "es": "Hay frases que todos conocen.",
+   "nota": "Lección 59. «Todo el mundo» lleva a «tutto il mondo»; la guardada dice «tutti»."
+  },
+  {
+   "id": "s_1669232",
+   "it": "A me non piace il caffè.",
+   "es": "A mí no me gusta el café.",
+   "nota": "Lección 60. «No me gusta» lleva a «Non mi piace»; falta la marca de énfasis que pide «a me»."
+  },
+  {
+   "id": "s_4425",
+   "it": "Vuoi ballare con me?",
+   "es": "¿Quieres bailar conmigo?",
+   "nota": "Lección 60. «¿Bailas conmigo?» lleva a «Balli con me?», correcto."
+  },
+  {
+   "id": "s_651100",
+   "it": "Alle undici va bene per me.",
+   "es": "A las once está bien para mí.",
+   "nota": "Lección 60. «Me viene bien» lleva a «mi va bene», correcto."
+  },
+  {
+   "id": "s_12644969",
+   "it": "Di che colore è il sangue?",
+   "es": "¿De qué color es la sangre?",
+   "nota": "Lección 62. «¿Cuál es el color…?» lleva a «Qual è il colore del sangue?», correcto."
+  },
+  {
+   "id": "s_713222",
+   "it": "Il ghiaccio nel mare artico sta scomparendo.",
+   "es": "El hielo en el mar Ártico está desapareciendo.",
+   "nota": "Lección 63. «Del mar Ártico» lleva a «del mare artico», correcto; la guardada dice «nel»."
+  },
+  {
+   "id": "s_1831081",
+   "it": "Io non ho un cane.",
+   "es": "No tengo un perro.",
+   "nota": "Lección 64. El español no lleva «un» y el italiano sí."
+  },
+  {
+   "id": "s_384856",
+   "it": "Ho un cane bianco e nero.",
+   "es": "Tengo un perro blanco y negro.",
+   "nota": "Lección 64. «De color negro y blanco» lleva a «di colore nero e bianco»; la guardada no tiene «colore» e invierte el orden."
+  },
+  {
+   "id": "s_1931400",
+   "it": "Karam è un nuovo professore.",
+   "es": "Karam es un nuevo profesor.",
+   "nota": "Lección 65. «Un profesor nuevo» lleva a «un professore nuovo», también correcto."
+  },
+  {
+   "id": "s_1836168",
+   "it": "Voglio essere paziente di quel medico.",
+   "es": "Quiero ser paciente de ese médico.",
+   "nota": "Lección 65. «El paciente» lleva a «il paziente»; la guardada va sin artículo."
+  },
+  {
+   "id": "s_2068107",
+   "it": "Devo andare al lavoro adesso.",
+   "es": "Tengo que ir al trabajo ahora.",
+   "nota": "Lección 65. «Me tengo que ir a trabajar» lleva a «Adesso devo andare a lavorare», correcto."
+  },
+  {
+   "id": "s_386199",
+   "it": "Questo è un libro sulle stelle.",
+   "es": "Este es un libro sobre las estrellas.",
+   "nota": "Lección 65. La guardada dice «Questo è», que la consigna no pide: «È un libro sulle stelle» es correcto."
+  },
+  {
+   "id": "s_1574509",
+   "it": "La medicina salva le persone.",
+   "es": "La medicina salva a las personas.",
+   "nota": "Lección 66. «Salva gente» lleva a «salva gente» o «la gente»; la guardada dice «le persone»."
+  },
+  {
+   "id": "s_801737",
+   "it": "Lui ha paura della morte.",
+   "es": "Él le tiene miedo a la muerte.",
+   "nota": "Lección 66. «Le teme a la muerte» lleva a «Lui teme la morte», correcto."
+  },
+  {
+   "id": "s_1313570",
+   "it": "Il ragazzo tira una pietra.",
+   "es": "El muchacho tira una piedra.",
+   "nota": "Lección 67. «Niño» es «bambino»; «ragazzo» es chico o muchacho."
+  },
+  {
+   "id": "s_2431194",
+   "it": "Oggi ho imparato una lezione preziosa.",
+   "es": "Hoy he aprendido una lección valiosa.",
+   "nota": "Lección 68. «Una valiosa lección» lleva a «una preziosa lezione», también correcto."
+  },
+  {
+   "id": "s_874428",
+   "it": "Qualcuno ha rubato la mia macchina fotografica.",
+   "es": "Alguien ha robado mi cámara de fotos.",
+   "nota": "Lección 68. «Me ha robado la cámara» lleva a «mi ha rubato la macchina fotografica», correcto."
+  },
+  {
+   "id": "s_978867",
+   "it": "Ho lavorato alla fattoria tutto il giorno.",
+   "es": "Trabajé en la granja todo el día.",
+   "nota": "Lección 68. «Estuve trabajando» lleva a otra construcción, y el orden es distinto."
+  },
+  {
+   "id": "s_2848375",
+   "it": "Si può dire che è morto felice.",
+   "es": "Se puede decir que murió feliz.",
+   "nota": "Lección 69. «Podemos decir» lleva a «Possiamo dire», correcto."
+  },
+  {
+   "id": "s_3176285",
+   "it": "Vieni al campo a vedere il fenomeno questa sera.",
+   "es": "Ven al campo a ver el fenómeno esta noche.",
+   "nota": "Lección 70. «Para ver» lleva a «per vedere», correcto; la guardada dice «a vedere»."
+  },
+  {
+   "id": "s_2233939",
+   "it": "Metti la copertina sul piccolo, fa freddo.",
+   "es": "Pon la mantita sobre el pequeño, hace frío.",
+   "nota": "Lección 70. «Ponle la mantita al pequeño, que…» no lleva a «Metti la copertina sul piccolo, fa freddo»."
+  },
+  {
+   "id": "s_375644",
+   "it": "Non parlare giapponese.",
+   "es": "No hables japonés.",
+   "nota": "Lección 71. «Hablar en japonés» lleva a «parlare in giapponese», correcto."
+  },
+  {
+   "id": "s_14022563",
+   "it": "Per favore, scegliete una password più forte.",
+   "es": "Por favor, elijan una contraseña más fuerte.",
+   "nota": "Lección 72. «Más segura» lleva a «più sicura», correcto; la guardada dice «più forte»."
+  },
+  {
+   "id": "s_9730487",
+   "it": "Bevete almeno due bicchieri di latte al giorno!",
+   "es": "¡Beban al menos dos vasos de leche al día!",
+   "nota": "Lección 72. «Tomen» lleva a «Prendete», que es lo enseñado para «tomar»."
+  },
+  {
+   "id": "s_6095304",
+   "it": "Questa è una radio?",
+   "es": "¿Esta es una radio?",
+   "nota": "Lección 73. «Esto» lleva a «Questo è una radio?»; la guardada concuerda en femenino."
+  },
+  {
+   "id": "s_1282681",
+   "it": "Dove si trova la biglietteria?",
+   "es": "¿Dónde se encuentra la boletería?",
+   "nota": "Lección 74. «¿Dónde está?» lleva a «Dov'è la biglietteria?», que es la guardada del segundo intento con la misma consigna."
+  },
+  {
+   "id": "s_853744",
+   "it": "Gli devo molto perché mi ha salvato la vita.",
+   "es": "Le debo mucho porque me salvó la vida. (a él)",
+   "nota": "Lección 75. «Le debo» puede ser a él, a ella o a usted; la guardada es «gli»."
+  },
+  {
+   "id": "s_13308934",
+   "it": "La fabbrica ha chiuso ieri.",
+   "es": "La fábrica cerró ayer.",
+   "nota": "Lección 76. Orden: el español lleva a «Ieri ha chiuso la fabbrica»."
+  },
+  {
+   "id": "s_1513490",
+   "it": "È stato un fallimento totale.",
+   "es": "Fue un fracaso total.",
+   "nota": "Lección 77. «Un completo fracaso» lleva a poner el adjetivo delante («un completo fallimento»), también correcto."
+  },
+  {
+   "id": "s_1082726",
+   "it": "Nel mezzo della discussione si è alzato ed è uscito.",
+   "es": "En medio de la discusión se levantó y salió.",
+   "nota": "Lección 78. «Se fue» lleva a «se n'è andato» o «è andato via», correctos; la guardada dice «è uscito»."
+  },
+  {
+   "id": "s_2846987",
+   "it": "Si sono dati la mano.",
+   "es": "Se dieron la mano.",
+   "nota": "Lección 78. «Un apretón de manos» lleva a «una stretta di mano»."
+  },
+  {
+   "id": "s_10249854",
+   "it": "Mi sono sentito uno sciocco.",
+   "es": "Me he sentido un tonto.",
+   "nota": "Lección 78. «Como un tonto» lleva a «come uno sciocco», correcto; la guardada va sin «come»."
+  },
+  {
+   "id": "s_4486413",
+   "it": "Ci sono stati cinque incendi la scorsa notte.",
+   "es": "Hubo cinco incendios la noche pasada.",
+   "nota": "Lección 83. En las demás frases «anoche» es «ieri sera»; aquí la guardada dice «la scorsa notte»."
+  },
+  {
+   "id": "a_125fc11f",
+   "it": "C'è stata una festa ieri sera.",
+   "es": "Hubo una fiesta anoche.",
+   "nota": "Lección 83. Orden: el español lleva a «Ieri sera c'è stata una festa»."
+  },
+  {
+   "id": "s_14049591",
+   "it": "C'erano molte mele marce nella cesta.",
+   "es": "Había muchas manzanas podridas en la canasta.",
+   "nota": "Lección 83. «Bastantes» lleva a «abbastanza» o «parecchie»; la guardada dice «molte»."
+  },
+  {
+   "id": "s_4029869",
+   "it": "Ha iniziato dieci minuti fa.",
+   "es": "Él empezó hace diez minutos.",
+   "nota": "Lección 84. Sin sujeto, «Empezó» se entiende como algo que empezó: «È iniziato/cominciato», correcto; «Ha iniziato» pide una persona."
+  },
+  {
+   "id": "s_524218",
+   "it": "Miguel non aveva paura di lui, ed era molto curioso.",
+   "es": "Miguel no tenía miedo de él, y era muy curioso.",
+   "nota": "Lección 85. «Tenía mucha curiosidad» lleva a «aveva molta curiosità», correcto; la lección practica «curioso»."
+  },
+  {
+   "id": "s_6921480",
+   "it": "Lui è timido come un topolino.",
+   "es": "Él es tímido como un ratoncito.",
+   "nota": "Lección 85. «Tan… como» lleva a «così timido come», también correcto; la guardada omite «tan»."
+  },
+  {
+   "id": "s_11036006",
+   "it": "Giocava a baseball dopo la scuola.",
+   "es": "Él jugaba al béisbol después de la escuela.",
+   "nota": "«Jugaba» puede ser yo o él; la guardada es solo él"
+  },
+  {
+   "id": "s_5283993",
+   "it": "Tu sei coraggiosa.",
+   "es": "Eres valiente. (a una mujer)",
+   "nota": "la consigna no dice que se habla a una mujer; saldría «coraggioso»"
+  },
+  {
+   "id": "s_3590778",
+   "it": "Lei sta per partire.",
+   "es": "Ella está a punto de partir.",
+   "nota": "«irse» también es «andare via» o «andarsene»"
+  },
+  {
+   "id": "s_623373",
+   "it": "La loro pazienza stava per finire.",
+   "es": "La paciencia de ellos estaba a punto de acabarse.",
+   "nota": "«agotarse» no lleva a «finire»; «acabarse» sí"
+  },
+  {
+   "id": "s_8423819",
+   "it": "Vi arrendete troppo facilmente.",
+   "es": "Ustedes se rinden demasiado fácilmente.",
+   "nota": "sin «ustedes» se lee «ellos» y sale «Si arrendono»; la guardada es voi"
+  },
+  {
+   "id": "s_395269",
+   "it": "Non ho mai visto personalmente un UFO.",
+   "es": "Nunca he visto personalmente un OVNI.",
+   "nota": "«en persona» lleva a «di persona», correcto; nada pide el adverbio"
+  },
+  {
+   "id": "s_3112133",
+   "it": "Non le piace.",
+   "es": "A ella no le gusta.",
+   "nota": "«le» puede ser él o ella, y la lección trata justo de gli/le"
+  },
+  {
+   "id": "s_374438",
+   "it": "Gli piace vivere a Tokyo.",
+   "es": "A él le gusta vivir en Tokio.",
+   "nota": "«le» puede ser él o ella, y la lección trata justo de gli/le"
+  },
+  {
+   "id": "s_13646401",
+   "it": "Non le piace essere al centro dell'attenzione.",
+   "es": "A ella no le gusta ser el centro de atención.",
+   "nota": "«le» puede ser él o ella, y la lección trata justo de gli/le"
+  },
+  {
+   "id": "s_2990757",
+   "it": "Non posso vederlo.",
+   "es": "No puedo verlo.",
+   "nota": "«No lo puedo ver» lleva a «Non lo posso vedere», que la propia lección da por bueno"
+  },
+  {
+   "id": "s_4258137",
+   "it": "Perché non possono farla?",
+   "es": "¿Por qué ellos no pueden hacerla?",
+   "nota": "«pueden» puede ser ustedes («potete»); la guardada es ellos"
+  },
+  {
+   "id": "s_1114020",
+   "it": "L'ho incontrata un'ora fa.",
+   "es": "La encontré hace una hora.",
+   "nota": "«Me encontré con ella» lleva a «Mi sono incontrato con lei», correcto y sin el pronombre de la lección"
+  },
+  {
+   "id": "a_025355a9",
+   "it": "Hai libri italiani? Sì, ne ho molti.",
+   "es": "¿Tienes libros italianos? Sí, tengo muchos.",
+   "nota": "«libros en italiano» lleva a «libri in italiano», correcto y con otro sentido"
+  },
+  {
+   "id": "s_3441884",
+   "it": "Sei una grandissima amica!",
+   "es": "¡Eres una grandísima amiga!",
+   "nota": "«una gran amiga» es «una grande amica»; nada pide el superlativo"
+  },
+  {
+   "id": "s_1798130",
+   "it": "C'è pochissima acqua nel tuo caffè.",
+   "es": "Hay poquísima agua en tu café.",
+   "nota": "el español lleva a «Il tuo caffè ha pochissima acqua»"
+  },
+  {
+   "id": "s_13050176",
+   "it": "Gli attori di quello spettacolo teatrale erano tutti bravissimi.",
+   "es": "Los actores de aquel espectáculo teatral eran todos buenísimos.",
+   "nota": "«obra de teatro» no lleva a «spettacolo teatrale»; además «buenísimos» invita a «buonissimi»"
+  },
+  {
+   "id": "s_535851",
+   "it": "Lui le dà tutto quello che chiede.",
+   "es": "Él le da a ella todo lo que pide.",
+   "nota": "«le» puede ser él o ella («gli»)"
+  },
+  {
+   "id": "s_707083",
+   "it": "C'è una donna che ti vuole vedere.",
+   "es": "Hay una mujer que te quiere ver.",
+   "nota": "«quiere verte» lleva a «vuole vederti», correcto"
+  },
+  {
+   "id": "s_794942",
+   "it": "Non è esattamente quello che ho detto.",
+   "es": "No es exactamente lo que dije.",
+   "nota": "«eso lo que» pide un «questo/quello» de más que la guardada no tiene"
+  },
+  {
+   "id": "s_14034627",
+   "it": "Ho fatto quello che volevo.",
+   "es": "Hice lo que quería.",
+   "nota": "«quise» lleva a «ho voluto»; la guardada usa imperfecto"
+  },
+  {
+   "id": "s_2962965",
+   "it": "Hai ottenuto quello che volevi.",
+   "es": "Obtuviste lo que querías.",
+   "nota": "«Lograste» no lleva a «ottenere»; «Obtuviste» sí"
+  },
+  {
+   "id": "s_2268230",
+   "it": "La macchina è parcheggiata di fronte a quel palazzo.",
+   "es": "El auto está estacionado enfrente de aquel edificio.",
+   "nota": "«parado» no es «estacionado» (en América se entiende «de pie» o «detenido»)"
+  },
+  {
+   "id": "s_3268598",
+   "it": "Si è seduta accanto a me.",
+   "es": "Ella se sentó a mi lado.",
+   "nota": "no se sabe que es una mujer; saldría «Si è seduto»"
+  },
+  {
+   "id": "s_826519",
+   "it": "Si è seduta di fianco a me.",
+   "es": "Ella se sentó al lado mío.",
+   "nota": "no se sabe que es una mujer; saldría «Si è seduto»"
+  },
+  {
+   "id": "s_8425151",
+   "it": "Divento nervoso quando parlo davanti a un pubblico numeroso.",
+   "es": "Me pongo nervioso cuando hablo delante de un público numeroso.",
+   "nota": "«mucha gente» lleva a «molta gente»; además «divento» por «me pongo» no tiene ayuda"
+  },
+  {
+   "id": "s_1880966",
+   "it": "Come si può avere successo senza una buona istruzione?",
+   "es": "¿Cómo se puede tener éxito sin una buena instrucción?",
+   "nota": "«ser exitoso» no lleva a «avere successo» y «educación» lleva a «educazione»"
+  },
+  {
+   "id": "s_2001363",
+   "it": "Non si può comprare la felicità.",
+   "es": "No se puede comprar la felicidad.",
+   "nota": "el español lleva a «La felicità non si può comprare» o «non può comprarsi»"
+  },
+  {
+   "id": "s_3591306",
+   "it": "Posso mostrarvi i documenti.",
+   "es": "Puedo mostrarles los documentos a ustedes.",
+   "nota": "«les» puede ser a ellos; la guardada es a ustedes"
+  },
+  {
+   "id": "s_3591307",
+   "it": "Posso mostrarle i documenti.",
+   "es": "Puedo mostrarle los documentos a usted.",
+   "nota": "«le» puede ser a él («mostrargli»)"
+  },
+  {
+   "id": "s_14042031",
+   "it": "Il tempo non potrebbe essere migliore.",
+   "es": "El tiempo no podría ser mejor.",
+   "nota": "«estar mejor» lleva a «stare meglio»; la guardada es «essere migliore» (sale en u97 y u115)"
+  },
+  {
+   "id": "s_1005899",
+   "it": "Non bere troppo caffè, potrebbe farti male.",
+   "es": "No tomes demasiado café, podría hacerte daño.",
+   "nota": "«te podría hacer daño» lleva a «ti potrebbe fare male», correcto"
+  },
+  {
+   "id": "s_3796092",
+   "it": "Io vorrei studiare a Parigi.",
+   "es": "Yo quisiera estudiar en París.",
+   "nota": "«Me gustaría» lleva a «Mi piacerebbe», correcto y también condicional"
+  },
+  {
+   "id": "s_4730856",
+   "it": "Io vorrei avere un milione di dollari.",
+   "es": "Yo quisiera tener un millón de dólares.",
+   "nota": "«Me gustaría» lleva a «Mi piacerebbe», correcto y también condicional"
+  },
+  {
+   "id": "s_2473292",
+   "it": "Se siete qui, vuol dire che vi importa.",
+   "es": "Si ustedes están aquí, quiere decir que les importa.",
+   "nota": "«están» y «les» pueden ser ellos; la guardada es voi"
+  },
+  {
+   "id": "s_10154242",
+   "it": "Dammi il secchio, rapido!",
+   "es": "¡Dame el cubo, rápido!",
+   "nota": "«Pásame» lleva a «Passami», correcto"
+  },
+  {
+   "id": "s_980415",
+   "it": "Dimmi con chiarezza quali sono le tue intenzioni.",
+   "es": "Dime con claridad cuáles son tus intenciones.",
+   "nota": "«claramente» lleva a «chiaramente» (adverbios ya vistos en u127)"
+  },
+  {
+   "id": "s_876836",
+   "it": "Per favore risponda a tutte le domande.",
+   "es": "Por favor, responda a todas las preguntas. (usted)",
+   "nota": "el español no lleva «a» y el italiano la exige"
+  },
+  {
+   "id": "s_4315799",
+   "it": "Vada a dare un'occhiata.",
+   "es": "Vaya a dar un vistazo. (usted)",
+   "nota": "«echar» no lleva a «dare»; «dar un vistazo» sí"
+  },
+  {
+   "id": "s_1311039",
+   "it": "Questo ti può servire.",
+   "es": "Esto te puede servir.",
+   "nota": "«Puede que… te sea útil» pide un subjuntivo que no se ha visto y no lleva a la guardada"
+  },
+  {
+   "id": "a_17f627a8",
+   "it": "Ci metto mezz'ora per andare al lavoro.",
+   "es": "Tardo media hora en ir al trabajo.",
+   "nota": "«llegar» lleva a «arrivare»; la guardada dice «andare»"
+  },
+  {
+   "id": "s_646997",
+   "it": "Gli manca la disciplina.",
+   "es": "A él le falta disciplina.",
+   "nota": "«le» puede ser ella y «hace falta» lleva a «ha bisogno di»"
+  },
+  {
+   "id": "s_4381",
+   "it": "Per farlo, bisogna correre dei rischi.",
+   "es": "Para hacerlo, hay que correr riesgos.",
+   "nota": "«Para hacer eso» lleva a «Per fare questo», correcto"
+  },
+  {
+   "id": "s_2347420",
+   "it": "So perché siete qui.",
+   "es": "Sé por qué ustedes están aquí.",
+   "nota": "«están» puede ser ellos; la guardada es voi"
+  },
+  {
+   "id": "s_850517",
+   "it": "Non posso aiutarti perché sono occupato.",
+   "es": "No puedo ayudarte porque estoy ocupado.",
+   "nota": "«No te puedo ayudar» lleva a «Non ti posso aiutare», correcto"
+  },
+  {
+   "id": "s_4536534",
+   "it": "La disoccupazione è ancora alta.",
+   "es": "El desempleo todavía está alto.",
+   "nota": "«sigue alto» no lleva a «è ancora alta»"
+  },
+  {
+   "id": "s_10058714",
+   "it": "Sanno quanto li amo.",
+   "es": "Ellos saben cuánto los quiero.",
+   "nota": "«Saben… los quiero» puede ser ustedes («Sapete quanto vi amo»)"
+  },
+  {
+   "id": "s_2565804",
+   "it": "Non sapete cosa vi state perdendo.",
+   "es": "Ustedes no saben lo que se están perdiendo.",
+   "nota": "sin «ustedes» se lee «ellos» y sale «Non sanno»; la guardada es voi"
+  },
+  {
+   "id": "a_cca8ae5f",
+   "it": "Quando verrà l'estate, faremo un viaggio.",
+   "es": "Cuando venga el verano, haremos un viaje.",
+   "nota": "«llegue» lleva a «arriverà», igual de correcto"
+  },
+  {
+   "id": "a_17a6e0f2",
+   "it": "Quando sarete a Firenze, mangiate la bistecca.",
+   "es": "Cuando estén en Florencia, coman el bistec.",
+   "nota": "«la bistec» es incorrecto en español"
+  },
+  {
+   "id": "s_1923128",
+   "it": "Io ero in montagna.",
+   "es": "Yo estaba en la montaña.",
+   "nota": "«las montañas» llevaba a «nelle montagne»: docs/loop/ronda-22-principiante.md, I2"
+  },
+  {
+   "id": "s_644717",
+   "it": "Sei già stato in Italia prima?",
+   "es": "¿Ya has estado antes en Italia?",
+   "nota": "«alguna vez» es «mai»: docs/loop/ronda-22-profesor.md, menor 3"
+  },
+  {
+   "id": "s_4619",
+   "it": "Vado a fare il bagno.",
+   "es": "Voy a darme un baño.",
+   "nota": "así la consigna lleva a «fare il bagno»"
+  },
+  {
+   "id": "s_988513",
+   "it": "Volete studiare, fare ricerca, insegnare negli Stati Uniti?",
+   "es": "¿Quieren estudiar, hacer investigación, enseñar en Estados Unidos?",
+   "nota": "así la consigna lleva a «fare ricerca»"
+  }
+ ]
+}

@@ -178,7 +178,9 @@ def _by_form(items: list[dict], code: str) -> dict[str, list[dict]]:
     return {name: group for name, _ in PROMISED.get(code, ()) if (group := [s for f, s in found if f == name])}
 
 
-AT_LEAST = {"ERR_COMPARATIVE_DI": {"che": 2}, "ERR_COLLOCATION_CALQUE": {"rendersi conto": 2}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
+AT_LEAST = {"ERR_COMPARATIVE_DI": {"che": 2}, "ERR_COLLOCATION_CALQUE": {"rendersi conto": 2},
+            # Con una de ocho se aprobaba usando siempre la otra forma (docs/loop/ronda-22-profesor.md, I4).
+            "ERR_PP_AUSILIARE": {"con avere": 3}, "ERR_PP_VS_IMPERFETTO": {"pasó": 3}, "ERR_POSSESSIVE_ARTICLE": {"parentesco sin artículo": 2}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
 
 
 def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: list[dict] = (), sole: frozenset[str] = frozenset()) -> list[dict]:
@@ -215,7 +217,7 @@ def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: 
         swap(name, [s for s in extra if count[key(s)] == max(count[key(x)] for x in extra)])
     for name, least in AT_LEAST.get(code, {}).items():
         while (count := Counter(map(key, out)))[name] < least and len(out) >= 2 * least and len(_by_form(spare, code).get(name, ())) + kept[name] >= 2 and _by_form(spare, code).get(name):
-            top = count.most_common(1)[0][0]
+            top, groups = next(f for f, _ in count.most_common() if f != name), _by_form(spare, code)
             swap(name, [s for s in out if key(s) == top])
     for name, _ in PROMISED[code]:   # si la prueba se quedó con todas las de una forma, una vuelve a la práctica: no se pregunta lo que no se practicó
         count, groups = Counter(map(key, out)), _by_form(spare, code)

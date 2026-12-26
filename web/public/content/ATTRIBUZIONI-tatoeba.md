@@ -106,6 +106,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_389bd001: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_38a79fc2: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_397aca59: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_398db5eb: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_3abca53d: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_3b4a0152: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_3b660a10: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
@@ -253,6 +254,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_8c73c3bf: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8d70a7aa: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8da082e7: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_8dab0624: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8e352c10: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8e5218de: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8ed923d2: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
@@ -376,6 +378,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_d6154241: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_d8048e33: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_d8853243: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_d8ac769e: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_d8c165c5: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_d95fad4f: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_da8d63dc: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
@@ -433,10 +436,12 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_f7d20b45: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_f89ad13c: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_f9c38914: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_faa9f8cb: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_fb291adb: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_fc4e301d: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_fe02d71f: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_fe0f980b: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_fee4ec5f: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - s_1000020: italiano #1000020 por Guybrush88 (https://tatoeba.org/en/sentences/show/1000020); español #1000025 por hayastan (https://tatoeba.org/en/sentences/show/1000025) — CC BY 2.0 FR
 - s_1000555: italiano #1000555 por Guybrush88 (https://tatoeba.org/en/sentences/show/1000555); español #1002825 por hayastan (https://tatoeba.org/en/sentences/show/1002825) — CC BY 2.0 FR
 - s_1000571: italiano #1000571 por Guybrush88 (https://tatoeba.org/en/sentences/show/1000571); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -449,7 +454,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_10018876: italiano #10018876 por Guybrush88 (https://tatoeba.org/en/sentences/show/10018876); español #10227127 por Seael (https://tatoeba.org/en/sentences/show/10227127) — CC BY 2.0 FR
 - s_1002526: italiano #1002526 por riccioberto (https://tatoeba.org/en/sentences/show/1002526); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1002602: italiano #1002602 por riccioberto (https://tatoeba.org/en/sentences/show/1002602); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1002616: italiano #1002616 por riccioberto (https://tatoeba.org/en/sentences/show/1002616); español #1002623 por hayastan (https://tatoeba.org/en/sentences/show/1002623) — CC BY 2.0 FR
+- s_1002616: italiano #1002616 por riccioberto (https://tatoeba.org/en/sentences/show/1002616); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1002962: italiano #1002962 por Tradukero (https://tatoeba.org/en/sentences/show/1002962); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1002979: italiano #1002979 por Tradukero (https://tatoeba.org/en/sentences/show/1002979); español #2002091 por Shishir (https://tatoeba.org/en/sentences/show/2002091) — CC BY 2.0 FR
 - s_1002997: italiano #1002997 por Tradukero (https://tatoeba.org/en/sentences/show/1002997); español #998432 por Shishir (https://tatoeba.org/en/sentences/show/998432) — CC BY 2.0 FR
@@ -514,7 +519,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_10151686: italiano #10151686 por Guybrush88 (https://tatoeba.org/en/sentences/show/10151686); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10151754: italiano #10151754 por Guybrush88 (https://tatoeba.org/en/sentences/show/10151754); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10154084: italiano #10154084 por Guybrush88 (https://tatoeba.org/en/sentences/show/10154084); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_10154242: italiano #10154242 por Guybrush88 (https://tatoeba.org/en/sentences/show/10154242); español #13521223 por Seael (https://tatoeba.org/en/sentences/show/13521223) — CC BY 2.0 FR
+- s_10154242: italiano #10154242 por Guybrush88 (https://tatoeba.org/en/sentences/show/10154242); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10154263: italiano #10154263 por Guybrush88 (https://tatoeba.org/en/sentences/show/10154263); español #10154278 por saverius (https://tatoeba.org/en/sentences/show/10154278) — CC BY 2.0 FR
 - s_10154378: italiano #10154378 por Guybrush88 (https://tatoeba.org/en/sentences/show/10154378); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1015487: italiano #1015487 por Guybrush88 (https://tatoeba.org/en/sentences/show/1015487); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -559,7 +564,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_10248840: italiano #10248840 por Guybrush88 (https://tatoeba.org/en/sentences/show/10248840); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10249417: italiano #10249417 por Nuel (https://tatoeba.org/en/sentences/show/10249417); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10249817: italiano #10249817 por Nuel (https://tatoeba.org/en/sentences/show/10249817); español #10255879 por saverius (https://tatoeba.org/en/sentences/show/10255879) — CC BY 2.0 FR
-- s_10249854: italiano #10249854 por Nuel (https://tatoeba.org/en/sentences/show/10249854); español #10251170 por saverius (https://tatoeba.org/en/sentences/show/10251170) — CC BY 2.0 FR
+- s_10249854: italiano #10249854 por Nuel (https://tatoeba.org/en/sentences/show/10249854); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10251668: italiano #10251668 por Guybrush88 (https://tatoeba.org/en/sentences/show/10251668); español #10255878 por saverius (https://tatoeba.org/en/sentences/show/10255878) — CC BY 2.0 FR
 - s_10253557: italiano #10253557 por Guybrush88 (https://tatoeba.org/en/sentences/show/10253557); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10254366: italiano #10254366 por Guybrush88 (https://tatoeba.org/en/sentences/show/10254366); español #10255872 por saverius (https://tatoeba.org/en/sentences/show/10255872) — CC BY 2.0 FR
@@ -663,6 +668,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1071813: italiano #1071813 por leonardo (https://tatoeba.org/en/sentences/show/1071813); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1071896: italiano #1071896 por leonardo (https://tatoeba.org/en/sentences/show/1071896); español #1501925 por Virgilia (https://tatoeba.org/en/sentences/show/1501925) — CC BY 2.0 FR
 - s_1072949: italiano #1072949 por Guybrush88 (https://tatoeba.org/en/sentences/show/1072949); español #1160850 por nancy (https://tatoeba.org/en/sentences/show/1160850) — CC BY 2.0 FR
+- s_1073048: italiano #1073048 por Guybrush88 (https://tatoeba.org/en/sentences/show/1073048); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1073098: italiano #1073098 por Guybrush88 (https://tatoeba.org/en/sentences/show/1073098); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1073182: italiano #1073182 por leonardo (https://tatoeba.org/en/sentences/show/1073182); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10735603: italiano #10735603 por carlosalberto (https://tatoeba.org/en/sentences/show/10735603); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -726,7 +732,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1082620: italiano #1082620 por Guybrush88 (https://tatoeba.org/en/sentences/show/1082620); español #1082626 por hayastan (https://tatoeba.org/en/sentences/show/1082626) — CC BY 2.0 FR
 - s_1082635: italiano #1082635 por Guybrush88 (https://tatoeba.org/en/sentences/show/1082635); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1082637: italiano #1082637 por Guybrush88 (https://tatoeba.org/en/sentences/show/1082637); español #1082649 por hayastan (https://tatoeba.org/en/sentences/show/1082649) — CC BY 2.0 FR
-- s_1082726: italiano #1082726 por Guybrush88 (https://tatoeba.org/en/sentences/show/1082726); español #1170593 por nancy (https://tatoeba.org/en/sentences/show/1170593) — CC BY 2.0 FR
+- s_1082726: italiano #1082726 por Guybrush88 (https://tatoeba.org/en/sentences/show/1082726); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10829534: italiano #10829534 por carlosalberto (https://tatoeba.org/en/sentences/show/10829534); español #10829520 por carlosalberto (https://tatoeba.org/en/sentences/show/10829520) — CC BY 2.0 FR
 - s_10829767: italiano #10829767 por Guybrush88 (https://tatoeba.org/en/sentences/show/10829767); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10829768: italiano #10829768 por Guybrush88 (https://tatoeba.org/en/sentences/show/10829768); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -745,6 +751,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1086143: italiano #1086143 por riccioberto (https://tatoeba.org/en/sentences/show/1086143); español #1086356 por hayastan (https://tatoeba.org/en/sentences/show/1086356) — CC BY 2.0 FR
 - s_1086193: italiano #1086193 por Guybrush88 (https://tatoeba.org/en/sentences/show/1086193); español #1086347 por hayastan (https://tatoeba.org/en/sentences/show/1086347) — CC BY 2.0 FR
 - s_1086273: italiano #1086273 por Guybrush88 (https://tatoeba.org/en/sentences/show/1086273); español #454074 por mamat (https://tatoeba.org/en/sentences/show/454074) — CC BY 2.0 FR
+- s_1086387: italiano #1086387 por Guybrush88 (https://tatoeba.org/en/sentences/show/1086387); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1086424: italiano #1086424 por Guybrush88 (https://tatoeba.org/en/sentences/show/1086424); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10871532: italiano #10871532 por carlosalberto (https://tatoeba.org/en/sentences/show/10871532); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10877061: italiano #10877061 por dnnywld (https://tatoeba.org/en/sentences/show/10877061); español #10502253 por DJ_Saidez (https://tatoeba.org/en/sentences/show/10502253) — CC BY 2.0 FR
@@ -765,7 +772,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_10978888: italiano #10978888 por Guybrush88 (https://tatoeba.org/en/sentences/show/10978888); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_10978889: italiano #10978889 por Guybrush88 (https://tatoeba.org/en/sentences/show/10978889); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1098077: italiano #1098077 por Guybrush88 (https://tatoeba.org/en/sentences/show/1098077); español #1649081 por alexmarcelo (https://tatoeba.org/en/sentences/show/1649081) — CC BY 2.0 FR
-- s_1098101: italiano #1098101 por Guybrush88 (https://tatoeba.org/en/sentences/show/1098101); español #340035 por tatoerique (https://tatoeba.org/en/sentences/show/340035) — CC BY 2.0 FR
 - s_1098118: italiano #1098118 por Guybrush88 (https://tatoeba.org/en/sentences/show/1098118); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1098229: italiano #1098229 por Guybrush88 (https://tatoeba.org/en/sentences/show/1098229); español #1242949 por marcelostockle (https://tatoeba.org/en/sentences/show/1242949) — CC BY 2.0 FR
 - s_1098232: italiano #1098232 por Guybrush88 (https://tatoeba.org/en/sentences/show/1098232); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -939,7 +945,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1132217: italiano #1132217 por Guybrush88 (https://tatoeba.org/en/sentences/show/1132217); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_11323797: italiano #11323797 por Guybrush88 (https://tatoeba.org/en/sentences/show/11323797); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_11323798: italiano #11323798 por Guybrush88 (https://tatoeba.org/en/sentences/show/11323798); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1132479: italiano #1132479 por Guybrush88 (https://tatoeba.org/en/sentences/show/1132479); español #2002706 por Shishir (https://tatoeba.org/en/sentences/show/2002706) — CC BY 2.0 FR
+- s_1132479: italiano #1132479 por Guybrush88 (https://tatoeba.org/en/sentences/show/1132479); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1133603: italiano #1133603 por riccioberto (https://tatoeba.org/en/sentences/show/1133603); español #1134036 por Shishir (https://tatoeba.org/en/sentences/show/1134036) — CC BY 2.0 FR
 - s_1134387: italiano #1134387 por nancy (https://tatoeba.org/en/sentences/show/1134387); español #359398 por tatoerique (https://tatoeba.org/en/sentences/show/359398) — CC BY 2.0 FR
 - s_1134499: italiano #1134499 por nancy (https://tatoeba.org/en/sentences/show/1134499); español #673419 por darinmex (https://tatoeba.org/en/sentences/show/673419) — CC BY 2.0 FR
@@ -1207,7 +1213,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_12299798: italiano #12299798 por Guybrush88 (https://tatoeba.org/en/sentences/show/12299798); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_12305795: italiano #12305795 por Guybrush88 (https://tatoeba.org/en/sentences/show/12305795); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_12305796: italiano #12305796 por Guybrush88 (https://tatoeba.org/en/sentences/show/12305796); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_12311832: italiano #12311832 por Guybrush88 (https://tatoeba.org/en/sentences/show/12311832); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_12311936: italiano #12311936 por Rovo (https://tatoeba.org/en/sentences/show/12311936); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_12313068: italiano #12313068 por Rovo (https://tatoeba.org/en/sentences/show/12313068); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1231432: italiano #1231432 por Guybrush88 (https://tatoeba.org/en/sentences/show/1231432); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -1323,7 +1328,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1264183: italiano #1264183 por Guybrush88 (https://tatoeba.org/en/sentences/show/1264183); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1264186: italiano #1264186 por Guybrush88 (https://tatoeba.org/en/sentences/show/1264186); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1264187: italiano #1264187 por Guybrush88 (https://tatoeba.org/en/sentences/show/1264187); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_12644969: italiano #12644969 por Adelpa (https://tatoeba.org/en/sentences/show/12644969); español #11937416 por carlosalberto (https://tatoeba.org/en/sentences/show/11937416) — CC BY 2.0 FR
+- s_12644969: italiano #12644969 por Adelpa (https://tatoeba.org/en/sentences/show/12644969); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_12645218: italiano #12645218 por Adelpa (https://tatoeba.org/en/sentences/show/12645218); español #12724126 por Adelpa (https://tatoeba.org/en/sentences/show/12724126) — CC BY 2.0 FR
 - s_12655939: italiano #12655939 por glossboss (https://tatoeba.org/en/sentences/show/12655939); español #12655956 por glossboss (https://tatoeba.org/en/sentences/show/12655956) — CC BY 2.0 FR
 - s_12656127: italiano #12656127 por glossboss (https://tatoeba.org/en/sentences/show/12656127); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -1447,7 +1452,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1298796: italiano #1298796 por riccioberto (https://tatoeba.org/en/sentences/show/1298796); español #1651393 por alexmarcelo (https://tatoeba.org/en/sentences/show/1651393) — CC BY 2.0 FR
 - s_1299280: italiano #1299280 por Guybrush88 (https://tatoeba.org/en/sentences/show/1299280); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1299368: italiano #1299368 por Guybrush88 (https://tatoeba.org/en/sentences/show/1299368); español #1450985 por Elenitigormiti (https://tatoeba.org/en/sentences/show/1450985) — CC BY 2.0 FR
-- s_1299369: italiano #1299369 por Guybrush88 (https://tatoeba.org/en/sentences/show/1299369); español #1450985 por Elenitigormiti (https://tatoeba.org/en/sentences/show/1450985) — CC BY 2.0 FR
+- s_1299369: italiano #1299369 por Guybrush88 (https://tatoeba.org/en/sentences/show/1299369); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1299433: italiano #1299433 por riccioberto (https://tatoeba.org/en/sentences/show/1299433); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1300584: italiano #1300584 por Guybrush88 (https://tatoeba.org/en/sentences/show/1300584); español #1088572 por alexmarcelo (https://tatoeba.org/en/sentences/show/1088572) — CC BY 2.0 FR
 - s_1300641: italiano #1300641 por Guybrush88 (https://tatoeba.org/en/sentences/show/1300641); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -1467,7 +1472,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_13045702: italiano #13045702 por glossboss (https://tatoeba.org/en/sentences/show/13045702); español #13045684 por glossboss (https://tatoeba.org/en/sentences/show/13045684) — CC BY 2.0 FR
 - s_1304876: italiano #1304876 por Kvantumo (https://tatoeba.org/en/sentences/show/1304876); español #561943 por Shishir (https://tatoeba.org/en/sentences/show/561943) — CC BY 2.0 FR
 - s_13049441: italiano #13049441 por Adelpa (https://tatoeba.org/en/sentences/show/13049441); español #13049436 por Adelpa (https://tatoeba.org/en/sentences/show/13049436) — CC BY 2.0 FR
-- s_13050176: italiano #13050176 por saverius (https://tatoeba.org/en/sentences/show/13050176); español #10825926 por saverius (https://tatoeba.org/en/sentences/show/10825926) — CC BY 2.0 FR
+- s_13050176: italiano #13050176 por saverius (https://tatoeba.org/en/sentences/show/13050176); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1305566: italiano #1305566 por Guybrush88 (https://tatoeba.org/en/sentences/show/1305566); español #1305553 por marcelostockle (https://tatoeba.org/en/sentences/show/1305553) — CC BY 2.0 FR
 - s_13058799: italiano #13058799 por Guybrush88 (https://tatoeba.org/en/sentences/show/13058799); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13064767: italiano #13064767 por Adelpa (https://tatoeba.org/en/sentences/show/13064767); español #13064775 por Adelpa (https://tatoeba.org/en/sentences/show/13064775) — CC BY 2.0 FR
@@ -1497,7 +1502,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1310218: italiano #1310218 por Bibi81 (https://tatoeba.org/en/sentences/show/1310218); español #1172250 por erjabi (https://tatoeba.org/en/sentences/show/1172250) — CC BY 2.0 FR
 - s_13108587: italiano #13108587 por Adelpa (https://tatoeba.org/en/sentences/show/13108587); español #1163660 por marcelostockle (https://tatoeba.org/en/sentences/show/1163660) — CC BY 2.0 FR
 - s_1311008: italiano #1311008 por Guybrush88 (https://tatoeba.org/en/sentences/show/1311008); español #2562 por Shishir (https://tatoeba.org/en/sentences/show/2562) — CC BY 2.0 FR
-- s_1311039: italiano #1311039 por Guybrush88 (https://tatoeba.org/en/sentences/show/1311039); español #855982 por opor (https://tatoeba.org/en/sentences/show/855982) — CC BY 2.0 FR
+- s_1311039: italiano #1311039 por Guybrush88 (https://tatoeba.org/en/sentences/show/1311039); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1311084: italiano #1311084 por Guybrush88 (https://tatoeba.org/en/sentences/show/1311084); español #855829 por miravalles (https://tatoeba.org/en/sentences/show/855829) — CC BY 2.0 FR
 - s_1311164: italiano #1311164 por Guybrush88 (https://tatoeba.org/en/sentences/show/1311164); español #1562803 por hayastan (https://tatoeba.org/en/sentences/show/1562803) — CC BY 2.0 FR
 - s_1311375: italiano #1311375 por Guybrush88 (https://tatoeba.org/en/sentences/show/1311375); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -1510,7 +1515,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_13122887: italiano #13122887 por Guybrush88 (https://tatoeba.org/en/sentences/show/13122887); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13124357: italiano #13124357 por Guybrush88 (https://tatoeba.org/en/sentences/show/13124357); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13126437: italiano #13126437 por Guybrush88 (https://tatoeba.org/en/sentences/show/13126437); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1313570: italiano #1313570 por Guybrush88 (https://tatoeba.org/en/sentences/show/1313570); español #589028 por Shishir (https://tatoeba.org/en/sentences/show/589028) — CC BY 2.0 FR
+- s_1313570: italiano #1313570 por Guybrush88 (https://tatoeba.org/en/sentences/show/1313570); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1313628: italiano #1313628 por Guybrush88 (https://tatoeba.org/en/sentences/show/1313628); español #9775057 por arh (https://tatoeba.org/en/sentences/show/9775057) — CC BY 2.0 FR
 - s_1313642: italiano #1313642 por Guybrush88 (https://tatoeba.org/en/sentences/show/1313642); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13143580: italiano #13143580 por Adelpa (https://tatoeba.org/en/sentences/show/13143580); español #13143577 por Adelpa (https://tatoeba.org/en/sentences/show/13143577) — CC BY 2.0 FR
@@ -1595,13 +1600,14 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_13302247: italiano #13302247 por Guybrush88 (https://tatoeba.org/en/sentences/show/13302247); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13302375: italiano #13302375 por Guybrush88 (https://tatoeba.org/en/sentences/show/13302375); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13302376: italiano #13302376 por Guybrush88 (https://tatoeba.org/en/sentences/show/13302376); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_13302433: italiano #13302433 por Guybrush88 (https://tatoeba.org/en/sentences/show/13302433); español #13681970 por Seael (https://tatoeba.org/en/sentences/show/13681970) — CC BY 2.0 FR
 - s_13302707: italiano #13302707 por Guybrush88 (https://tatoeba.org/en/sentences/show/13302707); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13303009: italiano #13303009 por Guybrush88 (https://tatoeba.org/en/sentences/show/13303009); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13303132: italiano #13303132 por Guybrush88 (https://tatoeba.org/en/sentences/show/13303132); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1330585: italiano #1330585 por Guybrush88 (https://tatoeba.org/en/sentences/show/1330585); español #1136524 por aliamondano (https://tatoeba.org/en/sentences/show/1136524) — CC BY 2.0 FR
 - s_13307972: italiano #13307972 por Adelpa (https://tatoeba.org/en/sentences/show/13307972); español #861984 por ildefonk (https://tatoeba.org/en/sentences/show/861984) — CC BY 2.0 FR
 - s_1330875: italiano #1330875 por Guybrush88 (https://tatoeba.org/en/sentences/show/1330875); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_13308934: italiano #13308934 por Guybrush88 (https://tatoeba.org/en/sentences/show/13308934); español #6703413 por arh (https://tatoeba.org/en/sentences/show/6703413) — CC BY 2.0 FR
+- s_13308934: italiano #13308934 por Guybrush88 (https://tatoeba.org/en/sentences/show/13308934); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1330925: italiano #1330925 por Guybrush88 (https://tatoeba.org/en/sentences/show/1330925); español #1118731 por lilianmtzc (https://tatoeba.org/en/sentences/show/1118731) — CC BY 2.0 FR
 - s_1331082: italiano #1331082 por Guybrush88 (https://tatoeba.org/en/sentences/show/1331082); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13313121: italiano #13313121 por Guybrush88 (https://tatoeba.org/en/sentences/show/13313121); español #13523420 por Seael (https://tatoeba.org/en/sentences/show/13523420) — CC BY 2.0 FR
@@ -1695,7 +1701,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_13629880: italiano #13629880 por Guybrush88 (https://tatoeba.org/en/sentences/show/13629880); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13631750: italiano #13631750 por Adelpa (https://tatoeba.org/en/sentences/show/13631750); español #13631762 por Adelpa (https://tatoeba.org/en/sentences/show/13631762) — CC BY 2.0 FR
 - s_1364135: italiano #1364135 por riccioberto (https://tatoeba.org/en/sentences/show/1364135); español #1328316 por Shishir (https://tatoeba.org/en/sentences/show/1328316) — CC BY 2.0 FR
-- s_13646401: italiano #13646401 por Nuel (https://tatoeba.org/en/sentences/show/13646401); español #13646407 por Seael (https://tatoeba.org/en/sentences/show/13646407) — CC BY 2.0 FR
+- s_13646401: italiano #13646401 por Nuel (https://tatoeba.org/en/sentences/show/13646401); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13661785: italiano #13661785 por Guybrush88 (https://tatoeba.org/en/sentences/show/13661785); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1367022: italiano #1367022 por riccioberto (https://tatoeba.org/en/sentences/show/1367022); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13684125: italiano #13684125 por Guybrush88 (https://tatoeba.org/en/sentences/show/13684125); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -1789,7 +1795,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_14033742: italiano #14033742 por unforgiven95 (https://tatoeba.org/en/sentences/show/14033742); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14033749: italiano #14033749 por unforgiven95 (https://tatoeba.org/en/sentences/show/14033749); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14034621: italiano #14034621 por unforgiven95 (https://tatoeba.org/en/sentences/show/14034621); español #3302353 por marcelostockle (https://tatoeba.org/en/sentences/show/3302353) — CC BY 2.0 FR
-- s_14034627: italiano #14034627 por unforgiven95 (https://tatoeba.org/en/sentences/show/14034627); español #5147675 por don_ramon (https://tatoeba.org/en/sentences/show/5147675) — CC BY 2.0 FR
+- s_14034627: italiano #14034627 por unforgiven95 (https://tatoeba.org/en/sentences/show/14034627); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14036523: italiano #14036523 por unforgiven95 (https://tatoeba.org/en/sentences/show/14036523); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14036525: italiano #14036525 por unforgiven95 (https://tatoeba.org/en/sentences/show/14036525); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14037435: italiano #14037435 por unforgiven95 (https://tatoeba.org/en/sentences/show/14037435); español #4392325 por pchamorro (https://tatoeba.org/en/sentences/show/4392325) — CC BY 2.0 FR
@@ -1798,8 +1804,8 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_14039392: italiano #14039392 por unforgiven95 (https://tatoeba.org/en/sentences/show/14039392); español #995777 por Shishir (https://tatoeba.org/en/sentences/show/995777) — CC BY 2.0 FR
 - s_14040766: italiano #14040766 por Guybrush88 (https://tatoeba.org/en/sentences/show/14040766); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14040782: italiano #14040782 por Guybrush88 (https://tatoeba.org/en/sentences/show/14040782); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_14042031: italiano #14042031 por unforgiven95 (https://tatoeba.org/en/sentences/show/14042031); español #2311911 por marcelostockle (https://tatoeba.org/en/sentences/show/2311911) — CC BY 2.0 FR
-- s_14049591: italiano #14049591 por unforgiven95 (https://tatoeba.org/en/sentences/show/14049591); español #1638927 por marcelostockle (https://tatoeba.org/en/sentences/show/1638927) — CC BY 2.0 FR
+- s_14042031: italiano #14042031 por unforgiven95 (https://tatoeba.org/en/sentences/show/14042031); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_14049591: italiano #14049591 por unforgiven95 (https://tatoeba.org/en/sentences/show/14049591); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_14049592: italiano #14049592 por unforgiven95 (https://tatoeba.org/en/sentences/show/14049592); español #1667374 por marcelostockle (https://tatoeba.org/en/sentences/show/1667374) — CC BY 2.0 FR
 - s_1404994: italiano #1404994 por Guybrush88 (https://tatoeba.org/en/sentences/show/1404994); español #874237 por melissa83 (https://tatoeba.org/en/sentences/show/874237) — CC BY 2.0 FR
 - s_14054451: italiano #14054451 por unforgiven95 (https://tatoeba.org/en/sentences/show/14054451); español #7907938 por Seael (https://tatoeba.org/en/sentences/show/7907938) — CC BY 2.0 FR
@@ -1877,7 +1883,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1482371: italiano #1482371 por Guybrush88 (https://tatoeba.org/en/sentences/show/1482371); español #778990 por darinmex (https://tatoeba.org/en/sentences/show/778990) — CC BY 2.0 FR
 - s_1483526: italiano #1483526 por Guybrush88 (https://tatoeba.org/en/sentences/show/1483526); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1484065: italiano #1484065 por Guybrush88 (https://tatoeba.org/en/sentences/show/1484065); español #2105031 por marcelostockle (https://tatoeba.org/en/sentences/show/2105031) — CC BY 2.0 FR
-- s_1486564: italiano #1486564 por Guybrush88 (https://tatoeba.org/en/sentences/show/1486564); español #1682458 por marcelostockle (https://tatoeba.org/en/sentences/show/1682458) — CC BY 2.0 FR
 - s_1488418: italiano #1488418 por marco87 (https://tatoeba.org/en/sentences/show/1488418); español #1488422 por marco87 (https://tatoeba.org/en/sentences/show/1488422) — CC BY 2.0 FR
 - s_1488534: italiano #1488534 por Guybrush88 (https://tatoeba.org/en/sentences/show/1488534); español #622386 por arashi_29 (https://tatoeba.org/en/sentences/show/622386) — CC BY 2.0 FR
 - s_1490002: italiano #1490002 por marco87 (https://tatoeba.org/en/sentences/show/1490002); español #1490004 por marco87 (https://tatoeba.org/en/sentences/show/1490004) — CC BY 2.0 FR
@@ -1920,7 +1925,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1512427: italiano #1512427 por Shadd (https://tatoeba.org/en/sentences/show/1512427); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1512622: italiano #1512622 por Shadd (https://tatoeba.org/en/sentences/show/1512622); español #1011110 por hayastan (https://tatoeba.org/en/sentences/show/1011110) — CC BY 2.0 FR
 - s_1513462: italiano #1513462 por Guybrush88 (https://tatoeba.org/en/sentences/show/1513462); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1513490: italiano #1513490 por Guybrush88 (https://tatoeba.org/en/sentences/show/1513490); español #1155970 por nancy (https://tatoeba.org/en/sentences/show/1155970) — CC BY 2.0 FR
+- s_1513490: italiano #1513490 por Guybrush88 (https://tatoeba.org/en/sentences/show/1513490); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1513665: italiano #1513665 por Guybrush88 (https://tatoeba.org/en/sentences/show/1513665); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1513672: italiano #1513672 por Guybrush88 (https://tatoeba.org/en/sentences/show/1513672); español #1513877 por marcelostockle (https://tatoeba.org/en/sentences/show/1513877) — CC BY 2.0 FR
 - s_1514800: italiano #1514800 por Guybrush88 (https://tatoeba.org/en/sentences/show/1514800); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2013,7 +2018,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1546924: italiano #1546924 por Guybrush88 (https://tatoeba.org/en/sentences/show/1546924); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1547426: italiano #1547426 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547426); español #1547434 por marcelostockle (https://tatoeba.org/en/sentences/show/1547434) — CC BY 2.0 FR
 - s_1547473: italiano #1547473 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547473); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1547493: italiano #1547493 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547493); español #1439794 por marcelostockle (https://tatoeba.org/en/sentences/show/1439794) — CC BY 2.0 FR
+- s_1547493: italiano #1547493 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547493); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1547603: italiano #1547603 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547603); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1547614: italiano #1547614 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547614); español #1705591 por marcelostockle (https://tatoeba.org/en/sentences/show/1705591) — CC BY 2.0 FR
 - s_1547634: italiano #1547634 por Guybrush88 (https://tatoeba.org/en/sentences/show/1547634); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2066,7 +2071,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1574207: italiano #1574207 por Guybrush88 (https://tatoeba.org/en/sentences/show/1574207); español #1574232 por isrtcify (https://tatoeba.org/en/sentences/show/1574232) — CC BY 2.0 FR
 - s_1574231: italiano #1574231 por Guybrush88 (https://tatoeba.org/en/sentences/show/1574231); español #2207169 por nancy (https://tatoeba.org/en/sentences/show/2207169) — CC BY 2.0 FR
 - s_1574233: italiano #1574233 por Guybrush88 (https://tatoeba.org/en/sentences/show/1574233); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1574509: italiano #1574509 por Guybrush88 (https://tatoeba.org/en/sentences/show/1574509); español #2596233 por wallebot (https://tatoeba.org/en/sentences/show/2596233) — CC BY 2.0 FR
+- s_1574509: italiano #1574509 por Guybrush88 (https://tatoeba.org/en/sentences/show/1574509); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1574725: italiano #1574725 por Guybrush88 (https://tatoeba.org/en/sentences/show/1574725); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1576427: italiano #1576427 por matsuteo (https://tatoeba.org/en/sentences/show/1576427); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1576672: italiano #1576672 por Guybrush88 (https://tatoeba.org/en/sentences/show/1576672); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2147,7 +2152,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1664909: italiano #1664909 por alexmarcelo (https://tatoeba.org/en/sentences/show/1664909); español #1664912 por alexmarcelo (https://tatoeba.org/en/sentences/show/1664912) — CC BY 2.0 FR
 - s_1668536: italiano #1668536 por Guybrush88 (https://tatoeba.org/en/sentences/show/1668536); español #609774 por Dejo (https://tatoeba.org/en/sentences/show/609774) — CC BY 2.0 FR
 - s_1668794: italiano #1668794 por Guybrush88 (https://tatoeba.org/en/sentences/show/1668794); español #1669615 por alexmarcelo (https://tatoeba.org/en/sentences/show/1669615) — CC BY 2.0 FR
-- s_1669232: italiano #1669232 por Guybrush88 (https://tatoeba.org/en/sentences/show/1669232); español #483365 por Eckhardtgabriel (https://tatoeba.org/en/sentences/show/483365) — CC BY 2.0 FR
+- s_1669232: italiano #1669232 por Guybrush88 (https://tatoeba.org/en/sentences/show/1669232); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1669563: italiano #1669563 por Guybrush88 (https://tatoeba.org/en/sentences/show/1669563); español #1669583 por alexmarcelo (https://tatoeba.org/en/sentences/show/1669583) — CC BY 2.0 FR
 - s_1669726: italiano #1669726 por Guybrush88 (https://tatoeba.org/en/sentences/show/1669726); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1669731: italiano #1669731 por Guybrush88 (https://tatoeba.org/en/sentences/show/1669731); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2166,12 +2171,12 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1685669: italiano #1685669 por Guybrush88 (https://tatoeba.org/en/sentences/show/1685669); español #574162 por Shishir (https://tatoeba.org/en/sentences/show/574162) — CC BY 2.0 FR
 - s_1686249: italiano #1686249 por Guybrush88 (https://tatoeba.org/en/sentences/show/1686249); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1687207: italiano #1687207 por Guybrush88 (https://tatoeba.org/en/sentences/show/1687207); español #1687309 por marcelostockle (https://tatoeba.org/en/sentences/show/1687309) — CC BY 2.0 FR
-- s_1687366: italiano #1687366 por Guybrush88 (https://tatoeba.org/en/sentences/show/1687366); español #1323629 por enteka (https://tatoeba.org/en/sentences/show/1323629) — CC BY 2.0 FR
+- s_1687366: italiano #1687366 por Guybrush88 (https://tatoeba.org/en/sentences/show/1687366); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1687759: italiano #1687759 por alexmarcelo (https://tatoeba.org/en/sentences/show/1687759); español #1687745 por marcelostockle (https://tatoeba.org/en/sentences/show/1687745) — CC BY 2.0 FR
 - s_1687767: italiano #1687767 por alexmarcelo (https://tatoeba.org/en/sentences/show/1687767); español #1687762 por hayastan (https://tatoeba.org/en/sentences/show/1687762) — CC BY 2.0 FR
 - s_1688510: italiano #1688510 por Guybrush88 (https://tatoeba.org/en/sentences/show/1688510); español #676872 por darinmex (https://tatoeba.org/en/sentences/show/676872) — CC BY 2.0 FR
 - s_1688596: italiano #1688596 por Guybrush88 (https://tatoeba.org/en/sentences/show/1688596); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1689002: italiano #1689002 por Guybrush88 (https://tatoeba.org/en/sentences/show/1689002); español #8735491 por gianich73 (https://tatoeba.org/en/sentences/show/8735491) — CC BY 2.0 FR
+- s_1689002: italiano #1689002 por Guybrush88 (https://tatoeba.org/en/sentences/show/1689002); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1689003: italiano #1689003 por Guybrush88 (https://tatoeba.org/en/sentences/show/1689003); español #8735491 por gianich73 (https://tatoeba.org/en/sentences/show/8735491) — CC BY 2.0 FR
 - s_1689038: italiano #1689038 por Guybrush88 (https://tatoeba.org/en/sentences/show/1689038); español #1691235 por hayastan (https://tatoeba.org/en/sentences/show/1691235) — CC BY 2.0 FR
 - s_1689043: italiano #1689043 por Guybrush88 (https://tatoeba.org/en/sentences/show/1689043); español #1691227 por hayastan (https://tatoeba.org/en/sentences/show/1691227) — CC BY 2.0 FR
@@ -2266,6 +2271,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1762799: italiano #1762799 por Guybrush88 (https://tatoeba.org/en/sentences/show/1762799); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1763819: italiano #1763819 por Guybrush88 (https://tatoeba.org/en/sentences/show/1763819); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1763820: italiano #1763820 por Guybrush88 (https://tatoeba.org/en/sentences/show/1763820); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_1763991: italiano #1763991 por Guybrush88 (https://tatoeba.org/en/sentences/show/1763991); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1764209: italiano #1764209 por Guybrush88 (https://tatoeba.org/en/sentences/show/1764209); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1765926: italiano #1765926 por Guybrush88 (https://tatoeba.org/en/sentences/show/1765926); español #3070087 por zukerx (https://tatoeba.org/en/sentences/show/3070087) — CC BY 2.0 FR
 - s_1765949: italiano #1765949 por al_ex_an_der (https://tatoeba.org/en/sentences/show/1765949); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2277,10 +2283,9 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1794772: italiano #1794772 por hitori37 (https://tatoeba.org/en/sentences/show/1794772); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1794800: italiano #1794800 por hitori37 (https://tatoeba.org/en/sentences/show/1794800); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1794866: italiano #1794866 por hitori37 (https://tatoeba.org/en/sentences/show/1794866); español #1043381 por Shishir (https://tatoeba.org/en/sentences/show/1043381) — CC BY 2.0 FR
-- s_1798130: italiano #1798130 por rado (https://tatoeba.org/en/sentences/show/1798130); español #2400669 por marcelostockle (https://tatoeba.org/en/sentences/show/2400669) — CC BY 2.0 FR
+- s_1798130: italiano #1798130 por rado (https://tatoeba.org/en/sentences/show/1798130); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1800323: italiano #1800323 por al_ex_an_der (https://tatoeba.org/en/sentences/show/1800323); español #1800328 por al_ex_an_der (https://tatoeba.org/en/sentences/show/1800328) — CC BY 2.0 FR
 - s_1802925: italiano #1802925 por Guybrush88 (https://tatoeba.org/en/sentences/show/1802925); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1802972: italiano #1802972 por Guybrush88 (https://tatoeba.org/en/sentences/show/1802972); español #338836 por tatoerique (https://tatoeba.org/en/sentences/show/338836) — CC BY 2.0 FR
 - s_1803390: italiano #1803390 por Guybrush88 (https://tatoeba.org/en/sentences/show/1803390); español #5166056 por cueyayotl (https://tatoeba.org/en/sentences/show/5166056) — CC BY 2.0 FR
 - s_1805304: italiano #1805304 por Guybrush88 (https://tatoeba.org/en/sentences/show/1805304); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1807372: italiano #1807372 por rado (https://tatoeba.org/en/sentences/show/1807372); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2302,15 +2307,15 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1828202: italiano #1828202 por Guybrush88 (https://tatoeba.org/en/sentences/show/1828202); español #1649146 por alexmarcelo (https://tatoeba.org/en/sentences/show/1649146) — CC BY 2.0 FR
 - s_1828241: italiano #1828241 por Guybrush88 (https://tatoeba.org/en/sentences/show/1828241); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1828244: italiano #1828244 por Guybrush88 (https://tatoeba.org/en/sentences/show/1828244); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1831081: italiano #1831081 por Guybrush88 (https://tatoeba.org/en/sentences/show/1831081); español #1253478 por Espi (https://tatoeba.org/en/sentences/show/1253478) — CC BY 2.0 FR
+- s_1831081: italiano #1831081 por Guybrush88 (https://tatoeba.org/en/sentences/show/1831081); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1831111: italiano #1831111 por Guybrush88 (https://tatoeba.org/en/sentences/show/1831111); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1831112: italiano #1831112 por Guybrush88 (https://tatoeba.org/en/sentences/show/1831112); español #2906774 por marcelostockle (https://tatoeba.org/en/sentences/show/2906774) — CC BY 2.0 FR
-- s_1834618: italiano #1834618 por Guybrush88 (https://tatoeba.org/en/sentences/show/1834618); español #761777 por Shishir (https://tatoeba.org/en/sentences/show/761777) — CC BY 2.0 FR
+- s_1834618: italiano #1834618 por Guybrush88 (https://tatoeba.org/en/sentences/show/1834618); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1834619: italiano #1834619 por Guybrush88 (https://tatoeba.org/en/sentences/show/1834619); español #1406454 por marcelostockle (https://tatoeba.org/en/sentences/show/1406454) — CC BY 2.0 FR
 - s_1835905: italiano #1835905 por bjoky (https://tatoeba.org/en/sentences/show/1835905); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1836070: italiano #1836070 por hitori37 (https://tatoeba.org/en/sentences/show/1836070); español #1201944 por alexmarcelo (https://tatoeba.org/en/sentences/show/1201944) — CC BY 2.0 FR
 - s_1836110: italiano #1836110 por hitori37 (https://tatoeba.org/en/sentences/show/1836110); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1836168: italiano #1836168 por hitori37 (https://tatoeba.org/en/sentences/show/1836168); español #2428538 por Shishir (https://tatoeba.org/en/sentences/show/2428538) — CC BY 2.0 FR
+- s_1836168: italiano #1836168 por hitori37 (https://tatoeba.org/en/sentences/show/1836168); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1837108: italiano #1837108 por Guybrush88 (https://tatoeba.org/en/sentences/show/1837108); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1837109: italiano #1837109 por Guybrush88 (https://tatoeba.org/en/sentences/show/1837109); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1838959: italiano #1838959 por Guybrush88 (https://tatoeba.org/en/sentences/show/1838959); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2343,7 +2348,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1876918: italiano #1876918 por sixtynine (https://tatoeba.org/en/sentences/show/1876918); español #456176 por lukaszpp (https://tatoeba.org/en/sentences/show/456176) — CC BY 2.0 FR
 - s_1876935: italiano #1876935 por sixtynine (https://tatoeba.org/en/sentences/show/1876935); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1878265: italiano #1878265 por al_ex_an_der (https://tatoeba.org/en/sentences/show/1878265); español #464387 por lukaszpp (https://tatoeba.org/en/sentences/show/464387) — CC BY 2.0 FR
-- s_1880966: italiano #1880966 por sixtynine (https://tatoeba.org/en/sentences/show/1880966); español #1880084 por marcelostockle (https://tatoeba.org/en/sentences/show/1880084) — CC BY 2.0 FR
+- s_1880966: italiano #1880966 por sixtynine (https://tatoeba.org/en/sentences/show/1880966); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1881063: italiano #1881063 por radu107 (https://tatoeba.org/en/sentences/show/1881063); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1894907: italiano #1894907 por sixtynine (https://tatoeba.org/en/sentences/show/1894907); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1900595: italiano #1900595 por Guybrush88 (https://tatoeba.org/en/sentences/show/1900595); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2355,11 +2360,11 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1912844: italiano #1912844 por Shadd (https://tatoeba.org/en/sentences/show/1912844); español #356214 por tatoerique (https://tatoeba.org/en/sentences/show/356214) — CC BY 2.0 FR
 - s_1916691: italiano #1916691 por Guybrush88 (https://tatoeba.org/en/sentences/show/1916691); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1922972: italiano #1922972 por Guybrush88 (https://tatoeba.org/en/sentences/show/1922972); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1923128: italiano #1923128 por Guybrush88 (https://tatoeba.org/en/sentences/show/1923128); español #2495 por mamat (https://tatoeba.org/en/sentences/show/2495) — CC BY 2.0 FR
+- s_1923128: italiano #1923128 por Guybrush88 (https://tatoeba.org/en/sentences/show/1923128); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1926248: italiano #1926248 por Shadd (https://tatoeba.org/en/sentences/show/1926248); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1926328: italiano #1926328 por Guybrush88 (https://tatoeba.org/en/sentences/show/1926328); español #1256140 por marcelostockle (https://tatoeba.org/en/sentences/show/1256140) — CC BY 2.0 FR
 - s_1926329: italiano #1926329 por Guybrush88 (https://tatoeba.org/en/sentences/show/1926329); español #1256140 por marcelostockle (https://tatoeba.org/en/sentences/show/1256140) — CC BY 2.0 FR
-- s_1931400: italiano #1931400 por Guybrush88 (https://tatoeba.org/en/sentences/show/1931400); español #1355638 por marcelostockle (https://tatoeba.org/en/sentences/show/1355638) — CC BY 2.0 FR
+- s_1931400: italiano #1931400 por Guybrush88 (https://tatoeba.org/en/sentences/show/1931400); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1934263: italiano #1934263 por Guybrush88 (https://tatoeba.org/en/sentences/show/1934263); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1945187: italiano #1945187 por Guybrush88 (https://tatoeba.org/en/sentences/show/1945187); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1946463: italiano #1946463 por Guybrush88 (https://tatoeba.org/en/sentences/show/1946463); español #1205441 por cueyayotl (https://tatoeba.org/en/sentences/show/1205441) — CC BY 2.0 FR
@@ -2405,13 +2410,13 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2001278: italiano #2001278 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001278); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001293: italiano #2001293 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001293); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001320: italiano #2001320 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001320); español #10521942 por Seael (https://tatoeba.org/en/sentences/show/10521942) — CC BY 2.0 FR
-- s_2001363: italiano #2001363 por hitori37 (https://tatoeba.org/en/sentences/show/2001363); español #345842 por tatoerique (https://tatoeba.org/en/sentences/show/345842) — CC BY 2.0 FR
+- s_2001363: italiano #2001363 por hitori37 (https://tatoeba.org/en/sentences/show/2001363); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001387: italiano #2001387 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001387); español #2194529 por Shishir (https://tatoeba.org/en/sentences/show/2194529) — CC BY 2.0 FR
 - s_2001411: italiano #2001411 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001411); español #2011220 por Shishir (https://tatoeba.org/en/sentences/show/2011220) — CC BY 2.0 FR
 - s_2001421: italiano #2001421 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001421); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001625: italiano #2001625 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001625); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001675: italiano #2001675 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001675); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2001704: italiano #2001704 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001704); español #2011145 por Shishir (https://tatoeba.org/en/sentences/show/2011145) — CC BY 2.0 FR
+- s_2001704: italiano #2001704 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001704); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001781: italiano #2001781 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001781); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2001783: italiano #2001783 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001783); español #2011144 por Shishir (https://tatoeba.org/en/sentences/show/2011144) — CC BY 2.0 FR
 - s_2001880: italiano #2001880 por Guybrush88 (https://tatoeba.org/en/sentences/show/2001880); español #2011137 por Shishir (https://tatoeba.org/en/sentences/show/2011137) — CC BY 2.0 FR
@@ -2516,7 +2521,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2058854: italiano #2058854 por hitori37 (https://tatoeba.org/en/sentences/show/2058854); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2060755: italiano #2060755 por Guybrush88 (https://tatoeba.org/en/sentences/show/2060755); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2065875: italiano #2065875 por Guybrush88 (https://tatoeba.org/en/sentences/show/2065875); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2068107: italiano #2068107 por Guybrush88 (https://tatoeba.org/en/sentences/show/2068107); español #2016463 por Shishir (https://tatoeba.org/en/sentences/show/2016463) — CC BY 2.0 FR
+- s_2068107: italiano #2068107 por Guybrush88 (https://tatoeba.org/en/sentences/show/2068107); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2068383: italiano #2068383 por Guybrush88 (https://tatoeba.org/en/sentences/show/2068383); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2071088: italiano #2071088 por Tamy (https://tatoeba.org/en/sentences/show/2071088); español #2071102 por Tamy (https://tatoeba.org/en/sentences/show/2071102) — CC BY 2.0 FR
 - s_2074004: italiano #2074004 por Guybrush88 (https://tatoeba.org/en/sentences/show/2074004); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2531,7 +2536,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2087186: italiano #2087186 por Guybrush88 (https://tatoeba.org/en/sentences/show/2087186); español #2201616 por marcelostockle (https://tatoeba.org/en/sentences/show/2201616) — CC BY 2.0 FR
 - s_2087187: italiano #2087187 por Guybrush88 (https://tatoeba.org/en/sentences/show/2087187); español #2201616 por marcelostockle (https://tatoeba.org/en/sentences/show/2201616) — CC BY 2.0 FR
 - s_2090461: italiano #2090461 por Sirio60 (https://tatoeba.org/en/sentences/show/2090461); español #1312313 por Kiraness (https://tatoeba.org/en/sentences/show/1312313) — CC BY 2.0 FR
-- s_2092833: italiano #2092833 por Sirio60 (https://tatoeba.org/en/sentences/show/2092833); español #1505953 por marcelostockle (https://tatoeba.org/en/sentences/show/1505953) — CC BY 2.0 FR
 - s_2102525: italiano #2102525 por Guybrush88 (https://tatoeba.org/en/sentences/show/2102525); español #791924 por darinmex (https://tatoeba.org/en/sentences/show/791924) — CC BY 2.0 FR
 - s_2105112: italiano #2105112 por rado (https://tatoeba.org/en/sentences/show/2105112); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2126199: italiano #2126199 por Guybrush88 (https://tatoeba.org/en/sentences/show/2126199); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2539,6 +2543,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2126345: italiano #2126345 por Guybrush88 (https://tatoeba.org/en/sentences/show/2126345); español #432192 por Leono (https://tatoeba.org/en/sentences/show/432192) — CC BY 2.0 FR
 - s_2126412: italiano #2126412 por Guybrush88 (https://tatoeba.org/en/sentences/show/2126412); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2128726: italiano #2128726 por Sirio60 (https://tatoeba.org/en/sentences/show/2128726); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_2128804: italiano #2128804 por Sirio60 (https://tatoeba.org/en/sentences/show/2128804); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2131119: italiano #2131119 por Guybrush88 (https://tatoeba.org/en/sentences/show/2131119); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2131159: italiano #2131159 por Guybrush88 (https://tatoeba.org/en/sentences/show/2131159); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2131467: italiano #2131467 por Guybrush88 (https://tatoeba.org/en/sentences/show/2131467); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2620,7 +2625,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2196504: italiano #2196504 por miccap (https://tatoeba.org/en/sentences/show/2196504); español #2299486 por marcelostockle (https://tatoeba.org/en/sentences/show/2299486) — CC BY 2.0 FR
 - s_2196565: italiano #2196565 por Guybrush88 (https://tatoeba.org/en/sentences/show/2196565); español #558419 por Shishir (https://tatoeba.org/en/sentences/show/558419) — CC BY 2.0 FR
 - s_2198449: italiano #2198449 por hitori37 (https://tatoeba.org/en/sentences/show/2198449); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2198626: italiano #2198626 por graphite (https://tatoeba.org/en/sentences/show/2198626); español #345139 por tatoerique (https://tatoeba.org/en/sentences/show/345139) — CC BY 2.0 FR
+- s_2198626: italiano #2198626 por graphite (https://tatoeba.org/en/sentences/show/2198626); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2198710: italiano #2198710 por graphite (https://tatoeba.org/en/sentences/show/2198710); español #1003131 por arashi_29 (https://tatoeba.org/en/sentences/show/1003131) — CC BY 2.0 FR
 - s_2199984: italiano #2199984 por Guybrush88 (https://tatoeba.org/en/sentences/show/2199984); español #3173492 por cueyayotl (https://tatoeba.org/en/sentences/show/3173492) — CC BY 2.0 FR
 - s_2199989: italiano #2199989 por Guybrush88 (https://tatoeba.org/en/sentences/show/2199989); español #3173497 por cueyayotl (https://tatoeba.org/en/sentences/show/3173497) — CC BY 2.0 FR
@@ -2668,7 +2673,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2262458: italiano #2262458 por hitori37 (https://tatoeba.org/en/sentences/show/2262458); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2268210: italiano #2268210 por hitori37 (https://tatoeba.org/en/sentences/show/2268210); español #2268007 por cueyayotl (https://tatoeba.org/en/sentences/show/2268007) — CC BY 2.0 FR
 - s_2268212: italiano #2268212 por hitori37 (https://tatoeba.org/en/sentences/show/2268212); español #2268009 por cueyayotl (https://tatoeba.org/en/sentences/show/2268009) — CC BY 2.0 FR
-- s_2268230: italiano #2268230 por hitori37 (https://tatoeba.org/en/sentences/show/2268230); español #2268027 por cueyayotl (https://tatoeba.org/en/sentences/show/2268027) — CC BY 2.0 FR
+- s_2268230: italiano #2268230 por hitori37 (https://tatoeba.org/en/sentences/show/2268230); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2268811: italiano #2268811 por Guybrush88 (https://tatoeba.org/en/sentences/show/2268811); español #1364711 por Shishir (https://tatoeba.org/en/sentences/show/1364711) — CC BY 2.0 FR
 - s_2272543: italiano #2272543 por Zaghawa (https://tatoeba.org/en/sentences/show/2272543); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2278012: italiano #2278012 por Guybrush88 (https://tatoeba.org/en/sentences/show/2278012); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2717,7 +2722,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2395367: italiano #2395367 por Guybrush88 (https://tatoeba.org/en/sentences/show/2395367); español #2395346 por Espi (https://tatoeba.org/en/sentences/show/2395346) — CC BY 2.0 FR
 - s_2396988: italiano #2396988 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2396988); español #2397006 por BraveSentry (https://tatoeba.org/en/sentences/show/2397006) — CC BY 2.0 FR
 - s_2398383: italiano #2398383 por Sirio60 (https://tatoeba.org/en/sentences/show/2398383); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2399430: italiano #2399430 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2399430); español #2399437 por marcelostockle (https://tatoeba.org/en/sentences/show/2399437) — CC BY 2.0 FR
+- s_2399430: italiano #2399430 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2399430); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2399609: italiano #2399609 por Guybrush88 (https://tatoeba.org/en/sentences/show/2399609); español #3885743 por cueyayotl (https://tatoeba.org/en/sentences/show/3885743) — CC BY 2.0 FR
 - s_2399622: italiano #2399622 por Guybrush88 (https://tatoeba.org/en/sentences/show/2399622); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2400868: italiano #2400868 por Guybrush88 (https://tatoeba.org/en/sentences/show/2400868); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2731,9 +2736,9 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2412034: italiano #2412034 por Guybrush88 (https://tatoeba.org/en/sentences/show/2412034); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2413881: italiano #2413881 por Guybrush88 (https://tatoeba.org/en/sentences/show/2413881); español #3753164 por cadininbiri (https://tatoeba.org/en/sentences/show/3753164) — CC BY 2.0 FR
 - s_2414596: italiano #2414596 por Guybrush88 (https://tatoeba.org/en/sentences/show/2414596); español #10551706 por Seael (https://tatoeba.org/en/sentences/show/10551706) — CC BY 2.0 FR
-- s_2414781: italiano #2414781 por Guybrush88 (https://tatoeba.org/en/sentences/show/2414781); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2415119: italiano #2415119 por rodolfo333 (https://tatoeba.org/en/sentences/show/2415119); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2416913: italiano #2416913 por Guybrush88 (https://tatoeba.org/en/sentences/show/2416913); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_2416986: italiano #2416986 por Guybrush88 (https://tatoeba.org/en/sentences/show/2416986); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2418849: italiano #2418849 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2418849); español #2418863 por marcelostockle (https://tatoeba.org/en/sentences/show/2418863) — CC BY 2.0 FR
 - s_2418874: italiano #2418874 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2418874); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2422698: italiano #2422698 por Guybrush88 (https://tatoeba.org/en/sentences/show/2422698); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2747,7 +2752,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2427225: italiano #2427225 por Guybrush88 (https://tatoeba.org/en/sentences/show/2427225); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2428099: italiano #2428099 por Guybrush88 (https://tatoeba.org/en/sentences/show/2428099); español #3250437 por Shishir (https://tatoeba.org/en/sentences/show/3250437) — CC BY 2.0 FR
 - s_2429256: italiano #2429256 por Guybrush88 (https://tatoeba.org/en/sentences/show/2429256); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2431194: italiano #2431194 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2431194); español #2431188 por marcelostockle (https://tatoeba.org/en/sentences/show/2431188) — CC BY 2.0 FR
+- s_2431194: italiano #2431194 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2431194); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433120: italiano #2433120 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433120); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433169: italiano #2433169 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433169); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433190: italiano #2433190 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433190); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2755,7 +2760,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2433244: italiano #2433244 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433244); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433251: italiano #2433251 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433251); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433358: italiano #2433358 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433358); español #2690318 por marcelostockle (https://tatoeba.org/en/sentences/show/2690318) — CC BY 2.0 FR
-- s_2433370: italiano #2433370 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433370); español #3445611 por ulymarrero (https://tatoeba.org/en/sentences/show/3445611) — CC BY 2.0 FR
+- s_2433370: italiano #2433370 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433370); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433372: italiano #2433372 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433372); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2433446: italiano #2433446 por Guybrush88 (https://tatoeba.org/en/sentences/show/2433446); español #3297387 por gianich73 (https://tatoeba.org/en/sentences/show/3297387) — CC BY 2.0 FR
 - s_2433745: italiano #2433745 por bruno_b (https://tatoeba.org/en/sentences/show/2433745); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2772,7 +2777,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2439882: italiano #2439882 por Guybrush88 (https://tatoeba.org/en/sentences/show/2439882); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2440715: italiano #2440715 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2440715); español #2440721 por hayastan (https://tatoeba.org/en/sentences/show/2440721) — CC BY 2.0 FR
 - s_2441385: italiano #2441385 por Guybrush88 (https://tatoeba.org/en/sentences/show/2441385); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2443442: italiano #2443442 por Guybrush88 (https://tatoeba.org/en/sentences/show/2443442); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2447944: italiano #2447944 por Guybrush88 (https://tatoeba.org/en/sentences/show/2447944); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2448274: italiano #2448274 por Guybrush88 (https://tatoeba.org/en/sentences/show/2448274); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2448486: italiano #2448486 por Guybrush88 (https://tatoeba.org/en/sentences/show/2448486); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2894,7 +2898,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2524582: italiano #2524582 por Guybrush88 (https://tatoeba.org/en/sentences/show/2524582); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2524677: italiano #2524677 por Guybrush88 (https://tatoeba.org/en/sentences/show/2524677); español #2569602 por hayastan (https://tatoeba.org/en/sentences/show/2569602) — CC BY 2.0 FR
 - s_2526336: italiano #2526336 por Guybrush88 (https://tatoeba.org/en/sentences/show/2526336); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2527205: italiano #2527205 por Guybrush88 (https://tatoeba.org/en/sentences/show/2527205); español #3886294 por cueyayotl (https://tatoeba.org/en/sentences/show/3886294) — CC BY 2.0 FR
 - s_2528183: italiano #2528183 por Guybrush88 (https://tatoeba.org/en/sentences/show/2528183); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2529607: italiano #2529607 por Guybrush88 (https://tatoeba.org/en/sentences/show/2529607); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2529744: italiano #2529744 por Guybrush88 (https://tatoeba.org/en/sentences/show/2529744); español #2534095 por Shishir (https://tatoeba.org/en/sentences/show/2534095) — CC BY 2.0 FR
@@ -2977,7 +2980,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2574881: italiano #2574881 por Guybrush88 (https://tatoeba.org/en/sentences/show/2574881); español #3791514 por cueyayotl (https://tatoeba.org/en/sentences/show/3791514) — CC BY 2.0 FR
 - s_2575018: italiano #2575018 por Guybrush88 (https://tatoeba.org/en/sentences/show/2575018); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2575086: italiano #2575086 por Guybrush88 (https://tatoeba.org/en/sentences/show/2575086); español #10802708 por saverius (https://tatoeba.org/en/sentences/show/10802708) — CC BY 2.0 FR
-- s_2575149: italiano #2575149 por Guybrush88 (https://tatoeba.org/en/sentences/show/2575149); español #2481124 por Shishir (https://tatoeba.org/en/sentences/show/2481124) — CC BY 2.0 FR
+- s_2575149: italiano #2575149 por Guybrush88 (https://tatoeba.org/en/sentences/show/2575149); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2575241: italiano #2575241 por Guybrush88 (https://tatoeba.org/en/sentences/show/2575241); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2576250: italiano #2576250 por Guybrush88 (https://tatoeba.org/en/sentences/show/2576250); español #1007675 por hundo (https://tatoeba.org/en/sentences/show/1007675) — CC BY 2.0 FR
 - s_2576396: italiano #2576396 por Guybrush88 (https://tatoeba.org/en/sentences/show/2576396); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -2994,6 +2997,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2579900: italiano #2579900 por Guybrush88 (https://tatoeba.org/en/sentences/show/2579900); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2580208: italiano #2580208 por Guybrush88 (https://tatoeba.org/en/sentences/show/2580208); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2580253: italiano #2580253 por Guybrush88 (https://tatoeba.org/en/sentences/show/2580253); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_2581334: italiano #2581334 por Guybrush88 (https://tatoeba.org/en/sentences/show/2581334); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2581705: italiano #2581705 por Guybrush88 (https://tatoeba.org/en/sentences/show/2581705); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2584087: italiano #2584087 por Guybrush88 (https://tatoeba.org/en/sentences/show/2584087); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2584089: italiano #2584089 por Guybrush88 (https://tatoeba.org/en/sentences/show/2584089); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3229,7 +3233,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2809151: italiano #2809151 por Guybrush88 (https://tatoeba.org/en/sentences/show/2809151); español #2809147 por alexmarcelo (https://tatoeba.org/en/sentences/show/2809147) — CC BY 2.0 FR
 - s_2809700: italiano #2809700 por Guybrush88 (https://tatoeba.org/en/sentences/show/2809700); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2810519: italiano #2810519 por Guybrush88 (https://tatoeba.org/en/sentences/show/2810519); español #789495 por BraveSentry (https://tatoeba.org/en/sentences/show/789495) — CC BY 2.0 FR
-- s_2810520: italiano #2810520 por Guybrush88 (https://tatoeba.org/en/sentences/show/2810520); español #789495 por BraveSentry (https://tatoeba.org/en/sentences/show/789495) — CC BY 2.0 FR
+- s_2810520: italiano #2810520 por Guybrush88 (https://tatoeba.org/en/sentences/show/2810520); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2810522: italiano #2810522 por Guybrush88 (https://tatoeba.org/en/sentences/show/2810522); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2816633: italiano #2816633 por hitori37 (https://tatoeba.org/en/sentences/show/2816633); español #2816717 por nancy (https://tatoeba.org/en/sentences/show/2816717) — CC BY 2.0 FR
 - s_2818227: italiano #2818227 por Guybrush88 (https://tatoeba.org/en/sentences/show/2818227); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3246,7 +3250,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2830235: italiano #2830235 por Guybrush88 (https://tatoeba.org/en/sentences/show/2830235); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2830534: italiano #2830534 por Guybrush88 (https://tatoeba.org/en/sentences/show/2830534); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2830612: italiano #2830612 por Guybrush88 (https://tatoeba.org/en/sentences/show/2830612); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2830634: italiano #2830634 por Guybrush88 (https://tatoeba.org/en/sentences/show/2830634); español #1295034 por marcelostockle (https://tatoeba.org/en/sentences/show/1295034) — CC BY 2.0 FR
 - s_2831900: italiano #2831900 por hitori37 (https://tatoeba.org/en/sentences/show/2831900); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2832611: italiano #2832611 por hitori37 (https://tatoeba.org/en/sentences/show/2832611); español #2831718 por marcelostockle (https://tatoeba.org/en/sentences/show/2831718) — CC BY 2.0 FR
 - s_2833299: italiano #2833299 por Guybrush88 (https://tatoeba.org/en/sentences/show/2833299); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3271,8 +3274,8 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2845495: italiano #2845495 por Guybrush88 (https://tatoeba.org/en/sentences/show/2845495); español #3350297 por Shishir (https://tatoeba.org/en/sentences/show/3350297) — CC BY 2.0 FR
 - s_2846518: italiano #2846518 por Guybrush88 (https://tatoeba.org/en/sentences/show/2846518); español #8637129 por pcarolina (https://tatoeba.org/en/sentences/show/8637129) — CC BY 2.0 FR
 - s_2846980: italiano #2846980 por Guybrush88 (https://tatoeba.org/en/sentences/show/2846980); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2846987: italiano #2846987 por Guybrush88 (https://tatoeba.org/en/sentences/show/2846987); español #883750 por roimg3 (https://tatoeba.org/en/sentences/show/883750) — CC BY 2.0 FR
-- s_2848375: italiano #2848375 por Guybrush88 (https://tatoeba.org/en/sentences/show/2848375); español #1698803 por alexmarcelo (https://tatoeba.org/en/sentences/show/1698803) — CC BY 2.0 FR
+- s_2846987: italiano #2846987 por Guybrush88 (https://tatoeba.org/en/sentences/show/2846987); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_2848375: italiano #2848375 por Guybrush88 (https://tatoeba.org/en/sentences/show/2848375); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2848423: italiano #2848423 por Guybrush88 (https://tatoeba.org/en/sentences/show/2848423); español #3763351 por cueyayotl (https://tatoeba.org/en/sentences/show/3763351) — CC BY 2.0 FR
 - s_2848893: italiano #2848893 por Guybrush88 (https://tatoeba.org/en/sentences/show/2848893); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2848998: italiano #2848998 por Guybrush88 (https://tatoeba.org/en/sentences/show/2848998); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3313,7 +3316,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2883521: italiano #2883521 por Guybrush88 (https://tatoeba.org/en/sentences/show/2883521); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2883964: italiano #2883964 por hitori37 (https://tatoeba.org/en/sentences/show/2883964); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2887406: italiano #2887406 por Guybrush88 (https://tatoeba.org/en/sentences/show/2887406); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2887453: italiano #2887453 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2887453); español #2887405 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2887405) — CC BY 2.0 FR
+- s_2887453: italiano #2887453 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2887453); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2893529: italiano #2893529 por Guybrush88 (https://tatoeba.org/en/sentences/show/2893529); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2894293: italiano #2894293 por Guybrush88 (https://tatoeba.org/en/sentences/show/2894293); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2895776: italiano #2895776 por Guybrush88 (https://tatoeba.org/en/sentences/show/2895776); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3381,7 +3384,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2959807: italiano #2959807 por Guybrush88 (https://tatoeba.org/en/sentences/show/2959807); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2960484: italiano #2960484 por Guybrush88 (https://tatoeba.org/en/sentences/show/2960484); español #3859391 por cueyayotl (https://tatoeba.org/en/sentences/show/3859391) — CC BY 2.0 FR
 - s_2960721: italiano #2960721 por Guybrush88 (https://tatoeba.org/en/sentences/show/2960721); español #3570005 por ficion (https://tatoeba.org/en/sentences/show/3570005) — CC BY 2.0 FR
-- s_2962965: italiano #2962965 por Guybrush88 (https://tatoeba.org/en/sentences/show/2962965); español #2883317 por halime (https://tatoeba.org/en/sentences/show/2883317) — CC BY 2.0 FR
+- s_2962965: italiano #2962965 por Guybrush88 (https://tatoeba.org/en/sentences/show/2962965); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2964611: italiano #2964611 por Guybrush88 (https://tatoeba.org/en/sentences/show/2964611); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2966381: italiano #2966381 por Guybrush88 (https://tatoeba.org/en/sentences/show/2966381); español #346304 por tatoerique (https://tatoeba.org/en/sentences/show/346304) — CC BY 2.0 FR
 - s_2968348: italiano #2968348 por Guybrush88 (https://tatoeba.org/en/sentences/show/2968348); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3407,7 +3410,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2987087: italiano #2987087 por Guybrush88 (https://tatoeba.org/en/sentences/show/2987087); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2987355: italiano #2987355 por al_ex_an_der (https://tatoeba.org/en/sentences/show/2987355); español #3450223 por cueyayotl (https://tatoeba.org/en/sentences/show/3450223) — CC BY 2.0 FR
 - s_2988717: italiano #2988717 por Guybrush88 (https://tatoeba.org/en/sentences/show/2988717); español #1492027 por marcelostockle (https://tatoeba.org/en/sentences/show/1492027) — CC BY 2.0 FR
-- s_2990757: italiano #2990757 por Guybrush88 (https://tatoeba.org/en/sentences/show/2990757); español #2351627 por Shishir (https://tatoeba.org/en/sentences/show/2351627) — CC BY 2.0 FR
+- s_2990757: italiano #2990757 por Guybrush88 (https://tatoeba.org/en/sentences/show/2990757); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2992648: italiano #2992648 por Guybrush88 (https://tatoeba.org/en/sentences/show/2992648); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2993686: italiano #2993686 por Guybrush88 (https://tatoeba.org/en/sentences/show/2993686); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2995384: italiano #2995384 por Guybrush88 (https://tatoeba.org/en/sentences/show/2995384); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3465,6 +3468,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3043028: italiano #3043028 por Guybrush88 (https://tatoeba.org/en/sentences/show/3043028); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3043052: italiano #3043052 por Guybrush88 (https://tatoeba.org/en/sentences/show/3043052); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3043109: italiano #3043109 por Guybrush88 (https://tatoeba.org/en/sentences/show/3043109); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_3044542: italiano #3044542 por rado (https://tatoeba.org/en/sentences/show/3044542); español #4622172 por Shishir (https://tatoeba.org/en/sentences/show/4622172) — CC BY 2.0 FR
 - s_3049192: italiano #3049192 por Guybrush88 (https://tatoeba.org/en/sentences/show/3049192); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3050024: italiano #3050024 por Guybrush88 (https://tatoeba.org/en/sentences/show/3050024); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3050344: italiano #3050344 por Guybrush88 (https://tatoeba.org/en/sentences/show/3050344); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3570,7 +3574,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3175523: italiano #3175523 por Guybrush88 (https://tatoeba.org/en/sentences/show/3175523); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3175614: italiano #3175614 por Guybrush88 (https://tatoeba.org/en/sentences/show/3175614); español #1091896 por darinmex (https://tatoeba.org/en/sentences/show/1091896) — CC BY 2.0 FR
 - s_3176207: italiano #3176207 por Guybrush88 (https://tatoeba.org/en/sentences/show/3176207); español #3762272 por Seael (https://tatoeba.org/en/sentences/show/3762272) — CC BY 2.0 FR
-- s_3176285: italiano #3176285 por Guybrush88 (https://tatoeba.org/en/sentences/show/3176285); español #3795646 por cueyayotl (https://tatoeba.org/en/sentences/show/3795646) — CC BY 2.0 FR
+- s_3176285: italiano #3176285 por Guybrush88 (https://tatoeba.org/en/sentences/show/3176285); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3176292: italiano #3176292 por Guybrush88 (https://tatoeba.org/en/sentences/show/3176292); español #3191660 por cueyayotl (https://tatoeba.org/en/sentences/show/3191660) — CC BY 2.0 FR
 - s_3176331: italiano #3176331 por Guybrush88 (https://tatoeba.org/en/sentences/show/3176331); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3176332: italiano #3176332 por Guybrush88 (https://tatoeba.org/en/sentences/show/3176332); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3594,7 +3598,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3233299: italiano #3233299 por Guybrush88 (https://tatoeba.org/en/sentences/show/3233299); español #2924711 por alexmarcelo (https://tatoeba.org/en/sentences/show/2924711) — CC BY 2.0 FR
 - s_3233436: italiano #3233436 por Guybrush88 (https://tatoeba.org/en/sentences/show/3233436); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3233437: italiano #3233437 por Guybrush88 (https://tatoeba.org/en/sentences/show/3233437); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_3235351: italiano #3235351 por carlosalberto (https://tatoeba.org/en/sentences/show/3235351); español #3235346 por carlosalberto (https://tatoeba.org/en/sentences/show/3235346) — CC BY 2.0 FR
+- s_3235351: italiano #3235351 por carlosalberto (https://tatoeba.org/en/sentences/show/3235351); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3236013: italiano #3236013 por carlosalberto (https://tatoeba.org/en/sentences/show/3236013); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3236254: italiano #3236254 por Guybrush88 (https://tatoeba.org/en/sentences/show/3236254); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3236499: italiano #3236499 por Guybrush88 (https://tatoeba.org/en/sentences/show/3236499); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3716,6 +3720,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3351490: italiano #3351490 por Guybrush88 (https://tatoeba.org/en/sentences/show/3351490); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3351501: italiano #3351501 por Guybrush88 (https://tatoeba.org/en/sentences/show/3351501); español #4353373 por umano (https://tatoeba.org/en/sentences/show/4353373) — CC BY 2.0 FR
 - s_335152: italiano #335152 por axcutul (https://tatoeba.org/en/sentences/show/335152); español #2842 por Zifre (https://tatoeba.org/en/sentences/show/2842) — CC BY 2.0 FR
+- s_335155: italiano #335155 por axcutul (https://tatoeba.org/en/sentences/show/335155); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3352346: italiano #3352346 por Guybrush88 (https://tatoeba.org/en/sentences/show/3352346); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3352769: italiano #3352769 por Guybrush88 (https://tatoeba.org/en/sentences/show/3352769); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3352775: italiano #3352775 por Guybrush88 (https://tatoeba.org/en/sentences/show/3352775); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3734,7 +3739,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3361717: italiano #3361717 por Guybrush88 (https://tatoeba.org/en/sentences/show/3361717); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3362123: italiano #3362123 por Guybrush88 (https://tatoeba.org/en/sentences/show/3362123); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3363201: italiano #3363201 por Guybrush88 (https://tatoeba.org/en/sentences/show/3363201); español #10287311 por Seael (https://tatoeba.org/en/sentences/show/10287311) — CC BY 2.0 FR
-- s_3363404: italiano #3363404 por Guybrush88 (https://tatoeba.org/en/sentences/show/3363404); español #10228461 por saverius (https://tatoeba.org/en/sentences/show/10228461) — CC BY 2.0 FR
+- s_3363404: italiano #3363404 por Guybrush88 (https://tatoeba.org/en/sentences/show/3363404); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3365680: italiano #3365680 por Guybrush88 (https://tatoeba.org/en/sentences/show/3365680); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3365754: italiano #3365754 por bailujia (https://tatoeba.org/en/sentences/show/3365754); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3366195: italiano #3366195 por Guybrush88 (https://tatoeba.org/en/sentences/show/3366195); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -3820,7 +3825,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3441647: italiano #3441647 por Guybrush88 (https://tatoeba.org/en/sentences/show/3441647); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3441780: italiano #3441780 por Guybrush88 (https://tatoeba.org/en/sentences/show/3441780); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3441837: italiano #3441837 por Guybrush88 (https://tatoeba.org/en/sentences/show/3441837); español #3442033 por carlosalberto (https://tatoeba.org/en/sentences/show/3442033) — CC BY 2.0 FR
-- s_3441884: italiano #3441884 por Guybrush88 (https://tatoeba.org/en/sentences/show/3441884); español #1918830 por zahurdias (https://tatoeba.org/en/sentences/show/1918830) — CC BY 2.0 FR
+- s_3441884: italiano #3441884 por Guybrush88 (https://tatoeba.org/en/sentences/show/3441884); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3451880: italiano #3451880 por davzog (https://tatoeba.org/en/sentences/show/3451880); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3461643: italiano #3461643 por Guybrush88 (https://tatoeba.org/en/sentences/show/3461643); español #464419 por lukaszpp (https://tatoeba.org/en/sentences/show/464419) — CC BY 2.0 FR
 - s_3470473: italiano #3470473 por Guybrush88 (https://tatoeba.org/en/sentences/show/3470473); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4259,7 +4264,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_374212: italiano #374212 por Pharamp (https://tatoeba.org/en/sentences/show/374212); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_374216: italiano #374216 por Pharamp (https://tatoeba.org/en/sentences/show/374216); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_374218: italiano #374218 por Pharamp (https://tatoeba.org/en/sentences/show/374218); español #769943 por darinmex (https://tatoeba.org/en/sentences/show/769943) — CC BY 2.0 FR
-- s_374219: italiano #374219 por Pharamp (https://tatoeba.org/en/sentences/show/374219); español #958612 por hayastan (https://tatoeba.org/en/sentences/show/958612) — CC BY 2.0 FR
+- s_374219: italiano #374219 por Pharamp (https://tatoeba.org/en/sentences/show/374219); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_374224: italiano #374224 por Pharamp (https://tatoeba.org/en/sentences/show/374224); español #336363 por kylecito (https://tatoeba.org/en/sentences/show/336363) — CC BY 2.0 FR
 - s_374246: italiano #374246 por Pharamp (https://tatoeba.org/en/sentences/show/374246); español #1451022 por Elenitigormiti (https://tatoeba.org/en/sentences/show/1451022) — CC BY 2.0 FR
 - s_374254: italiano #374254 por Pharamp (https://tatoeba.org/en/sentences/show/374254); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4279,7 +4284,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_374410: italiano #374410 por Pharamp (https://tatoeba.org/en/sentences/show/374410); español #507166 por darinmex (https://tatoeba.org/en/sentences/show/507166) — CC BY 2.0 FR
 - s_374419: italiano #374419 por Pharamp (https://tatoeba.org/en/sentences/show/374419); español #930945 por aye1995 (https://tatoeba.org/en/sentences/show/930945) — CC BY 2.0 FR
 - s_374434: italiano #374434 por Pharamp (https://tatoeba.org/en/sentences/show/374434); español #623903 por arashi_29 (https://tatoeba.org/en/sentences/show/623903) — CC BY 2.0 FR
-- s_374438: italiano #374438 por Pharamp (https://tatoeba.org/en/sentences/show/374438); español #567200 por Shishir (https://tatoeba.org/en/sentences/show/567200) — CC BY 2.0 FR
+- s_374438: italiano #374438 por Pharamp (https://tatoeba.org/en/sentences/show/374438); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_374440: italiano #374440 por Pharamp (https://tatoeba.org/en/sentences/show/374440); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_374453: italiano #374453 por Pharamp (https://tatoeba.org/en/sentences/show/374453); español #1443631 por hayastan (https://tatoeba.org/en/sentences/show/1443631) — CC BY 2.0 FR
 - s_374464: italiano #374464 por Pharamp (https://tatoeba.org/en/sentences/show/374464); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4330,7 +4335,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_375297: italiano #375297 por Pharamp (https://tatoeba.org/en/sentences/show/375297); español #645078 por darinmex (https://tatoeba.org/en/sentences/show/645078) — CC BY 2.0 FR
 - s_375298: italiano #375298 por Pharamp (https://tatoeba.org/en/sentences/show/375298); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_375307: italiano #375307 por Pharamp (https://tatoeba.org/en/sentences/show/375307); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_375345: italiano #375345 por Pharamp (https://tatoeba.org/en/sentences/show/375345); español #1327949 por marcelostockle (https://tatoeba.org/en/sentences/show/1327949) — CC BY 2.0 FR
+- s_375345: italiano #375345 por Pharamp (https://tatoeba.org/en/sentences/show/375345); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_375355: italiano #375355 por Pharamp (https://tatoeba.org/en/sentences/show/375355); español #2687 por Shishir (https://tatoeba.org/en/sentences/show/2687) — CC BY 2.0 FR
 - s_375359: italiano #375359 por Pharamp (https://tatoeba.org/en/sentences/show/375359); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3753718: italiano #3753718 por Guybrush88 (https://tatoeba.org/en/sentences/show/3753718); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4339,7 +4344,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_375460: italiano #375460 por Pharamp (https://tatoeba.org/en/sentences/show/375460); español #811439 por darinmex (https://tatoeba.org/en/sentences/show/811439) — CC BY 2.0 FR
 - s_375462: italiano #375462 por Pharamp (https://tatoeba.org/en/sentences/show/375462); español #501964 por Shishir (https://tatoeba.org/en/sentences/show/501964) — CC BY 2.0 FR
 - s_375467: italiano #375467 por Pharamp (https://tatoeba.org/en/sentences/show/375467); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_3755903: italiano #3755903 por Guybrush88 (https://tatoeba.org/en/sentences/show/3755903); español #2789840 por marcelostockle (https://tatoeba.org/en/sentences/show/2789840) — CC BY 2.0 FR
+- s_3755903: italiano #3755903 por Guybrush88 (https://tatoeba.org/en/sentences/show/3755903); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_375606: italiano #375606 por Pharamp (https://tatoeba.org/en/sentences/show/375606); español #755906 por marcelostockle (https://tatoeba.org/en/sentences/show/755906) — CC BY 2.0 FR
 - s_375616: italiano #375616 por Pharamp (https://tatoeba.org/en/sentences/show/375616); español #896998 por Shishir (https://tatoeba.org/en/sentences/show/896998) — CC BY 2.0 FR
 - s_375621: italiano #375621 por Pharamp (https://tatoeba.org/en/sentences/show/375621); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4349,7 +4354,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_375629: italiano #375629 por Pharamp (https://tatoeba.org/en/sentences/show/375629); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_375631: italiano #375631 por Pharamp (https://tatoeba.org/en/sentences/show/375631); español #963755 por hundo (https://tatoeba.org/en/sentences/show/963755) — CC BY 2.0 FR
 - s_375634: italiano #375634 por Pharamp (https://tatoeba.org/en/sentences/show/375634); español #7411292 por UsuarioX (https://tatoeba.org/en/sentences/show/7411292) — CC BY 2.0 FR
-- s_375644: italiano #375644 por Pharamp (https://tatoeba.org/en/sentences/show/375644); español #546976 por Shishir (https://tatoeba.org/en/sentences/show/546976) — CC BY 2.0 FR
+- s_375644: italiano #375644 por Pharamp (https://tatoeba.org/en/sentences/show/375644); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_375656: italiano #375656 por Pharamp (https://tatoeba.org/en/sentences/show/375656); español #380868 por ver (https://tatoeba.org/en/sentences/show/380868) — CC BY 2.0 FR
 - s_375657: italiano #375657 por Pharamp (https://tatoeba.org/en/sentences/show/375657); español #1469708 por marcelostockle (https://tatoeba.org/en/sentences/show/1469708) — CC BY 2.0 FR
 - s_375662: italiano #375662 por Pharamp (https://tatoeba.org/en/sentences/show/375662); español #513400 por Shishir (https://tatoeba.org/en/sentences/show/513400) — CC BY 2.0 FR
@@ -4489,7 +4494,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_378697: italiano #378697 por Pharamp (https://tatoeba.org/en/sentences/show/378697); español #867438 por Tux (https://tatoeba.org/en/sentences/show/867438) — CC BY 2.0 FR
 - s_378699: italiano #378699 por Pharamp (https://tatoeba.org/en/sentences/show/378699); español #958648 por hayastan (https://tatoeba.org/en/sentences/show/958648) — CC BY 2.0 FR
 - s_378700: italiano #378700 por Pharamp (https://tatoeba.org/en/sentences/show/378700); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_3787018: italiano #3787018 por Guybrush88 (https://tatoeba.org/en/sentences/show/3787018); español #3212804 por marcelostockle (https://tatoeba.org/en/sentences/show/3212804) — CC BY 2.0 FR
+- s_3787018: italiano #3787018 por Guybrush88 (https://tatoeba.org/en/sentences/show/3787018); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3787089: italiano #3787089 por Guybrush88 (https://tatoeba.org/en/sentences/show/3787089); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_378709: italiano #378709 por Pharamp (https://tatoeba.org/en/sentences/show/378709); español #1077397 por hayastan (https://tatoeba.org/en/sentences/show/1077397) — CC BY 2.0 FR
 - s_378715: italiano #378715 por Pharamp (https://tatoeba.org/en/sentences/show/378715); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4551,6 +4556,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3800046: italiano #3800046 por Guybrush88 (https://tatoeba.org/en/sentences/show/3800046); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_380167: italiano #380167 por Pharamp (https://tatoeba.org/en/sentences/show/380167); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_380183: italiano #380183 por Pharamp (https://tatoeba.org/en/sentences/show/380183); español #702993 por andresevargas (https://tatoeba.org/en/sentences/show/702993) — CC BY 2.0 FR
+- s_380184: italiano #380184 por Pharamp (https://tatoeba.org/en/sentences/show/380184); español #1669667 por alexmarcelo (https://tatoeba.org/en/sentences/show/1669667) — CC BY 2.0 FR
 - s_380192: italiano #380192 por Pharamp (https://tatoeba.org/en/sentences/show/380192); español #512411 por Shishir (https://tatoeba.org/en/sentences/show/512411) — CC BY 2.0 FR
 - s_380207: italiano #380207 por Pharamp (https://tatoeba.org/en/sentences/show/380207); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_380208: italiano #380208 por Pharamp (https://tatoeba.org/en/sentences/show/380208); español #380209 por hayastan (https://tatoeba.org/en/sentences/show/380209) — CC BY 2.0 FR
@@ -4589,6 +4595,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_381807: italiano #381807 por Pharamp (https://tatoeba.org/en/sentences/show/381807); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_381850: italiano #381850 por Pharamp (https://tatoeba.org/en/sentences/show/381850); español #342879 por tatoerique (https://tatoeba.org/en/sentences/show/342879) — CC BY 2.0 FR
 - s_381869: italiano #381869 por Pharamp (https://tatoeba.org/en/sentences/show/381869); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_381870: italiano #381870 por Pharamp (https://tatoeba.org/en/sentences/show/381870); español #2567 por Shishir (https://tatoeba.org/en/sentences/show/2567) — CC BY 2.0 FR
 - s_381874: italiano #381874 por Pharamp (https://tatoeba.org/en/sentences/show/381874); español #337098 por kylecito (https://tatoeba.org/en/sentences/show/337098) — CC BY 2.0 FR
 - s_381936: italiano #381936 por ver (https://tatoeba.org/en/sentences/show/381936); español #534057 por Shishir (https://tatoeba.org/en/sentences/show/534057) — CC BY 2.0 FR
 - s_382051: italiano #382051 por Pharamp (https://tatoeba.org/en/sentences/show/382051); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4647,11 +4654,11 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_384473: italiano #384473 por Pharamp (https://tatoeba.org/en/sentences/show/384473); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_384499: italiano #384499 por Pharamp (https://tatoeba.org/en/sentences/show/384499); español #2967 por Raimondi (https://tatoeba.org/en/sentences/show/2967) — CC BY 2.0 FR
 - s_384501: italiano #384501 por Pharamp (https://tatoeba.org/en/sentences/show/384501); español #3056 por Shishir (https://tatoeba.org/en/sentences/show/3056) — CC BY 2.0 FR
-- s_384502: italiano #384502 por Pharamp (https://tatoeba.org/en/sentences/show/384502); español #3067 por Shishir (https://tatoeba.org/en/sentences/show/3067) — CC BY 2.0 FR
+- s_384502: italiano #384502 por Pharamp (https://tatoeba.org/en/sentences/show/384502); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_384576: italiano #384576 por Pharamp (https://tatoeba.org/en/sentences/show/384576); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3846961: italiano #3846961 por ema_rega (https://tatoeba.org/en/sentences/show/3846961); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_384842: italiano #384842 por Pharamp (https://tatoeba.org/en/sentences/show/384842); español #1055893 por hayastan (https://tatoeba.org/en/sentences/show/1055893) — CC BY 2.0 FR
-- s_384856: italiano #384856 por Pharamp (https://tatoeba.org/en/sentences/show/384856); español #773765 por BraveSentry (https://tatoeba.org/en/sentences/show/773765) — CC BY 2.0 FR
+- s_384856: italiano #384856 por Pharamp (https://tatoeba.org/en/sentences/show/384856); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_384860: italiano #384860 por Pharamp (https://tatoeba.org/en/sentences/show/384860); español #331452 por danilo (https://tatoeba.org/en/sentences/show/331452) — CC BY 2.0 FR
 - s_384865: italiano #384865 por Pharamp (https://tatoeba.org/en/sentences/show/384865); español #384866 por hayastan (https://tatoeba.org/en/sentences/show/384866) — CC BY 2.0 FR
 - s_384874: italiano #384874 por Pharamp (https://tatoeba.org/en/sentences/show/384874); español #339050 por tatoerique (https://tatoeba.org/en/sentences/show/339050) — CC BY 2.0 FR
@@ -4674,7 +4681,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3860754: italiano #3860754 por Guybrush88 (https://tatoeba.org/en/sentences/show/3860754); español #1661411 por marcelostockle (https://tatoeba.org/en/sentences/show/1661411) — CC BY 2.0 FR
 - s_3860828: italiano #3860828 por Guybrush88 (https://tatoeba.org/en/sentences/show/3860828); español #1668952 por marcelostockle (https://tatoeba.org/en/sentences/show/1668952) — CC BY 2.0 FR
 - s_386190: italiano #386190 por Pharamp (https://tatoeba.org/en/sentences/show/386190); español #2923 por Shishir (https://tatoeba.org/en/sentences/show/2923) — CC BY 2.0 FR
-- s_386199: italiano #386199 por Pharamp (https://tatoeba.org/en/sentences/show/386199); español #119806 por 9h0ost (https://tatoeba.org/en/sentences/show/119806) — CC BY 2.0 FR
+- s_386199: italiano #386199 por Pharamp (https://tatoeba.org/en/sentences/show/386199); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3862716: italiano #3862716 por Guybrush88 (https://tatoeba.org/en/sentences/show/3862716); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_386325: italiano #386325 por Pharamp (https://tatoeba.org/en/sentences/show/386325); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3863278: italiano #3863278 por Guybrush88 (https://tatoeba.org/en/sentences/show/3863278); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4717,8 +4724,8 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_388769: italiano #388769 por Pharamp (https://tatoeba.org/en/sentences/show/388769); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_388782: italiano #388782 por Pharamp (https://tatoeba.org/en/sentences/show/388782); español #3008 por Shishir (https://tatoeba.org/en/sentences/show/3008) — CC BY 2.0 FR
 - s_388784: italiano #388784 por Pharamp (https://tatoeba.org/en/sentences/show/388784); español #3015 por Shishir (https://tatoeba.org/en/sentences/show/3015) — CC BY 2.0 FR
-- s_388788: italiano #388788 por Pharamp (https://tatoeba.org/en/sentences/show/388788); español #388793 por hayastan (https://tatoeba.org/en/sentences/show/388793) — CC BY 2.0 FR
-- s_388789: italiano #388789 por Pharamp (https://tatoeba.org/en/sentences/show/388789); español #3037 por Shishir (https://tatoeba.org/en/sentences/show/3037) — CC BY 2.0 FR
+- s_388788: italiano #388788 por Pharamp (https://tatoeba.org/en/sentences/show/388788); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_388789: italiano #388789 por Pharamp (https://tatoeba.org/en/sentences/show/388789); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_388799: italiano #388799 por Pharamp (https://tatoeba.org/en/sentences/show/388799); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_388801: italiano #388801 por Pharamp (https://tatoeba.org/en/sentences/show/388801); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_388805: italiano #388805 por Pharamp (https://tatoeba.org/en/sentences/show/388805); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4739,7 +4746,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3893803: italiano #3893803 por Guybrush88 (https://tatoeba.org/en/sentences/show/3893803); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3893805: italiano #3893805 por Guybrush88 (https://tatoeba.org/en/sentences/show/3893805); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3893911: italiano #3893911 por Guybrush88 (https://tatoeba.org/en/sentences/show/3893911); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_389490: italiano #389490 por Pharamp (https://tatoeba.org/en/sentences/show/389490); español #580584 por Leono (https://tatoeba.org/en/sentences/show/580584) — CC BY 2.0 FR
+- s_389490: italiano #389490 por Pharamp (https://tatoeba.org/en/sentences/show/389490); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_389496: italiano #389496 por Pharamp (https://tatoeba.org/en/sentences/show/389496); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_389499: italiano #389499 por Pharamp (https://tatoeba.org/en/sentences/show/389499); español #844994 por Shishir (https://tatoeba.org/en/sentences/show/844994) — CC BY 2.0 FR
 - s_3895843: italiano #3895843 por Guybrush88 (https://tatoeba.org/en/sentences/show/3895843); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4765,7 +4772,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_3943362: italiano #3943362 por Guybrush88 (https://tatoeba.org/en/sentences/show/3943362); español #5354444 por mervert1 (https://tatoeba.org/en/sentences/show/5354444) — CC BY 2.0 FR
 - s_3946435: italiano #3946435 por farinello (https://tatoeba.org/en/sentences/show/3946435); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3951289: italiano #3951289 por Guybrush88 (https://tatoeba.org/en/sentences/show/3951289); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_395269: italiano #395269 por Pharamp (https://tatoeba.org/en/sentences/show/395269); español #1713860 por marcelostockle (https://tatoeba.org/en/sentences/show/1713860) — CC BY 2.0 FR
+- s_395269: italiano #395269 por Pharamp (https://tatoeba.org/en/sentences/show/395269); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3953810: italiano #3953810 por Guybrush88 (https://tatoeba.org/en/sentences/show/3953810); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3953878: italiano #3953878 por Guybrush88 (https://tatoeba.org/en/sentences/show/3953878); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_395460: italiano #395460 por Pharamp (https://tatoeba.org/en/sentences/show/395460); español #923314 por LugoIlmer (https://tatoeba.org/en/sentences/show/923314) — CC BY 2.0 FR
@@ -4784,6 +4791,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_396312: italiano #396312 por Pharamp (https://tatoeba.org/en/sentences/show/396312); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3964625: italiano #3964625 por Guybrush88 (https://tatoeba.org/en/sentences/show/3964625); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3965722: italiano #3965722 por Guybrush88 (https://tatoeba.org/en/sentences/show/3965722); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_396595: italiano #396595 por Pharamp (https://tatoeba.org/en/sentences/show/396595); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_396597: italiano #396597 por Pharamp (https://tatoeba.org/en/sentences/show/396597); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3966902: italiano #3966902 por Guybrush88 (https://tatoeba.org/en/sentences/show/3966902); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_3966973: italiano #3966973 por Guybrush88 (https://tatoeba.org/en/sentences/show/3966973); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4865,7 +4873,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_4072571: italiano #4072571 por Guybrush88 (https://tatoeba.org/en/sentences/show/4072571); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4073726: italiano #4073726 por Guybrush88 (https://tatoeba.org/en/sentences/show/4073726); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4073730: italiano #4073730 por Guybrush88 (https://tatoeba.org/en/sentences/show/4073730); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_4073980: italiano #4073980 por Guybrush88 (https://tatoeba.org/en/sentences/show/4073980); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4078263: italiano #4078263 por Guybrush88 (https://tatoeba.org/en/sentences/show/4078263); español #10086849 por saverius (https://tatoeba.org/en/sentences/show/10086849) — CC BY 2.0 FR
 - s_4086548: italiano #4086548 por Guybrush88 (https://tatoeba.org/en/sentences/show/4086548); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4090619: italiano #4090619 por Guybrush88 (https://tatoeba.org/en/sentences/show/4090619); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5038,6 +5045,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_4252136: italiano #4252136 por Guybrush88 (https://tatoeba.org/en/sentences/show/4252136); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_425386: italiano #425386 por Pharamp (https://tatoeba.org/en/sentences/show/425386); español #563692 por Shishir (https://tatoeba.org/en/sentences/show/563692) — CC BY 2.0 FR
 - s_425510: italiano #425510 por Pharamp (https://tatoeba.org/en/sentences/show/425510); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_425522: italiano #425522 por Pharamp (https://tatoeba.org/en/sentences/show/425522); español #721868 por Shishir (https://tatoeba.org/en/sentences/show/721868) — CC BY 2.0 FR
 - s_425582: italiano #425582 por shoras (https://tatoeba.org/en/sentences/show/425582); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4256076: italiano #4256076 por BEASY8 (https://tatoeba.org/en/sentences/show/4256076); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_425671: italiano #425671 por shoras (https://tatoeba.org/en/sentences/show/425671); español #962287 por hundo (https://tatoeba.org/en/sentences/show/962287) — CC BY 2.0 FR
@@ -5077,7 +5085,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_428814: italiano #428814 por Pharamp (https://tatoeba.org/en/sentences/show/428814); español #1148450 por nancy (https://tatoeba.org/en/sentences/show/1148450) — CC BY 2.0 FR
 - s_428859: italiano #428859 por Pharamp (https://tatoeba.org/en/sentences/show/428859); español #590265 por Shishir (https://tatoeba.org/en/sentences/show/590265) — CC BY 2.0 FR
 - s_4292095: italiano #4292095 por Guybrush88 (https://tatoeba.org/en/sentences/show/4292095); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_4297945: italiano #4297945 por Guybrush88 (https://tatoeba.org/en/sentences/show/4297945); español #2554 por Shishir (https://tatoeba.org/en/sentences/show/2554) — CC BY 2.0 FR
+- s_4297945: italiano #4297945 por Guybrush88 (https://tatoeba.org/en/sentences/show/4297945); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_429813: italiano #429813 por Pharamp (https://tatoeba.org/en/sentences/show/429813); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_430078: italiano #430078 por Pharamp (https://tatoeba.org/en/sentences/show/430078); español #540313 por Shishir (https://tatoeba.org/en/sentences/show/540313) — CC BY 2.0 FR
 - s_430079: italiano #430079 por Pharamp (https://tatoeba.org/en/sentences/show/430079); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5161,7 +5169,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_4422: italiano #4422 por Pharamp (https://tatoeba.org/en/sentences/show/4422); español #2826 por Shishir (https://tatoeba.org/en/sentences/show/2826) — CC BY 2.0 FR
 - s_4422890: italiano #4422890 por Guybrush88 (https://tatoeba.org/en/sentences/show/4422890); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4422894: italiano #4422894 por Guybrush88 (https://tatoeba.org/en/sentences/show/4422894); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_4425: italiano #4425 por Pharamp (https://tatoeba.org/en/sentences/show/4425); español #2829 por Raimondi (https://tatoeba.org/en/sentences/show/2829) — CC BY 2.0 FR
+- s_4425: italiano #4425 por Pharamp (https://tatoeba.org/en/sentences/show/4425); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4426: italiano #4426 por Pharamp (https://tatoeba.org/en/sentences/show/4426); español #2830 por Shishir (https://tatoeba.org/en/sentences/show/2830) — CC BY 2.0 FR
 - s_4427: italiano #4427 por Pharamp (https://tatoeba.org/en/sentences/show/4427); español #2831 por Espi (https://tatoeba.org/en/sentences/show/2831) — CC BY 2.0 FR
 - s_4427872: italiano #4427872 por Guybrush88 (https://tatoeba.org/en/sentences/show/4427872); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5321,13 +5329,12 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_4612450: italiano #4612450 por Guybrush88 (https://tatoeba.org/en/sentences/show/4612450); español #10804976 por saverius (https://tatoeba.org/en/sentences/show/10804976) — CC BY 2.0 FR
 - s_4612569: italiano #4612569 por Guybrush88 (https://tatoeba.org/en/sentences/show/4612569); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4612690: italiano #4612690 por Guybrush88 (https://tatoeba.org/en/sentences/show/4612690); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_4619: italiano #4619 por Guybrush88 (https://tatoeba.org/en/sentences/show/4619); español #339400 por tatoerique (https://tatoeba.org/en/sentences/show/339400) — CC BY 2.0 FR
+- s_4619: italiano #4619 por Guybrush88 (https://tatoeba.org/en/sentences/show/4619); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4621: italiano #4621 por Guybrush88 (https://tatoeba.org/en/sentences/show/4621); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4623093: italiano #4623093 por Guybrush88 (https://tatoeba.org/en/sentences/show/4623093); español #10087039 por saverius (https://tatoeba.org/en/sentences/show/10087039) — CC BY 2.0 FR
 - s_4624931: italiano #4624931 por Guybrush88 (https://tatoeba.org/en/sentences/show/4624931); español #4626199 por saverius (https://tatoeba.org/en/sentences/show/4626199) — CC BY 2.0 FR
 - s_4624949: italiano #4624949 por Guybrush88 (https://tatoeba.org/en/sentences/show/4624949); español #4626128 por saverius (https://tatoeba.org/en/sentences/show/4626128) — CC BY 2.0 FR
 - s_4626861: italiano #4626861 por Guybrush88 (https://tatoeba.org/en/sentences/show/4626861); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_4628: italiano #4628 por Guybrush88 (https://tatoeba.org/en/sentences/show/4628); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4631750: italiano #4631750 por Guybrush88 (https://tatoeba.org/en/sentences/show/4631750); español #4632564 por saverius (https://tatoeba.org/en/sentences/show/4632564) — CC BY 2.0 FR
 - s_4631751: italiano #4631751 por Guybrush88 (https://tatoeba.org/en/sentences/show/4631751); español #4632562 por saverius (https://tatoeba.org/en/sentences/show/4632562) — CC BY 2.0 FR
 - s_4633422: italiano #4633422 por valealb (https://tatoeba.org/en/sentences/show/4633422); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5353,6 +5360,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_4651711: italiano #4651711 por madriot (https://tatoeba.org/en/sentences/show/4651711); español #2194533 por Shishir (https://tatoeba.org/en/sentences/show/2194533) — CC BY 2.0 FR
 - s_4651773: italiano #4651773 por madriot (https://tatoeba.org/en/sentences/show/4651773); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4651877: italiano #4651877 por Guybrush88 (https://tatoeba.org/en/sentences/show/4651877); español #4652843 por saverius (https://tatoeba.org/en/sentences/show/4652843) — CC BY 2.0 FR
+- s_4651893: italiano #4651893 por Guybrush88 (https://tatoeba.org/en/sentences/show/4651893); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4652738: italiano #4652738 por valealb (https://tatoeba.org/en/sentences/show/4652738); español #4652795 por saverius (https://tatoeba.org/en/sentences/show/4652795) — CC BY 2.0 FR
 - s_4653443: italiano #4653443 por Guybrush88 (https://tatoeba.org/en/sentences/show/4653443); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4656911: italiano #4656911 por erraticfaerie (https://tatoeba.org/en/sentences/show/4656911); español #3564869 por ficion (https://tatoeba.org/en/sentences/show/3564869) — CC BY 2.0 FR
@@ -5411,7 +5419,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_4733734: italiano #4733734 por Guybrush88 (https://tatoeba.org/en/sentences/show/4733734); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4737518: italiano #4737518 por mervert1 (https://tatoeba.org/en/sentences/show/4737518); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4738110: italiano #4738110 por Guybrush88 (https://tatoeba.org/en/sentences/show/4738110); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_4739616: italiano #4739616 por Guybrush88 (https://tatoeba.org/en/sentences/show/4739616); español #4735825 por cueyayotl (https://tatoeba.org/en/sentences/show/4735825) — CC BY 2.0 FR
+- s_4739616: italiano #4739616 por Guybrush88 (https://tatoeba.org/en/sentences/show/4739616); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4739720: italiano #4739720 por Guybrush88 (https://tatoeba.org/en/sentences/show/4739720); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4739757: italiano #4739757 por Guybrush88 (https://tatoeba.org/en/sentences/show/4739757); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4741234: italiano #4741234 por gina (https://tatoeba.org/en/sentences/show/4741234); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5548,7 +5556,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_5065969: italiano #5065969 por Guybrush88 (https://tatoeba.org/en/sentences/show/5065969); español #10796731 por saverius (https://tatoeba.org/en/sentences/show/10796731) — CC BY 2.0 FR
 - s_5066252: italiano #5066252 por Guybrush88 (https://tatoeba.org/en/sentences/show/5066252); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5071122: italiano #5071122 por Guybrush88 (https://tatoeba.org/en/sentences/show/5071122); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_5073572: italiano #5073572 por ianna (https://tatoeba.org/en/sentences/show/5073572); español #5073201 por al_ex_an_der (https://tatoeba.org/en/sentences/show/5073201) — CC BY 2.0 FR
+- s_5073572: italiano #5073572 por ianna (https://tatoeba.org/en/sentences/show/5073572); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5074038: italiano #5074038 por Guybrush88 (https://tatoeba.org/en/sentences/show/5074038); español #346256 por tatoerique (https://tatoeba.org/en/sentences/show/346256) — CC BY 2.0 FR
 - s_5074250: italiano #5074250 por Guybrush88 (https://tatoeba.org/en/sentences/show/5074250); español #6772805 por diegohn (https://tatoeba.org/en/sentences/show/6772805) — CC BY 2.0 FR
 - s_5075557: italiano #5075557 por Guybrush88 (https://tatoeba.org/en/sentences/show/5075557); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5650,7 +5658,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_524163: italiano #524163 por Pharamp (https://tatoeba.org/en/sentences/show/524163); español #523762 por hayastan (https://tatoeba.org/en/sentences/show/523762) — CC BY 2.0 FR
 - s_524181: italiano #524181 por Pharamp (https://tatoeba.org/en/sentences/show/524181); español #523779 por hayastan (https://tatoeba.org/en/sentences/show/523779) — CC BY 2.0 FR
 - s_524198: italiano #524198 por Pharamp (https://tatoeba.org/en/sentences/show/524198); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_524218: italiano #524218 por Pharamp (https://tatoeba.org/en/sentences/show/524218); español #523815 por hayastan (https://tatoeba.org/en/sentences/show/523815) — CC BY 2.0 FR
+- s_524218: italiano #524218 por Pharamp (https://tatoeba.org/en/sentences/show/524218); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_524249: italiano #524249 por Pharamp (https://tatoeba.org/en/sentences/show/524249); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_524265: italiano #524265 por Pharamp (https://tatoeba.org/en/sentences/show/524265); español #523769 por hayastan (https://tatoeba.org/en/sentences/show/523769) — CC BY 2.0 FR
 - s_5243730: italiano #5243730 por Guybrush88 (https://tatoeba.org/en/sentences/show/5243730); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5762,7 +5770,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_5353830: italiano #5353830 por Guybrush88 (https://tatoeba.org/en/sentences/show/5353830); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5353882: italiano #5353882 por Guybrush88 (https://tatoeba.org/en/sentences/show/5353882); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5355899: italiano #5355899 por Guybrush88 (https://tatoeba.org/en/sentences/show/5355899); español #1600797 por marcelostockle (https://tatoeba.org/en/sentences/show/1600797) — CC BY 2.0 FR
-- s_535851: italiano #535851 por Pharamp (https://tatoeba.org/en/sentences/show/535851); español #499632 por Shishir (https://tatoeba.org/en/sentences/show/499632) — CC BY 2.0 FR
+- s_535851: italiano #535851 por Pharamp (https://tatoeba.org/en/sentences/show/535851); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5358869: italiano #5358869 por Guybrush88 (https://tatoeba.org/en/sentences/show/5358869); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5358894: italiano #5358894 por Guybrush88 (https://tatoeba.org/en/sentences/show/5358894); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5358896: italiano #5358896 por Guybrush88 (https://tatoeba.org/en/sentences/show/5358896); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -5953,7 +5961,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_569347: italiano #569347 por Pharamp (https://tatoeba.org/en/sentences/show/569347); español #569068 por darinmex (https://tatoeba.org/en/sentences/show/569068) — CC BY 2.0 FR
 - s_569349: italiano #569349 por Pharamp (https://tatoeba.org/en/sentences/show/569349); español #568767 por Shishir (https://tatoeba.org/en/sentences/show/568767) — CC BY 2.0 FR
 - s_569539: italiano #569539 por Guybrush88 (https://tatoeba.org/en/sentences/show/569539); español #1952286 por marcelostockle (https://tatoeba.org/en/sentences/show/1952286) — CC BY 2.0 FR
-- s_5697264: italiano #5697264 por dnnywld (https://tatoeba.org/en/sentences/show/5697264); español #6862116 por arh (https://tatoeba.org/en/sentences/show/6862116) — CC BY 2.0 FR
+- s_5697264: italiano #5697264 por dnnywld (https://tatoeba.org/en/sentences/show/5697264); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5698619: italiano #5698619 por Guybrush88 (https://tatoeba.org/en/sentences/show/5698619); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5702581: italiano #5702581 por Guybrush88 (https://tatoeba.org/en/sentences/show/5702581); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5703049: italiano #5703049 por Guybrush88 (https://tatoeba.org/en/sentences/show/5703049); español #9938544 por Shishir (https://tatoeba.org/en/sentences/show/9938544) — CC BY 2.0 FR
@@ -6001,6 +6009,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_5766069: italiano #5766069 por Guybrush88 (https://tatoeba.org/en/sentences/show/5766069); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5766105: italiano #5766105 por Guybrush88 (https://tatoeba.org/en/sentences/show/5766105); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5766148: italiano #5766148 por Guybrush88 (https://tatoeba.org/en/sentences/show/5766148); español #10802799 por saverius (https://tatoeba.org/en/sentences/show/10802799) — CC BY 2.0 FR
+- s_5767932: italiano #5767932 por Guybrush88 (https://tatoeba.org/en/sentences/show/5767932); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5769058: italiano #5769058 por dnnywld (https://tatoeba.org/en/sentences/show/5769058); español #10262306 por saverius (https://tatoeba.org/en/sentences/show/10262306) — CC BY 2.0 FR
 - s_5769125: italiano #5769125 por Guybrush88 (https://tatoeba.org/en/sentences/show/5769125); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5769126: italiano #5769126 por Guybrush88 (https://tatoeba.org/en/sentences/show/5769126); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6022,7 +6031,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_5796047: italiano #5796047 por Guybrush88 (https://tatoeba.org/en/sentences/show/5796047); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5796672: italiano #5796672 por Guybrush88 (https://tatoeba.org/en/sentences/show/5796672); español #10805224 por saverius (https://tatoeba.org/en/sentences/show/10805224) — CC BY 2.0 FR
 - s_5797309: italiano #5797309 por Guybrush88 (https://tatoeba.org/en/sentences/show/5797309); español #10803467 por saverius (https://tatoeba.org/en/sentences/show/10803467) — CC BY 2.0 FR
-- s_5805500: italiano #5805500 por Guybrush88 (https://tatoeba.org/en/sentences/show/5805500); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5815089: italiano #5815089 por Guybrush88 (https://tatoeba.org/en/sentences/show/5815089); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5815604: italiano #5815604 por Guybrush88 (https://tatoeba.org/en/sentences/show/5815604); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_5817980: italiano #5817980 por Guybrush88 (https://tatoeba.org/en/sentences/show/5817980); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6206,6 +6214,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_6160142: italiano #6160142 por Guybrush88 (https://tatoeba.org/en/sentences/show/6160142); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_616067: italiano #616067 por rado (https://tatoeba.org/en/sentences/show/616067); español #360023 por tatoerique (https://tatoeba.org/en/sentences/show/360023) — CC BY 2.0 FR
 - s_616075: italiano #616075 por rado (https://tatoeba.org/en/sentences/show/616075); español #1917896 por wallebot (https://tatoeba.org/en/sentences/show/1917896) — CC BY 2.0 FR
+- s_616095: italiano #616095 por rado (https://tatoeba.org/en/sentences/show/616095); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6166210: italiano #6166210 por Guybrush88 (https://tatoeba.org/en/sentences/show/6166210); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6166221: italiano #6166221 por Guybrush88 (https://tatoeba.org/en/sentences/show/6166221); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6167265: italiano #6167265 por dnnywld (https://tatoeba.org/en/sentences/show/6167265); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6227,17 +6236,18 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_620664: italiano #620664 por Guybrush88 (https://tatoeba.org/en/sentences/show/620664); español #2869152 por austriaa (https://tatoeba.org/en/sentences/show/2869152) — CC BY 2.0 FR
 - s_6206870: italiano #6206870 por Guybrush88 (https://tatoeba.org/en/sentences/show/6206870); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6206871: italiano #6206871 por Guybrush88 (https://tatoeba.org/en/sentences/show/6206871); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_6206877: italiano #6206877 por Guybrush88 (https://tatoeba.org/en/sentences/show/6206877); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_620732: italiano #620732 por Guybrush88 (https://tatoeba.org/en/sentences/show/620732); español #959196 por hundo (https://tatoeba.org/en/sentences/show/959196) — CC BY 2.0 FR
 - s_621029: italiano #621029 por Guybrush88 (https://tatoeba.org/en/sentences/show/621029); español #1707612 por marcelostockle (https://tatoeba.org/en/sentences/show/1707612) — CC BY 2.0 FR
 - s_621041: italiano #621041 por Guybrush88 (https://tatoeba.org/en/sentences/show/621041); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_621054: italiano #621054 por Guybrush88 (https://tatoeba.org/en/sentences/show/621054); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_621056: italiano #621056 por Guybrush88 (https://tatoeba.org/en/sentences/show/621056); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_621060: italiano #621060 por Guybrush88 (https://tatoeba.org/en/sentences/show/621060); español #1157498 por Shishir (https://tatoeba.org/en/sentences/show/1157498) — CC BY 2.0 FR
+- s_621180: italiano #621180 por Guybrush88 (https://tatoeba.org/en/sentences/show/621180); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6212367: italiano #6212367 por Guybrush88 (https://tatoeba.org/en/sentences/show/6212367); español #9192670 por tsetse1019 (https://tatoeba.org/en/sentences/show/9192670) — CC BY 2.0 FR
 - s_622120: italiano #622120 por Pharamp (https://tatoeba.org/en/sentences/show/622120); español #571778 por Shishir (https://tatoeba.org/en/sentences/show/571778) — CC BY 2.0 FR
 - s_622207: italiano #622207 por Guybrush88 (https://tatoeba.org/en/sentences/show/622207); español #2826599 por nancy (https://tatoeba.org/en/sentences/show/2826599) — CC BY 2.0 FR
 - s_622224: italiano #622224 por Guybrush88 (https://tatoeba.org/en/sentences/show/622224); español #741584 por Shishir (https://tatoeba.org/en/sentences/show/741584) — CC BY 2.0 FR
+- s_622239: italiano #622239 por Guybrush88 (https://tatoeba.org/en/sentences/show/622239); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_622287: italiano #622287 por Guybrush88 (https://tatoeba.org/en/sentences/show/622287); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_622688: italiano #622688 por Guybrush88 (https://tatoeba.org/en/sentences/show/622688); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_622740: italiano #622740 por Guybrush88 (https://tatoeba.org/en/sentences/show/622740); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6328,7 +6338,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_643191: italiano #643191 por Guybrush88 (https://tatoeba.org/en/sentences/show/643191); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6444792: italiano #6444792 por Guybrush88 (https://tatoeba.org/en/sentences/show/6444792); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_644661: italiano #644661 por rado (https://tatoeba.org/en/sentences/show/644661); español #617541 por Shishir (https://tatoeba.org/en/sentences/show/617541) — CC BY 2.0 FR
-- s_644717: italiano #644717 por rado (https://tatoeba.org/en/sentences/show/644717); español #963910 por hundo (https://tatoeba.org/en/sentences/show/963910) — CC BY 2.0 FR
+- s_644717: italiano #644717 por rado (https://tatoeba.org/en/sentences/show/644717); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_645027: italiano #645027 por Guybrush88 (https://tatoeba.org/en/sentences/show/645027); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6451514: italiano #6451514 por Guybrush88 (https://tatoeba.org/en/sentences/show/6451514); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_645854: italiano #645854 por Guybrush88 (https://tatoeba.org/en/sentences/show/645854); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6337,8 +6347,8 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_6464047: italiano #6464047 por Guybrush88 (https://tatoeba.org/en/sentences/show/6464047); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6467689: italiano #6467689 por Guybrush88 (https://tatoeba.org/en/sentences/show/6467689); español #12086706 por Adelpa (https://tatoeba.org/en/sentences/show/12086706) — CC BY 2.0 FR
 - s_6468074: italiano #6468074 por Guybrush88 (https://tatoeba.org/en/sentences/show/6468074); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_646997: italiano #646997 por Pharamp (https://tatoeba.org/en/sentences/show/646997); español #646315 por darinmex (https://tatoeba.org/en/sentences/show/646315) — CC BY 2.0 FR
-- s_6470087: italiano #6470087 por Guybrush88 (https://tatoeba.org/en/sentences/show/6470087); español #3222431 por Shishir (https://tatoeba.org/en/sentences/show/3222431) — CC BY 2.0 FR
+- s_646997: italiano #646997 por Pharamp (https://tatoeba.org/en/sentences/show/646997); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_6470087: italiano #6470087 por Guybrush88 (https://tatoeba.org/en/sentences/show/6470087); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6470164: italiano #6470164 por Guybrush88 (https://tatoeba.org/en/sentences/show/6470164); español #11800865 por saverius (https://tatoeba.org/en/sentences/show/11800865) — CC BY 2.0 FR
 - s_6472006: italiano #6472006 por Guybrush88 (https://tatoeba.org/en/sentences/show/6472006); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6476777: italiano #6476777 por Guybrush88 (https://tatoeba.org/en/sentences/show/6476777); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6347,7 +6357,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_6476782: italiano #6476782 por Guybrush88 (https://tatoeba.org/en/sentences/show/6476782); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6488848: italiano #6488848 por Guybrush88 (https://tatoeba.org/en/sentences/show/6488848); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_651073: italiano #651073 por Guybrush88 (https://tatoeba.org/en/sentences/show/651073); español #436696 por lukaszpp (https://tatoeba.org/en/sentences/show/436696) — CC BY 2.0 FR
-- s_651100: italiano #651100 por rado (https://tatoeba.org/en/sentences/show/651100); español #1032784 por Shishir (https://tatoeba.org/en/sentences/show/1032784) — CC BY 2.0 FR
+- s_651100: italiano #651100 por rado (https://tatoeba.org/en/sentences/show/651100); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_651392: italiano #651392 por rado (https://tatoeba.org/en/sentences/show/651392); español #1152384 por nancy (https://tatoeba.org/en/sentences/show/1152384) — CC BY 2.0 FR
 - s_6533443: italiano #6533443 por Guybrush88 (https://tatoeba.org/en/sentences/show/6533443); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_653697: italiano #653697 por Guybrush88 (https://tatoeba.org/en/sentences/show/653697); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6401,7 +6411,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_6617622: italiano #6617622 por Guybrush88 (https://tatoeba.org/en/sentences/show/6617622); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6617778: italiano #6617778 por Guybrush88 (https://tatoeba.org/en/sentences/show/6617778); español #6617893 por arh (https://tatoeba.org/en/sentences/show/6617893) — CC BY 2.0 FR
 - s_6617780: italiano #6617780 por Guybrush88 (https://tatoeba.org/en/sentences/show/6617780); español #6617865 por arh (https://tatoeba.org/en/sentences/show/6617865) — CC BY 2.0 FR
-- s_6617781: italiano #6617781 por Guybrush88 (https://tatoeba.org/en/sentences/show/6617781); español #6617864 por arh (https://tatoeba.org/en/sentences/show/6617864) — CC BY 2.0 FR
+- s_6617781: italiano #6617781 por Guybrush88 (https://tatoeba.org/en/sentences/show/6617781); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6617786: italiano #6617786 por Guybrush88 (https://tatoeba.org/en/sentences/show/6617786); español #6617858 por arh (https://tatoeba.org/en/sentences/show/6617858) — CC BY 2.0 FR
 - s_6618046: italiano #6618046 por Guybrush88 (https://tatoeba.org/en/sentences/show/6618046); español #6618088 por arh (https://tatoeba.org/en/sentences/show/6618088) — CC BY 2.0 FR
 - s_662388: italiano #662388 por rado (https://tatoeba.org/en/sentences/show/662388); español #1239418 por marcelostockle (https://tatoeba.org/en/sentences/show/1239418) — CC BY 2.0 FR
@@ -6527,7 +6537,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_691870: italiano #691870 por Pharamp (https://tatoeba.org/en/sentences/show/691870); español #691873 por hayastan (https://tatoeba.org/en/sentences/show/691873) — CC BY 2.0 FR
 - s_691871: italiano #691871 por Pharamp (https://tatoeba.org/en/sentences/show/691871); español #339551 por tatoerique (https://tatoeba.org/en/sentences/show/339551) — CC BY 2.0 FR
 - s_6920256: italiano #6920256 por Guybrush88 (https://tatoeba.org/en/sentences/show/6920256); español #855080 por Coyolxauhqui (https://tatoeba.org/en/sentences/show/855080) — CC BY 2.0 FR
-- s_6921480: italiano #6921480 por dnnywld (https://tatoeba.org/en/sentences/show/6921480); español #7930048 por Seael (https://tatoeba.org/en/sentences/show/7930048) — CC BY 2.0 FR
+- s_6921480: italiano #6921480 por dnnywld (https://tatoeba.org/en/sentences/show/6921480); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6921816: italiano #6921816 por Guybrush88 (https://tatoeba.org/en/sentences/show/6921816); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6923447: italiano #6923447 por Guybrush88 (https://tatoeba.org/en/sentences/show/6923447); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_6927038: italiano #6927038 por Guybrush88 (https://tatoeba.org/en/sentences/show/6927038); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6616,7 +6626,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_706228: italiano #706228 por Guybrush88 (https://tatoeba.org/en/sentences/show/706228); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7063016: italiano #7063016 por Guybrush88 (https://tatoeba.org/en/sentences/show/7063016); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_706307: italiano #706307 por Guybrush88 (https://tatoeba.org/en/sentences/show/706307); español #865231 por Dasmandr (https://tatoeba.org/en/sentences/show/865231) — CC BY 2.0 FR
-- s_707083: italiano #707083 por Guybrush88 (https://tatoeba.org/en/sentences/show/707083); español #1332030 por hayastan (https://tatoeba.org/en/sentences/show/1332030) — CC BY 2.0 FR
+- s_707083: italiano #707083 por Guybrush88 (https://tatoeba.org/en/sentences/show/707083); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7072353: italiano #7072353 por Guybrush88 (https://tatoeba.org/en/sentences/show/7072353); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_707236: italiano #707236 por Guybrush88 (https://tatoeba.org/en/sentences/show/707236); español #506837 por darinmex (https://tatoeba.org/en/sentences/show/506837) — CC BY 2.0 FR
 - s_707287: italiano #707287 por Guybrush88 (https://tatoeba.org/en/sentences/show/707287); español #505670 por Shishir (https://tatoeba.org/en/sentences/show/505670) — CC BY 2.0 FR
@@ -6649,10 +6659,10 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_712869: italiano #712869 por Guybrush88 (https://tatoeba.org/en/sentences/show/712869); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_712870: italiano #712870 por Guybrush88 (https://tatoeba.org/en/sentences/show/712870); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_712871: italiano #712871 por Guybrush88 (https://tatoeba.org/en/sentences/show/712871); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_712887: italiano #712887 por Guybrush88 (https://tatoeba.org/en/sentences/show/712887); español #712883 por Shishir (https://tatoeba.org/en/sentences/show/712883) — CC BY 2.0 FR
+- s_712887: italiano #712887 por Guybrush88 (https://tatoeba.org/en/sentences/show/712887); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_712888: italiano #712888 por Guybrush88 (https://tatoeba.org/en/sentences/show/712888); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7129294: italiano #7129294 por Guybrush88 (https://tatoeba.org/en/sentences/show/7129294); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_713222: italiano #713222 por Guybrush88 (https://tatoeba.org/en/sentences/show/713222); español #10325770 por DJ_Saidez (https://tatoeba.org/en/sentences/show/10325770) — CC BY 2.0 FR
+- s_713222: italiano #713222 por Guybrush88 (https://tatoeba.org/en/sentences/show/713222); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7138855: italiano #7138855 por Tore (https://tatoeba.org/en/sentences/show/7138855); español #7145007 por arh (https://tatoeba.org/en/sentences/show/7145007) — CC BY 2.0 FR
 - s_7138862: italiano #7138862 por Tore (https://tatoeba.org/en/sentences/show/7138862); español #7145003 por arh (https://tatoeba.org/en/sentences/show/7145003) — CC BY 2.0 FR
 - s_713922: italiano #713922 por Guybrush88 (https://tatoeba.org/en/sentences/show/713922); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6779,6 +6789,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_7558830: italiano #7558830 por Valdast (https://tatoeba.org/en/sentences/show/7558830); español #1508355 por marcelostockle (https://tatoeba.org/en/sentences/show/1508355) — CC BY 2.0 FR
 - s_7558833: italiano #7558833 por Valdast (https://tatoeba.org/en/sentences/show/7558833); español #781053 por darinmex (https://tatoeba.org/en/sentences/show/781053) — CC BY 2.0 FR
 - s_7561996: italiano #7561996 por Guybrush88 (https://tatoeba.org/en/sentences/show/7561996); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_756439: italiano #756439 por Guybrush88 (https://tatoeba.org/en/sentences/show/756439); español #1072067 por hayastan (https://tatoeba.org/en/sentences/show/1072067) — CC BY 2.0 FR
 - s_756441: italiano #756441 por Guybrush88 (https://tatoeba.org/en/sentences/show/756441); español #2789840 por marcelostockle (https://tatoeba.org/en/sentences/show/2789840) — CC BY 2.0 FR
 - s_756462: italiano #756462 por Guybrush88 (https://tatoeba.org/en/sentences/show/756462); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_756506: italiano #756506 por Guybrush88 (https://tatoeba.org/en/sentences/show/756506); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6786,6 +6797,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_756686: italiano #756686 por Guybrush88 (https://tatoeba.org/en/sentences/show/756686); español #554889 por Shishir (https://tatoeba.org/en/sentences/show/554889) — CC BY 2.0 FR
 - s_756725: italiano #756725 por Guybrush88 (https://tatoeba.org/en/sentences/show/756725); español #532031 por darinmex (https://tatoeba.org/en/sentences/show/532031) — CC BY 2.0 FR
 - s_7568042: italiano #7568042 por Guybrush88 (https://tatoeba.org/en/sentences/show/7568042); español #7904365 por arh (https://tatoeba.org/en/sentences/show/7904365) — CC BY 2.0 FR
+- s_757497: italiano #757497 por Guybrush88 (https://tatoeba.org/en/sentences/show/757497); español #723403 por Shishir (https://tatoeba.org/en/sentences/show/723403) — CC BY 2.0 FR
 - s_7575614: italiano #7575614 por Guybrush88 (https://tatoeba.org/en/sentences/show/7575614); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_757569: italiano #757569 por Guybrush88 (https://tatoeba.org/en/sentences/show/757569); español #1533121 por hayastan (https://tatoeba.org/en/sentences/show/1533121) — CC BY 2.0 FR
 - s_757574: italiano #757574 por Guybrush88 (https://tatoeba.org/en/sentences/show/757574); español #1920418 por marcelostockle (https://tatoeba.org/en/sentences/show/1920418) — CC BY 2.0 FR
@@ -6891,7 +6903,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_781701: italiano #781701 por Cocorico (https://tatoeba.org/en/sentences/show/781701); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_781731: italiano #781731 por Guybrush88 (https://tatoeba.org/en/sentences/show/781731); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7817331: italiano #7817331 por Guybrush88 (https://tatoeba.org/en/sentences/show/7817331); español #4593290 por Shishir (https://tatoeba.org/en/sentences/show/4593290) — CC BY 2.0 FR
-- s_7823087: italiano #7823087 por wuiwie (https://tatoeba.org/en/sentences/show/7823087); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7823134: italiano #7823134 por Guybrush88 (https://tatoeba.org/en/sentences/show/7823134); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7824015: italiano #7824015 por Guybrush88 (https://tatoeba.org/en/sentences/show/7824015); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7831484: italiano #7831484 por Guybrush88 (https://tatoeba.org/en/sentences/show/7831484); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6922,13 +6933,12 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_7946837: italiano #7946837 por Guybrush88 (https://tatoeba.org/en/sentences/show/7946837); español #8618680 por cueyayotl (https://tatoeba.org/en/sentences/show/8618680) — CC BY 2.0 FR
 - s_7947586: italiano #7947586 por Guybrush88 (https://tatoeba.org/en/sentences/show/7947586); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_7947590: italiano #7947590 por Guybrush88 (https://tatoeba.org/en/sentences/show/7947590); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_794942: italiano #794942 por Guybrush88 (https://tatoeba.org/en/sentences/show/794942); español #945734 por hayastan (https://tatoeba.org/en/sentences/show/945734) — CC BY 2.0 FR
+- s_794942: italiano #794942 por Guybrush88 (https://tatoeba.org/en/sentences/show/794942); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_794952: italiano #794952 por Guybrush88 (https://tatoeba.org/en/sentences/show/794952); español #746369 por Ricardo14 (https://tatoeba.org/en/sentences/show/746369) — CC BY 2.0 FR
 - s_794966: italiano #794966 por Guybrush88 (https://tatoeba.org/en/sentences/show/794966); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_794977: italiano #794977 por Guybrush88 (https://tatoeba.org/en/sentences/show/794977); español #1281776 por Shishir (https://tatoeba.org/en/sentences/show/1281776) — CC BY 2.0 FR
 - s_795228: italiano #795228 por Guybrush88 (https://tatoeba.org/en/sentences/show/795228); español #949207 por hayastan (https://tatoeba.org/en/sentences/show/949207) — CC BY 2.0 FR
 - s_795789: italiano #795789 por Pharamp (https://tatoeba.org/en/sentences/show/795789); español #1506207 por Virgilia (https://tatoeba.org/en/sentences/show/1506207) — CC BY 2.0 FR
-- s_797199: italiano #797199 por rado (https://tatoeba.org/en/sentences/show/797199); español #1015148 por hayastan (https://tatoeba.org/en/sentences/show/1015148) — CC BY 2.0 FR
 - s_798836: italiano #798836 por Guybrush88 (https://tatoeba.org/en/sentences/show/798836); español #1097101 por Shishir (https://tatoeba.org/en/sentences/show/1097101) — CC BY 2.0 FR
 - s_7997698: italiano #7997698 por Guybrush88 (https://tatoeba.org/en/sentences/show/7997698); español #7997704 por Seael (https://tatoeba.org/en/sentences/show/7997704) — CC BY 2.0 FR
 - s_8005408: italiano #8005408 por Guybrush88 (https://tatoeba.org/en/sentences/show/8005408); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -6947,7 +6957,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_801729: italiano #801729 por Guybrush88 (https://tatoeba.org/en/sentences/show/801729); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_801732: italiano #801732 por Guybrush88 (https://tatoeba.org/en/sentences/show/801732); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_801736: italiano #801736 por Guybrush88 (https://tatoeba.org/en/sentences/show/801736); español #942393 por marcelostockle (https://tatoeba.org/en/sentences/show/942393) — CC BY 2.0 FR
-- s_801737: italiano #801737 por Guybrush88 (https://tatoeba.org/en/sentences/show/801737); español #940452 por hayastan (https://tatoeba.org/en/sentences/show/940452) — CC BY 2.0 FR
+- s_801737: italiano #801737 por Guybrush88 (https://tatoeba.org/en/sentences/show/801737); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_801743: italiano #801743 por Guybrush88 (https://tatoeba.org/en/sentences/show/801743); español #959191 por hundo (https://tatoeba.org/en/sentences/show/959191) — CC BY 2.0 FR
 - s_801760: italiano #801760 por Guybrush88 (https://tatoeba.org/en/sentences/show/801760); español #963857 por hundo (https://tatoeba.org/en/sentences/show/963857) — CC BY 2.0 FR
 - s_801772: italiano #801772 por Guybrush88 (https://tatoeba.org/en/sentences/show/801772); español #844136 por riccioberto (https://tatoeba.org/en/sentences/show/844136) — CC BY 2.0 FR
@@ -6995,7 +7005,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_826519: italiano #826519 por Guybrush88 (https://tatoeba.org/en/sentences/show/826519); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_826582: italiano #826582 por Guybrush88 (https://tatoeba.org/en/sentences/show/826582); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8267458: italiano #8267458 por Guybrush88 (https://tatoeba.org/en/sentences/show/8267458); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_8267467: italiano #8267467 por Guybrush88 (https://tatoeba.org/en/sentences/show/8267467); español #13627658 por Seael (https://tatoeba.org/en/sentences/show/13627658) — CC BY 2.0 FR
+- s_8267467: italiano #8267467 por Guybrush88 (https://tatoeba.org/en/sentences/show/8267467); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8272134: italiano #8272134 por Guybrush88 (https://tatoeba.org/en/sentences/show/8272134); español #990767 por hayastan (https://tatoeba.org/en/sentences/show/990767) — CC BY 2.0 FR
 - s_828427: italiano #828427 por riccioberto (https://tatoeba.org/en/sentences/show/828427); español #450212 por catakaoe (https://tatoeba.org/en/sentences/show/450212) — CC BY 2.0 FR
 - s_828702: italiano #828702 por Guybrush88 (https://tatoeba.org/en/sentences/show/828702); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7054,7 +7064,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_8498488: italiano #8498488 por Guybrush88 (https://tatoeba.org/en/sentences/show/8498488); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8502702: italiano #8502702 por Guybrush88 (https://tatoeba.org/en/sentences/show/8502702); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_850480: italiano #850480 por riccioberto (https://tatoeba.org/en/sentences/show/850480); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_850517: italiano #850517 por riccioberto (https://tatoeba.org/en/sentences/show/850517); español #531141 por darinmex (https://tatoeba.org/en/sentences/show/531141) — CC BY 2.0 FR
+- s_850517: italiano #850517 por riccioberto (https://tatoeba.org/en/sentences/show/850517); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8507921: italiano #8507921 por Guybrush88 (https://tatoeba.org/en/sentences/show/8507921); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_850864: italiano #850864 por Guybrush88 (https://tatoeba.org/en/sentences/show/850864); español #988300 por hundo (https://tatoeba.org/en/sentences/show/988300) — CC BY 2.0 FR
 - s_850891: italiano #850891 por Guybrush88 (https://tatoeba.org/en/sentences/show/850891); español #1483226 por marcelostockle (https://tatoeba.org/en/sentences/show/1483226) — CC BY 2.0 FR
@@ -7093,6 +7103,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_866131: italiano #866131 por riccioberto (https://tatoeba.org/en/sentences/show/866131); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8668373: italiano #8668373 por Guybrush88 (https://tatoeba.org/en/sentences/show/8668373); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_866991: italiano #866991 por Guybrush88 (https://tatoeba.org/en/sentences/show/866991); español #1446748 por hayastan (https://tatoeba.org/en/sentences/show/1446748) — CC BY 2.0 FR
+- s_866992: italiano #866992 por Guybrush88 (https://tatoeba.org/en/sentences/show/866992); español #994651 por Shishir (https://tatoeba.org/en/sentences/show/994651) — CC BY 2.0 FR
 - s_8670188: italiano #8670188 por Guybrush88 (https://tatoeba.org/en/sentences/show/8670188); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8670223: italiano #8670223 por Guybrush88 (https://tatoeba.org/en/sentences/show/8670223); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8670282: italiano #8670282 por Guybrush88 (https://tatoeba.org/en/sentences/show/8670282); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7102,9 +7113,9 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_867731: italiano #867731 por Guybrush88 (https://tatoeba.org/en/sentences/show/867731); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8677638: italiano #8677638 por Guybrush88 (https://tatoeba.org/en/sentences/show/8677638); español #9814211 por hayastan (https://tatoeba.org/en/sentences/show/9814211) — CC BY 2.0 FR
 - s_8678363: italiano #8678363 por Guybrush88 (https://tatoeba.org/en/sentences/show/8678363); español #10799228 por saverius (https://tatoeba.org/en/sentences/show/10799228) — CC BY 2.0 FR
-- s_868631: italiano #868631 por antilope (https://tatoeba.org/en/sentences/show/868631); español #957068 por hundo (https://tatoeba.org/en/sentences/show/957068) — CC BY 2.0 FR
+- s_868631: italiano #868631 por antilope (https://tatoeba.org/en/sentences/show/868631); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_868634: italiano #868634 por Guybrush88 (https://tatoeba.org/en/sentences/show/868634); español #843181 por hayastan (https://tatoeba.org/en/sentences/show/843181) — CC BY 2.0 FR
-- s_868697: italiano #868697 por Guybrush88 (https://tatoeba.org/en/sentences/show/868697); español #956739 por hundo (https://tatoeba.org/en/sentences/show/956739) — CC BY 2.0 FR
+- s_868697: italiano #868697 por Guybrush88 (https://tatoeba.org/en/sentences/show/868697); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8690517: italiano #8690517 por PazEr (https://tatoeba.org/en/sentences/show/8690517); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8691595: italiano #8691595 por Guybrush88 (https://tatoeba.org/en/sentences/show/8691595); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8693744: italiano #8693744 por Guybrush88 (https://tatoeba.org/en/sentences/show/8693744); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7116,7 +7127,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_8736428: italiano #8736428 por Guybrush88 (https://tatoeba.org/en/sentences/show/8736428); español #493485 por Shishir (https://tatoeba.org/en/sentences/show/493485) — CC BY 2.0 FR
 - s_8737899: italiano #8737899 por Guybrush88 (https://tatoeba.org/en/sentences/show/8737899); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_8742951: italiano #8742951 por Guybrush88 (https://tatoeba.org/en/sentences/show/8742951); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_874428: italiano #874428 por riccioberto (https://tatoeba.org/en/sentences/show/874428); español #1045303 por Shishir (https://tatoeba.org/en/sentences/show/1045303) — CC BY 2.0 FR
+- s_874428: italiano #874428 por riccioberto (https://tatoeba.org/en/sentences/show/874428); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_876121: italiano #876121 por Guybrush88 (https://tatoeba.org/en/sentences/show/876121); español #462537 por lukaszpp (https://tatoeba.org/en/sentences/show/462537) — CC BY 2.0 FR
 - s_876197: italiano #876197 por Guybrush88 (https://tatoeba.org/en/sentences/show/876197); español #855099 por Daga007 (https://tatoeba.org/en/sentences/show/855099) — CC BY 2.0 FR
 - s_876586: italiano #876586 por Guybrush88 (https://tatoeba.org/en/sentences/show/876586); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7187,7 +7198,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_894175: italiano #894175 por riccioberto (https://tatoeba.org/en/sentences/show/894175); español #1593750 por Shishir (https://tatoeba.org/en/sentences/show/1593750) — CC BY 2.0 FR
 - s_894191: italiano #894191 por riccioberto (https://tatoeba.org/en/sentences/show/894191); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_894222: italiano #894222 por riccioberto (https://tatoeba.org/en/sentences/show/894222); español #1298113 por hayastan (https://tatoeba.org/en/sentences/show/1298113) — CC BY 2.0 FR
-- s_894715: italiano #894715 por Guybrush88 (https://tatoeba.org/en/sentences/show/894715); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_894765: italiano #894765 por riccioberto (https://tatoeba.org/en/sentences/show/894765); español #853978 por japegon (https://tatoeba.org/en/sentences/show/853978) — CC BY 2.0 FR
 - s_8963222: italiano #8963222 por carlosalberto (https://tatoeba.org/en/sentences/show/8963222); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_896788: italiano #896788 por matsuteo (https://tatoeba.org/en/sentences/show/896788); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7281,15 +7291,14 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_940163: italiano #940163 por riccioberto (https://tatoeba.org/en/sentences/show/940163); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_940167: italiano #940167 por riccioberto (https://tatoeba.org/en/sentences/show/940167); español #462705 por lukaszpp (https://tatoeba.org/en/sentences/show/462705) — CC BY 2.0 FR
 - s_940956: italiano #940956 por zhou24 (https://tatoeba.org/en/sentences/show/940956); español #949182 por hayastan (https://tatoeba.org/en/sentences/show/949182) — CC BY 2.0 FR
-- s_941194: italiano #941194 por Guybrush88 (https://tatoeba.org/en/sentences/show/941194); español #957027 por hundo (https://tatoeba.org/en/sentences/show/957027) — CC BY 2.0 FR
+- s_941194: italiano #941194 por Guybrush88 (https://tatoeba.org/en/sentences/show/941194); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_941983: italiano #941983 por riccioberto (https://tatoeba.org/en/sentences/show/941983); español #346576 por tatoerique (https://tatoeba.org/en/sentences/show/346576) — CC BY 2.0 FR
 - s_9437957: italiano #9437957 por jacopofar (https://tatoeba.org/en/sentences/show/9437957); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_945444: italiano #945444 por Guybrush88 (https://tatoeba.org/en/sentences/show/945444); español #703137 por andresevargas (https://tatoeba.org/en/sentences/show/703137) — CC BY 2.0 FR
 - s_945451: italiano #945451 por Guybrush88 (https://tatoeba.org/en/sentences/show/945451); español #945460 por hayastan (https://tatoeba.org/en/sentences/show/945460) — CC BY 2.0 FR
 - s_945464: italiano #945464 por Guybrush88 (https://tatoeba.org/en/sentences/show/945464); español #945467 por hayastan (https://tatoeba.org/en/sentences/show/945467) — CC BY 2.0 FR
 - s_945585: italiano #945585 por Guybrush88 (https://tatoeba.org/en/sentences/show/945585); español #966299 por Shishir (https://tatoeba.org/en/sentences/show/966299) — CC BY 2.0 FR
-- s_945591: italiano #945591 por Guybrush88 (https://tatoeba.org/en/sentences/show/945591); español #1785304 por marcelostockle (https://tatoeba.org/en/sentences/show/1785304) — CC BY 2.0 FR
-- s_945974: italiano #945974 por Guybrush88 (https://tatoeba.org/en/sentences/show/945974); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_945591: italiano #945591 por Guybrush88 (https://tatoeba.org/en/sentences/show/945591); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_945976: italiano #945976 por Guybrush88 (https://tatoeba.org/en/sentences/show/945976); español #1068712 por hayastan (https://tatoeba.org/en/sentences/show/1068712) — CC BY 2.0 FR
 - s_946128: italiano #946128 por Guybrush88 (https://tatoeba.org/en/sentences/show/946128); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_946207: italiano #946207 por Guybrush88 (https://tatoeba.org/en/sentences/show/946207); español #1279981 por marcelostockle (https://tatoeba.org/en/sentences/show/1279981) — CC BY 2.0 FR
@@ -7305,7 +7314,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_9474893: italiano #9474893 por Guybrush88 (https://tatoeba.org/en/sentences/show/9474893); español #12151575 por Adelpa (https://tatoeba.org/en/sentences/show/12151575) — CC BY 2.0 FR
 - s_947569: italiano #947569 por Guybrush88 (https://tatoeba.org/en/sentences/show/947569); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_947814: italiano #947814 por Guybrush88 (https://tatoeba.org/en/sentences/show/947814); español #854996 por Coyolxauhqui (https://tatoeba.org/en/sentences/show/854996) — CC BY 2.0 FR
-- s_948023: italiano #948023 por riccioberto (https://tatoeba.org/en/sentences/show/948023); español #339546 por tatoerique (https://tatoeba.org/en/sentences/show/339546) — CC BY 2.0 FR
+- s_948023: italiano #948023 por riccioberto (https://tatoeba.org/en/sentences/show/948023); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_948092: italiano #948092 por riccioberto (https://tatoeba.org/en/sentences/show/948092); español #345302 por tatoerique (https://tatoeba.org/en/sentences/show/345302) — CC BY 2.0 FR
 - s_948300: italiano #948300 por Guybrush88 (https://tatoeba.org/en/sentences/show/948300); español #992420 por hayastan (https://tatoeba.org/en/sentences/show/992420) — CC BY 2.0 FR
 - s_948351: italiano #948351 por Guybrush88 (https://tatoeba.org/en/sentences/show/948351); español #949149 por hayastan (https://tatoeba.org/en/sentences/show/949149) — CC BY 2.0 FR
@@ -7405,14 +7414,15 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_977544: italiano #977544 por riccioberto (https://tatoeba.org/en/sentences/show/977544); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_977762: italiano #977762 por Guybrush88 (https://tatoeba.org/en/sentences/show/977762); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_978308: italiano #978308 por riccioberto (https://tatoeba.org/en/sentences/show/978308); español #871995 por melissa83 (https://tatoeba.org/en/sentences/show/871995) — CC BY 2.0 FR
+- s_978348: italiano #978348 por riccioberto (https://tatoeba.org/en/sentences/show/978348); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_978795: italiano #978795 por riccioberto (https://tatoeba.org/en/sentences/show/978795); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_978858: italiano #978858 por riccioberto (https://tatoeba.org/en/sentences/show/978858); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_978867: italiano #978867 por riccioberto (https://tatoeba.org/en/sentences/show/978867); español #358614 por tatoerique (https://tatoeba.org/en/sentences/show/358614) — CC BY 2.0 FR
+- s_978867: italiano #978867 por riccioberto (https://tatoeba.org/en/sentences/show/978867); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_979786: italiano #979786 por riccioberto (https://tatoeba.org/en/sentences/show/979786); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_9802522: italiano #9802522 por Guybrush88 (https://tatoeba.org/en/sentences/show/9802522); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_980362: italiano #980362 por hundo (https://tatoeba.org/en/sentences/show/980362); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_980412: italiano #980412 por hundo (https://tatoeba.org/en/sentences/show/980412); español #981118 por hundo (https://tatoeba.org/en/sentences/show/981118) — CC BY 2.0 FR
-- s_980415: italiano #980415 por hundo (https://tatoeba.org/en/sentences/show/980415); español #981116 por hundo (https://tatoeba.org/en/sentences/show/981116) — CC BY 2.0 FR
+- s_980415: italiano #980415 por hundo (https://tatoeba.org/en/sentences/show/980415); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_984709: italiano #984709 por riccioberto (https://tatoeba.org/en/sentences/show/984709); español #558644 por Shishir (https://tatoeba.org/en/sentences/show/558644) — CC BY 2.0 FR
 - s_984718: italiano #984718 por riccioberto (https://tatoeba.org/en/sentences/show/984718); español #757599 por Shishir (https://tatoeba.org/en/sentences/show/757599) — CC BY 2.0 FR
 - s_984731: italiano #984731 por riccioberto (https://tatoeba.org/en/sentences/show/984731); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7427,7 +7437,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_989675: italiano #989675 por riccioberto (https://tatoeba.org/en/sentences/show/989675); español #576080 por darinmex (https://tatoeba.org/en/sentences/show/576080) — CC BY 2.0 FR
 - s_989686: italiano #989686 por riccioberto (https://tatoeba.org/en/sentences/show/989686); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_989824: italiano #989824 por riccioberto (https://tatoeba.org/en/sentences/show/989824); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_989905: italiano #989905 por riccioberto (https://tatoeba.org/en/sentences/show/989905); español #989549 por hayastan (https://tatoeba.org/en/sentences/show/989549) — CC BY 2.0 FR
 - s_990389: italiano #990389 por riccioberto (https://tatoeba.org/en/sentences/show/990389); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_991605: italiano #991605 por riccioberto (https://tatoeba.org/en/sentences/show/991605); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_991812: italiano #991812 por riccioberto (https://tatoeba.org/en/sentences/show/991812); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7437,7 +7446,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_9922632: italiano #9922632 por fullyfledged_pigeon (https://tatoeba.org/en/sentences/show/9922632); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_992407: italiano #992407 por Guybrush88 (https://tatoeba.org/en/sentences/show/992407); español #2198920 por hayastan (https://tatoeba.org/en/sentences/show/2198920) — CC BY 2.0 FR
 - s_992597: italiano #992597 por Guybrush88 (https://tatoeba.org/en/sentences/show/992597); español #992643 por hayastan (https://tatoeba.org/en/sentences/show/992643) — CC BY 2.0 FR
-- s_992691: italiano #992691 por Guybrush88 (https://tatoeba.org/en/sentences/show/992691); español #340035 por tatoerique (https://tatoeba.org/en/sentences/show/340035) — CC BY 2.0 FR
 - s_992720: italiano #992720 por Guybrush88 (https://tatoeba.org/en/sentences/show/992720); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_992799: italiano #992799 por Guybrush88 (https://tatoeba.org/en/sentences/show/992799); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_993069: italiano #993069 por Guybrush88 (https://tatoeba.org/en/sentences/show/993069); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -7492,10 +7500,6 @@ Otras traducciones italianas de Tatoeba de la misma oración española. La app s
 - s_1068375 (alternativa): italiano #602345 por Pharamp (https://tatoeba.org/en/sentences/show/602345) — CC BY 2.0 FR
 - s_1082281 (alternativa): italiano #3411171 por Guybrush88 (https://tatoeba.org/en/sentences/show/3411171) — CC BY 2.0 FR
 - s_1086273 (alternativa): italiano #717437 por Guybrush88 (https://tatoeba.org/en/sentences/show/717437) — CC BY 2.0 FR
-- s_1098101 (alternativa): italiano #992691 por Guybrush88 (https://tatoeba.org/en/sentences/show/992691) — CC BY 2.0 FR
-- s_1098101 (alternativa): italiano #992692 por Guybrush88 (https://tatoeba.org/en/sentences/show/992692) — CC BY 2.0 FR
-- s_1098101 (alternativa): italiano #1073246 por leonardo (https://tatoeba.org/en/sentences/show/1073246) — CC BY 2.0 FR
-- s_1098101 (alternativa): italiano #1098103 por Guybrush88 (https://tatoeba.org/en/sentences/show/1098103) — CC BY 2.0 FR
 - s_1107219 (alternativa): italiano #1107217 por Guybrush88 (https://tatoeba.org/en/sentences/show/1107217) — CC BY 2.0 FR
 - s_1118828 (alternativa): italiano #1234232 por Guybrush88 (https://tatoeba.org/en/sentences/show/1234232) — CC BY 2.0 FR
 - s_1132479 (alternativa): italiano #1132478 por Guybrush88 (https://tatoeba.org/en/sentences/show/1132478) — CC BY 2.0 FR
@@ -7653,7 +7657,6 @@ Otras traducciones italianas de Tatoeba de la misma oración española. La app s
 - s_2465872 (alternativa): italiano #2465874 por Guybrush88 (https://tatoeba.org/en/sentences/show/2465874) — CC BY 2.0 FR
 - s_2485881 (alternativa): italiano #1281374 por Guybrush88 (https://tatoeba.org/en/sentences/show/1281374) — CC BY 2.0 FR
 - s_2515845 (alternativa): italiano #2515844 por Guybrush88 (https://tatoeba.org/en/sentences/show/2515844) — CC BY 2.0 FR
-- s_2527205 (alternativa): italiano #2527207 por Guybrush88 (https://tatoeba.org/en/sentences/show/2527207) — CC BY 2.0 FR
 - s_2530949 (alternativa): italiano #2530950 por Guybrush88 (https://tatoeba.org/en/sentences/show/2530950) — CC BY 2.0 FR
 - s_2551050 (alternativa): italiano #2551049 por Guybrush88 (https://tatoeba.org/en/sentences/show/2551049) — CC BY 2.0 FR
 - s_2560883 (alternativa): italiano #2560881 por Guybrush88 (https://tatoeba.org/en/sentences/show/2560881) — CC BY 2.0 FR

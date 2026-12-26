@@ -1059,6 +1059,13 @@
    "es": "La unión hace la fuerza.",
    "author": "Pharamp",
    "es_author": "Shishir"
+  },
+  "saltare": {
+   "it": "Posso saltare.",
+   "es": "Puedo saltar.",
+   "id": 1255414,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
   }
  }
 }
