@@ -44641,13 +44641,13 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "He decidido decirle que la quiero.",
-    "es_author": "Shishir",
-    "es_source_id": "1595434",
+    "es": "He decidido decirle a él que la quiero.",
+    "es_author": "IA (Claude)",
     "id": "s_380824",
     "it": "Ho deciso di dirgli che la amo.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -44656,7 +44656,7 @@
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -45187,20 +45187,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "Le gusta su trabajo.",
-    "es_author": "Shishir",
-    "es_source_id": "1415455",
+    "es": "A él le gusta su trabajo.",
+    "es_author": "IA (Claude)",
     "id": "s_383495",
     "it": "Il suo lavoro gli piace.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "383495",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

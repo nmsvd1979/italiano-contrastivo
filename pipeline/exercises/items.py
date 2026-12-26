@@ -3,6 +3,7 @@ import glob
 import json
 import random
 import re
+import unicodedata
 import zlib
 from collections import defaultdict
 from functools import cache
@@ -110,6 +111,10 @@ CROSS_SAFE = ("ERR_PREP_ARTICLE_CONTRACTION", "ERR_ACCENT_TRANSFER", "ERR_PLURAL
               "ERR_PRONOME_TONICO", "ERR_ARTICLE_ALLOMORPH", "ERR_INDEFINITE_ARTICLE", "ERR_FUTURO_RADICE", "ERR_AUX_ESSERE", "ERR_REFLEXIVE_AUX")
 
 
+def _no_accents(text: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(c) != "Mn")
+
+
 def cross_wrong(it: str, calque: Calque) -> dict | None:
     """Tercera opción para los códigos sin segunda variante propia: la misma frase con OTRO error real del hispanohablante, en otro tramo.
     Con dos opciones se acierta el 50 % por azar. Devuelve la opción entera (con su código) o None si la frase no admite ninguno."""
@@ -118,6 +123,9 @@ def cross_wrong(it: str, calque: Calque) -> dict | None:
         if code == calque.code:
             continue
         other = find_calque(code, it)
+        # «Perché è stanco?» / «Perchè è stanco?» con «Fíjate en el verbo»: solo cambia la tilde, y la consigna mandaba a mirar a otro lado.
+        if other and _no_accents(other.wrong) == _no_accents(it[other.start:other.end]):
+            continue
         if other and not other.manual and not other.listen and (other.end <= calque.start or other.start >= calque.end):
             return {"text": it[:other.start] + other.wrong + it[other.end:], "correct": False, "error_code": code, "distractor_kind": other.kind}
     return None
@@ -191,8 +199,11 @@ def _choice_prompt(calque: Calque, it: str = "") -> str:
     return "¿Cuál es la frase correcta en italiano?" + (f" {ORDER_TO[calque.code]}" if calque.code in ORDER_TO else f" Fíjate en {focus}." if focus else "")
 
 
-def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
+def build_choice(sentence: dict, calque: Calque, seed: int) -> dict | None:
     it = sentence["it"]
+    # «C'era una volta...»: la frase queda abierta y «C'erano una volta...» también puede seguir bien («… tre fratelli»).
+    if calque.kind == "morphological" and it.rstrip().endswith(("...", "…")):
+        return None
     good = {"text": it, "correct": True}
     bad = {"text": it[:calque.start] + calque.wrong + it[calque.end:], "correct": False,
            "error_code": calque.code, "distractor_kind": calque.kind}

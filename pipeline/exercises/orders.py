@@ -23,7 +23,7 @@ _ASK = (("come", "si", "chiama"), ("come", "si", "chiamano"), ("dov'è",), ("dov
 _THERE = (("c'è",), ("ci", "sono"), ("c'era",), ("c'erano",))
 _PLACE = re.compile(r"^(?:qui|qua|lì|là|in|nel|nello|nella|nei|negli|nelle|nell'.+|sul|sullo|sulla|sui|sugli|sulle|sull'.+|sopra|sotto|vicino|accanto|davanti|dietro|su)$", re.I)
 # Bloques que por las reglas se moverían, pero que en esa frase no se mueven bien.
-BLOCKED: frozenset[str] = frozenset({"prima di salire alla stazione bisogna convalidare il biglietto", "per un mese potresti non mentire", "alle cinque e mezza lavora dalle nove", "in francia durante l'estate andrò",
+BLOCKED: frozenset[str] = frozenset({"alle sei il negozio è aperto dalle nove", "ditegli di chiamarmi quando vedrete paolo", "prima di salire alla stazione bisogna convalidare il biglietto", "per un mese potresti non mentire", "alle cinque e mezza lavora dalle nove", "in francia durante l'estate andrò",
                                     "in macchina vada ad aspettare", "alle otto e mezza in ufficio bisogna arrivare", "alle sei vorrei prenotare per domani sera"})
 
 

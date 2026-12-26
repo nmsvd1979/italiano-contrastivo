@@ -1929,7 +1929,8 @@
    "con la punta fine": "de punta fina"
   },
   "s_8376999": {
-   "odio": "odio a (en italiano va sin «a»)"
+   "odio": "odio a (en italiano va sin «a»)",
+   "topo": "ratón (uno solo)"
   },
   "s_5348174": {
    "amo": "amo a (en italiano va sin «a»)"
@@ -2661,6 +2662,12 @@
   },
   "a_c918b34c": {
    "finito": "terminado"
+  },
+  "s_13732754": {
+   "bugia": "mentira (una sola)"
+  },
+  "s_10653833": {
+   "fungo": "hongo (uno solo)"
   }
  },
  "_expresiones": {

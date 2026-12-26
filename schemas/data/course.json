@@ -1211,7 +1211,7 @@
         "ERR_SC_PALATAL"
       ],
       "why_here": "Sigue a c y g: mismo mecanismo de e/i con la h que endurece.",
-      "ficha_es": "El grupo sc suena «sh» suave ante e, i: sce y sci (scena, scienza, pesce, sciare). Con h vuelve a sonar «sk»: sche, schi (schema, schiena, pesche).\n\nPara un hispanohablante la dificultad es escribir lo que oyes: «pesce» (pez) y «pesche» (duraznos) se distinguen solo por la h. En esta unidad escuchas una frase y eliges la que está bien escrita.",
+      "ficha_es": "El grupo sc suena «sh» suave ante e, i: sce y sci (scena, scienza, pesce, sciare). Con h vuelve a sonar «sk»: sche, schi (schema, schiena, pesche). En scia y scio la i no se pronuncia (fascia, sciopero); en sciare, sí: «shi-á-re».\n\nPara un hispanohablante la dificultad es escribir lo que oyes: «pesce» (pez) y «pesche» (duraznos) se distinguen solo por la h. En esta unidad escuchas una frase y eliges la que está bien escrita.",
       "words": [
         {
           "form": "scena",
@@ -2406,7 +2406,7 @@
         "ERR_VOC_NATURA"
       ],
       "why_here": "Describir el paisaje, con el clima y la ciudad ya vistos.",
-      "ficha_es": "La naturaleza: bosco, collina, valle, erba, foglia, pietra, sabbia, onda, campo, terra, sentiero, cascata, deserto, foresta, roccia, vulcano, fuoco. «Bosco» es el bosque en general y «foresta», uno muy grande y espeso.\n\n«Terra» es la tierra y también el suelo. «Campo» es el campo y también el campo deportivo."
+      "ficha_es": "La naturaleza: bosco, collina, valle, erba, foglia, pietra, sabbia, onda, campo, terra, sentiero, cascata, deserto, foresta, roccia, vulcano, fuoco. «Bosco» es el bosque en general y «foresta», uno muy grande y espeso.\n\n«Terra» es la tierra y también el suelo. «Campo» es el terreno de cultivo o de deporte; el campo, lo contrario de la ciudad, es «la campagna»."
     },
     {
       "id": "u52",
@@ -2439,7 +2439,7 @@
         "ERR_PLURAL_FORMA"
       ],
       "why_here": "Casi todo lo que cuentas con más de una cosa necesita plural, y el español hace el plural con -s: es el calco más probable («i libros»).",
-      "ficha_es": "Cómo se forma el plural: los nombres en -o cambian a -i (libro → libri, amico → amici); los de -a, a -e (casa → case, ragazza → ragazze); los de -e, a -i (studente → studenti, nome → nomi). Nunca se agrega -s. Los en -io llevan una sola i (viaggio → viaggi, dubbio → dubbi).\n\nCasos frecuentes: -co y -go suelen cambiar a -chi y -ghi (gioco → giochi, lago → laghi), pero amico → amici; -ca y -ga cambian a -che y -ghe (amica → amiche, riga → righe); -cia y -gia pierden la i después de consonante (arancia → arance) y la conservan después de vocal (camicia → camicie). Los nombres con tilde y los acortados o extranjeros no cambian: la città → le città, il caffè → i caffè, il bar → i bar.\n\nEl artículo también cambia: il → i, lo → gli, la → le: i libri, gli studenti, le case.",
+      "ficha_es": "Cómo se forma el plural: los nombres en -o cambian a -i (libro → libri, amico → amici); los de -a, a -e (casa → case, ragazza → ragazze); los de -e, a -i (studente → studenti, nome → nomi). Nunca se agrega -s. Los en -io llevan una sola i (viaggio → viaggi, dubbio → dubbi), salvo si el acento cae en esa i: zio → zii.\n\nCasos frecuentes: -co y -go suelen cambiar a -chi y -ghi (gioco → giochi, lago → laghi), pero amico → amici; -ca y -ga cambian a -che y -ghe (amica → amiche, riga → righe); -cia y -gia pierden la i después de consonante (arancia → arance) y la conservan después de vocal (camicia → camicie). Los nombres con tilde y los acortados o extranjeros no cambian: la città → le città, il caffè → i caffè, il bar → i bar.\n\nEl artículo también cambia: il → i, lo → gli, la → le: i libri, gli studenti, le case.",
       "readings": [
         "rd_passatempi"
       ]

@@ -1226,7 +1226,8 @@
       {
         "answers": [
           "Continuate",
-          "Proseguite"
+          "Proseguite",
+          "Andate avanti"
         ],
         "hint_es": "¡Sigan así!",
         "id": "it_cloze_s_1520657_ERR_IMPERATIVO_VOI",
@@ -2172,6 +2173,11 @@
       {
         "alt_answers": [
           [
+            "io",
+            "oggi",
+            "esco"
+          ],
+          [
             "oggi",
             "io",
             "esco"
@@ -2479,7 +2485,8 @@
       {
         "answers": [
           "Sta",
-          "Lui sta"
+          "Lui sta",
+          "Lei sta"
         ],
         "hint_es": "Está cenando ahora.",
         "id": "it_cloze_s_1559431_ERR_STARE_GERUNDIO",
@@ -2721,6 +2728,13 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "mio",
+            "l'errore"
+          ]
+        ],
         "answer": [
           "l'errore",
           "è",
@@ -3222,6 +3236,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "del",
+            "governo",
+            "la",
+            "colpa"
+          ]
+        ],
         "answer": [
           "la",
           "colpa",
@@ -3906,6 +3929,29 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "il",
+            "latte",
+            "piace",
+            "a",
+            "Mary"
+          ],
+          [
+            "a",
+            "Mary",
+            "il",
+            "latte",
+            "piace"
+          ],
+          [
+            "il",
+            "latte",
+            "a",
+            "Mary",
+            "piace"
+          ]
+        ],
         "answer": [
           "a",
           "Mary",
@@ -3989,22 +4035,6 @@
           "ERR_GN_Z_SPELLING"
         ],
         "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "poliziotto",
-          "agente di polizia"
-        ],
-        "hint_es": "Tom es un policía.",
-        "id": "it_cloze_s_2611941_ERR_GN_Z_SPELLING",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2611941",
-        "target_error_codes": [
-          "ERR_GN_Z_SPELLING"
-        ],
-        "text": "Tom è un ___.",
-        "type": "cloze"
       },
       {
         "id": "it_choice_s_470141_ERR_GN_Z_SPELLING",
@@ -4095,6 +4125,36 @@
         ],
         "text": "Hai fino a ___.",
         "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_2795476_ERR_GN_Z_SPELLING",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Hai bisogno di dormire."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
+            "text": "Hai bisoño di dormire."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
+            "text": "Hai bisonio di dormire."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2795476",
+        "target_error_codes": [
+          "ERR_GN_Z_SPELLING"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -4947,6 +5007,24 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "la",
+            "cioccolata",
+            "piace",
+            "anche",
+            "a",
+            "lei"
+          ],
+          [
+            "piace",
+            "anche",
+            "a",
+            "lei",
+            "la",
+            "cioccolata"
+          ]
+        ],
         "answer": [
           "anche",
           "a",
@@ -5217,6 +5295,36 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "ballare",
+            "piace",
+            "anche",
+            "a",
+            "me"
+          ],
+          [
+            "piace",
+            "anche",
+            "a",
+            "me",
+            "ballare"
+          ],
+          [
+            "piace",
+            "ballare",
+            "anche",
+            "a",
+            "me"
+          ],
+          [
+            "a",
+            "me",
+            "piace",
+            "anche",
+            "ballare"
+          ]
+        ],
         "answer": [
           "anche",
           "a",
@@ -5519,6 +5627,13 @@
             "bene"
           ],
           [
+            "tutto",
+            "va",
+            "bene",
+            "quando",
+            "dormo,"
+          ],
+          [
             "va",
             "tutto",
             "bene",
@@ -5576,7 +5691,8 @@
       },
       {
         "answers": [
-          "per"
+          "per",
+          "di"
         ],
         "hint_es": "No tenemos tiempo para esperar.",
         "id": "it_cloze_s_4612569_ERR_SUBORDINATA_ES",
@@ -5590,6 +5706,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "odio",
+            "quando",
+            "lo",
+            "fa",
+            "Tom"
+          ]
+        ],
         "answer": [
           "odio",
           "quando",
@@ -5920,6 +6045,13 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "rotto",
+            "quest'orologio"
+          ]
+        ],
         "answer": [
           "quest'orologio",
           "è",
@@ -6002,7 +6134,8 @@
       },
       {
         "answers": [
-          "Forse"
+          "Forse",
+          "Magari"
         ],
         "hint_es": "Tal vez es verdad.",
         "id": "it_cloze_s_866991_ERR_VOC_ACCORDO",
@@ -6128,7 +6261,9 @@
       "accepted_it": [
         "È d'accordo?",
         "Lei è d'accordo?",
-        "Lui è d'accordo?"
+        "Lui è d'accordo?",
+        "Concorda?",
+        "È d'accordo lei?"
       ],
       "id": "it_translate_s_1067466_ERR_VOC_ACCORDO",
       "requires_server": false,
@@ -6627,6 +6762,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "ingiusta",
+            "la",
+            "vita"
+          ]
+        ],
         "answer": [
           "la",
           "vita",
@@ -6797,6 +6940,11 @@
           [
             "oggi",
             "termina",
+            "l'estate"
+          ],
+          [
+            "termina",
+            "oggi",
             "l'estate"
           ],
           [
@@ -7058,6 +7206,14 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "ho",
+            "una",
+            "grande",
+            "casa"
+          ]
+        ],
         "answer": [
           "ho",
           "una",
@@ -7364,7 +7520,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È carne di ratto."
+        "È carne di ratto.",
+        "Questa è carne di ratto."
       ],
       "id": "it_translate_s_2697097_ERR_VOC_CIBO",
       "requires_server": false,
@@ -7541,7 +7698,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Dov'è la banca?"
+        "Dov'è la banca?",
+        "La banca dov'è?"
       ],
       "id": "it_translate_s_506018_ERR_VOC_CITTA",
       "requires_server": false,
@@ -7587,7 +7745,8 @@
       },
       {
         "answers": [
-          "piove"
+          "piove",
+          "sta piovendo"
         ],
         "hint_es": "Afuera llueve.",
         "id": "it_cloze_s_493642_ERR_VOC_CLIMA",
@@ -8428,7 +8587,8 @@
         "Che cosa hai in mano?",
         "Che cos'hai in mano?",
         "Cosa tieni in mano?",
-        "Cos'hai nella mano?"
+        "Cos'hai nella mano?",
+        "Che cos'hai nella mano?"
       ],
       "id": "it_translate_s_717902_ERR_VOC_CORPO",
       "requires_server": false,
@@ -8833,6 +8993,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "suo",
+            "questo",
+            "libro"
+          ]
+        ],
         "answer": [
           "questo",
           "libro",
@@ -8986,6 +9154,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "lì",
+            "dentro",
+            "cosa",
+            "c'è"
+          ]
+        ],
         "answer": [
           "cosa",
           "c'è",
@@ -9154,6 +9330,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "una",
+            "donna",
+            "questa"
+          ]
+        ],
         "answer": [
           "questa",
           "è",
@@ -9223,6 +9407,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "mia",
+            "sorella",
+            "questa"
+          ]
+        ],
         "answer": [
           "questa",
           "è",
@@ -9698,6 +9890,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "le",
+            "docce",
+            "dove",
+            "sono"
+          ]
+        ],
         "answer": [
           "dove",
           "sono",
@@ -9923,7 +10123,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Dov'è il cuoco?"
+        "Dov'è il cuoco?",
+        "Il cuoco dov'è?"
       ],
       "id": "it_translate_s_428047_ERR_VOC_LAVORO",
       "requires_server": false,
@@ -10051,6 +10252,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "caldo",
+            "il",
+            "fuoco"
+          ]
+        ],
         "answer": [
           "il",
           "fuoco",
@@ -10316,6 +10525,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "aperta",
+            "la",
+            "gioielleria"
+          ]
+        ],
         "answer": [
           "la",
           "gioielleria",
@@ -10705,6 +10922,14 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "pesante",
+            "la",
+            "scatola"
+          ]
+        ],
         "answer": [
           "la",
           "scatola",
@@ -11486,6 +11711,14 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "la",
+            "parola",
+            "qual",
+            "è"
+          ]
+        ],
         "answer": [
           "qual",
           "è",
@@ -11780,7 +12013,8 @@
     "trigger": {
       "accepted_it": [
         "Il pacco è qui.",
-        "Il pacco è qua."
+        "Il pacco è qua.",
+        "Il pacchetto è qui."
       ],
       "id": "it_translate_s_10148997_ERR_VOC_SERVIZI",
       "requires_server": false,
@@ -12092,6 +12326,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "un",
+            "pianoforte",
+            "vecchio"
+          ]
+        ],
         "answer": [
           "è",
           "un",
@@ -12403,7 +12645,8 @@
       },
       {
         "answers": [
-          "Prendiamo"
+          "Prendiamo",
+          "Abbiamo preso"
         ],
         "hint_es": "Tomamos un tren.",
         "id": "it_cloze_s_4832572_ERR_VOC_VORREI",
@@ -12569,6 +12812,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "la",
+            "parola",
+            "qual",
+            "è"
+          ]
+        ],
         "answer": [
           "qual",
           "è",
@@ -12600,7 +12851,8 @@
     "trigger": {
       "accepted_it": [
         "Lo sa già.",
-        "Lo sa già lei."
+        "Lo sa già lei.",
+        "Lei già lo sa."
       ],
       "id": "it_translate_s_2001320_ERR_ACCENT_TRANSFER",
       "requires_server": false,
@@ -13414,29 +13666,6 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_9045437_ERR_CE_IMPERFETTO",
-        "options": [
-          {
-            "correct": true,
-            "text": "C'era una volta..."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CE_IMPERFETTO",
-            "text": "C'erano una volta..."
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había» o «hubo».",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_9045437",
-        "target_error_codes": [
-          "ERR_CE_IMPERFETTO"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
         "answers": [
           "erano"
         ],
@@ -13456,6 +13685,12 @@
           [
             "qui",
             "c'era",
+            "un",
+            "ponte"
+          ],
+          [
+            "c'era",
+            "qui",
             "un",
             "ponte"
           ]
@@ -13482,6 +13717,29 @@
           "c'era"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_7496793_ERR_CE_IMPERFETTO",
+        "options": [
+          {
+            "correct": true,
+            "text": "C'era un ponte qua."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CE_IMPERFETTO",
+            "text": "C'erano un ponte qua."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había» o «hubo».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_7496793",
+        "target_error_codes": [
+          "ERR_CE_IMPERFETTO"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -13559,6 +13817,13 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "può",
+            "aiutarci",
+            "Tom"
+          ]
+        ],
         "answer": [
           "Tom",
           "può",
@@ -13744,6 +14009,13 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "Mosca",
+            "le",
+            "piace"
+          ]
+        ],
         "answer": [
           "le",
           "piace",
@@ -13866,8 +14138,8 @@
           {
             "correct": false,
             "distractor_kind": "morphological",
-            "error_code": "ERR_ACCENT_TRANSFER",
-            "text": "È piu bassa di me."
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "È più bassa di io."
           },
           {
             "correct": true,
@@ -13939,9 +14211,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_ACCENT_TRANSFER",
-            "text": "È piu basso di Tom."
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Es più basso di Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
@@ -14367,7 +14639,8 @@
       },
       {
         "answers": [
-          "Dovevo"
+          "Dovevo",
+          "Io dovevo"
         ],
         "hint_es": "Yo tenía que decir la verdad.",
         "id": "it_cloze_s_2168474_ERR_DOVERE_PASSATO",
@@ -14429,7 +14702,8 @@
       },
       {
         "answers": [
-          "Doveva"
+          "Doveva",
+          "Lui doveva"
         ],
         "hint_es": "Él tenía que quedarse en cama.",
         "id": "it_cloze_s_3760081_ERR_DOVERE_PASSATO",
@@ -14669,7 +14943,8 @@
       },
       {
         "answers": [
-          "Chieda"
+          "Chieda",
+          "Domandi"
         ],
         "hint_es": "Pregúntele a Tom dónde está. (usted)",
         "id": "it_cloze_s_4951954_ERR_IMPERATIVO_LEI",
@@ -14775,7 +15050,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Beva un po' di tè."
+        "Beva un po' di tè.",
+        "Prenda un po' di tè.",
+        "Beva un poco di tè."
       ],
       "id": "it_translate_s_1686249_ERR_IMPERATIVO_LEI",
       "requires_server": false,
@@ -14889,7 +15166,8 @@
       },
       {
         "answers": [
-          "Dammi"
+          "Dammi",
+          "Passami"
         ],
         "hint_es": "Dame el vino.",
         "id": "it_cloze_s_7588379_ERR_IMPERATIVO_PRONOMI",
@@ -15680,7 +15958,8 @@
       },
       {
         "answers": [
-          "ha telefonato"
+          "ha telefonato",
+          "ha chiamato"
         ],
         "hint_es": "¿Quién llamó por teléfono?",
         "id": "it_cloze_s_1086387_ERR_PP_AUSILIARE",
@@ -15852,6 +16131,26 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "sono",
+            "rimasto",
+            "tutto",
+            "il",
+            "giorno",
+            "a",
+            "casa"
+          ],
+          [
+            "tutto",
+            "il",
+            "giorno",
+            "sono",
+            "rimasto",
+            "a",
+            "casa"
+          ]
+        ],
         "answer": [
           "sono",
           "rimasto",
@@ -15958,6 +16257,87 @@
         "alt_answers": [
           [
             "andavo",
+            "di",
+            "solito",
+            "a",
+            "scuola",
+            "a",
+            "piedi"
+          ],
+          [
+            "andavo",
+            "a",
+            "scuola",
+            "di",
+            "solito",
+            "a",
+            "piedi"
+          ],
+          [
+            "di",
+            "solito",
+            "andavo",
+            "a",
+            "piedi",
+            "a",
+            "scuola"
+          ],
+          [
+            "andavo",
+            "di",
+            "solito",
+            "a",
+            "piedi",
+            "a",
+            "scuola"
+          ],
+          [
+            "andavo",
+            "a",
+            "piedi",
+            "a",
+            "scuola",
+            "di",
+            "solito"
+          ],
+          [
+            "a",
+            "scuola",
+            "di",
+            "solito",
+            "andavo",
+            "a",
+            "piedi"
+          ],
+          [
+            "di",
+            "solito",
+            "a",
+            "scuola",
+            "andavo",
+            "a",
+            "piedi"
+          ],
+          [
+            "a",
+            "scuola",
+            "andavo",
+            "di",
+            "solito",
+            "a",
+            "piedi"
+          ],
+          [
+            "a",
+            "scuola",
+            "andavo",
+            "a",
+            "piedi",
+            "di",
+            "solito"
+          ],
+          [
+            "andavo",
             "a",
             "scuola",
             "a",
@@ -16020,7 +16400,8 @@
       },
       {
         "answers": [
-          "ho visto"
+          "ho visto",
+          "scorso ho visto"
         ],
         "hint_es": "El sábado vi a Marco en el mercado.",
         "id": "it_cloze_a_faa9f8cb_ERR_PP_VS_IMPERFETTO",
@@ -16039,6 +16420,34 @@
             "all'improvviso",
             "il",
             "tempo",
+            "è",
+            "cambiato"
+          ],
+          [
+            "all'improvviso",
+            "è",
+            "cambiato",
+            "il",
+            "tempo"
+          ],
+          [
+            "è",
+            "cambiato",
+            "all'improvviso",
+            "il",
+            "tempo"
+          ],
+          [
+            "è",
+            "cambiato",
+            "il",
+            "tempo",
+            "all'improvviso"
+          ],
+          [
+            "il",
+            "tempo",
+            "all'improvviso",
             "è",
             "cambiato"
           ]
@@ -16465,7 +16874,9 @@
         "Capirete quando sarete grandi.",
         "Quando sarete grandi, lo capirete.",
         "Capirete quando sarete più grandi.",
-        "Quando sarete più grandi, capirete."
+        "Quando sarete più grandi, capirete.",
+        "Da grandi capirete.",
+        "Quando sarete adulti, capirete."
       ],
       "id": "it_translate_a_37c11772_ERR_QUANDO_FUTURO",
       "requires_server": false,
@@ -16683,6 +17094,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "vero",
+            "quello",
+            "che",
+            "dice"
+          ]
+        ],
         "answer": [
           "quello",
           "che",
@@ -16741,6 +17161,7 @@
         "answers": [
           "quello",
           "ciò",
+          "quel",
           "la stessa cosa"
         ],
         "hint_es": "¿Piensas lo mismo que yo?",
@@ -16792,7 +17213,9 @@
         "La città che preferisco è Kobe.",
         "La mia città preferita è Kobe.",
         "Kobe è la mia città favorita.",
-        "Kobe è la città che io preferisco."
+        "Kobe è la città che io preferisco.",
+        "La mia città favorita è Kobe.",
+        "Kobe è la città che mi piace di più."
       ],
       "id": "it_translate_s_373678_ERR_RELATIVO_CHE",
       "requires_server": false,
@@ -16928,6 +17351,17 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "non",
+            "esisti",
+            "se",
+            "non",
+            "sei",
+            "su",
+            "Facebook"
+          ]
+        ],
         "answer": [
           "se",
           "non",
@@ -17261,7 +17695,8 @@
       },
       {
         "answers": [
-          "stiamo per"
+          "stiamo per",
+          "siamo sul punto di"
         ],
         "hint_es": "Estamos a punto de cenar.",
         "id": "it_cloze_s_4961434_ERR_STARE_PER",
@@ -17771,6 +18206,22 @@
       {
         "alt_answers": [
           [
+            "qui",
+            "siamo",
+            "stati",
+            "per",
+            "due",
+            "giorni"
+          ],
+          [
+            "siamo",
+            "stati",
+            "per",
+            "due",
+            "giorni",
+            "qui"
+          ],
+          [
             "per",
             "due",
             "giorni",
@@ -17882,6 +18333,13 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "alle",
+            "dieci",
+            "parto"
+          ]
+        ],
         "answer": [
           "parto",
           "alle",
@@ -17947,6 +18405,13 @@
             "alle",
             "sei",
             "parte",
+            "il",
+            "treno"
+          ],
+          [
+            "parte",
+            "alle",
+            "sei",
             "il",
             "treno"
           ],
@@ -18023,9 +18488,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_ACCENT_TRANSFER",
-            "text": "Io amo Mary cosi tanto."
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo amo Mary così tanto."
           },
           {
             "correct": true,
@@ -18097,6 +18562,24 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "da",
+            "molto",
+            "tempo",
+            "Tom",
+            "conosce",
+            "Mary"
+          ],
+          [
+            "Tom",
+            "conosce",
+            "da",
+            "molto",
+            "tempo",
+            "Mary"
+          ]
+        ],
         "answer": [
           "Tom",
           "conosce",
@@ -18154,6 +18637,24 @@
         "type": "choice_l1_distractor"
       },
       {
+        "alt_answers": [
+          [
+            "da",
+            "mesi",
+            "io",
+            "non",
+            "vedo",
+            "Tom"
+          ],
+          [
+            "io",
+            "da",
+            "mesi",
+            "non",
+            "vedo",
+            "Tom"
+          ]
+        ],
         "answer": [
           "io",
           "non",
@@ -18578,6 +19079,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "con",
+            "quel",
+            "coltello",
+            "fai",
+            "attenzione"
+          ]
+        ],
         "answer": [
           "fai",
           "attenzione",
@@ -18752,6 +19262,14 @@
             "a",
             "questo",
             "libro"
+          ],
+          [
+            "mancano",
+            "a",
+            "questo",
+            "libro",
+            "due",
+            "pagine"
           ]
         ],
         "answer": [
@@ -19299,6 +19817,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "qui",
+            "il",
+            "mio",
+            "album"
+          ]
+        ],
         "answer": [
           "il",
           "mio",
@@ -19546,7 +20073,8 @@
       },
       {
         "answers": [
-          "autista"
+          "autista",
+          "conducente"
         ],
         "hint_es": "Tom es conductor.",
         "id": "it_cloze_s_6672438_ERR_VOC_IMPIEGO",
@@ -20549,7 +21077,8 @@
       },
       {
         "answers": [
-          "tasche"
+          "tasche",
+          "tue tasche"
         ],
         "hint_es": "Vacía los bolsillos.",
         "id": "it_cloze_s_2565086_ERR_VOC_FALSI_CASA",
@@ -20563,6 +21092,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "largo",
+            "il",
+            "fiume"
+          ]
+        ],
         "answer": [
           "il",
           "fiume",
@@ -20958,8 +21495,11 @@
         "answers": [
           "ci mettete",
           "ci impiegate",
+          "impiegate",
+          "tempo ci mettono",
           "ci mettono",
-          "tempo ci mettete"
+          "tempo ci mettete",
+          "tempo impiegate"
         ],
         "hint_es": "¿Cuánto tardan en bus?",
         "id": "it_cloze_a_53e3fb59_ERR_CLITIC_CI",
@@ -20973,6 +21513,16 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "per",
+            "arrivare",
+            "lì",
+            "quanto",
+            "ci",
+            "vorrà"
+          ]
+        ],
         "answer": [
           "quanto",
           "ci",
@@ -21379,7 +21929,8 @@
       },
       {
         "answers": [
-          "Ne ho"
+          "Ne ho",
+          "Io ne ho"
         ],
         "hint_es": "¿Cuántas tías tienes? Tengo tres.",
         "id": "it_cloze_a_3ca33d4e_ERR_CLITIC_NE",
