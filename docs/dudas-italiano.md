@@ -230,3 +230,7 @@ Escrito y juzgado por una IA, sin hablante nativo.
 - **«Per corrispondenza» por «por correo»** se acepta en «se comunican por correo».
 - **«Subire»** se marca como falso amigo de «subir» cuando la frase pide «salire».
 - **Sin resolver:** «Sta meglio oggi di ieri» (¿mejor «che ieri»?), «Mi manchi tanto tanto» (enfático; la app lo da como repetido), «Guardate tutti alla lavagna» como frase guardada, y «ascoltarmi» por «oírme».
+- **«Che cosa porti oggi?»** por «¿qué llevas puesto hoy?»: «porti» también se entiende como «traes».
+- **«Già ho finito» y «Già hai mangiato?»** se oyen en el sur o con énfasis. La app da como orden normal «ho già finito».
+- **«Non ancora ho mangiato»** parece un uso regional del centro-sur; la app lo corrige.
+- **«Sai questa canzone?»** (saberla de memoria) es correcto: por eso los ejercicios de «sapere/conoscere» usan personas.

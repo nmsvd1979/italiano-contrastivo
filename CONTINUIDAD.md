@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (97) — Loop: ronda 20 corregida, ronda 21 en medición (rondas 18 a 20 sin publicar)
+**Hecho:** ronda 20 (4 graves, 11 importantes), todos corregidos. Detalle en `docs/loop/ronda-20.md`. Tres barridos: 12.716 pistas del primer intento, todas las ayudas de palabras contra la traducción de su frase (24 corregidas) y las tablas que enseñan dos formas para lo mismo.
+**Contenido:** 87 frases nuevas en 13 lecciones (82 de Tatoeba, 5 de la IA marcadas) para que la primera práctica no repita una sola forma. `course.py` pone un tope: ninguna forma llena la primera sesión si hay frases de las otras.
+**Decisiones:** la palabra sin su artículo se recuerda una vez y luego no cuenta. «Poca gente vive» vale por «poche persone vivono». «Ma» vale por «sin embargo» y «dunque» por «entonces», al comienzo de la frase. El orden de «più», «già», «ancora» y «mai» se explica y cuenta como error de su lección; «ancora non ho mangiato» y «non ho mangiato ancora» valen.
+**Comprobado:** web 3.979, raíz 29, Python 1.962, 150.000 frases reales sin avisos injustos nuevos, compilación 16,69 MB (tope 17), pantallas cambiadas a 375 px.
+**Pendiente:** ronda 21 y siguientes hasta dos limpias; decidir si la lección 33 se parte en dos; permiso para publicar las rondas 18 a 20; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-26 (96) — Loop: ronda 19 corregida, ronda 20 en medición (rondas 18 y 19 sin publicar)
 **Hecho:** ronda 19 (2 graves, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-19.md`. Además, dos barridos completos en vez de esperar al sorteo: 2.945 respuestas de alumno en las 124 lecciones en que se escribe y 3.151 explicaciones de huecos y de elegir.
 **Código nuevo:** `web/src/state/lessonTraps.ts` (errores típicos que las lecciones enseñan a evitar) y `web/src/state/gapNotes.ts` (qué se sabe de un hueco mal contestado). En un hueco, la app solo propone lo que está en la respuesta.
