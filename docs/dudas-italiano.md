@@ -250,3 +250,12 @@ Escrito y juzgado por una IA, sin hablante nativo.
 - **«Andrò» y «Verrò» por «voy a ir»:** se aceptan las dos; «verrò» solo encaja si se va hacia quien escucha.
 - **«Le vedo tutti i sabati»** se acepta por «Le vedo ogni sabato».
 - **Sin resolver:** «vorrei avere un caffè» y «l'ufficio del dottore» por «consulta».
+
+## Ronda 23 del loop (2026-12-26)
+Escrito y juzgado por una IA, sin hablante nativo.
+- **«È cominciato a piovere» y «ha cominciato a piovere»:** se aceptan las dos (el revisor de la ronda consultó la voz «cominciare» de Treccani: da las dos y dice que «ha» es más frecuente). La app enseña «ha».
+- **«Il dieci di novembre»:** se acepta con la nota «lo normal es sin «di»». «L'1 settembre», en cifra, se acepta; «l'uno settembre», no: se corrige con «il primo».
+- **«Dì la verità», con acento:** se acepta como escritura menos usada de «di'».
+- **«Quando sono stati giovani» y «è stato tardi»:** se dan como error solo si el español lleva «era» o «estaba».
+- **Género abierto:** «Quando mi sono svegliata» y otras 14 frases valen en femenino y en masculino porque el español no dice quién habla.
+- **Sin resolver:** «pronta» para «Estoy preparado» (el español lleva masculino); «Penso che è» en la lengua hablada.

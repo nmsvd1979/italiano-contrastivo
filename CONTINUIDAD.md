@@ -4,6 +4,14 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (100) — Loop: ronda 23 corregida, ronda 24 sin empezar (rondas 18 a 23 sin publicar)
+**Hecho:** ronda 23 (1 grave, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-23.md`. Todas las pantallas de práctica suman minutos de estudio.
+**Corrección:** `web/src/state/gapFit.ts` (nuevo) dice por qué una palabra no va en un hueco o cuál falta en la frase. Las respuestas equivocadas tituladas «Tu versión es distinta» bajan de 30 % a 7 %; ese título ya no resta.
+**Contenido:** las lecciones 84 («prima di») y 95 («si» impersonal) dejan de ser «solo reconocer»: ya no queda ninguna. Entran 165 traducciones válidas para sus frases, leídas por una segunda IA.
+**Decisiones:** «il dieci di novembre» y «è cominciato a piovere» se aceptan (la primera, con nota). La lección 94 deja de llamar error a «il 3 di maggio».
+**Comprobado:** web 4.128, raíz 29, Python 1.970, 150.000 frases reales sin avisos injustos nuevos, compilación 16,87 MB (tope 17), lecciones 84 y 95 a 375 px en claro y oscuro.
+**Pendiente:** decidir cómo sigue el loop (el usuario lo encuentra lento y con mucho consumo de memoria); decidir si la lección 33 se parte en dos; permiso para publicar las rondas 18 a 23; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-26 (99) — Loop: ronda 22 corregida, ronda 23 en medición (rondas 18 a 22 sin publicar)
 **Hecho:** ronda 22 (0 graves, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-22.md`. «Hoy» solo pide repetir algo si hay registro de haberlo hecho.
 **Contenido:** tres IA leyeron las 2.000 preguntas de prueba de A1 y A2. Cambian 140 consignas, salen 19 frases, entran 27 y hay unas 275 ayudas nuevas. `glosas_ayuda.json` tiene `_tiempos`: ayudas que se muestran solo hasta la lección que enseña esa construcción.
