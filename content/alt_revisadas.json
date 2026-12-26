@@ -1415,12 +1415,6 @@
  "s_11035998": [
   "Ho giocato a tennis dopo scuola."
  ],
- "s_11036006": [
-  "Giocavo al baseball dopo la scuola."
- ],
- "s_11036007": [
-  "Ha giocato al baseball dopo la scuola."
- ],
  "s_11036020": [
   "Sono liberi dopo la scuola?"
  ],
@@ -1755,7 +1749,6 @@
   "Il sangue corre nelle vene."
  ],
  "s_11546473": [
-  "Giocavo al calcio.",
   "Giocava a calcio."
  ],
  "s_1155617": [
@@ -3689,8 +3682,7 @@
  ],
  "s_1539492": [
   "Li ho visti mentre giocavano a baseball.",
-  "Li ho visti che giocavano a baseball.",
-  "Li ho visti giocare al baseball."
+  "Li ho visti che giocavano a baseball."
  ],
  "s_1540001": [
   "Quanto ci si mette per andare a Madrid?",
@@ -4259,7 +4251,10 @@
   "La mia sorella maggiore ha i capelli che le arrivano alle spalle.",
   "A mia sorella maggiore i capelli arrivano alle spalle.",
   "Mia sorella maggiore ha i capelli che le arrivano alle spalle.",
-  "I capelli di mia sorella maggiore arrivano alle spalle."
+  "I capelli di mia sorella maggiore arrivano alle spalle.",
+  "Mia sorella maggiore ha i capelli fino alle spalle.",
+  "La mia sorella maggiore ha i capelli fino alle spalle.",
+  "Mia sorella maggiore ha i capelli che le cadono sulle spalle."
  ],
  "s_1814093": [
   "Perché non pensa più a me?",
@@ -9514,8 +9509,7 @@
  ],
  "s_4698298": [
   "Siamo stati insieme un anno.",
-  "Per un anno siamo stati insieme.",
-  "Siamo state insieme per un anno."
+  "Per un anno siamo stati insieme."
  ],
  "s_470011": [
   "Ordino un caffè e un cornetto.",
@@ -9971,10 +9965,6 @@
   "Però a lei piace!",
   "Ma gli piace!",
   "Ma a lui piace!"
- ],
- "s_5281025": [
-  "Siamo tornate.",
-  "Noi siamo tornate."
  ],
  "s_5285265": [
   "Tom vuole soldi."
@@ -13468,7 +13458,9 @@
   "È sensibile al calore."
  ],
  "s_989675": [
-  "Oggi non c'è molto vento."
+  "Oggi non c'è molto vento.",
+  "Oggi non c'è tanto vento.",
+  "Oggi non tira tanto vento."
  ],
  "s_989905": [
   "Guardate tutti verso la lavagna.",
@@ -17934,8 +17926,7 @@
  ],
  "s_374321": [
   "A me piace giocare a tennis.",
-  "Giocare a tennis mi piace.",
-  "Mi piace giocare al tennis."
+  "Giocare a tennis mi piace."
  ],
  "s_3230255": [
   "Loro sono di Roma?",
@@ -17973,7 +17964,9 @@
   "Voglio fare un giro.",
   "Voglio andare a fare una passeggiata.",
   "Voglio fare due passi.",
-  "Voglio andare a fare un giro."
+  "Voglio andare a fare un giro.",
+  "Voglio passeggiare.",
+  "Voglio andare a passeggiare."
  ],
  "s_617236": [
   "Shh, parli troppo forte.",
@@ -19000,7 +18993,11 @@
  ],
  "s_3158210": [
   "Oggi fa bel tempo.",
-  "Oggi c'è bel tempo."
+  "Oggi c'è bel tempo.",
+  "Oggi il tempo è bello.",
+  "Oggi è bel tempo.",
+  "Oggi fa un bel tempo.",
+  "Il tempo oggi è bello."
  ],
  "s_823826": [
   "Oggi non tira vento."
@@ -19090,7 +19087,9 @@
  ],
  "a_a44798e6": [
   "Oggi c'è brutto tempo.",
-  "Oggi il tempo è brutto."
+  "Oggi il tempo è brutto.",
+  "Oggi è brutto tempo.",
+  "Il tempo oggi è brutto."
  ],
  "a_08237698": [
   "In primavera il tempo è bello.",
@@ -19197,5 +19196,13 @@
  ],
  "s_6986778": [
   "Volete andare in Olanda?"
+ ],
+ "a_79fd7b1b": [
+  "In montagna il tempo è brutto.",
+  "In montagna c'è brutto tempo."
+ ],
+ "s_6738414": [
+  "Sta piovendo da ieri.",
+  "È da ieri che piove."
  ]
 }

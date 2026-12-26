@@ -203,7 +203,10 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
         # distintas se elegía por el significado sin oír bien (diagnóstico 2026-12-17, H-3; tarea 3.9).
         options.insert((seed + 1) % 3, {"text": sound, "correct": False, "error_code": calque.code, "distractor_kind": "morphological"})
     elif extra:
-        options.insert((seed + 1) % 3, {"text": extra, "correct": False, "error_code": calque.code, "distractor_kind": calque.kind})
+        # «Mangio quindi leggo» es italiano correcto que dice otra cosa: como «otra palabra», la app muestra el español y se puede decidir
+        # (barrido de la ronda 19). Con la etiqueta del calco pedía «la frase correcta» entre dos correctas.
+        kind = "different_word" if calque.code.startswith("ERR_VOC_") else calque.kind
+        options.insert((seed + 1) % 3, {"text": extra, "correct": False, "error_code": calque.code, "distractor_kind": kind})
     elif not calque.listen and calque.kind != "different_word":   # al oír, o entre dos palabras del tema, un error de otro tipo se descarta solo
         third = cross_wrong(it, calque) or same_slot_spanish(it, calque) or spanish_word_wrong(it, calque)
         if third:

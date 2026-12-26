@@ -7624,7 +7624,6 @@ Otras traducciones italianas de Tatoeba de la misma oración española. La app s
 - s_4482557 (alternativa): italiano #1945188 por Guybrush88 (https://tatoeba.org/en/sentences/show/1945188) — CC BY 2.0 FR
 - s_4482557 (alternativa): italiano #3834015 por Guybrush88 (https://tatoeba.org/en/sentences/show/3834015) — CC BY 2.0 FR
 - s_4482557 (alternativa): italiano #4482556 por Guybrush88 (https://tatoeba.org/en/sentences/show/4482556) — CC BY 2.0 FR
-- s_4656911 (alternativa): italiano #4656914 por erraticfaerie (https://tatoeba.org/en/sentences/show/4656914) — CC BY 2.0 FR
 - s_475665 (alternativa): italiano #992427 por Guybrush88 (https://tatoeba.org/en/sentences/show/992427) — CC BY 2.0 FR
 - s_4798271 (alternativa): italiano #3499146 por Guybrush88 (https://tatoeba.org/en/sentences/show/3499146) — CC BY 2.0 FR
 - s_4798271 (alternativa): italiano #3499147 por Guybrush88 (https://tatoeba.org/en/sentences/show/3499147) — CC BY 2.0 FR

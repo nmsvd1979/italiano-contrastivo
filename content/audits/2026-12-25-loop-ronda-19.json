@@ -1,0 +1,12 @@
+{
+ "fecha": "2026-12-25",
+ "auditores": "sesión de IA (barrido de los huecos de la ronda 19); sin hablante nativo",
+ "veredictos": [
+  {
+   "id": "s_4656911",
+   "v": "drop_alt",
+   "alt": "Posso portarti un caffè?",
+   "nota": "la consigna es de usted («le traiga») y «portarti» es de tú"
+  }
+ ]
+}

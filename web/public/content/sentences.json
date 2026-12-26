@@ -529,6 +529,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "In montagna il tempo è brutto.",
+      "In montagna c'è brutto tempo."
+    ],
     "audio": "499bf743c631",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -711,7 +715,9 @@
   {
     "alt_ia": [
       "Oggi c'è brutto tempo.",
-      "Oggi il tempo è brutto."
+      "Oggi il tempo è brutto.",
+      "Oggi è brutto tempo.",
+      "Il tempo oggi è brutto."
     ],
     "audio": "fb492344113c",
     "author": "IA (Claude)",
@@ -27043,7 +27049,11 @@
   {
     "alt_ia": [
       "Oggi fa bel tempo.",
-      "Oggi c'è bel tempo."
+      "Oggi c'è bel tempo.",
+      "Oggi il tempo è bello.",
+      "Oggi è bel tempo.",
+      "Oggi fa un bel tempo.",
+      "Il tempo oggi è bello."
     ],
     "audio": "934df8f3caa1",
     "author": "Guybrush88",
@@ -32598,8 +32608,7 @@
   {
     "alt_ia": [
       "A me piace giocare a tennis.",
-      "Giocare a tennis mi piace.",
-      "Mi piace giocare al tennis."
+      "Giocare a tennis mi piace."
     ],
     "audio": "e86b172767b3",
     "author": "Pharamp",
@@ -40957,8 +40966,7 @@
   {
     "alt_ia": [
       "Siamo stati insieme un anno.",
-      "Per un anno siamo stati insieme.",
-      "Siamo state insieme per un anno."
+      "Per un anno siamo stati insieme."
     ],
     "audio": "2e19bc870145",
     "author": "Guybrush88",
@@ -47214,7 +47222,9 @@
       "Voglio fare un giro.",
       "Voglio andare a fare una passeggiata.",
       "Voglio fare due passi.",
-      "Voglio andare a fare un giro."
+      "Voglio andare a fare un giro.",
+      "Voglio passeggiare.",
+      "Voglio andare a passeggiare."
     ],
     "audio": "b729f272b60e",
     "author": "Guybrush88",
@@ -49175,6 +49185,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Sta piovendo da ieri.",
+      "È da ieri che piove."
+    ],
     "audio": "cb8d29ba8b66",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -57274,7 +57288,9 @@
   },
   {
     "alt_ia": [
-      "Oggi non c'è molto vento."
+      "Oggi non c'è molto vento.",
+      "Oggi non c'è tanto vento.",
+      "Oggi non tira tanto vento."
     ],
     "audio": "c68f23c30387",
     "author": "riccioberto",
@@ -64292,9 +64308,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Giocavo al baseball dopo la scuola."
-    ],
     "audio": "2ed0ba1bc606",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -64307,9 +64320,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Ha giocato al baseball dopo la scuola."
-    ],
     "audio": "081d36095f08",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -65328,7 +65338,6 @@
   },
   {
     "alt_ia": [
-      "Giocavo al calcio.",
       "Giocava a calcio."
     ],
     "audio": "a7305426ea08",
@@ -71055,8 +71064,7 @@
   {
     "alt_ia": [
       "Li ho visti mentre giocavano a baseball.",
-      "Li ho visti che giocavano a baseball.",
-      "Li ho visti giocare al baseball."
+      "Li ho visti che giocavano a baseball."
     ],
     "audio": "45b7b948ef5f",
     "author": "Guybrush88",
@@ -72937,7 +72945,10 @@
       "La mia sorella maggiore ha i capelli che le arrivano alle spalle.",
       "A mia sorella maggiore i capelli arrivano alle spalle.",
       "Mia sorella maggiore ha i capelli che le arrivano alle spalle.",
-      "I capelli di mia sorella maggiore arrivano alle spalle."
+      "I capelli di mia sorella maggiore arrivano alle spalle.",
+      "Mia sorella maggiore ha i capelli fino alle spalle.",
+      "La mia sorella maggiore ha i capelli fino alle spalle.",
+      "Mia sorella maggiore ha i capelli che le cadono sulle spalle."
     ],
     "audio": "b0ca8fb27901",
     "author": "Guybrush88",
@@ -88582,9 +88593,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt": [
-      "Posso portarti un caffè?"
-    ],
     "alt_ia": [
       "Vuole che le porti un caffè?"
     ],
@@ -90557,10 +90565,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Siamo tornate.",
-      "Noi siamo tornate."
-    ],
     "audio": "109411519f37",
     "author": "Guybrush88",
     "cefr_estimate": "A2",

@@ -18,9 +18,6 @@
  "it_cloze_s_5508657_ERR_ACCENT_TRANSFER": [
   "tanto"
  ],
- "it_cloze_s_13302247_ERR_IMPERFETTO_FORMA": [
-  "Giocava"
- ],
  "it_cloze_s_5709064_ERR_PARTICIPLE_AGREEMENT_CLITIC": [
   "avvisate"
  ],
@@ -665,5 +662,20 @@
  ],
  "it_cloze_s_12612503_ERR_SUBORDINATE": [
   "Come mai"
+ ],
+ "it_cloze_s_2846987_ERR_REFLEXIVE_AUX": [
+  "Vi siete"
+ ],
+ "it_cloze_a_46a43c1e_ERR_BISOGNA": [
+  "occorre"
+ ],
+ "it_cloze_s_9802522_ERR_VOC_SERVIZI": [
+  "corrispondenza"
+ ],
+ "it_cloze_s_3790923_ERR_ESSERE_STARE": [
+  "lei è"
+ ],
+ "it_cloze_s_2579651_ERR_VOC_FALSI_CITTA": [
+  "in imbarazzo"
  ]
 }
