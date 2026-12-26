@@ -729,7 +729,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano).",
+    "explanation_es": "Se usa di cuando comparas a uno con otro, sean personas, cosas o lugares: sei più alto di me, Roma è più grande di Pisa, l'olio è più leggero dell'acqua. Se usa che cuando hablas de uno solo y comparas dos cantidades (ho più libri che riviste), dos cualidades (è più simpatico che bello), dos acciones (è più facile parlare che scrivere) o dos lugares con su preposición (fa più caldo a Roma che a Milano).",
     "example_wrong": "Era più grande che il suo",
     "example_right": "Era più grande del suo",
     "detectors": [

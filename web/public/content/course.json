@@ -21120,8 +21120,8 @@
       "codes": [
         "ERR_COMPARATIVE_DI"
       ],
-      "why_here": "Cierra A2 con una estructura de contraste.",
-      "ficha_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano). Para decir que son iguales: Anna è alta come me; Questo zaino è (tanto) comodo quanto quello.\n\nError típico: «più alto che me». Con pronombres personales se usa di: di me, di te, di lui. En español casi siempre se dice «que».",
+      "why_here": "Comparar precios, tallas y personas antes de elegir.",
+      "ficha_es": "Se usa di cuando comparas a uno con otro, sean personas, cosas o lugares: sei più alto di me, Roma è più grande di Pisa, l'olio è più leggero dell'acqua. Se usa che cuando hablas de uno solo y comparas dos cantidades (ho più libri che riviste), dos cualidades (è più simpatico che bello), dos acciones (è più facile parlare che scrivere) o dos lugares con su preposición (fa più caldo a Roma che a Milano). Para decir que son iguales: Anna è alta come me; Questo zaino è (tanto) comodo quanto quello.\n\nError típico: «più alto che me». Con pronombres personales se usa di: di me, di te, di lui. En español casi siempre se dice «que».",
       "words": [
         {
           "form": "famoso",
@@ -21167,7 +21167,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano).",
+      "explanation_es": "Se usa di cuando comparas a uno con otro, sean personas, cosas o lugares: sei più alto di me, Roma è più grande di Pisa, l'olio è più leggero dell'acqua. Se usa che cuando hablas de uno solo y comparas dos cantidades (ho più libri che riviste), dos cualidades (è più simpatico che bello), dos acciones (è più facile parlare che scrivere) o dos lugares con su preposición (fa più caldo a Roma che a Milano).",
       "parts": {
         "descubre": [
           "s_1504749",

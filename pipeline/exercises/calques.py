@@ -169,7 +169,7 @@ def _prep_article_contraction(it: str):
 _IGUAL = re.compile(r"\b(?:alt|brav|simpatic|veloc|comod)\w (come|quanto) (?=(?:me|te|lui|lei|noi|voi|loro|quello|[A-Z]\w+)\b)")
 
 
-# «Más X que Y» entre dos cosas, dos acciones o ante preposición sí es «che»: la lección lo enseña y ningún ejercicio lo pedía (docs/loop/ronda-16-profesor.md, I4).
+# «Más X que Y» entre dos cantidades, dos acciones o ante preposición sí es «che»: la lección lo enseña y ningún ejercicio lo pedía (docs/loop/ronda-16-profesor.md, I4).
 _COMP_CHE = re.compile(r"\b(?:più|meno) (?:\w+ )?(che) (?=(?:in|a|con|per) \w|qui\b|\w+(?:are|ere|ire|rli)\b|(?:ragazzi|intelligente|triste|bene|gusto|bello)\b)")
 _IGUAL_IO = re.compile(r"\b(?:alt|brav|simpatic|veloc|comod)\w come (me|te)\b")
 

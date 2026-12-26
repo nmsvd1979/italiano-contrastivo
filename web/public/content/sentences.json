@@ -18922,7 +18922,8 @@
   {
     "alt_ia": [
       "Qui si parla spagnolo.",
-      "Si parla spagnolo qui."
+      "Si parla spagnolo qui.",
+      "Qui si parla lo spagnolo."
     ],
     "audio": "4d39d0d1f636",
     "author": "Guybrush88",
@@ -41918,7 +41919,9 @@
   },
   {
     "alt_ia": [
-      "Qui fa molto freddo a febbraio."
+      "Qui fa molto freddo a febbraio.",
+      "A febbraio qui fa molto freddo.",
+      "A febbraio fa molto freddo qui."
     ],
     "audio": "2a5ede0be109",
     "author": "Guybrush88",
@@ -80564,6 +80567,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "A volte correggere è più difficile che scrivere.",
+      "Correggere è a volte più difficile che scrivere."
+    ],
     "audio": "7130718aac34",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -85407,7 +85414,11 @@
   {
     "alt_ia": [
       "Lui insegna meglio di me.",
-      "Lui è più bravo di me ad insegnare."
+      "Lui è più bravo di me ad insegnare.",
+      "Lui è migliore di me a insegnare.",
+      "Lui è migliore di me nell'insegnare.",
+      "Lui è migliore di me per insegnare.",
+      "Lui è meglio di me a insegnare."
     ],
     "audio": "91c9d5d2e326",
     "author": "shoras",
@@ -87780,7 +87791,8 @@
   },
   {
     "alt_ia": [
-      "Spesso gioco a tennis dopo la scuola."
+      "Spesso gioco a tennis dopo la scuola.",
+      "Spesso io gioco a tennis dopo la scuola."
     ],
     "audio": "88bee9b6e290",
     "author": "Guybrush88",
@@ -90009,6 +90021,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "In realtà Susan è la sua sorellastra."
+    ],
     "audio": "c2edc3ba6881",
     "author": "Guybrush88",
     "cefr_estimate": "A2",

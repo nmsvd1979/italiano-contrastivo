@@ -1100,7 +1100,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "«Más alto que yo» se dice «più alto di me»: con una persona o un nombre, «que» es «di».",
+  "lead": "«Más alto que yo» se dice «più alto di me»: si comparas a uno con otro, «que» es «di».",
   "model": {
    "es": "Mi hermana es más alta que yo, pero lee menos que yo.",
    "it": "Mia sorella è più alta di me, ma legge meno di me."
@@ -1117,18 +1117,18 @@
     "Pisa è meno cara di Roma."
    ],
    [
-    "más simpático que el, que la (di + artículo)",
-    "più simpatico del, della",
-    "Luca è più simpatico del fratello."
+    "más ligero que el, que la (di + artículo)",
+    "più leggero del, della, dell'",
+    "L'olio è più leggero dell'acqua."
    ],
    [
     "más libros que revistas",
-    "più… che (entre dos cosas)",
+    "più… che (dos cantidades)",
     "Ho più libri che riviste."
    ],
    [
     "más fácil leer que escribir",
-    "più… che (entre dos acciones)",
+    "più… che (dos acciones)",
     "È più facile leggere che scrivere."
    ],
    [

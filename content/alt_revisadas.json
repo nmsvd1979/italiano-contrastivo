@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 16): 8 más («biancheria», «metti sopra», «se volete, torno qui»), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25: fuera las que ya no dicen lo mismo que el español, precisado en la ronda 17 (a él, ustedes). 2026-12-25 (ronda 17): 2 más para «El café está malo.» («non è buono», «è pessimo»), escritas por una IA, sin segundo revisor ni hablante nativo.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 16): 8 más («biancheria», «metti sopra», «se volete, torno qui»), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25: fuera las que ya no dicen lo mismo que el español, precisado en la ronda 17 (a él, ustedes). 2026-12-25 (ronda 17): 2 más para «El café está malo.» («non è buono», «è pessimo»), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 18): 10 más para 6 frases (el orden natural de «A veces corregir…» y «migliore di me a insegnare»), escritas por una IA, sin segundo revisor ni hablante nativo.",
  "a_001145d9": [
   "È un'ora che cerco Chiara.",
   "Sto cercando Chiara da un'ora.",
@@ -4965,7 +4965,8 @@
  ],
  "s_2352895": [
   "Qui si parla spagnolo.",
-  "Si parla spagnolo qui."
+  "Si parla spagnolo qui.",
+  "Qui si parla lo spagnolo."
  ],
  "s_2352896": [
   "Davanti a casa mia c'è un piccolo giardino.",
@@ -9600,7 +9601,8 @@
   "È più grande di Tom?"
  ],
  "s_4961522": [
-  "Spesso gioco a tennis dopo la scuola."
+  "Spesso gioco a tennis dopo la scuola.",
+  "Spesso io gioco a tennis dopo la scuola."
  ],
  "s_4973103": [
   "In generale, Tom ha ragione.",
@@ -9761,7 +9763,9 @@
   "Lei cerchi di nuotare!"
  ],
  "s_5184653": [
-  "Qui fa molto freddo a febbraio."
+  "Qui fa molto freddo a febbraio.",
+  "A febbraio qui fa molto freddo.",
+  "A febbraio fa molto freddo qui."
  ],
  "s_5190121": [
   "Ora sono abituato al dolore.",
@@ -14061,7 +14065,11 @@
  ],
  "s_425582": [
   "Lui insegna meglio di me.",
-  "Lui è più bravo di me ad insegnare."
+  "Lui è più bravo di me ad insegnare.",
+  "Lui è migliore di me a insegnare.",
+  "Lui è migliore di me nell'insegnare.",
+  "Lui è migliore di me per insegnare.",
+  "Lui è meglio di me a insegnare."
  ],
  "s_610182": [
   "Suo fratello ha più pazienza di lui."
@@ -18557,5 +18565,12 @@
  "s_569349": [
   "Il caffè non è buono.",
   "Il caffè è pessimo."
+ ],
+ "s_3542190": [
+  "A volte correggere è più difficile che scrivere.",
+  "Correggere è a volte più difficile che scrivere."
+ ],
+ "s_5634008": [
+  "In realtà Susan è la sua sorellastra."
  ]
 }
