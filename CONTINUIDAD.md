@@ -4,6 +4,14 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (102) — Contenido A1–A2 leído y corregido entero; maquetas del rediseño (sin publicar)
+**Plan:** `planes/2026-12-26-contenido-y-rediseno.md`. Commits locales b5ac452c a 64d16547; **nada subido**.
+**Hecho:** dos lectores IA por tramo leyeron todo A1 y A2 y se corrigió en bloque. La lección 33 se parte en dos (u129 y u130) y quien ya la completó conserva el avance (`SPLIT` en `web/src/state/store.ts`). Toda forma que una lección promete ahora se practica y se pregunta. Entran unas 230 frases. Los módulos suman 128 lecciones.
+**App:** la ayuda en pantalla ya no revela la respuesta (`help.ts`); «sono viaggiato» se corrige a «ho viaggiato».
+**Peso:** 16,55 MB de 17: el índice de audio ya no lleva huellas ni licencias (`web/vite.config.ts`).
+**Comprobado:** raíz 29, web 4.172, Python 2.006, tipos y compilación. Alumno simulado sin modo de prueba (`scripts/loop/alumno.py`): módulos 1 a 3 sin fallos, con una prueba reprobada, repaso y copia restaurada.
+**Pendiente:** terminar el recorrido hasta el examen A2; que el usuario elija el diseño A o B; permiso para publicar; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-26 (101) — Loop terminado: pasada única por todas las lecciones (publicado)
 **Publicado, con permiso del usuario:** rondas 18 a 23 (7dedc142) y esta pasada (e701d1e8). Comprobado en línea: el contenido es idéntico al compilado y las reglas nuevas están. El servicio de IA no cambió.
 **Hecho:** 13.738 respuestas contestadas por programa en las 127 lecciones, sin navegador y con un solo proceso. Detalle en `docs/loop/ronda-24.md`.
