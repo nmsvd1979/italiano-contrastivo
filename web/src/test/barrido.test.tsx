@@ -89,19 +89,22 @@ describe.skipIf(!process.env.BARRIDO_RESPUESTAS)("barrido · veredictos de la ap
     for (const u of units(pack)) { const a = asked(u, pack); for (const i of [...a.regla, ...a.practica, ...a.extra]) index.set(`${u.id}|${i.id}`, { item: i, prueba: false }); for (const i of a.prueba) index.set(`${u.id}|${i.id}`, { item: i, prueba: true }); }
     const input = JSON.parse(readFileSync(process.env.BARRIDO_RESPUESTAS!, "utf8")) as { k: string; r: string }[], out: unknown[] = [];
     const glosses = glossesOf(pack), tongue = tongueOf(pack);
+    let view: ReturnType<typeof render> | undefined, n = 0;
     for (const row of input) {
       const hit = index.get(row.k);
       if (!hit) { out.push({ ...row, app: "clave desconocida" }); continue; }
-      const { container, queryByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([hit.item])} theme={hit.prueba} overrideBudget={hit.prueba ? 1 : undefined} onFinish={() => undefined} /></RulesProvider>);
+      // Un solo montaje para todas: con uno por respuesta se rehacían los índices de la app cada vez.
+      const ui = <RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner key={n++} items={fromItems([hit.item])} theme={hit.prueba} overrideBudget={hit.prueba ? 1 : undefined} onFinish={() => undefined} /></RulesProvider>;
+      if (view) view.rerender(ui); else view = render(ui);
+      const { container, queryByText } = view;
       const box = container.querySelector("textarea, input[type=text], input:not([type])");
-      if (!box) { out.push({ ...row, app: "no es de escribir" }); cleanup(); continue; }
+      if (!box) { out.push({ ...row, app: "no es de escribir" }); continue; }
       fireEvent.change(box, { target: { value: row.r } });
       await act(async () => { const b = queryByText("Comprobar"); if (b) fireEvent.click(b); });
       const sheet = container.querySelector(".feedback");
       const head = sheet?.querySelector(".head")?.textContent?.replace(/^[✓✕≠]/, "")   /* sin «≠», todo lo «distinta» se contaba como «mal» desde la ronda 21 (docs/loop/ronda-23.md) */ ?? "", ok = sheet?.getAttribute("data-state") === "correct";
       const see = [...(sheet?.querySelectorAll(".fb-why p, .why, .note, .fb-why ~ .fb-more li") ?? [])].map((x) => x.textContent).join(" · ");
-      out.push({ ...row, cuenta_no: sheet?.getAttribute("data-unsure") === "true", app: !sheet ? "sin corrección" : ok && head.startsWith("¡Correcto") ? "correcto" : ok ? "cuenta" : head.startsWith("Tu versión") ? "distinta" : "mal", dice: see, boton: /Mi versión también/.test(sheet?.textContent ?? "") });
-      cleanup();
+      out.push({ ...row, cuenta_no: sheet?.getAttribute("data-unsure") === "true", app: !sheet ? (container.querySelector(".note.retry") ? "pide otra forma" : "sin corrección") : ok && head.startsWith("¡Correcto") ? "correcto" : ok ? "cuenta" : head.startsWith("Tu versión") ? "distinta" : "mal", dice: see || (container.querySelector(".note.retry")?.textContent ?? ""), boton: /Mi versión también/.test(sheet?.textContent ?? "") });
     }
     writeFileSync(process.env.BARRIDO_SALIDA!, JSON.stringify(out, null, 0));
     expect(out.length).toBe(input.length);
