@@ -81,7 +81,7 @@ def main() -> None:
         r = rec[sid]
         src = MP3 / f"{r['audio']}.mp3"
         if not src.exists():
-            req = urllib.request.Request(f"https://tatoeba.org/audio/download/{r['audio']}", headers={"User-Agent": "italiano-contrastivo (uso personal)"})
+            req = urllib.request.Request(f"https://tatoeba.org/audio/download/{r['audio']}", headers={"User-Agent": "Mozilla/5.0 (compatible; personal-script)"})
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = resp.read()
                 if resp.headers.get("Content-Type", "").split(";")[0] != "audio/mpeg":
