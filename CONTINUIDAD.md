@@ -4,15 +4,15 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
-## 2026-12-26 (101) — Loop terminado: pasada única por todas las lecciones (publicadas las rondas 18 a 23; esta, sin publicar)
-**Publicado:** rondas 18 a 23 (7dedc142), con permiso del usuario. Lo de esta entrada está solo en el Mac.
+## 2026-12-26 (101) — Loop terminado: pasada única por todas las lecciones (publicado)
+**Publicado, con permiso del usuario:** rondas 18 a 23 (7dedc142) y esta pasada (e701d1e8). Comprobado en línea: el contenido es idéntico al compilado y las reglas nuevas están. El servicio de IA no cambió.
 **Hecho:** 13.738 respuestas contestadas por programa en las 127 lecciones, sin navegador y con un solo proceso. Detalle en `docs/loop/ronda-24.md`.
 **Corrección:** la app aceptaba 2.149 de 4.409 respuestas correctas y ahora 4.243. Cualquier frase con «tu eri…» salía mal: corregido. Valen los dos géneros si el español no lo dice («sono arrivato / arrivata»). `web/src/state/frequentErrors.ts` (nuevo) nombra errores que no se explicaban.
 **Contenido:** unas 2.050 respuestas aceptadas más, propuestas por una IA y leídas por otras dos.
 **Decisiones:** no se acepta «sta» para ubicar un lugar («il bar sta di fronte al cinema»), porque es el calco que la app enseña a evitar.
 **Comprobado:** web 4.154, raíz 29, Python 1.970, 150.000 frases reales sin avisos injustos nuevos, 30 pantallas a 375 px en claro y oscuro.
 **Ojo:** la app sin conexión pesa 16,99 MB y el tope de A1 y A2 es 17. Más contenido en esos niveles exige aligerar antes.
-**Pendiente:** permiso para publicar; decidir si la lección 33 se parte en dos; menores en `docs/loop/menores-pendientes.md`; iPhone, audio y revisión de un nativo.
+**Pendiente:** decidir si la lección 33 se parte en dos; menores en `docs/loop/menores-pendientes.md`; iPhone, audio y revisión de un nativo.
 
 ## 2026-12-26 (100) — Loop: ronda 23 corregida, ronda 24 sin empezar (rondas 18 a 23 sin publicar)
 **Hecho:** ronda 23 (1 grave, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-23.md`. Todas las pantallas de práctica suman minutos de estudio.
