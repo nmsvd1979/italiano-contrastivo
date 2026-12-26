@@ -1,6 +1,6 @@
 # Plan: contenido A1–A2 de punta a punta y rediseño completo
 Estado: activo
-Última actualización: 2026-12-26 14:26
+Última actualización: 2026-12-26 14:41
 Objetivo: comprobar que A1 y A2 se pueden estudiar de cero al examen con contenido correcto, y rediseñar la app para que oriente, se lea bien y dé ganas de volver.
 Terminado cuando: las tareas 1 a 14 están «hecha», la 15 está publicada con permiso del usuario, y pasan `npm test`, `npm run typecheck` y `npm --prefix web run build`.
 Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-26).
@@ -10,6 +10,7 @@ Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-2
 - Motivación: avance visible, sin castigo. Sin racha que se pierda, puntos ni vidas.
 - La lección 33 (`u111`) se parte en dos, conservando el progreso guardado.
 - El diseño se elige sobre maquetas antes de construir. Nada se publica sin permiso: un push a `main` publica.
+- Sobre las maquetas A y B (2026-12-26): le gustan las ideas, pero se ven infantiles; las quiere más tranquilas y adultas.
 
 ## Reglas
 - Contenido: una pasada, una corrección en bloque y una comprobación. No se reabre un ciclo de rondas.
@@ -22,7 +23,7 @@ Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-2
 Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino → lección → ejercicio; barra Camino, Practicar y Progreso; cada módulo es un lugar de Italia con color y dibujo propios; el lugar cobra vida al avanzar; meta semanal que no se pierde; lectura grande y explicaciones en trozos cortos.
 
 ## Preguntas para el usuario
-- T7 · ¿Diseño A (La calle), B (El álbum) o una mezcla? · Define toda la construcción (tareas 8 a 14).
+- T7 · ¿Se aprueba «La calle al atardecer» (`fuente-2.html`)? · Define toda la construcción (tareas 8 a 14).
 
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
@@ -46,3 +47,4 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 ## Registro
 - 2026-12-26 11:34 · El usuario aprueba el plan. Se empieza por las tareas 1, 2 y 3. Commit de partida a1480cc5.
 - 2026-12-26 14:26 · Contenido corregido y guardado en commits locales (sin publicar). Tareas 2, 3, 4 y 6 hechas. Las maquetas esperan la elección del usuario; el recorrido completo sigue corriendo.
+- 2026-12-26 14:41 · El usuario pide un tono menos infantil. Tercera maqueta: la calle como fachadas al atardecer y las lecciones en lista. Espera su visto bueno.
