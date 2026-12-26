@@ -34,7 +34,7 @@ describe("reglas generales de un texto propio", () => {
 describe("las palabras de la regla se practican", () => {
   const cards = read("lesson_cards.json"), units = pack.course.units.map((u) => ({ ...u, card: cards[u.id] })), unit = (id: string) => units.find((u) => u.id === id)!;
   const asked = (items: { id?: string }[]) => items.map((i) => (i as { accepted_it?: string[] }).accepted_it?.[0] ?? "");
-  it.each([0, 1, 2])("«burro» y «torta» están en la prueba, intento %i", (k) => expect(asked(testItems(unit("u22"), pack, k))).toEqual(expect.arrayContaining(["il burro", "la torta"])));
+  it.each([0, 1, 2])("«burro» y «torta» están en la prueba, intento %i", (k) => { const all = asked(testItems(unit("u22"), pack, k)).join(" | "); expect(all).toMatch(/\bburro\b/i); expect(all).toMatch(/\btorta\b/i); });   // sueltas o dentro de una frase
   it("y abren la lista de «Prueba la regla», seguidas de una palabra por fila", () => expect(asked(ruleItems(unit("u22"))).slice(0, 3)).toEqual(["il burro", "la torta", "il latte"]));
   it("al pedir «la tasca» no se avisa que no es «tasca»", () => {
     const item = ruleItems(unit("u92")).find((i) => asked([i])[0] === "la tasca") as { source_es?: string };

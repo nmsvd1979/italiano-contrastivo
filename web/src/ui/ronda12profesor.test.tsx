@@ -41,7 +41,7 @@ describe("la prueba", () => {
     ["u43", "También Tom tiene hambre.", "Anche Tom è fame.", "avere"], ["u43", "Tienes miedo a la muerte.", "Sei paura della morte.", "avere"], ["u43", "Tom tiene tos.", "Tom è la tosse.", "avere"], ["u43", "Tengo un dolor en el pecho.", "Tengo un dolore nel petto.", "avere"],
     ["u52", "Yo ceno a las siete y cuarto.", "Io pranzo alle sette e un quarto.", "«pranzo» es «el almuerzo»"], ["u52", "la sartén", "la pentola", "«pentola» es «la olla»"], ["u123", "el tribunal", "il municipio", "«municipio» es"],
     ["u06", "Miren todos hacia el pizarrón.", "Guardate tutti a la lavagna.", "«alla»"], ["u126", "¡Yo quiero pizza!", "Io voglio di la pizza!", "«della»"],
-    ["u15", "No entiendo la noticia.", "Non capo la notizia.", "«capisco»"], ["u52", "¡La cena está lista!", "La cena è lista!", "«pronta»"], ["u98", "Deje de leer.", "Smetti di leggere.", "usted"], ["u98", "Piensen en mí.", "Pensate su di me.", "aquí va «a»"],
+    ["u15", "No entiendo la noticia.", "Non capo la notizia.", "«capisco»"], ["u98", "Deje de leer.", "Smetti di leggere.", "usted"], ["u98", "Piensen en mí.", "Pensate su di me.", "aquí va «a»"],
   ])("%s: no suma, y dice por qué (%s ← %s)", async (u, es, said, why) => {
     const r = await answer(u, es, said);
     expect(r.verdict).toBe("mal");
@@ -65,7 +65,7 @@ describe("la prueba", () => {
     expect(ownNotes("Faccio la cena alle otto.")).toEqual([]);
     expect(diagnose("Faccio cena alle sette e un quarto.", "Io ceno alle sette e un quarto.")[0]).toContain("«Cenar» tiene verbo propio");
   });
-  it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u43", "También Tom tiene hambre.", "Anche Tom ha la fame.", "sin artículo"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
+  it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u52", "¡La cena está lista!", "La cena è lista!", "«pronta»"], ["u43", "También Tom tiene hambre.", "Anche Tom ha la fame.", "sin artículo"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
     "%s: cuenta, y nombra el error del resto (%s ← %s)", async (u, es, said, why) => { const r = await answer(u, es, said); expect(r.verdict).toBe("cuenta"); expect(r.text).toContain(why); });
 });
 

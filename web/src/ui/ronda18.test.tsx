@@ -8,6 +8,7 @@ import { reserveParts } from "../content/load";
 import { typicalErrors } from "../state/typicalErrors";
 import { gradeWrite } from "../state/write";
 import { readPack } from "../test/realPack";
+import { DictationItem } from "./DictationItem";
 import { Reorder, type ReorderItem } from "./items/Reorder";
 import { PlacementScreen } from "./PlacementScreen";
 
@@ -50,4 +51,16 @@ describe("diseñador, I1: «Qué sabes y qué no» se retoma", () => {
     expect(document.body.textContent).toContain("Retomado donde lo dejaste"); expect(document.body.textContent).toContain("3 / 6"); view.unmount();
     open(); fireEvent.click(await screen.findByText("Empezar de nuevo")); expect(document.body.textContent).toContain("1 / 6");
   });
+});
+
+describe("profesor, I1: el dictado no perdona lo que enseña la lección", () => {
+  const s = pack.sentences.find((x) => x.it === "Noi vogliamo la libertà.")!, say = (value: string, taught?: { codes: string[]; words: string[] }) => {
+    const onAnswer = vi.fn(); render(<DictationItem sentence={s} onAnswer={onAnswer} taught={taught} />);
+    fireEvent.change(document.querySelector("textarea, input")!, { target: { value } }); fireEvent.click(screen.getByText("Comprobar"));
+    const text = document.body.textContent!; fireEvent.click(screen.getByText("Continuar")); return { text, ok: onAnswer.mock.calls[0][0] as boolean };
+  };
+  const taught = { codes: ["ERR_PRESENT_MODAL"], words: ["vogliamo"] };
+  it("«volliamo» no cuenta y se dice por qué", () => { const r = say("Noi volliamo la libertà.", taught); expect(r.ok).toBe(false); expect(r.text).toContain("es justo lo que enseña esta lección"); });
+  it("otra palabra con una letra mal sigue contando", () => expect(say("Noi vogliamo la livertà.", taught).ok).toBe(true));
+  it("fuera de una lección se perdona como antes", () => expect(say("Noi volliamo la libertà.").ok).toBe(true));
 });

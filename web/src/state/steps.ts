@@ -40,6 +40,9 @@ const targetOf = (items: Item[] | undefined): string | undefined => {
   const gap = items?.find((x) => x.type === "cloze") as { answers?: string[] } | undefined;
   return gap?.answers?.[0];
 };
+/** Lo que la lección enseña dentro de una frase: la palabra que se pregunta y, en vocabulario, las de su lista. Para corregir los dictados. */
+export const taughtIn = (unit: Unit, pack: ContentPack) => (s: PackSentence): { codes: string[]; words: string[] } =>
+  ({ codes: unit.codes, words: [targetOf(unitItems(unit, pack, [s.id]).get(s.id)) ?? pack.testTargets?.[`${unit.codes[0]}|${s.id}`], ...(isVocab(unit) ? unit.words!.map((w) => w.form) : [])].filter((w): w is string => !!w) });
 /** Mínimo de ejercicios de una tanda de práctica aunque haya que repetir oración (unidades con muy pocas frases). */
 export const PRACTICE_MIN = 10;
 /** Clave para reconocer oraciones casi iguales: sin el pronombre sujeto inicial, sin mayúsculas ni puntuación. */
@@ -192,7 +195,28 @@ function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
   // «Arrabbiato» suelta y «arrabbiata» en una frase es preguntar dos veces lo mismo, si quedan otras (docs/loop/ronda-15-profesor.md, menor 12).
   const root = (s: string) => s.toLowerCase().replace(/[aeio]$/, ""), roots = new Set([...used].map(root)), apart = free.filter((w) => !roots.has(root(w.form))), left = apart.length >= TEST_WORDS ? apart : free;
   const key = ruleWords(unit).lead.filter((w) => left.includes(w)), always = rotate(key, tries * 2).slice(0, 2), rest = left.filter((w) => !always.includes(w));
-  return [...always, ...rotate(rest, tries * (TEST_WORDS - always.length)).slice(0, TEST_WORDS - always.length)].map((w) => wordItem(unit, w));
+  // Cada versión avanza de a una tanda por su lista: antes saltaba de a dos y la mitad de las palabras no se preguntaba nunca.
+  const n = TEST_WORDS - always.length, from = Math.floor(tries / 2) * n + (tries % 2) * Math.max(n, Math.ceil(rest.length / 2));
+  return [...always, ...rotate(rest, from).slice(0, n)].map((w) => wordItem(unit, w));
+}
+/** De quién habla un verbo, por su final. Solo reparte las frases de la prueba: no juzga nada. */
+const personish = (w: string): string => (/(?:no|bbero)$/.test(w) ? "loro" : /mo$/.test(w) ? "noi" : /(?:[aei]te|este)$/.test(w) ? "voi" : /(?:i|sti)$/.test(w) && !/rei$/.test(w) ? "tu" : /(?:[aeèà]|bbe)$/.test(w) ? "lui" : "io");
+/**
+ * Las `n` frases más variadas, respetando el orden dado cuando empatan: la segunda versión de la prueba eran ocho «voglio» o ocho «bisogno», y no medía la
+ * lección (docs/loop/ronda-18-profesor.md, I3). Cuenta la forma preguntada, luego la persona y la raíz. De `old` (ya vistas) entra la mitad como mucho, si alcanza.
+ */
+export function varied(ids: string[], formOf: (id: string) => string, n: number, old: ReadonlySet<string> = new Set()): string[] {
+  const out: string[] = [], seen = new Map<string, number>(), left = [...new Set(ids)], keys = (id: string) => { const f = formOf(id).toLowerCase(), w = f.split(" ").at(-1)!; return [["f:" + f, 4], ["p:" + personish(w), 1], ["r:" + f.slice(0, 2), 1]] as const; };
+  const fresh = left.filter((id) => !old.has(id)).length, maxOld = Math.max(Math.floor(n / 2), n - fresh);
+  while (out.length < n && left.length) {
+    const usedOld = out.filter((id) => old.has(id)).length, can = usedOld >= maxOld ? left.filter((id) => !old.has(id)) : left;
+    if (!can.length) break;
+    const cost = (id: string) => keys(id).reduce((s, [k, w]) => s + (seen.get(k) ?? 0) * w, old.has(id) ? 0.5 : 0);
+    const best = can.reduce((a, b) => (cost(b) < cost(a) ? b : a));
+    out.push(best); left.splice(left.indexOf(best), 1);
+    for (const [k] of keys(best)) seen.set(k, (seen.get(k) ?? 0) + 1);
+  }
+  return out;
 }
 /**
  * Prueba de la unidad: escribir en italiano frases que no están en la práctica, desde el español. Sin opciones: no se puede acertar adivinando.
@@ -205,11 +229,13 @@ export function testItems(unit: Unit, pack: ContentPack, tries = 0): Item[] {
   let ids = unit.parts.prueba;
   if (tries % 2 === 1) {
     const practised = new Set([...practiceItems(unit, pack), ...practiceItems(unit, pack, {}, undefined, 2)].map((x) => (x as { sentence_id?: string }).sentence_id));
-    const spare = unit.parts.practica.filter((id) => !practised.has(id) && !unit.parts.descubre.includes(id)).slice(-ids.length);
-    // Si la práctica usó todas, hasta la mitad vuelve de las que solo se eligieron, completaron u ordenaron: con las mismas ocho se aprobaba de memoria (docs/loop/ronda-12-principiante.md, menor 2).
+    const spare = unit.parts.practica.filter((id) => !practised.has(id) && !unit.parts.descubre.includes(id)).reverse();
+    // Si la práctica usó casi todas, hasta la mitad vuelve de las que solo se eligieron, completaron u ordenaron: con las mismas ocho se aprobaba de memoria (docs/loop/ronda-12-principiante.md, menor 2).
     const written = new Set([...practiceItems(unit, pack), ...practiceItems(unit, pack, {}, undefined, 2)].filter((x) => x.type === "translate_es_it").map((x) => (x as { sentence_id?: string }).sentence_id));
-    const again = unit.parts.practica.filter((id) => !spare.includes(id) && !written.has(id) && !unit.parts.descubre.includes(id) && !ids.includes(id)).slice(0, Math.max(0, Math.floor(ids.length / 2) - spare.length));
-    ids = [...spare, ...again, ...[...ids].reverse()].slice(0, ids.length);
+    const again = unit.parts.practica.filter((id) => !spare.includes(id) && !written.has(id) && !unit.parts.descubre.includes(id) && !ids.includes(id));
+    const all = [...spare, ...again, ...[...ids].reverse()], of = unitItems(unit, pack, all), first = (id: string) => idx.get(id)?.it.split(/[\s']/)[0] ?? "";
+    const form = (id: string) => targetOf(of.get(id)) ?? pack.testTargets?.[`${unit.codes[0]}|${id}`], known = all.filter(form);
+    ids = varied(known.length >= ids.length * 2 ? known : all, (id) => form(id) ?? first(id), ids.length, new Set([...again, ...ids]));
   }
   const own = unitItems(unit, pack, ids);
   const sentences = ids.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id)) ?? pack.testTargets?.[`${unit.codes[0]}|${x.id}`]));

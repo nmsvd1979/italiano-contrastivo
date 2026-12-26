@@ -1,4 +1,4 @@
-import { adjOf, conjugate, inflect, nounOf, verbForms } from "./lexicon";
+import { adjOf, conjugate, inflect, isVerbForm, nounOf, onlyVerb, verbForms } from "./lexicon";
 /**
  * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
  * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
@@ -48,6 +48,9 @@ const withArticle = (consonant: string, vowel: string): string[][] => FEMININE.m
 const MONEY: string[][] = [["i", "il"], ["dei", "del"], ["ai", "al"], ["nei", "nel"], ["sui", "sul"], ["dai", "dal"], ["quei", "quel"], ["molti", "molto"], ["tanti", "tanto"], ["troppi", "troppo"], ["pochi", "poco"]].map(([p, s]) => [`${p} soldi`, `${s} denaro`]);
 const QUANTITY_BEFORE = /(?:^|\s)(?:molt|tant|poc|poch|tropp|quant|abbastanz)[oaie]\s+$/iu;
 const PLURAL_VERB = /^\s+(?:non\s+)?(?:sono|erano|hanno|possono|servono|bastano|mancano|vanno|vengono|fanno)(?!\p{L})/iu;
+/** Con el verbo detrás no se cambia uno por otro: de «Il denaro è importante» salía «I soldi è importante», y se daba por correcta (docs/loop/ronda-18-profesor.md, G1). */
+const NEXT_WORD = /^\s+(?:non\s+)?(?:(?:mi|ti|si|ci|vi|gli|le)\s+)?(\p{L}+)/iu;
+const VERB_AFTER = (after: string): boolean => { const w = NEXT_WORD.exec(after)?.[1].toLowerCase() ?? ""; return PLURAL_VERB.test(after) || /^(?:era|sarà|serve|basta|manca)$/.test(w) || onlyVerb(w) || (isVerbForm(w) && !nounOf(w) && !adjOf(w)); };
 
 const LANGS: [string, string][] = [["italiano", "l'italiano"], ["inglese", "l'inglese"], ["spagnolo", "lo spagnolo"], ["francese", "il francese"], ["tedesco", "il tedesco"], ["portoghese", "il portoghese"], ["russo", "il russo"], ["cinese", "il cinese"], ["giapponese", "il giapponese"], ["arabo", "l'arabo"], ["esperanto", "l'esperanto"], ["latino", "il latino"], ["greco", "il greco"], ["coreano", "il coreano"]];
 const LIVE: [string, string][] = [["vivo", "abito"], ["vivi", "abiti"], ["vive", "abita"], ["viviamo", "abitiamo"], ["vivete", "abitate"], ["vivono", "abitano"], ["vivere", "abitare"], ["vivevo", "abitavo"], ["vivevi", "abitavi"], ["viveva", "abitava"], ["vivevamo", "abitavamo"], ["vivevate", "abitavate"], ["vivevano", "abitavano"]];
@@ -113,8 +116,8 @@ const RULES: Rule[] = [
   { es: /\bfoto\b|\bfotografía\b/i, sets: [["foto", "fotografia"]] },
   { es: /\btele(visión)?\b/i, sets: [["televisione", "tv"]] },
   { es: /\bllamada\b/i, sets: [["chiamata", "telefonata"]] },
-  { es: /\bdinero\b/i, sets: [["soldi", "denaro"]], when: (c) => !ARTICLE_BEFORE.test(c.before) && !(QUANTITY_BEFORE.test(c.before) && !/abbastanza\s+$/i.test(c.before)) && !PLURAL_VERB.test(c.after) && !/\bne\b/i.test(c.after) },
-  { es: /\bdinero\b/i, sets: MONEY, when: (c) => !PLURAL_VERB.test(c.after) },
+  { es: /\bdinero\b/i, sets: [["soldi", "denaro"]], when: (c) => !ARTICLE_BEFORE.test(c.before) && !(QUANTITY_BEFORE.test(c.before) && !/abbastanza\s+$/i.test(c.before)) && !VERB_AFTER(c.after) && !/\bne\b/i.test(c.after) },
+  { es: /\bdinero\b/i, sets: MONEY, when: (c) => !VERB_AFTER(c.after) },
   // «Fare la doccia», «una doccia», «farmi la doccia» dicen lo mismo, y la lección enseña la primera (docs/loop/ronda-16-profesor.md, I1).
   { es: /\bduch/i, sets: [["la doccia", "una doccia"]], when: (c) => /(?<!\p{L})(?:f[ao]\p{L}*)\s+$/iu.test(c.before) },
   ...([["me", "mi", "farmi", "faccio"], ["te", "ti", "farti", "fai"], ["se", "si", "farsi", "fa"], ["nos", "ci", "farci", "facciamo"], ["se", "si", "farsi", "fanno"]] as const).map(([es, clitic, inf, form]) => ({ es: new RegExp(`\\b(?:${es} (?:\\p{L}+ )?duch|duchar${es}\\b)`, "iu"), sets: [["fare", inf], [form, `${clitic} ${form}`]], when: (c: { before: string; after: string }) => /^\s+(?:la|una) doccia(?!\p{L})/iu.test(c.after) && !/(?<!\p{L})(?:mi|ti|si|ci|vi)\s+(?:\p{L}+\s+)*$/iu.test(c.before) })),

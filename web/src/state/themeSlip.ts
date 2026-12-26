@@ -1,6 +1,6 @@
 import { detectErrors, fitArticle, genderOf } from "../writing/detect";
 import { isDeterminer } from "./diagnose";
-import { wordsOf } from "./equivalents";
+import { distance, wordsOf } from "./equivalents";
 import { nounOf } from "./lexicon";
 import { ownPatterns } from "./ownPatterns";
 import type { VerbsDoc } from "./verbs";
@@ -49,4 +49,24 @@ export function themeSlip(said: string, right: string, accepted: readonly string
     // Lo toca, o solo hay en medio artículos y posesivos.
     return places.some(([a, b]) => (s.start < b && a < s.end) || wordsOf(s.end <= a ? text.slice(s.end, a) : text.slice(b, s.start)).every(inNoun));
   });
+}
+
+/** Las letras que enseña cada lección de ortografía. */
+const LETTERS: [code: string, letters: RegExp][] = [
+  ["ERR_GN_Z_SPELLING", /gn|z+/g], ["ERR_C_G_PALATAL", /[cg]h?(?=[eiè])/g], ["ERR_SC_PALATAL", /sch?(?=[eiè])/g], ["ERR_GLI_PALATAL", /gli/g],
+  ["ERR_CONSONANTE_DOPPIA", /([bcdfglmnpqrstvz])\1/g], ["ERR_ACCENT_TRANSFER", /([bcdfglmnpqrstvz])\1|[àèéìòù]$/g],
+];
+/**
+ * «Spacio» en la lección de la z, «fredo» en la de las dobles, «lecioni» en un dictado: la palabra pedida puede estar bien, pero lo mal escrito es lo que
+ * se enseña, esté en la palabra que esté. Se aprobaba «Acentos y dobles» fallando dobles (docs/loop/ronda-18-profesor.md, I1 e I2). Devuelve [escrita, buena].
+ */
+export function spellingSlip(said: string, right: string, codes: readonly string[] = []): [string, string] | undefined {
+  const rule = LETTERS.filter(([c]) => codes.includes(c)).map(([, r]) => r);
+  if (!rule.length) return undefined;
+  const mine = wordsOf(said), good = wordsOf(right), left = mine.filter((w) => !good.includes(w)), of = (w: string, r: RegExp) => [...w.matchAll(r)].map((m) => m[0]).join(" ");
+  for (const g of good) {
+    const m = mine.includes(g) ? undefined : left.find((w) => w.length > 2 && distance(fold(w), fold(g)) <= (g.length > 4 ? 2 : 1));
+    if (m && rule.some((r) => of(m, r) !== of(g, r))) return [m, g];
+  }
+  return undefined;
 }

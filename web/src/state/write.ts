@@ -310,9 +310,11 @@ export function missesRow(answer: string, right: string, rows: readonly (readonl
   return false;
 }
 
+/** La ayuda no puede traer la palabra que se evalúa: «ho bisogno di = necesito» daba copiada la «gn» de la lección (docs/loop/ronda-18-profesor.md, I3). */
+const helpFor = (s: PackSentence, target?: string) => (s.new_words ?? []).filter(([w]) => !target || !` ${clean(w)} `.includes(` ${clean(target)} `));
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
 export const writeItemOf = (s: PackSentence, code?: string, target?: string): WriteItem =>
-  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: fitsHint(s.es, [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}), ...(target ? { target } : {}) }) as WriteItem;
+  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: fitsHint(s.es, [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(helpFor(s, target).length ? { new_words: helpFor(s, target) } : {}), ...(target ? { target } : {}) }) as WriteItem;
 
 /**
  * «Corrige el error»: se ve la frase con el error típico del hispanohablante y hay que escribirla bien. Es el mismo ejercicio de escribir
@@ -386,6 +388,13 @@ const formalOrder = (es: string, it: string): boolean => {
   if (verb === "spegni" /* el diccionario la da como de un «spegnare» que no se usa */ || hits.some((h) => h.tense === "p" && h.person === 1 && !/are$/.test(h.inf))) return false;
   return hits.some((h) => h.tense === "s" && h.person <= 2) && !hits.some((h) => h.tense === "p" && h.person === 2) && /[ea](?:me|se|nos|lo|la|le)?$/.test(said) && !/s$/.test(said);
 };
+/**
+ * «Haría mejor en volver»: «haría» es yo, él o usted, y solo valía «farei» (docs/loop/ronda-18-profesor.md, I5). Si nada en la frase lo aclara (un «yo», un «me»,
+ * otro verbo en primera persona) y todas las respuestas van con «io», se dice.
+ */
+const EITHER_YO = /(?<!\p{L})(?:(?!(?:había|todavía|mediodía|día|tía|policía|compañía|energía|alegría|fotografía|\p{L}+[td]ería|\p{L}*librería|cafetería|panadería|lavandería|estaba bien)(?!\p{L}))\p{L}+(?:ría|aba|ía)|era|fuera|hubiera)(?!\p{L})/iu;
+const SAYS_WHO = /(?<!\p{L})(?:yo|él|ella|usted|me|mí|mi|mis|conmigo|nos|nosotr[oa]s|(?!(?:así|aquí|allí|ahí|sí|mí|café|té|qué|porqué|también|bebé)(?!\p{L}))\p{L}+[éí]|tuve|dije|hice|puse|pude|quise|vine|estuve|supe|traje|he|sé|soy|estoy|voy|doy|\p{L}+zco|tengo|hago|pongo|salgo|vengo|digo)(?!\p{L})/iu;
+const onlyIo = (es: string, it: readonly string[]): boolean => EITHER_YO.test(es) && !SAYS_WHO.test(es) && it.length > 0 && it.every((x) => /(?<!\p{L})(?:\p{L}+(?:rei|avo|evo|ivo)|ero)(?!\p{L})/iu.test(x) && !/(?<!\p{L})(?:nuovo|bravo|vivo|scrivo|arrivo|bevo|devo|privo|motivo|positivo)(?!\p{L})/iu.test(x));
 export function personHint(es: string, it: readonly string[]): string {
   if (/\bustedes\b/i.test(es)) return it.some((x) => usesVoi(x) || /(?<!\p{L})(?:voi|vi|vostr[oaie]|\p{L}+(?:ate|ete|ite|rvi))(?!\p{L})/iu.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";
   if (/\(usted\)/i.test(es)) return "";   // la frase ya lo aclara
@@ -400,5 +409,5 @@ export function personHint(es: string, it: readonly string[]): string {
   if (!/(?<!\p{L})(?:ell[oa]s|vosotr[oa]s)(?!\p{L})/iu.test(es) && it.some((x) => /^(?:non )?loro (?!due|tre)/i.test(x)) && !it.some(usesVoi)) return "(ellos = loro)";
   const bare = es.replace(/\([^)]*\)/g, "");
   if (/(?<!\p{L})sus?(?!\p{L})/iu.test(bare) && !/(?<!\p{L})(?:él|ell[oa]s?)(?!\p{L})/iu.test(es) && it.some((x) => /(?<!\p{L})(?:su[oae]|suoi)(?!\p{L})/iu.test(x)) && !it.some((x) => /(?<!\p{L})loro(?!\p{L})/iu.test(x))) return "(su = de una sola persona)";
-  return "";
+  return onlyIo(bare, it) ? "(yo = io)" : "";
 }

@@ -106,6 +106,12 @@ export function adjOf(w: string): { g?: Gender; n?: Num; kind: "A" | "P" } | und
 }
 export const isVerbForm = (w: string): boolean => tagsOf(w).some((x) => /^[pifcs]\d$/.test(x));
 /** ¿Es un infinitivo, solo o con el pronombre pegado? «Mare» y «cellulare» terminan igual y no lo son. */
+/** Presentes irregulares: el diccionario los conoce como palabras, pero sin su persona. */
+const IRREGULAR = /^(?:è|ho|hai|ha|abbiamo|avete|hanno|sto|stai|sta|stiamo|state|stanno|faccio|fai|fa|facciamo|fate|fanno|voglio|vuoi|vuole|vogliamo|volete|vogliono|posso|puoi|può|possiamo|potete|possono|devo|devi|deve|dobbiamo|dovete|devono|so|sai|sa|sappiamo|sapete|sanno|dico|dici|dice|diciamo|dite|dicono|do|dai|dà|diamo|bevo|bevi|beve|beviamo|bevete|bevono|vado|vai|va|andiamo|andate|vanno|vengo|vieni|viene|veniamo|venite|vengono|tengo|tieni|tiene|teniamo|tenete|tengono|esco|esci|esce|usciamo|uscite|escono|scelgo|scegli|sceglie|scelgono|traduco|traduci|traduce|traducono|rimango|rimani|rimane|rimangono|avevo|avevi|aveva|avevano|facevo|facevi|faceva|facevano)$/;
+/** «Io» de verbos corrientes que no son también una cosa. El diccionario no sabe que «controllo», «disegno» o «guadagno» lo son: lista cerrada. */
+const ONLY_IO = /^(?:vedo|conosco|prendo|compro|mangio|leggo|guardo|scrivo|trovo|chiamo|metto|sento|chiedo|perdo|aiuto|ascolto|apro|chiudo|vendo|preparo|pulisco|finisco|capisco|preferisco|pago|cucino|ricordo|dimentico|aspetti|mangi|guardi|prendi|vedi|compri|leggi|conosci|scrivi|trovi|vede|prende|conosce|compra|mangia|guarda|legge|scrive|trova|vedono|prendono|comprano|mangiano|guardano|leggono|conoscono|capiscono|scrivono|trovano)$/;
+/** ¿Solo puede ser un verbo conjugado? «Studio», «aspetto» y «uso» también son cosas: no. */
+export const onlyVerb = (w: string): boolean => (IRREGULAR.test(w) || ONLY_IO.test(w) || (isVerbForm(w) && /(?:iamo|isco|isci|isce|iscono)$/.test(w) && !/^(?:richiamo|chiamo)$/.test(w))) && !nounOf(w) && !adjOf(w);
 export function isInfinitive(w: string): boolean {
   if (tagsOf(w).includes("n") || /^(?:ri)?(?:essere|avere|fare|dire|stare|dare|andare|bere|sapere|potere|dovere|volere|venire|tenere|piacere|uscire)$/.test(w)) return true;
   if (/^[MFA]/.test(tagsOf(w)[0] ?? "")) return false;

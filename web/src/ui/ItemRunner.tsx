@@ -7,7 +7,7 @@ import type { Item } from "../generated/item";
 import { clearRun, loadRun, loadRunFrozen, saveRun, signature, type RunSnapshot } from "../state/runState";
 import { kindOf } from "../state/steps";
 import { type Kind, recordSample } from "../state/timing";
-import { DictationItem } from "./DictationItem";
+import { DictationItem, type Taught } from "./DictationItem";
 import { ItemView } from "./items/ItemView";
 import { asListenCloze } from "../state/listenCloze";
 import { SpeakItem } from "./SpeakItem";
@@ -17,11 +17,11 @@ import { Feedback } from "./kit/Feedback";
 import { useTrackAttempt } from "./kit/AttemptsContext";
 import { RunProvider } from "./kit/RunContext";
 
-export type RunItem = { id: string; kind: Kind; item?: Item; dictation?: PackSentence; shadow?: PackSentence; match?: MatchSet };
+export type RunItem = { id: string; kind: Kind; item?: Item; dictation?: PackSentence; /** Dictado de una lección: lo que enseña y va en la frase. */ taught?: Taught; shadow?: PackSentence; match?: MatchSet };
 export const fromItems = (items: Item[]): RunItem[] => items.map((item) => ({ id: item.id, kind: kindOf(item), item }));
-export const fromVoice = (v: { kind: "dictation" | "shadow"; sentence: PackSentence }[]): RunItem[] =>
-  v.map((x) => (x.kind === "dictation" ? { id: `dict_${x.sentence.id}`, kind: "dictation" as const, dictation: x.sentence } : { id: `shadow_${x.sentence.id}`, kind: "shadow" as const, shadow: x.sentence }));
-export const fromDictations = (s: PackSentence[]): RunItem[] => s.map((dictation) => ({ id: `dict_${dictation.id}`, kind: "dictation", dictation }));
+export const fromVoice = (v: { kind: "dictation" | "shadow"; sentence: PackSentence }[], taught?: (s: PackSentence) => Taught): RunItem[] =>
+  v.map((x) => (x.kind === "dictation" ? { id: `dict_${x.sentence.id}`, kind: "dictation" as const, dictation: x.sentence, ...(taught ? { taught: taught(x.sentence) } : {}) } : { id: `shadow_${x.sentence.id}`, kind: "shadow" as const, shadow: x.sentence }));
+export const fromDictations = (s: PackSentence[], taught?: (s: PackSentence) => Taught): RunItem[] => s.map((dictation) => ({ id: `dict_${dictation.id}`, kind: "dictation", dictation, ...(taught ? { taught: taught(dictation) } : {}) }));
 
 export type RunResult = { correct: number; total: number; answers: boolean[]; /** El error reconocido en cada fallo (código de su lección), si la app lo sabe. */ codes?: (string | null)[]; /** Respuestas que la app no supo juzgar («Tu versión es distinta»): en las pruebas no cuentan. */ unsure?: boolean[] };
 
@@ -110,7 +110,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
       {current.match
         ? <MatchItem key={`${idx}-${pos}`} set={current.match} onAnswer={answer} />
         : current.dictation
-        ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
+        ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} taught={current.taught} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
           : <div key={`${idx}-${pos}`} inert={gaveUp === pos}><ItemView item={asListenCloze(current.item!, idx, !!requeueWrong)} exam={overrideBudget === 0} onAnswer={answer} /></div>}

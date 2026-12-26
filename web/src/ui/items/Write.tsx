@@ -11,7 +11,7 @@ import { diagnose, isCertain, isFormError, lessonError, sharesContent } from "..
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
-import { themeSlip } from "../../state/themeSlip";
+import { spellingSlip, themeSlip } from "../../state/themeSlip";
 import { capitalNote, taughtError } from "../../state/typicalErrors";
 import { closest, distance, usualIn } from "../../state/equivalents";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
@@ -118,9 +118,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     if (looksSimilar(said, right) && sharesMore(said, right)) return diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Verbo: la respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
     // No se parece, pero es una frase hecha solo de palabras italianas: puede ser otra manera de decirlo. Si no comparte ni una palabra con
     // contenido, habla de otra cosa («Mentre dormivo, è suonato il telefono» por «La encontré…»; docs/loop/ronda-13-principiante.md, menor 9).
-    if (!sharesContent(said, [right, ...item.accepted_it])) return false;
-    const words = said.match(/\p{L}+/gu) ?? [];
-    return words.length >= 3 && enough(said, right) && !!diag.tongue && words.every((w) => /^\p{Lu}/u.test(w) || diag.tongue!(w) === "it");
+    // «Potrei sbagliarmi» trae la forma pedida: basta con dos palabras para no afirmar que está mal (docs/loop/ronda-18-profesor.md, I6).
+    const words = said.match(/\p{L}+/gu) ?? [], shown = words.length > 1 && hasTarget(said, item.target);
+    if (!shown && !sharesContent(said, [right, ...item.accepted_it])) return false;
+    return (shown || (words.length >= 3 && enough(said, right))) && !!diag.tongue && words.every((w) => /^\p{Lu}/u.test(w) || diag.tongue!(w) === "it");
   };
   /** Lo que escribiste no es italiano: la IA no puede darlo por bueno, ni ahora ni por haberlo aprobado antes. */
   const malformed = (said: string) => detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isFormError);
@@ -138,7 +139,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
   /** La forma de la lección en la versión con la que se te compara («Gli piace» si no escribiste «Le piace»). */
   const formIn = (best: string) => targetIn(best, item.accepted_it[0], item.target);
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
+  const themeOk = !!run.theme && !fix && !spellingSlip(value, graded?.best ?? "", item.target_error_codes) && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const graded_ = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !vetoed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
   /**

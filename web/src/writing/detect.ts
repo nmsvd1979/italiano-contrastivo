@@ -4,7 +4,7 @@
  * con listas cerradas; lo que no encaja en un patrón seguro NO se marca (preferimos no decir nada a marcar italiano correcto).
  * Cada aviso trae una sugerencia que deja la frase corregida al reemplazar el tramo; "" solo cuando hay que borrar (la «a» personal).
  */
-import { inflect, isItalian, nounOf } from "../state/lexicon";
+import { inflect, isItalian, nounOf, onlyVerb } from "../state/lexicon";
 import explanations from "./explanations.json";
 
 export type WritingError = {
@@ -307,6 +307,10 @@ const A2_RULES: Rule[] = [
       if (/^(?:\p{Lu}{2,}|sms|mms|mp3)$/u.test(m[2])) return [];   // «un SMS», «un MP3»: las siglas se leen letra a letra («esse…»)
       const [s] = span(m, 1);
       const e = span(m, 2)[0];
+      // «Il stiamo studiando»: delante de un verbo no hay artículo. Se explicaba con «lo studente», y esa regla lleva a «il mangiamo» (docs/loop/ronda-18-profesor.md, G2).
+      if (a === "il" && onlyVerb(w)) {
+        const el = /^h|^(?:abbiamo|avete)$/.test(w); return [{ start: s, end: e, suggestion: cap(el ? "l'" : "lo ", m[1]), message: `Delante de un verbo no va artículo: aquí «lo» es el pronombre («lo hago», «lo veo»), y en italiano es «${el ? "l'" : "lo"}», nunca «il».` }];
+      }
       // Primero el género y el número de la cosa: «un sciarpa» es una sciarpa, no «uno» (docs/loop/ronda-14.md, G).
       if ((impura || vowel) && (g === "f" || (a === "il" && n === "p"))) {
         const one = a === "un" && n === "p" ? inflect(w, "Fs") : undefined, right = a === "un" ? (vowel ? "un'" : "una ") : `${fitArticle(a, w)} `.replace("' ", "'");

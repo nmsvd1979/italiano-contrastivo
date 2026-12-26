@@ -2,6 +2,7 @@ import { byEar, joinSpelling } from "../state/equivalents";
 import { Icon } from "./kit/Icon";
 import { useState } from "react";
 import { participleNote } from "../state/diagnose";
+import { spellingSlip } from "../state/themeSlip";
 import { useDiagnoseCtx } from "./kit/RulesContext";
 import { useRun } from "./kit/RunContext";
 import { useSay } from "../audio/AudioContext";
@@ -46,6 +47,19 @@ export function judgeDictation(typed: string, target: string, exists?: (w: strin
   return "wrong";
 }
 
+/** Lo que la lección enseña y va en esta frase: ahí una letra mal no es un descuido. */
+export type Taught = { codes: string[]; words: string[] };
+/**
+ * «Volliamo», «lecioni», «perche» en la lección que enseña justo eso: la app decía «¡Correcto!… casi», contaba acierto y no repetía la frase
+ * (docs/loop/ronda-18-profesor.md, I1). Devuelve [escrita, buena]. En las demás palabras se sigue perdonando una letra.
+ */
+export function lessonSlip(typed: string, target: string, taught?: Taught): [string, string] | undefined {
+  if (!taught) return undefined;
+  const a = clean(typed).split(" "), b = clean(target).split(" "), words = taught.words.flatMap((w) => clean(w).split(" ")).filter((w) => w.length > 2);
+  const at = a.length === b.length ? b.findIndex((w, i) => w !== a[i] && byEar(w) !== byEar(a[i]) && words.includes(w)) : -1;
+  return at >= 0 ? [a[at], b[at]] : spellingSlip(clean(typed), clean(target), taught.codes);
+}
+
 const NOTE: Record<DictationVerdict, string> = {
   exact: "", accent: "Correcto, pero revisa las tildes.", near: "Casi: revisa una letra.", wrong: "No coincide con lo que se dijo.",
 };
@@ -73,7 +87,7 @@ export function partialBlanks(it: string): { parts: string[]; blanks: number[] }
 const bare = (w: string) => w.replace(/^[^\p{L}']+|[^\p{L}']+$/gu, "");
 
 /** Dictado parcial: la frase escrita con una de cada tres palabras en blanco (diagnóstico 2026-12-17, tarea 3.8). Puente hacia el completo. */
-function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswer: (correct: boolean) => void }) {
+function PartialDictation({ sentence, taught, onAnswer }: { sentence: PackSentence; taught?: Taught; onAnswer: (correct: boolean) => void }) {
   const { play } = useSay(sentence.it);
   const { parts, blanks } = partialBlanks(sentence.it);
   const [vals, setVals] = useState<string[]>(blanks.map(() => ""));
@@ -82,7 +96,7 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
   const [missed, setMissed] = useState<string[] | null>(null);
   const run = useRun();
   const check = () => {
-    const each = blanks.map((i, k) => judgeDictation(vals[k], bare(parts[i])));
+    const each = blanks.map((i, k): DictationVerdict => (lessonSlip(vals[k], bare(parts[i]), taught) ? "wrong" : judgeDictation(vals[k], bare(parts[i]))));
     if (run.retry && !missed && each.includes("wrong")) { run.onCheck?.(false); setMissed(vals.filter((_, k) => each[k] === "wrong").map((v) => v.trim())); return; }
     setVerdict(each.every((v) => v === "exact") ? "exact" : each.every((v) => v === "exact" || v === "accent") ? "accent" : "wrong");
   };
@@ -118,18 +132,19 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
   );
 }
 
-export function DictationItem({ sentence, onAnswer, partial = false }: { sentence: PackSentence; onAnswer: (correct: boolean) => void; partial?: boolean }) {
-  if (partial && partialBlanks(sentence.it).blanks.length > 0) return <PartialDictation sentence={sentence} onAnswer={onAnswer} />;
-  return <FullDictation sentence={sentence} onAnswer={onAnswer} />;
+export function DictationItem({ sentence, onAnswer, partial = false, taught }: { sentence: PackSentence; onAnswer: (correct: boolean) => void; partial?: boolean; taught?: Taught }) {
+  if (partial && partialBlanks(sentence.it).blanks.length > 0) return <PartialDictation sentence={sentence} taught={taught} onAnswer={onAnswer} />;
+  return <FullDictation sentence={sentence} taught={taught} onAnswer={onAnswer} />;
 }
 
-function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswer: (correct: boolean) => void }) {
+function FullDictation({ sentence, taught, onAnswer }: { sentence: PackSentence; taught?: Taught; onAnswer: (correct: boolean) => void }) {
   const { play } = useSay(sentence.it);
   const [value, setValue] = useState("");
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
   const { gloss } = useDiagnoseCtx();
+  const slip = verdict === "wrong" && judgeDictation(value, sentence.it, (w) => !!gloss?.(w)) !== "wrong" ? lessonSlip(value, sentence.it, taught) : undefined;
   const odd = verdict === "near" ? oddWord(strip(clean(value)), strip(clean(sentence.it))) : undefined;
-  const note = verdict === null ? "" : [odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : verdict === "accent" ? accentNote(value, sentence.it) : NOTE[verdict], verdict !== "wrong" ? earNote(value, sentence.it) : ""].filter(Boolean).join(" ");
+  const note = verdict === null ? "" : [slip ? `«${slip[1][0].toUpperCase() + slip[1].slice(1)}» es justo lo que enseña esta lección: por eso no cuenta como acierto.` : odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : verdict === "accent" ? accentNote(value, sentence.it) : NOTE[verdict], verdict !== "wrong" ? earNote(value, sentence.it) : ""].filter(Boolean).join(" ");
   return (
     <section className="item">
       <div className="ask">
@@ -143,7 +158,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
         onChange={(e) => setValue(e.target.value)} />
       {verdict === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it, (w) => !!gloss?.(w)))}>Comprobar</button>
+          <button type="button" className="primary block" disabled={!value.trim()} onClick={() => { const v = judgeDictation(value, sentence.it, (w) => !!gloss?.(w)); setVerdict(v !== "exact" && lessonSlip(value, sentence.it, taught) ? "wrong" : v); }}>Comprobar</button>
         </div>
       ) : (
         <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={note ? <p><small>{note}</small></p> : undefined} onContinue={() => onAnswer(verdict !== "wrong")} />
