@@ -143,7 +143,7 @@
     "ERR_AUX_ESSERE": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 53
     },
     "ERR_AVVERBI_MENTE": {
       "capsule": true,
@@ -153,7 +153,7 @@
     "ERR_AVVERBI_PASSATO": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 64
     },
     "ERR_BISOGNA": {
       "capsule": true,
@@ -173,7 +173,7 @@
     "ERR_CHIAMARSI": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 51
     },
     "ERR_CLITICO_MI_TI": {
       "capsule": true,
@@ -238,7 +238,7 @@
     "ERR_DATE_ORARI": {
       "capsule": true,
       "reason": null,
-      "usable": 80
+      "usable": 86
     },
     "ERR_DOVERE_PASSATO": {
       "capsule": true,
@@ -248,7 +248,7 @@
     "ERR_ESSERE_STARE": {
       "capsule": true,
       "reason": null,
-      "usable": 39
+      "usable": 43
     },
     "ERR_FUTURO_RADICE": {
       "capsule": true,
@@ -313,7 +313,7 @@
     "ERR_MANCARE": {
       "capsule": true,
       "reason": null,
-      "usable": 52
+      "usable": 57
     },
     "ERR_OPINIONE": {
       "capsule": true,
@@ -323,7 +323,7 @@
     "ERR_ORA_ES": {
       "capsule": true,
       "reason": null,
-      "usable": 33
+      "usable": 41
     },
     "ERR_PARTICIPIO_ES": {
       "capsule": true,
@@ -458,7 +458,7 @@
     "ERR_RELATIVO_CHE": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 54
     },
     "ERR_RIFLESSIVO_PRONOME": {
       "capsule": true,
@@ -468,7 +468,7 @@
     "ERR_SAPERE_CONOSCERE": {
       "capsule": true,
       "reason": null,
-      "usable": 95
+      "usable": 101
     },
     "ERR_SC_PALATAL": {
       "capsule": true,
@@ -483,7 +483,7 @@
     "ERR_SI_IMPERSONALE": {
       "capsule": true,
       "reason": null,
-      "usable": 52
+      "usable": 55
     },
     "ERR_SPAZIO_PREP": {
       "capsule": true,
@@ -493,7 +493,7 @@
     "ERR_STARE_GERUNDIO": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 52
     },
     "ERR_STARE_PER": {
       "capsule": true,
@@ -508,12 +508,12 @@
     "ERR_SUBORDINATE": {
       "capsule": true,
       "reason": null,
-      "usable": 64
+      "usable": 68
     },
     "ERR_TEMPO_FA_DA": {
       "capsule": true,
       "reason": null,
-      "usable": 62
+      "usable": 73
     },
     "ERR_TENERE_AVERE": {
       "capsule": true,
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 4115,
-    "A2": 3006,
+    "A1": 4146,
+    "A2": 3061,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7300,
+    "llm-audit": 7386,
     "me": 24
   },
-  "sentences_used": 6711,
+  "sentences_used": 6797,
   "translation_kind": {
-    "direct": 2608,
-    "llm": 4103
+    "direct": 2627,
+    "llm": 4170
   }
 }

@@ -291,6 +291,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CHIAMARSI"
+    ],
+    "es": "¿Tú también te llamas Anna?",
+    "es_author": "IA (Claude)",
+    "id": "a_1ed26e5e",
+    "it": "Anche tu ti chiami Anna?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CHIAMARSI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Chao, Anna. ¡Hasta mañana!",
@@ -1655,6 +1677,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CHIAMARSI"
+    ],
+    "es": "¿Te llamas Marco?",
+    "es_author": "IA (Claude)",
+    "id": "a_e4256afc",
+    "it": "Ti chiami Marco?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CHIAMARSI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_RIFLESSIVO_PRONOME"
     ],
     "es": "Nosotros nos levantamos a las ocho.",
@@ -2777,6 +2821,31 @@
     "source_id": "10154084",
     "tag_rules": {
       "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "¿Qué están cocinando ustedes?",
+    "es_author": "IA (Claude)",
+    "id": "s_1015487",
+    "it": "Cosa state cucinando?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1015487",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
     },
     "translation_kind": "llm"
   },
@@ -11415,6 +11484,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "¿Qué estás comiendo?",
+    "es_author": "IA (Claude)",
+    "id": "s_1228093",
+    "it": "Cosa stai mangiando?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1228093",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_IMPIEGO"
     ],
     "es": "No hay clientes.",
@@ -11980,6 +12073,28 @@
     "source_id": "1246289",
     "tag_rules": {
       "ERR_GN_Z_SPELLING": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "Estamos comiendo manzanas.",
+    "es_author": "Shishir",
+    "es_source_id": "693774",
+    "id": "s_1246423",
+    "it": "Stiamo mangiando mele.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1246423",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
     },
     "translation_kind": "direct"
   },
@@ -13247,6 +13362,28 @@
     "source_id": "12656242",
     "tag_rules": {
       "ERR_ORA_ES": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "glossboss",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "Es la una menos cuarto.",
+    "es_author": "glossboss",
+    "es_source_id": "12656268",
+    "id": "s_12656259",
+    "it": "È l'una meno un quarto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12656259",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
     },
     "translation_kind": "direct"
   },
@@ -21569,6 +21706,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¿Estás bien?",
+    "es_author": "IA (Claude)",
+    "id": "s_1535407",
+    "it": "Stai bene?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1535407",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_FAMILIA"
     ],
     "es": "Tom tiene tres hermanos.",
@@ -21859,6 +22020,31 @@
     "source_id": "1543232",
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "Son las once menos diez.",
+    "es_author": "IA (Claude)",
+    "id": "s_1543468",
+    "it": "Sono le undici meno dieci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1543468",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
     },
     "translation_kind": "llm"
   },
@@ -23279,6 +23465,31 @@
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "¿Qué hora es?",
+    "es_author": "IA (Claude)",
+    "id": "s_1649934",
+    "it": "Che ora è?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1649934",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -29363,6 +29574,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Están bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_2191600",
+    "it": "Stanno bene.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2191600",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_ESSERE_STARE",
       "ERR_PRESENT_IRREGULAR"
     ],
@@ -31762,6 +31998,28 @@
       "ERR_PRESENT_ARE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "No estoy bien.",
+    "es_author": "Shishir",
+    "es_source_id": "1353201",
+    "id": "s_2455949",
+    "it": "Non sto bene.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2455949",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -36479,6 +36737,31 @@
     "source_id": "2706958",
     "tag_rules": {
       "ERR_PREP_PLACE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_CHIAMARSI"
+    ],
+    "es": "¿Cómo se llaman ustedes?",
+    "es_author": "IA (Claude)",
+    "id": "s_2707021",
+    "it": "Come vi chiamate?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2707021",
+    "tag_rules": {
+      "ERR_CHIAMARSI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -42018,6 +42301,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "Están cocinando.",
+    "es_author": "Seael",
+    "es_source_id": "3791178",
+    "id": "s_3125532",
+    "it": "Stanno cucinando.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3125532",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_GLI_PALATAL"
     ],
     "es": "Ella está usando un suéter de lana.",
@@ -45163,6 +45468,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "Estamos yendo a casa.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3712941",
+    "id": "s_3377206",
+    "it": "Stiamo andando a casa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3377206",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TEMPO"
     ],
     "es": "Me caso con ella en junio.",
@@ -45735,6 +46062,30 @@
       "ERR_VOC_NATURA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "grantortino",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_CHIAMARSI"
+    ],
+    "es": "Me llamo Andrea.",
+    "es_author": "Shishir",
+    "es_source_id": "503211",
+    "id": "s_342133",
+    "it": "Mi chiamo Andrea.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "342133",
+    "tag_rules": {
+      "ERR_CHIAMARSI": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -49067,6 +49418,30 @@
     "source_id": "3589968",
     "tag_rules": {
       "ERR_RIFLESSIVO_PRONOME": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "¿Sabes qué hora es?",
+    "es_author": "IA (Claude)",
+    "id": "s_3590209",
+    "it": "Sai che ore sono?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3590209",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
     },
     "translation_kind": "llm"
   },
@@ -56950,6 +57325,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy bien, gracias.",
+    "es_author": "Shishir",
+    "es_source_id": "493008",
+    "id": "s_382281",
+    "it": "Sto bene, grazie.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "382281",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CARATTERE"
     ],
     "es": "Soy un chico tímido.",
@@ -59734,6 +60133,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Fueron a Chicago en auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_399241",
+    "it": "Sono andati a Chicago in macchina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "399241",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -60276,6 +60699,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "ver",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Fui al restaurante chino.",
+    "es_author": "IA (Claude)",
+    "id": "s_403880",
+    "it": "Sono andata al ristorante cinese.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "403880",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -60739,6 +61185,29 @@
     "source": "tatoeba",
     "source_id": "410242",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Volví a casa en tren.",
+    "es_author": "IA (Claude)",
+    "id": "s_410254",
+    "it": "Sono tornato a casa in treno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "410254",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
     "translation_kind": "llm"
   },
   {
@@ -67414,6 +67883,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "¿Qué hora es en Boston?",
+    "es_author": "IA (Claude)",
+    "id": "s_4702830",
+    "it": "Che ore sono a Boston?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4702830",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_MODAL"
     ],
     "es": "No queremos esta.",
@@ -70809,6 +71302,28 @@
   },
   {
     "author": "Pharamp",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Fui al cine con mi hermano.",
+    "es_author": "Shishir",
+    "es_source_id": "521313",
+    "id": "s_521345",
+    "it": "Sono andato al cinema con mio fratello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "521345",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
@@ -72682,6 +73197,30 @@
       "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "Son las nueve menos diez.",
+    "es_author": "IA (Claude)",
+    "id": "s_5393591",
+    "it": "Sono le nove meno dieci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5393591",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -78082,6 +78621,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Vine con mis amigos.",
+    "es_author": "Shishir",
+    "es_source_id": "1157498",
+    "id": "s_621060",
+    "it": "Sono venuto con i miei amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "621060",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -78623,6 +79184,30 @@
       "ERR_VOC_FAMILIA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Fui al zoológico.",
+    "es_author": "hayastan",
+    "es_source_id": "947097",
+    "id": "s_632259",
+    "it": "Sono andato allo zoo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "632259",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -79500,6 +80085,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "Es la una.",
+    "es_author": "IA (Claude)",
+    "id": "s_653792",
+    "it": "È l'una.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "653792",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PIACERE_ACCORDO",
       "ERR_VOC_CIBO"
     ],
@@ -79520,6 +80129,54 @@
       "ERR_VOC_CIBO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Nací en Kioto.",
+    "es_author": "IA (Claude)",
+    "id": "s_653820",
+    "it": "Sono nato a Kyoto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "653820",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ORA_ES"
+    ],
+    "es": "Son las nueve menos cinco.",
+    "es_author": "IA (Claude)",
+    "id": "s_6546861",
+    "it": "Sono le nove meno cinque.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6546861",
+    "tag_rules": {
+      "ERR_ORA_ES": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -89536,6 +90193,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "riccioberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AUX_ESSERE"
+    ],
+    "es": "Llegué a Tokio ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_876789",
+    "it": "Sono arrivato a Tokyo ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "876789",
+    "tag_rules": {
+      "ERR_AUX_ESSERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -90866,6 +91547,31 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "¿Qué están haciendo ustedes?",
+    "es_author": "IA (Claude)",
+    "id": "s_908382",
+    "it": "Cosa state facendo?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "908382",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -91589,6 +92295,31 @@
     "source": "tatoeba",
     "source_id": "946701",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "¿Estás buscando trabajo?",
+    "es_author": "IA (Claude)",
+    "id": "s_946738",
+    "it": "Stai cercando un lavoro?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "946738",
+    "tag_rules": {
+      "ERR_STARE_GERUNDIO": "loop"
+    },
     "translation_kind": "llm"
   },
   {

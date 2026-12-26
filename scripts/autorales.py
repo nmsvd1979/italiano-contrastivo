@@ -1209,7 +1209,7 @@ EJEMPLOS_PALABRAS = {
     "cucchiaino": ("Mi serve un cucchiaino per il caffè.", "Necesito una cucharita para el café."),
     "porzione": ("La porzione è molto grande.", "La porción es muy grande."),
     "ingrediente": ("Manca un ingrediente.", "Falta un ingrediente."),
-    "maglia": ("Fa freddo: metto una maglia.", "Hace frío: me pongo un suéter."),
+    "maglia": ("Fa freddo: metto una maglia.", "Hace frío: me pongo un suéter fino."),
     "sciarpa": ("Questa sciarpa è di lana.", "Esta bufanda es de lana."),
     "taglia": ("Che taglia porta?", "¿Qué talla usa usted?"),
     "saldi": ("I saldi cominciano a gennaio.", "Las rebajas empiezan en enero."),

@@ -344,7 +344,7 @@ topics:
     - "cosa|-|-|qué"
   ERR_VOC_ABITI:
     - "camicia|f|s|la camisa"
-    - "maglia|f|s|la camiseta de punto"
+    - "maglia|f|s|el suéter fino, la camiseta de punto"
     - "giacca|f|s|la chaqueta"
     - "cappotto|m|s|el abrigo"
     - "pantaloni|m|p|los pantalones"
@@ -358,7 +358,7 @@ topics:
     - "sciarpa|f|s|la bufanda"
     - "guanto|m|s|el guante"
     - "guanti|m|p|los guantes"
-    - "maglione|m|s|el suéter"
+    - "maglione|m|s|el suéter grueso"
     - "cravatta|f|s|la corbata"
     - "occhiali|m|p|los lentes"
     - "orologio|m|s|el reloj"
@@ -591,7 +591,7 @@ topics:
     - "difficile|-|s|difícil"
     - "facile|-|s|fácil"
   ERR_VOC_DENARO:
-    - "euro|m|-|el euro"
+    - "euro|m|s|el euro"
     - "soldi|m|p|el dinero"
     - "prezzo|m|s|el precio"
     - "moneta|f|s|la moneda"

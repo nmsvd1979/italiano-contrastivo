@@ -287,6 +287,62 @@
    "wrong": "ore",
    "kind": "morphological",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "È l'una.",
+   "correct": "È l'una",
+   "wrong": "Sono le una",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È l'una meno un quarto.",
+   "correct": "meno un",
+   "wrong": "meno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono le undici meno dieci.",
+   "correct": "meno",
+   "wrong": "menos",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono le nove meno cinque.",
+   "correct": "meno",
+   "wrong": "menos",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono le nove meno dieci.",
+   "correct": "meno",
+   "wrong": "menos",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Che ora è?",
+   "correct": "ora",
+   "wrong": "ore",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Che ore sono a Boston?",
+   "correct": "ore",
+   "wrong": "ora",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sai che ore sono?",
+   "correct": "ore",
+   "wrong": "ora",
+   "kind": "morphological",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_AVVERBI_PASSATO": [
@@ -359,6 +415,118 @@
    "wrong": "anchora",
    "kind": "morphological",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Il treno è già partito.",
+   "correct": "è già",
+   "wrong": "è più",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Hai già mangiato?",
+   "correct": "già",
+   "wrong": "gia",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho già fatto i compiti.",
+   "correct": "Ho già",
+   "wrong": "Ho più",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho già fatto colazione.",
+   "correct": "Ho già",
+   "wrong": "Ho più",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "È già uscito.",
+   "correct": "È già",
+   "wrong": "È più",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "L'autobus non è ancora arrivato.",
+   "correct": "non è ancora",
+   "wrong": "non ancora è",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non ho ancora fatto colazione.",
+   "correct": "Non ho ancora",
+   "wrong": "Non ancora ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non hai ancora deciso?",
+   "correct": "Non hai ancora",
+   "wrong": "Non ancora hai",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non ha ancora scritto la lettera.",
+   "correct": "Non ha ancora",
+   "wrong": "Non ancora ha",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho appena lavato la macchina.",
+   "correct": "Ho appena",
+   "wrong": "Appena ho",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il treno è appena partito.",
+   "correct": "è appena",
+   "wrong": "appena è",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È appena arrivato.",
+   "correct": "È appena",
+   "wrong": "Appena è",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Hai mai visto un panda?",
+   "correct": "Hai mai",
+   "wrong": "Mai hai",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sei mai stato in Francia?",
+   "correct": "Sei mai",
+   "wrong": "Mai sei",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non sono mai stato in Spagna.",
+   "correct": "Non sono mai",
+   "wrong": "Non mai sono",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non è mai successo.",
+   "correct": "Non è mai",
+   "wrong": "Non mai è",
+   "kind": "morphological",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_CE_IMPERFETTO": [
@@ -524,6 +692,83 @@
    "wrong": "scorsa",
    "kind": "morphological",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Faccio il maestro da due anni.",
+   "correct": "da due anni",
+   "wrong": "fa due anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È in Giappone da tre anni.",
+   "correct": "da tre anni",
+   "wrong": "fa tre anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono qui da lunedì.",
+   "correct": "da lunedì",
+   "wrong": "fa lunedì",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sto aspettando da due ore.",
+   "correct": "da due ore",
+   "wrong": "fa due ore",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Abitano qui da dieci anni.",
+   "correct": "da dieci anni",
+   "wrong": "fa dieci anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Parto tra un'ora.",
+   "correct": "tra un'ora",
+   "wrong": "dentro di un'ora",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Parto tra dieci minuti.",
+   "correct": "tra dieci minuti",
+   "wrong": "dentro di dieci minuti",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lui ha visitato Kyoto l'anno scorso.",
+   "correct": "scorso",
+   "wrong": "fa",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Quanti libri hai letto l'anno scorso?",
+   "correct": "scorso",
+   "wrong": "fa",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho studiato per un'ora.",
+   "correct": "per",
+   "wrong": "da",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vado in Egitto per due mesi.",
+   "correct": "per",
+   "wrong": "durante",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_PARTICIPLE_AGREEMENT_CLITIC": [
@@ -591,6 +836,34 @@
    "wrong": "chi",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Il ragazzo che amo non mi ama.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho un amico che vive a Londra.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Questo è il disco che ho comprato ieri.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "C'è una donna che ti vuole vedere.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_DATE_ORARI": [
@@ -635,6 +908,48 @@
    "wrong": "da nove",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Il corso di tedesco inizia il cinque ottobre.",
+   "correct": "il cinque ottobre",
+   "wrong": "il cinque de ottobre",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il mio compleanno è il venti luglio.",
+   "correct": "il venti luglio",
+   "wrong": "il venti de luglio",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lavoriamo dalle nove alle cinque.",
+   "correct": "dalle nove",
+   "wrong": "da nove",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Io studio dalle otto alle undici.",
+   "correct": "dalle otto",
+   "wrong": "da otto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mia figlia è nata nel 2015.",
+   "correct": "nel",
+   "wrong": "in",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Abbiamo comprato la casa nel 2018.",
+   "correct": "nel",
+   "wrong": "in",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_SI_IMPERSONALE": [
@@ -675,6 +990,27 @@
   },
   {
    "it": "Come si dice in russo?",
+   "correct": "si",
+   "wrong": "se",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sulla Terra si parlano molte lingue.",
+   "correct": "si parlano",
+   "wrong": "si parla",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Quante lingue si parlano sulla Terra?",
+   "correct": "si parlano",
+   "wrong": "si parla",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Come si dice in coreano?",
    "correct": "si",
    "wrong": "se",
    "kind": "l1_calque",
@@ -997,6 +1333,34 @@
    "wrong": "per che",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "So perché siete qui.",
+   "correct": "perché",
+   "wrong": "per che",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sai perché il cielo è blu?",
+   "correct": "perché",
+   "wrong": "per che",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sai perché?",
+   "correct": "perché",
+   "wrong": "per che",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono venuto qui per studiare.",
+   "correct": "per",
+   "wrong": "para",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_ESSERE_STARE": [
@@ -1024,6 +1388,34 @@
   {
    "it": "Sto bene.",
    "correct": "Sto",
+   "wrong": "Sono",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sto bene, grazie.",
+   "correct": "Sto",
+   "wrong": "Sono",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non sto bene.",
+   "correct": "sto",
+   "wrong": "sono",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stai bene?",
+   "correct": "Stai",
+   "wrong": "Sei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stanno bene.",
+   "correct": "Stanno",
    "wrong": "Sono",
    "kind": "l1_calque",
    "audit2": "otra-ia"
@@ -1085,6 +1477,41 @@
    "it": "Anche voi mi mancate!",
    "correct": "mancate",
    "wrong": "manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi manchi tanto.",
+   "correct": "Mi manchi",
+   "wrong": "Ti manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci manchi.",
+   "correct": "Ci manchi",
+   "wrong": "Ti manchiamo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi mancate.",
+   "correct": "Mi mancate",
+   "wrong": "Vi manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi manchi, non ti vedo da una settimana.",
+   "correct": "Mi manchi",
+   "wrong": "Ti manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ti manco un po'?",
+   "correct": "Ti manco",
+   "wrong": "Mi manchi",
    "kind": "morphological",
    "audit2": "otra-ia"
   }
@@ -1231,6 +1658,48 @@
    "wrong": "saputo",
    "kind": "different_word",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Conosco molto bene tuo fratello.",
+   "correct": "Conosco",
+   "wrong": "So",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Conosco tuo padre.",
+   "correct": "Conosco",
+   "wrong": "So",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Conosco questo signore.",
+   "correct": "Conosco",
+   "wrong": "So",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Conoscete questa signora?",
+   "correct": "Conoscete",
+   "wrong": "Sapete",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Come hai conosciuto i miei genitori?",
+   "correct": "conosciuto",
+   "wrong": "saputo",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho conosciuto una ragazza americana.",
+   "correct": "conosciuto",
+   "wrong": "saputo",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
   }
  ],
  "ERR_PARTITIVO": [
@@ -3063,6 +3532,41 @@
    "wrong": "Noi chiamiamo",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Come ti chiami?",
+   "correct": "ti",
+   "wrong": "te",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come vi chiamate?",
+   "correct": "vi",
+   "wrong": "si",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi chiamo Andrea.",
+   "correct": "Mi",
+   "wrong": "Me",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ti chiami Marco?",
+   "correct": "Ti",
+   "wrong": "Te",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Anche tu ti chiami Anna?",
+   "correct": "ti",
+   "wrong": "te",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_CLITIC_NE": [
@@ -3754,6 +4258,115 @@
    "wrong": "jubilarmi",
    "kind": "l1_calque",
    "audit2": "misma-ia"
+  }
+ ],
+ "ERR_AUX_ESSERE": [
+  {
+   "it": "Sono andato allo zoo.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono andato al cinema con mio fratello.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono andata al ristorante cinese.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono tornato a casa in treno.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono venuto con i miei amici.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono nato a Kyoto.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono arrivato a Tokyo ieri.",
+   "correct": "Sono",
+   "wrong": "Ho",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono andati a Chicago in macchina.",
+   "correct": "Sono",
+   "wrong": "Hanno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_STARE_GERUNDIO": [
+  {
+   "it": "Stanno cucinando.",
+   "correct": "Stanno",
+   "wrong": "Sono",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stiamo mangiando mele.",
+   "correct": "Stiamo",
+   "wrong": "Siamo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stiamo andando a casa.",
+   "correct": "Stiamo",
+   "wrong": "Siamo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Cosa state facendo?",
+   "correct": "state",
+   "wrong": "siete",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Cosa state cucinando?",
+   "correct": "state",
+   "wrong": "siete",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stai cercando un lavoro?",
+   "correct": "Stai",
+   "wrong": "Sei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Cosa stai mangiando?",
+   "correct": "stai",
+   "wrong": "sei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ]
 }

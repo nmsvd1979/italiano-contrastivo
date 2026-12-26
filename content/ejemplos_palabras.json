@@ -1,5 +1,5 @@
 {
- "_nota": "Frase de ejemplo de las palabras que ninguna oración de la ruta traía (ronda 12 del loop). «tatoeba»: elegidas entre pares directos italiano–español de Tatoeba (CC BY 2.0 FR), con autor e id. «publicadas»: oraciones que la app ya publica. Las que faltan las escribió la IA: EJEMPLOS_PALABRAS en scripts/autorales.py. Las une scripts/tarjetas_palabras.py.",
+ "_nota": "Frase de ejemplo de las palabras que ninguna oración de la ruta traía (ronda 12 del loop). «tatoeba»: elegidas entre pares directos italiano–español de Tatoeba (CC BY 2.0 FR), con autor e id («forza» viene de un par vía inglés, comprobado: es el mismo refrán). «publicadas»: oraciones que la app ya publica. Las que faltan las escribió la IA: EJEMPLOS_PALABRAS en scripts/autorales.py. Las une scripts/tarjetas_palabras.py.",
  "publicadas": {
   "complimenti": "Complimenti, Marco!",
   "allora": "Allora conosci Silvia?",
@@ -1052,6 +1052,13 @@
    "id": 1020391,
    "author": "riccioberto",
    "es_author": "arashi_29"
+  },
+  "forza": {
+   "id": 693223,
+   "it": "L'unione fa la forza.",
+   "es": "La unión hace la fuerza.",
+   "author": "Pharamp",
+   "es_author": "Shishir"
   }
  }
 }

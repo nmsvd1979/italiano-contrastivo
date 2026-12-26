@@ -160,7 +160,7 @@ VALIDAS = [
     ("ERR_REFLEXIVE_AUX", "Mi sono dovuto alzare presto."),     # modal + reflexivo: dos formas válidas
     ("ERR_TEMPO_FA_DA", "Ho studiato per due anni."),           # per + pasado cerrado
     ("ERR_TEMPO_FA_DA", "Che cosa fa tuo padre?"),
-    ("ERR_MANCARE", "Ci manchi."),                                      # sin artículo detrás no se sabe el número
+    ("ERR_MANCARE", "Vi mancate."),                                     # sin artículo detrás no se sabe el número
     ("ERR_MANCARE", "Manca il pane."),                                  # «faltar» concuerda igual en español: no es el calco
     ("ERR_COLLOCATION_CALQUE", "Presta attenzione."),
     ("ERR_COLLOCATION_CALQUE", "Ho fatto una passeggiata e mi sono reso conto dell'ora."),   # dos patrones: ambiguo

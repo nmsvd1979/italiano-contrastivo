@@ -86,7 +86,7 @@ def shown_in_practice(unit: dict, kept: set[str]) -> list[str]:
 
 
 def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, extra: dict[str, str] | None = None, missing: list | None = None, entries: dict[str, set[str]] | None = None,
-          options: dict[str, list[str]] | None = None, by_sentence: dict[str, dict] | None = None, expressions: dict[str, str] | None = None) -> dict[str, list[list]]:
+          options: dict[str, list[str]] | None = None, by_sentence: dict[str, dict] | None = None, expressions: dict[str, str] | None = None, tenses: list[dict] | None = None) -> dict[str, list[list]]:
     extra, options, by_sentence, expressions = extra or {}, options or {}, by_sentence or {}, expressions or {}
     by_id = {s["id"]: s for s in sentences}
     used = [i for u in course["units"] for part in u["parts"].values() for i in part]
@@ -118,11 +118,21 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
             return gloss
         return next((g for w in (word, form) for g in options.get(w, []) if fits(g, es)), gloss)
 
-    def finish(sid: str, new: list[list], level: str, asked: bool) -> list[list]:
+    place = {u["id"]: k for k, u in enumerate(ordered_units(course))}
+
+    def early_tenses(unit: dict, sid: str, aim: set[str]) -> list[list]:
+        """Formas de un tiempo verbal que la ruta enseña más adelante («ho comprato» en la lección de la ropa: docs/loop/ronda-20-principiante.md, I3)."""
+        text = by_id[sid]["it"].replace("’", "'")
+        return [[form, g] for t in tenses or [] if t["hasta"] is None or place[unit["id"]] < place.get(t["hasta"], 0) for form, g in t["formas"].items()
+                if not aim & set(form.split()) and re.search(rf"(?<![^\W\d_]){re.escape(form)}(?![^\W\d_])", text, re.I)]
+
+    def finish(sid: str, new: list[list], level: str, asked: bool, early: list[list]) -> list[list]:
         """Expresiones y glosas escritas para esa frase; quitan las palabras sueltas que ya explican."""
         lemmas = {t.text.lower(): t.lemma_.lower() for t in docs[sid]}
         own = [[e, g] for e, g in expressions.items() if asked and e not in by_sentence.get(sid, {}) and level.startswith("A1") and re.search(rf"(?<![^\W\d_]){re.escape(e)}(?![^\W\d_])", by_id[sid]["it"].replace("’", "'"), re.I)]
         own = [[e, g] for e, g in own if not any(e != x and e in x for x, _ in own)] + [[w, g] for w, g in by_sentence.get(sid, {}).items()]
+        taken = {w for e, _ in own for w in e.lower().split()}
+        own = [x for x in early if not taken & set(x[0].split())] + own
         covered = {x for e, _ in own for w in re.findall(r"[^\W\d_]+", e.lower()) for x in (w, lemmas.get(w, w))}
         names = {t.text.lower(): t.text for prev, t in zip(list(docs[sid]), list(docs[sid])[1:]) if t.text[:1].isupper() and prev.text not in {".", "?", "!", "…", ":", '"', "«", "“"}}   # «Marocco», no «marocco»: la ayuda también enseña a escribirlo
         return [[names.get(w, w), g] for w, g in own if g] + [[names.get(w, w), g] for w, g in new if w not in covered and g != "nombre propio"]
@@ -200,7 +210,7 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                             continue
                         listed.add(form)
                         new.append([form, fitted(form, form, gloss, sid)])
-                out[sid] = finish(sid, new, u["level"], writes)[:MAX_PER_SENTENCE]
+                out[sid] = finish(sid, new, u["level"], writes, early_tenses(u, sid, aim | target(u, sid)) if writes else [])[:MAX_PER_SENTENCE]
         known = practised | {k for sid in parts.get("prueba", []) for k in keys(sid)}
         met |= {k for sid in parts.get("prueba", []) for k in every(sid)}
     # «maria = María»: un nombre propio no necesita ayuda (docs/loop/ronda-17-principiante.md, menor 13).
@@ -253,7 +263,7 @@ def main() -> None:
     entries = {uid: texts.get(m.get("entry_reading"), set()).union(*(groups.get(g, set()) for g in m.get("phrase_groups", []))) for m in course["modules"] for uid in m["units"]}
     help_file = json.loads(GLOSSES_FILE.read_text(encoding="utf8"))
     out = build(course, sentences, load_glosses(), get_nlp(), {k: v for k, v in help_file.items() if not k.startswith("_")}, missing, entries,
-                gloss_options(), help_file.get("_por_frase"), help_file.get("_expresiones"))
+                gloss_options(), help_file.get("_por_frase"), help_file.get("_expresiones"), help_file.get("_tiempos"))
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf8")
     if "--medir" in sys.argv:
         for level in ("A1", "A2"):

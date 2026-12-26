@@ -4517,6 +4517,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DATE_ORARI"
+    ],
+    "es": "Compramos la casa en 2018.",
+    "es_author": "IA (Claude)",
+    "id": "a_9c0c5adb",
+    "it": "Abbiamo comprato la casa nel 2018.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_DATE_ORARI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes fruta? Sí, tengo mucha.",
@@ -4642,6 +4664,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_COLLOCATION_CALQUE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DATE_ORARI"
+    ],
+    "es": "Mi hija nació en 2015.",
+    "es_author": "IA (Claude)",
+    "id": "a_a66a0e9b",
+    "it": "Mia figlia è nata nel 2015.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_DATE_ORARI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -5106,6 +5150,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_FALSI_CITTA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "¿Me extrañas un poco?",
+    "es_author": "IA (Claude)",
+    "id": "a_b8755cb0",
+    "it": "Ti manco un po'?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_MANCARE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -7448,6 +7514,31 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Los extraño a ustedes.",
+    "es_author": "IA (Claude)",
+    "id": "s_1017022",
+    "it": "Mi mancate.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1017022",
+    "tag_rules": {
+      "ERR_MANCARE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -7675,6 +7766,30 @@
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DATE_ORARI"
+    ],
+    "es": "Trabajamos de nueve a cinco.",
+    "es_author": "IA (Claude)",
+    "id": "s_1021342",
+    "it": "Lavoriamo dalle nove alle cinque.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1021342",
+    "tag_rules": {
+      "ERR_DATE_ORARI": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -8273,6 +8388,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Acaba de llegar.",
+    "es_author": "IA (Claude)",
+    "id": "s_1064168",
+    "it": "È appena arrivato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1064168",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -8626,6 +8765,28 @@
       "ERR_AUX_ESSERE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "leonardo",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Él visitó Kioto el año pasado.",
+    "es_author": "Shishir",
+    "es_source_id": "454976",
+    "id": "s_1073626",
+    "it": "Lui ha visitato Kyoto l'anno scorso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1073626",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "leonardo",
@@ -11546,6 +11707,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "¿Todavía no has decidido?",
+    "es_author": "IA (Claude)",
+    "id": "s_1153075",
+    "it": "Non hai ancora deciso?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1153075",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -12902,6 +13087,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Estoy aquí desde el lunes.",
+    "es_author": "IA (Claude)",
+    "id": "s_11868017",
+    "it": "Sono qui da lunedì.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11868017",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -13536,6 +13745,30 @@
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Viven aquí desde hace diez años.",
+    "es_author": "IA (Claude)",
+    "id": "s_1210810",
+    "it": "Abitano qui da dieci anni.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1210810",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -14281,6 +14514,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Estoy esperando desde hace dos horas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1254494",
+    "it": "Sto aspettando da due ore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1254494",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Ya no vivo con ella.",
@@ -14570,6 +14827,28 @@
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
+    "es": "¿Sabes por qué?",
+    "es_author": "ildefonk",
+    "es_source_id": "867066",
+    "id": "s_12634399",
+    "it": "Sai perché?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12634399",
+    "tag_rules": {
+      "ERR_SUBORDINATE": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -15098,6 +15377,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Te extraño, no te veo desde hace una semana.",
+    "es_author": "IA (Claude)",
+    "id": "s_1275189",
+    "it": "Mi manchi, non ti vedo da una settimana.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1275189",
+    "tag_rules": {
+      "ERR_MANCARE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -15583,6 +15885,30 @@
     "source_id": "12938744",
     "tag_rules": {
       "ERR_SE_SI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SI_IMPERSONALE"
+    ],
+    "es": "En la Tierra se hablan muchos idiomas.",
+    "es_author": "IA (Claude)",
+    "id": "s_12938886",
+    "it": "Sulla Terra si parlano molte lingue.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12938886",
+    "tag_rules": {
+      "ERR_SI_IMPERSONALE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -17225,6 +17551,29 @@
     "source_id": "1339969",
     "tag_rules": {
       "ERR_SPAZIO_PREP": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SI_IMPERSONALE"
+    ],
+    "es": "¿Cómo se dice en coreano?",
+    "es_author": "IA (Claude)",
+    "id": "s_13418227",
+    "it": "Come si dice in coreano?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13418227",
+    "tag_rules": {
+      "ERR_SI_IMPERSONALE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -20952,6 +21301,28 @@
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_RELATIVO_CHE"
+    ],
+    "es": "Este es el disco que compré ayer.",
+    "es_author": "cueyayotl",
+    "es_source_id": "4482018",
+    "id": "s_1546023",
+    "it": "Questo è il disco che ho comprato ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1546023",
+    "tag_rules": {
+      "ERR_RELATIVO_CHE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_IMPIEGO"
     ],
     "es": "Me pidieron que dejara la empresa.",
@@ -21510,6 +21881,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "El tren acaba de salir.",
+    "es_author": "IA (Claude)",
+    "id": "s_1576672",
+    "it": "Il treno è appena partito.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1576672",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -21967,6 +22362,28 @@
     "source_id": "1630544",
     "tag_rules": {
       "ERR_DATE_ORARI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Zaghawa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Conozco a este señor.",
+    "es_author": "Pablete",
+    "es_source_id": "855516",
+    "id": "s_1639982",
+    "it": "Conosco questo signore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1639982",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "loop"
     },
     "translation_kind": "direct"
   },
@@ -23247,6 +23664,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Todavía no ha escrito la carta.",
+    "es_author": "IA (Claude)",
+    "id": "s_1742250",
+    "it": "Non ha ancora scritto la lettera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1742250",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -23515,6 +23956,30 @@
     "source": "tatoeba",
     "source_id": "1794752",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "hitori37",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DATE_ORARI"
+    ],
+    "es": "Yo estudio de ocho a once.",
+    "es_author": "IA (Claude)",
+    "id": "s_1794772",
+    "it": "Io studio dalle otto alle undici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1794772",
+    "tag_rules": {
+      "ERR_DATE_ORARI": "loop"
+    },
     "translation_kind": "llm"
   },
   {
@@ -27540,6 +28005,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
+    "es": "Sé por qué están aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_2347420",
+    "it": "So perché siete qui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2347420",
+    "tag_rules": {
+      "ERR_SUBORDINATE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -27671,6 +28160,30 @@
       "ERR_SAPERE_CONOSCERE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Nunca ha pasado.",
+    "es_author": "IA (Claude)",
+    "id": "s_2356428",
+    "it": "Non è mai successo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2356428",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30162,6 +30675,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "¿Cómo conociste a mis padres?",
+    "es_author": "IA (Claude)",
+    "id": "s_2584496",
+    "it": "Come hai conosciuto i miei genitori?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2584496",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -32131,6 +32668,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Conozco muy bien a tu hermano.",
+    "es_author": "IA (Claude)",
+    "id": "s_2804580",
+    "it": "Conosco molto bene tuo fratello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2804580",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_BISOGNA"
     ],
     "es": "Hay que elegir el propio destino.",
@@ -33224,6 +33785,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Conozco a tu padre.",
+    "es_author": "IA (Claude)",
+    "id": "s_2932778",
+    "it": "Conosco tuo padre.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2932778",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
     "es": "Está en la oficina.",
@@ -33446,6 +34032,30 @@
       "ERR_RELATIVO_CHE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Me voy en una hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2969463",
+    "it": "Parto tra un'ora.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2969463",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -34828,6 +35438,31 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Te extraño mucho.",
+    "es_author": "IA (Claude)",
+    "id": "s_3137826",
+    "it": "Mi manchi tanto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3137826",
+    "tag_rules": {
+      "ERR_MANCARE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -35301,6 +35936,30 @@
     "source_id": "3241436",
     "tag_rules": {
       "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Te extrañamos.",
+    "es_author": "IA (Claude)",
+    "id": "s_3247477",
+    "it": "Ci manchi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3247477",
+    "tag_rules": {
+      "ERR_MANCARE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -36932,6 +37591,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Salgo en diez minutos.",
+    "es_author": "IA (Claude)",
+    "id": "s_3475432",
+    "it": "Parto tra dieci minuti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3475432",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -37044,6 +37727,28 @@
       "ERR_CE_IMPERFETTO": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Voy a Egipto por dos meses.",
+    "es_author": "marcosruben",
+    "es_source_id": "3493907",
+    "id": "s_3493922",
+    "it": "Vado in Egitto per due mesi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3493922",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -37200,6 +37905,30 @@
     "source": "tatoeba",
     "source_id": "350350",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "martin",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Ya salió.",
+    "es_author": "IA (Claude)",
+    "id": "s_350431",
+    "it": "È già uscito.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "350431",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
     "translation_kind": "llm"
   },
   {
@@ -38666,6 +39395,30 @@
       "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "¿Conocen a esta señora?",
+    "es_author": "IA (Claude)",
+    "id": "s_3550175",
+    "it": "Conoscete questa signora?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3550175",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -40314,6 +41067,30 @@
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "El tren ya salió.",
+    "es_author": "IA (Claude)",
+    "id": "s_374057",
+    "it": "Il treno è già partito.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "374057",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
     "error_codes": [],
     "es": "Le di de comer al perro.",
     "es_author": "IA (Claude)",
@@ -40588,6 +41365,29 @@
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Está en Japón desde hace tres años.",
+    "es_author": "IA (Claude)",
+    "id": "s_374698",
+    "it": "È in Giappone da tre anni.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "374698",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -42060,6 +42860,30 @@
     "error_codes": [
       "ERR_TEMPO_FA_DA"
     ],
+    "es": "Estudié durante una hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_378715",
+    "it": "Ho studiato per un'ora.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "378715",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
     "es": "Se fue hace una hora.",
     "es_author": "IA (Claude)",
     "id": "s_378716",
@@ -42870,6 +43694,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "ver",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "¿Ya comiste?",
+    "es_author": "IA (Claude)",
+    "id": "s_382976",
+    "it": "Hai già mangiato?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "382976",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -43096,6 +43944,30 @@
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Ya hice la tarea.",
+    "es_author": "IA (Claude)",
+    "id": "s_383742",
+    "it": "Ho già fatto i compiti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "383742",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -44410,6 +45282,30 @@
   },
   {
     "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "¿Alguna vez has visto un panda?",
+    "es_author": "IA (Claude)",
+    "id": "s_397465",
+    "it": "Hai mai visto un panda?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "397465",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -44821,6 +45717,30 @@
       "ERR_PREP_FIXED_GOV": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "El autobús todavía no ha llegado.",
+    "es_author": "IA (Claude)",
+    "id": "s_401711",
+    "it": "L'autobus non è ancora arrivato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "401711",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -46085,6 +47005,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Conocí a una chica estadounidense.",
+    "es_author": "IA (Claude)",
+    "id": "s_4190519",
+    "it": "Ho conosciuto una ragazza americana.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4190519",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -46374,6 +47318,30 @@
       "ERR_DATE_ORARI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "BEASY8",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SI_IMPERSONALE"
+    ],
+    "es": "¿Cuántos idiomas se hablan en la Tierra?",
+    "es_author": "IA (Claude)",
+    "id": "s_4226312",
+    "it": "Quante lingue si parlano sulla Terra?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4226312",
+    "tag_rules": {
+      "ERR_SI_IMPERSONALE": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "BEASY8",
@@ -50360,6 +51328,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DATE_ORARI"
+    ],
+    "es": "Mi cumpleaños es el veinte de julio.",
+    "es_author": "IA (Claude)",
+    "id": "s_4903395",
+    "it": "Il mio compleanno è il venti luglio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4903395",
+    "tag_rules": {
+      "ERR_DATE_ORARI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -50727,6 +51719,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "ianna",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "¿Cuántos libros leíste el año pasado?",
+    "es_author": "Shishir",
+    "es_source_id": "4991779",
+    "id": "s_4991603",
+    "it": "Quanti libri hai letto l'anno scorso?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4991603",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -50925,6 +51939,28 @@
     "source_id": "5065969",
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DATE_ORARI"
+    ],
+    "es": "El curso de alemán empieza el cinco de octubre.",
+    "es_author": "Shishir",
+    "es_source_id": "508083",
+    "id": "s_508080",
+    "it": "Il corso di tedesco inizia il cinque ottobre.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "508080",
+    "tag_rules": {
+      "ERR_DATE_ORARI": "loop"
     },
     "translation_kind": "direct"
   },
@@ -53687,6 +54723,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
+    "es": "¿Sabes por qué el cielo es azul?",
+    "es_author": "IA (Claude)",
+    "id": "s_5530216",
+    "it": "Sai perché il cielo è blu?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5530216",
+    "tag_rules": {
+      "ERR_SUBORDINATE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_AVVERBI_MENTE"
     ],
     "es": "Mi pelo es naturalmente rizado.",
@@ -56328,6 +57388,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_RELATIVO_CHE"
+    ],
+    "es": "El chico que amo no me ama.",
+    "es_author": "IA (Claude)",
+    "id": "s_607754",
+    "it": "Il ragazzo che amo non mi ama.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "607754",
+    "tag_rules": {
+      "ERR_RELATIVO_CHE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PRIMA_DI"
     ],
     "es": "No se olviden de cortar el gas antes de salir.",
@@ -57594,6 +58678,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "¿Alguna vez has estado en Francia?",
+    "es_author": "IA (Claude)",
+    "id": "s_626315",
+    "it": "Sei mai stato in Francia?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "626315",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "rado",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -57882,6 +58990,30 @@
       "ERR_GENERE_ES": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Todavía no he desayunado.",
+    "es_author": "IA (Claude)",
+    "id": "s_635146",
+    "it": "Non ho ancora fatto colazione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "635146",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "rado",
@@ -60601,6 +61733,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_RELATIVO_CHE"
+    ],
+    "es": "Hay una mujer que quiere verte.",
+    "es_author": "hayastan",
+    "es_source_id": "1332030",
+    "id": "s_707083",
+    "it": "C'è una donna che ti vuole vedere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "707083",
+    "tag_rules": {
+      "ERR_RELATIVO_CHE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Ella rara vez desayuna.",
@@ -61640,6 +62794,30 @@
       "ERR_PREP_FIXED_GOV": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
+    "es": "Vine aquí para estudiar.",
+    "es_author": "IA (Claude)",
+    "id": "s_732427",
+    "it": "Sono venuto qui per studiare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "732427",
+    "tag_rules": {
+      "ERR_SUBORDINATE": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "rado",
@@ -65524,6 +66702,28 @@
   },
   {
     "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_RELATIVO_CHE"
+    ],
+    "es": "Tengo un amigo que vive en Londres.",
+    "es_author": "darinmex",
+    "es_source_id": "573399",
+    "id": "s_880141",
+    "it": "Ho un amico che vive a Londra.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "880141",
+    "tag_rules": {
+      "ERR_RELATIVO_CHE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [],
@@ -66476,6 +67676,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "Soy maestro desde hace dos años.",
+    "es_author": "IA (Claude)",
+    "id": "s_929077",
+    "it": "Faccio il maestro da due anni.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "929077",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_RIFLESSIVO_PRONOME"
     ],
     "es": "Mi mujer no se levanta antes que yo.",
@@ -66947,6 +68170,29 @@
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Ya desayuné.",
+    "es_author": "IA (Claude)",
+    "id": "s_946222",
+    "it": "Ho già fatto colazione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "946222",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -68173,6 +69419,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Acabo de lavar el auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_991884",
+    "it": "Ho appena lavato la macchina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "991884",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "jacopofar",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -68677,5 +69947,29 @@
       "ERR_SI_IMPERSONALE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Nunca he estado en España.",
+    "es_author": "IA (Claude)",
+    "id": "s_999992",
+    "it": "Non sono mai stato in Spagna.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "999992",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
   }
 ]

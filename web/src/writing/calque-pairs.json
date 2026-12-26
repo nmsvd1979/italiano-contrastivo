@@ -2170,6 +2170,11 @@
     "wrong": "Lui è più intelligente che loro."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono andati a Chicago in macchina.",
+    "wrong": "Hanno andati a Chicago in macchina."
+  },
+  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Ho paura di te.",
     "wrong": "Tengo paura di te."
@@ -2183,6 +2188,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Viene qui due volte alla settimana.",
     "wrong": "Viene qui due volte a la settimana."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono andata al ristorante cinese.",
+    "wrong": "Ho andata al ristorante cinese."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sono andata al ristorante cinese.",
+    "wrong": "Sono andata a il ristorante cinese."
   },
   {
     "code": "ERR_COMPARATIVE_DI",
@@ -2203,6 +2218,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Nessuna delle automobili è la mia.",
     "wrong": "Nessuna di le automobili è la mia."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono tornato a casa in treno.",
+    "wrong": "Ho tornato a casa in treno."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2475,6 +2495,16 @@
     "wrong": "Mi manca mia gatta."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono andato al cinema con mio fratello.",
+    "wrong": "Ho andato al cinema con mio fratello."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sono andato al cinema con mio fratello.",
+    "wrong": "Sono andato a il cinema con mio fratello."
+  },
+  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Mangiate, perché avete fame.",
     "wrong": "Mangiate, perché tenete fame."
@@ -2670,6 +2700,16 @@
     "wrong": "Miei genitori non mi capiscono."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono venuto con i miei amici.",
+    "wrong": "Ho venuto con i miei amici."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Sono venuto con i miei amici.",
+    "wrong": "Sono venuto con miei amici."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Tom sta andando nella direzione sbagliata.",
     "wrong": "Tom sta andando in la direzione sbagliata."
@@ -2678,6 +2718,16 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Questa è mia sorella.",
     "wrong": "Questa è la mia sorella."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono andato allo zoo.",
+    "wrong": "Ho andato allo zoo."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sono andato allo zoo.",
+    "wrong": "Sono andato a lo zoo."
   },
   {
     "code": "ERR_TENERE_AVERE",
@@ -2723,6 +2773,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Cosa vedi nella foto?",
     "wrong": "Cosa vedi in la foto?"
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono nato a Kyoto.",
+    "wrong": "Ho nato a Kyoto."
   },
   {
     "code": "ERR_CE_AGREEMENT",
@@ -3183,6 +3238,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Le manca la sua ex.",
     "wrong": "Le manca sua ex."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Sono arrivato a Tokyo ieri.",
+    "wrong": "Ho arrivato a Tokyo ieri."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3746,6 +3806,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo comprato la casa nel 2018.",
+    "wrong": "Abbiamo comprato la casa in il 2018."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Hai della frutta? Sì, ne ho tanta.",
     "wrong": "Hai di la frutta? Sì, ne ho tanta."
   },
@@ -3758,6 +3823,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ti rendi conto del problema?",
     "wrong": "Ti rendi conto di il problema?"
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Mia figlia è nata nel 2015.",
+    "wrong": "Mia figlia ha nata nel 2015."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Mia figlia è nata nel 2015.",
+    "wrong": "Mia figlia è nata in il 2015."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -4433,6 +4508,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Scriverà un libro sulla biologia.",
     "wrong": "Scriverà un libro su la biologia."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sulla Terra si parlano molte lingue.",
+    "wrong": "Su la Terra si parlano molte lingue."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5355,6 +5435,11 @@
     "wrong": "Io conosco a Tom molto bene."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Come hai conosciuto i miei genitori?",
+    "wrong": "Come hai conosciuto miei genitori?"
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Dedico questa canzone al mio popolo.",
     "wrong": "Dedico questa canzone a il mio popolo."
@@ -6230,6 +6315,11 @@
     "wrong": "Il mio appartamento è a il quarto piano."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Quante lingue si parlano sulla Terra?",
+    "wrong": "Quante lingue si parlano su la Terra?"
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Ha dovuto condividere la sua camera con sua sorella.",
     "wrong": "Ha dovuto condividere sua camera con sua sorella."
@@ -6388,6 +6478,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Capisco la tua rabbia.",
     "wrong": "Capisco tua rabbia."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio compleanno è il venti luglio.",
+    "wrong": "Mio compleanno è il venti luglio."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6730,6 +6825,11 @@
     "wrong": "Erano tutti sorpresi in il vedermi lì."
   },
   {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Sei mai stato in Francia?",
+    "wrong": "Sei mai stato a Francia?"
+  },
+  {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Lei è molto più alta di me.",
     "wrong": "Lei è molto più alta che me."
@@ -6938,6 +7038,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Riesci a distinguere l'argento dallo stagno?",
     "wrong": "Riesci a distinguere l'argento da lo stagno?"
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "C'è una donna che ti vuole vedere.",
+    "wrong": "Ci sono una donna che ti vuole vedere."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -7250,6 +7355,11 @@
     "wrong": "Ha più soldi di gusto."
   },
   {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Ho un amico che vive a Londra.",
+    "wrong": "Ho un amico che vive in Londra."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quali parti della città bisogna visitare?",
     "wrong": "Quali parti di la città bisogna visitare?"
@@ -7433,6 +7543,11 @@
     "code": "ERR_PREP_PLACE",
     "correct": "La polizia lo seguì a Parigi.",
     "wrong": "La polizia lo seguì in Parigi."
+  },
+  {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Non sono mai stato in Spagna.",
+    "wrong": "Non sono mai stato a Spagna."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",

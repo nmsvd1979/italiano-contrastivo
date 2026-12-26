@@ -1378,7 +1378,7 @@
    "hai": "tienes"
   },
   "s_5994731": {
-   "bravi": "buenos"
+   "bravi": "buenos (en lo que hacen)"
   },
   "s_658416": {
    "pezzi": "piezas"
@@ -1773,6 +1773,96 @@
   },
   "s_2565086": {
    "svuota": "vacía"
+  },
+  "s_3629077": {
+   "fai": "haz"
+  },
+  "s_1084099": {
+   "fai": "haz"
+  },
+  "s_2020018": {
+   "vai ad aspettare": "ve a esperar"
+  },
+  "s_3183017": {
+   "prendi": "lleva, toma"
+  },
+  "s_3112095": {
+   "legge": "ley"
+  },
+  "s_3326122": {
+   "legge": "ley"
+  },
+  "s_1271068": {
+   "ora": "ahora"
+  },
+  "s_9708155": {
+   "ora": "ahora"
+  },
+  "s_2723258": {
+   "saggio": "sabio"
+  },
+  "s_4813695": {
+   "erba": "hierba, pasto"
+  },
+  "s_2927230": {
+   "vicina": "cerca (concuerda con «casa»)"
+  },
+  "s_740426": {
+   "vicina": "cerca (concuerda con «casa»)"
+  },
+  "a_32c9a15f": {
+   "bravi": "buenos (en lo que hacen)"
+  },
+  "s_6618046": {
+   "offro": "invito (offrire: ofrecer, invitar)"
+  },
+  "s_1528510": {
+   "in uso": "en uso"
+  },
+  "s_3637742": {
+   "mi manchi": "te extraño"
+  },
+  "s_3637746": {
+   "mi mancate": "los extraño"
+  },
+  "s_1747274": {
+   "posto": "espacio, lugar"
+  },
+  "s_1465885": {
+   "per fortuna": "menos mal"
+  },
+  "s_4628": {
+   "ecco": "esta es, aquí está"
+  },
+  "s_1250598": {
+   "così": "tan"
+  },
+  "s_7823134": {
+   "ragazza": "novia (también: chica)"
+  },
+  "s_5332514": {
+   "pure": "nomás, adelante (con una orden)"
+  },
+  "a_2fe3605a": {
+   "pure": "nomás, adelante (con una orden)"
+  },
+  "s_3220250": {
+   "proprio": "propio"
+  },
+  "s_900768": {
+   "proprio": "propio"
+  },
+  "s_1523832": {
+   "riesci": "puedes, logras"
+  },
+  "s_1068375": {
+   "riesco": "puedo, logro"
+  },
+  "s_11254135": {
+   "uscita": "de uscire: salir"
+  },
+  "s_946738": {
+   "lavoro": "trabajo"
   }
  },
  "_expresiones": {
@@ -1901,5 +1991,97 @@
  "pessimo": "pésimo",
  "economici": "baratos",
  "mente": "mente",
- "mangi": "comes"
+ "mangi": "comes",
+ "_tiempos": [
+  {
+   "hasta": "u58",
+   "nota": "passato prossimo y participios",
+   "formas": {
+    "ha comprato": "ha comprado, compró",
+    "ha perso": "ha perdido, perdió",
+    "ha rubato": "ha robado, robó",
+    "ho comprato": "he comprado",
+    "ho trovato": "he encontrado, encontré",
+    "ho perso": "he perdido, perdí",
+    "sono già andato": "ya he ido, ya fui",
+    "sono già stato": "ya he estado",
+    "abbiamo visto": "hemos visto, vimos",
+    "ha messo": "ha puesto, puso",
+    "ha distrutto": "ha destruido",
+    "è migliorato": "ha mejorado, mejoró",
+    "abituato": "acostumbrado",
+    "fabbricato": "fabricado",
+    "impegnato": "ocupado",
+    "impegnata": "ocupada",
+    "nascosto": "escondido",
+    "inclusa": "incluida"
+   }
+  },
+  {
+   "hasta": "u72",
+   "nota": "stare + gerundio",
+   "formas": {
+    "sto andando a": "estoy yendo a, voy a",
+    "sta arrivando": "está llegando",
+    "stanno cantando": "están cantando",
+    "sta crescendo": "está subiendo, creciendo",
+    "sto facendo": "estoy haciendo",
+    "stanno mangiando": "están comiendo",
+    "mi sto sentendo": "me estoy sintiendo",
+    "sto cercando": "estoy buscando",
+    "sto guardando": "estoy mirando",
+    "sto innaffiando": "estoy regando"
+   }
+  },
+  {
+   "hasta": "u62",
+   "nota": "órdenes a «tú»",
+   "formas": {
+    "dammi": "dame",
+    "scegli": "elige",
+    "scendi da": "baja de",
+    "mantieni": "mantén",
+    "bevi questo": "bebe este"
+   }
+  },
+  {
+   "hasta": "u79",
+   "nota": "imperfetto",
+   "formas": {
+    "si stavano avvicinando": "se estaban acercando"
+   }
+  },
+  {
+   "hasta": "u97",
+   "nota": "futuro",
+   "formas": {
+    "faremo": "haremos",
+    "farà": "hará",
+    "giocheranno": "jugarán",
+    "giocheremo": "jugaremos",
+    "giocherà": "jugará",
+    "metterà": "pondrá",
+    "saranno": "serán, estarán",
+    "sarà": "será, estará",
+    "sarò": "seré, estaré",
+    "tornerà": "volverá",
+    "vedrete": "verán (ustedes)"
+   }
+  },
+  {
+   "hasta": null,
+   "nota": "no se enseñan en A1–A2: congiuntivo y passato remoto",
+   "formas": {
+    "sia": "sea, es",
+    "abbia": "haya",
+    "faccia": "haga",
+    "stia": "esté",
+    "venga": "venga",
+    "voglia": "quiera",
+    "debba": "deba",
+    "dia": "dé",
+    "andammo": "fuimos"
+   }
+  }
+ ]
 }

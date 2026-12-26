@@ -28,8 +28,8 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_PREP_ARTICLE_CONTRACTION": _each("nel", "nella", "sul", "sulla", "dal"),
     "ERR_PRESENT_ERE_IRE": (("-ere", r"«(?:vedo|scriv\w+|leggo|legge|leggi|credete|risponde|viviamo|vive|vivono)»"),
                             ("-ire", r"«(?:dorm\w+|apr\w+|part\w+|sent\w+|segu\w+|offr\w+)»"), ("-isc-", r"«\w+isc(?:o|i|e|ono)»")),
-    "ERR_ORA_ES": (("che ore sono", r"\bche «or[ea]»"), ("è l'una", r"«è l'una»"), ("e un quarto", r"«e un»"), ("mezza", r"«(?:mezza|mezzo)»"), ("meno", r"«meno un»")),
-    "ERR_AUX_ESSERE": (("è", _w("è")), ("siamo", _w("siamo")), ("sei", _w("sei"))),   # la prueba era toda con «sei» (docs/loop/ronda-18-profesor.md, I3)
+    "ERR_ORA_ES": (("che ore sono", r"\bche «or[ea]»"), ("è l'una", r"«è l'una»"), ("e un quarto", r"«e un»"), ("mezza", r"«(?:mezza|mezzo)»"), ("meno", r"«meno(?: un)?»")),
+    "ERR_AUX_ESSERE": (("è", _w("è")), ("siamo", _w("siamo")), ("sei", _w("sei")), ("sono", _w("sono"))),   # la prueba era toda con «sei» (docs/loop/ronda-18-profesor.md, I3)
     "ERR_STARE_GERUNDIO": _each("sto", "stai", "sta", "stiamo", "state", "stanno"),
     "ERR_ESSERE_STARE": (("essere", r"«(?:sono|sei|è|siamo|siete)»"), ("stare bene", r"«(?:sto|stai|sta|stiamo|state|stanno)» (?:bene|male|meglio)")),
     "ERR_VOC_DIMOSTRATIVI": _each("quelli", "quelle", "quel", "quell'", "quello", "quella", "quei", "quegli", "questo", "questa"),
@@ -43,7 +43,7 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_VOC_VORREI": _each("vorrei", "vorremmo", "prendo", "prendiamo", "mi dà"),
     "ERR_VOC_CONNETTIVI": _each("e", "ma", "perché", "quando", "poi", "però", "anche"),
     # Filas de la tabla de la regla que nadie preguntaba (revisión de todas las tablas, ronda 16).
-    "ERR_CHIAMARSI": (("ci chiamiamo", r"«ci chiamiamo»"),),
+    "ERR_CHIAMARSI": (("ti chiami", _w("ti")), ("mi chiamo", _w("mi")), ("vi chiamate", _w("vi")), ("ci chiamiamo", r"«ci chiamiamo»")),
     "ERR_PLURAL_FORMA": (("-che, -ghe", r"«\w+[cg]he»"), ("-chi, -ghi", r"«\w+[cg]hi»"), ("arance", r"«\w+(?:nce|cce|gge)»"), ("no cambia", r"«(?:film|autobus|sport|bar|città)»")),
     "ERR_POSSESSIVE_SPELLING": (("miei, mie", _w("miei", "mie")), ("tuoi, tue", _w("tuoi", "tue")), ("suoi, sue", _w("suoi", "sue"))),
     "ERR_CLITICO_MI_TI": (("con me, con te", r"«con (?:me|te)»"), ("per me, per te", r"«per (?:me|te)»"), ("lo, la", _w("lo", "la"))),
@@ -65,7 +65,7 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_PARTICIPLE_AGREEMENT_CLITIC": (("l'ho vista", r"\bl'h?\w+ «\w+a»"), ("li ho comprati", r"\bli h?\w+ «\w+i»"), ("le ho viste", r"\ble h?\w+ «\w+e»")),
     "ERR_RELATIVO_CHE": (("quello che", _w("quello", "ciò")), ("che", _w("che"))),
     "ERR_SPAZIO_PREP": (("di fronte a", r"\bdi fronte «"), ("accanto a", r"\baccanto «"), ("in fondo a", r"\bin fondo «"), ("intorno a", r"«intorno "), ("sotto", r"«sotto ")),
-    "ERR_DATE_ORARI": (("fecha", r"«il (?:primo|due|tre|dieci)[^»]*»"), ("año", _w("nel")), ("dalle… alle…", r"«dalle \w+»"), ("hora", r"«alle \w+»")),
+    "ERR_DATE_ORARI": (("fecha", r"«il (?:primo|due|tre|cinque|dieci|venti)[^»]*»"), ("año", _w("nel")), ("dalle… alle…", r"«dalle \w+»"), ("hora", r"«alle \w+»")),
     "ERR_SI_IMPERSONALE": (("si dice", r"«si» dice"), ("si", r"«si(?: \w+a)?»"), ("si vendono", r"«si \w+no»"), ("carteles", r"«vietato ")),
     "ERR_PREP_FIXED_GOV": (("smettere di", r"\b(?:smett\w+|smesso) «di»"), ("cercare di", r"\bcerc\w+ «di»"), ("pensare a", r"\bpens\w+ «a»"), ("riuscire a", r"«ri(?:esc|usc)\w+ a»"), ("sognare di", r"«sogn\w+ di»"), ("interessato a", r"\binteressat\w «")),
     "ERR_IMPERATIVO_PRONOMI": (("dammi", _w("dammi")), ("dimmi", _w("dimmi")), ("fallo", _w("falla", "fallo")), ("digli, vacci", _w("digli", "vacci", "dalle")), ("voi", _w("datemi", "chiamami"))

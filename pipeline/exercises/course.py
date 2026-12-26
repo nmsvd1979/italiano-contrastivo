@@ -217,6 +217,11 @@ def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: 
         while (count := Counter(map(key, out)))[name] < least and len(out) >= 2 * least and len(_by_form(spare, code).get(name, ())) + kept[name] >= 2 and _by_form(spare, code).get(name):
             top = count.most_common(1)[0][0]
             swap(name, [s for s in out if key(s) == top])
+    for name, _ in PROMISED[code]:   # si la prueba se quedó con todas las de una forma, una vuelve a la práctica: no se pregunta lo que no se practicó
+        count, groups = Counter(map(key, out)), _by_form(spare, code)
+        others = [f for f, g in groups.items() if f != name and len(g) + kept[f] >= 2]
+        if count[name] >= 2 and not groups.get(name) and others:
+            swap(min(others, key=lambda f: count[f]), [s for s in out if key(s) == name])
     while True:
         count, groups = Counter(map(key, out)), _by_form(spare, code)
         top, n = count.most_common(1)[0]
@@ -224,6 +229,28 @@ def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: 
         if n <= max(2, len(out) // 2) or not others:
             return out
         swap(min(others, key=lambda f: count[f]), [s for s in out if key(s) == top])
+
+
+MOST = 0.4   # de la primera sesión, lo más que ocupa una sola forma si hay frases de las otras
+
+
+def _balanced(window: list[dict], pool: list[dict], code: str, seen: Counter) -> list[dict]:
+    """Ninguna forma llena la primera sesión mientras otra que pregunta la prueba casi no sale: en «sono andato» 18 de 24 ejercicios eran con «sei»,
+    y en «già, ancora, appena» 17 eran «non… più» (docs/loop/ronda-20-profesor.md, I3). Se cambia la última de la forma que sobra por una de la que falta."""
+    out, inside, groups = list(window), {s["id"] for s in window}, _by_form(pool, code)
+    form = lambda s: promised_form(code, s["it"])   # noqa: E731
+    while True:
+        count = Counter(filter(None, map(form, out)))
+        if not count:
+            return out
+        top, n = count.most_common(1)[0]
+        ready = {f: free for f, g in groups.items() if f != top and count[f] + seen[f] + 1 < n and (free := [s for s in g if s["id"] not in inside])}
+        if n <= MOST * len(out) or not ready:
+            return out
+        new = ready[min(ready, key=lambda f: count[f] + seen[f])][0]
+        at = max(i for i, s in enumerate(out) if form(s) == top)
+        inside = inside - {out[at]["id"]} | {new["id"]}
+        out[at] = new
 
 
 def promised_first(pool: list[dict], code: str, late: frozenset[str], n_test: int) -> list[dict]:
@@ -244,6 +271,7 @@ def promised_first(pool: list[dict], code: str, late: frozenset[str], n_test: in
         window = [s for s in window if s in must or (len(keep) + len(missing) < room and not keep.append(s))]
         for k, s in enumerate(missing):   # repartidas, no todas al final
             window.insert(min(len(window), 1 + k * max(2, room // len(missing))), s)
+    window = _balanced(window, [s for s in rest if s["id"] not in late], code, seen)
     used = {s["id"] for s in window}
     after = [s for s in rest if s["id"] not in used]
     ready = [s for s in after if s["id"] not in late]

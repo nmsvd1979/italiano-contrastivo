@@ -1,0 +1,612 @@
+{
+ "_nota": "Ronda 20: la primera práctica de 13 lecciones repetía casi siempre la misma forma. Frases reales de Tatoeba (y 5 escritas por la IA) para las formas que la prueba pregunta y casi no se practicaban.",
+ "nuevas": [
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Mia figlia è nata nel 2015.",
+   "es": "Mi hija nació en 2015."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Abbiamo comprato la casa nel 2018.",
+   "es": "Compramos la casa en 2018."
+  },
+  {
+   "codigo": "ERR_MANCARE",
+   "nivel": "A2",
+   "it": "Ti manco un po'?",
+   "es": "¿Me extrañas un poco?"
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "nivel": "A1",
+   "it": "Ti chiami Marco?",
+   "es": "¿Te llamas Marco?"
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "nivel": "A1",
+   "it": "Anche tu ti chiami Anna?",
+   "es": "¿Tú también te llamas Anna?"
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_632259",
+   "nivel": "A1",
+   "it": "Sono andato allo zoo.",
+   "es": "Fui al zoológico."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_521345",
+   "nivel": "A1",
+   "it": "Sono andato al cinema con mio fratello.",
+   "es": "Fui al cine con mi hermano."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_403880",
+   "nivel": "A1",
+   "it": "Sono andata al ristorante cinese.",
+   "es": "Fui al restaurante chino."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_410254",
+   "nivel": "A1",
+   "it": "Sono tornato a casa in treno.",
+   "es": "Volví a casa en tren."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_621060",
+   "nivel": "A1",
+   "it": "Sono venuto con i miei amici.",
+   "es": "Vine con mis amigos."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_653820",
+   "nivel": "A1",
+   "it": "Sono nato a Kyoto.",
+   "es": "Nací en Kioto."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_876789",
+   "nivel": "A1",
+   "it": "Sono arrivato a Tokyo ieri.",
+   "es": "Llegué a Tokio ayer."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "id": "s_399241",
+   "nivel": "A1",
+   "it": "Sono andati a Chicago in macchina.",
+   "es": "Fueron a Chicago en auto."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_374057",
+   "nivel": "A2",
+   "it": "Il treno è già partito.",
+   "es": "El tren ya salió."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_382976",
+   "nivel": "A2",
+   "it": "Hai già mangiato?",
+   "es": "¿Ya comiste?"
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_383742",
+   "nivel": "A2",
+   "it": "Ho già fatto i compiti.",
+   "es": "Ya hice la tarea."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_946222",
+   "nivel": "A2",
+   "it": "Ho già fatto colazione.",
+   "es": "Ya desayuné."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_350431",
+   "nivel": "A2",
+   "it": "È già uscito.",
+   "es": "Ya salió."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_401711",
+   "nivel": "A2",
+   "it": "L'autobus non è ancora arrivato.",
+   "es": "El autobús todavía no ha llegado."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_635146",
+   "nivel": "A2",
+   "it": "Non ho ancora fatto colazione.",
+   "es": "Todavía no he desayunado."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_1153075",
+   "nivel": "A2",
+   "it": "Non hai ancora deciso?",
+   "es": "¿Todavía no has decidido?"
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_1742250",
+   "nivel": "A2",
+   "it": "Non ha ancora scritto la lettera.",
+   "es": "Todavía no ha escrito la carta."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_991884",
+   "nivel": "A2",
+   "it": "Ho appena lavato la macchina.",
+   "es": "Acabo de lavar el auto."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_1576672",
+   "nivel": "A2",
+   "it": "Il treno è appena partito.",
+   "es": "El tren acaba de salir."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_1064168",
+   "nivel": "A2",
+   "it": "È appena arrivato.",
+   "es": "Acaba de llegar."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_397465",
+   "nivel": "A2",
+   "it": "Hai mai visto un panda?",
+   "es": "¿Alguna vez has visto un panda?"
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_626315",
+   "nivel": "A2",
+   "it": "Sei mai stato in Francia?",
+   "es": "¿Alguna vez has estado en Francia?"
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_999992",
+   "nivel": "A2",
+   "it": "Non sono mai stato in Spagna.",
+   "es": "Nunca he estado en España."
+  },
+  {
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "id": "s_2356428",
+   "nivel": "A2",
+   "it": "Non è mai successo.",
+   "es": "Nunca ha pasado."
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_653792",
+   "nivel": "A1",
+   "it": "È l'una.",
+   "es": "Es la una."
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_12656259",
+   "nivel": "A1",
+   "it": "È l'una meno un quarto.",
+   "es": "Es la una menos cuarto."
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_1543468",
+   "nivel": "A1",
+   "it": "Sono le undici meno dieci.",
+   "es": "Son las once menos diez."
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_6546861",
+   "nivel": "A1",
+   "it": "Sono le nove meno cinque.",
+   "es": "Son las nueve menos cinco."
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_5393591",
+   "nivel": "A1",
+   "it": "Sono le nove meno dieci.",
+   "es": "Son las nueve menos diez."
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_1649934",
+   "nivel": "A1",
+   "it": "Che ora è?",
+   "es": "¿Qué hora es?"
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_4702830",
+   "nivel": "A1",
+   "it": "Che ore sono a Boston?",
+   "es": "¿Qué hora es en Boston?"
+  },
+  {
+   "codigo": "ERR_ORA_ES",
+   "id": "s_3590209",
+   "nivel": "A1",
+   "it": "Sai che ore sono?",
+   "es": "¿Sabes qué hora es?"
+  },
+  {
+   "codigo": "ERR_ESSERE_STARE",
+   "id": "s_382281",
+   "nivel": "A1",
+   "it": "Sto bene, grazie.",
+   "es": "Estoy bien, gracias."
+  },
+  {
+   "codigo": "ERR_ESSERE_STARE",
+   "id": "s_2455949",
+   "nivel": "A1",
+   "it": "Non sto bene.",
+   "es": "No estoy bien."
+  },
+  {
+   "codigo": "ERR_ESSERE_STARE",
+   "id": "s_1535407",
+   "nivel": "A1",
+   "it": "Stai bene?",
+   "es": "¿Estás bien?"
+  },
+  {
+   "codigo": "ERR_ESSERE_STARE",
+   "id": "s_2191600",
+   "nivel": "A1",
+   "it": "Stanno bene.",
+   "es": "Están bien."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_929077",
+   "nivel": "A2",
+   "it": "Faccio il maestro da due anni.",
+   "es": "Soy maestro desde hace dos años."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_374698",
+   "nivel": "A2",
+   "it": "È in Giappone da tre anni.",
+   "es": "Está en Japón desde hace tres años."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_11868017",
+   "nivel": "A2",
+   "it": "Sono qui da lunedì.",
+   "es": "Estoy aquí desde el lunes."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_1254494",
+   "nivel": "A2",
+   "it": "Sto aspettando da due ore.",
+   "es": "Estoy esperando desde hace dos horas."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_1210810",
+   "nivel": "A2",
+   "it": "Abitano qui da dieci anni.",
+   "es": "Viven aquí desde hace diez años."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_2969463",
+   "nivel": "A2",
+   "it": "Parto tra un'ora.",
+   "es": "Me voy en una hora."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_3475432",
+   "nivel": "A2",
+   "it": "Parto tra dieci minuti.",
+   "es": "Salgo en diez minutos."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_1073626",
+   "nivel": "A2",
+   "it": "Lui ha visitato Kyoto l'anno scorso.",
+   "es": "Él visitó Kioto el año pasado."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_4991603",
+   "nivel": "A2",
+   "it": "Quanti libri hai letto l'anno scorso?",
+   "es": "¿Cuántos libros leíste el año pasado?"
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_378715",
+   "nivel": "A2",
+   "it": "Ho studiato per un'ora.",
+   "es": "Estudié durante una hora."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "id": "s_3493922",
+   "nivel": "A2",
+   "it": "Vado in Egitto per due mesi.",
+   "es": "Voy a Egipto por dos meses."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "id": "s_508080",
+   "nivel": "A2",
+   "it": "Il corso di tedesco inizia il cinque ottobre.",
+   "es": "El curso de alemán empieza el cinco de octubre."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "id": "s_4903395",
+   "nivel": "A2",
+   "it": "Il mio compleanno è il venti luglio.",
+   "es": "Mi cumpleaños es el veinte de julio."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "id": "s_1021342",
+   "nivel": "A2",
+   "it": "Lavoriamo dalle nove alle cinque.",
+   "es": "Trabajamos de nueve a cinco."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "id": "s_1794772",
+   "nivel": "A2",
+   "it": "Io studio dalle otto alle undici.",
+   "es": "Yo estudio de ocho a once."
+  },
+  {
+   "codigo": "ERR_MANCARE",
+   "id": "s_3137826",
+   "nivel": "A2",
+   "it": "Mi manchi tanto.",
+   "es": "Te extraño mucho."
+  },
+  {
+   "codigo": "ERR_MANCARE",
+   "id": "s_3247477",
+   "nivel": "A2",
+   "it": "Ci manchi.",
+   "es": "Te extrañamos."
+  },
+  {
+   "codigo": "ERR_MANCARE",
+   "id": "s_1017022",
+   "nivel": "A2",
+   "it": "Mi mancate.",
+   "es": "Los extraño a ustedes."
+  },
+  {
+   "codigo": "ERR_MANCARE",
+   "id": "s_1275189",
+   "nivel": "A2",
+   "it": "Mi manchi, non ti vedo da una settimana.",
+   "es": "Te extraño, no te veo desde hace una semana."
+  },
+  {
+   "codigo": "ERR_SUBORDINATE",
+   "id": "s_2347420",
+   "nivel": "A2",
+   "it": "So perché siete qui.",
+   "es": "Sé por qué están aquí."
+  },
+  {
+   "codigo": "ERR_SUBORDINATE",
+   "id": "s_5530216",
+   "nivel": "A2",
+   "it": "Sai perché il cielo è blu?",
+   "es": "¿Sabes por qué el cielo es azul?"
+  },
+  {
+   "codigo": "ERR_SUBORDINATE",
+   "id": "s_12634399",
+   "nivel": "A2",
+   "it": "Sai perché?",
+   "es": "¿Sabes por qué?"
+  },
+  {
+   "codigo": "ERR_SUBORDINATE",
+   "id": "s_732427",
+   "nivel": "A2",
+   "it": "Sono venuto qui per studiare.",
+   "es": "Vine aquí para estudiar."
+  },
+  {
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "id": "s_2804580",
+   "nivel": "A2",
+   "it": "Conosco molto bene tuo fratello.",
+   "es": "Conozco muy bien a tu hermano."
+  },
+  {
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "id": "s_2932778",
+   "nivel": "A2",
+   "it": "Conosco tuo padre.",
+   "es": "Conozco a tu padre."
+  },
+  {
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "id": "s_1639982",
+   "nivel": "A2",
+   "it": "Conosco questo signore.",
+   "es": "Conozco a este señor."
+  },
+  {
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "id": "s_3550175",
+   "nivel": "A2",
+   "it": "Conoscete questa signora?",
+   "es": "¿Conocen a esta señora?"
+  },
+  {
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "id": "s_2584496",
+   "nivel": "A2",
+   "it": "Come hai conosciuto i miei genitori?",
+   "es": "¿Cómo conociste a mis padres?"
+  },
+  {
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "id": "s_4190519",
+   "nivel": "A2",
+   "it": "Ho conosciuto una ragazza americana.",
+   "es": "Conocí a una chica estadounidense."
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_3125532",
+   "nivel": "A1",
+   "it": "Stanno cucinando.",
+   "es": "Están cocinando."
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_1246423",
+   "nivel": "A1",
+   "it": "Stiamo mangiando mele.",
+   "es": "Estamos comiendo manzanas."
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_3377206",
+   "nivel": "A1",
+   "it": "Stiamo andando a casa.",
+   "es": "Estamos yendo a casa."
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_908382",
+   "nivel": "A1",
+   "it": "Cosa state facendo?",
+   "es": "¿Qué están haciendo ustedes?"
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_1015487",
+   "nivel": "A1",
+   "it": "Cosa state cucinando?",
+   "es": "¿Qué están cocinando ustedes?"
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_946738",
+   "nivel": "A1",
+   "it": "Stai cercando un lavoro?",
+   "es": "¿Estás buscando trabajo?"
+  },
+  {
+   "codigo": "ERR_STARE_GERUNDIO",
+   "id": "s_1228093",
+   "nivel": "A1",
+   "it": "Cosa stai mangiando?",
+   "es": "¿Qué estás comiendo?"
+  },
+  {
+   "codigo": "ERR_RELATIVO_CHE",
+   "id": "s_607754",
+   "nivel": "A2",
+   "it": "Il ragazzo che amo non mi ama.",
+   "es": "El chico que amo no me ama."
+  },
+  {
+   "codigo": "ERR_RELATIVO_CHE",
+   "id": "s_880141",
+   "nivel": "A2",
+   "it": "Ho un amico che vive a Londra.",
+   "es": "Tengo un amigo que vive en Londres."
+  },
+  {
+   "codigo": "ERR_RELATIVO_CHE",
+   "id": "s_1546023",
+   "nivel": "A2",
+   "it": "Questo è il disco che ho comprato ieri.",
+   "es": "Este es el disco que compré ayer."
+  },
+  {
+   "codigo": "ERR_RELATIVO_CHE",
+   "id": "s_707083",
+   "nivel": "A2",
+   "it": "C'è una donna che ti vuole vedere.",
+   "es": "Hay una mujer que quiere verte."
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "id": "s_4428",
+   "nivel": "A1",
+   "it": "Come ti chiami?",
+   "es": "¿Cómo te llamas?"
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "id": "s_2707021",
+   "nivel": "A1",
+   "it": "Come vi chiamate?",
+   "es": "¿Cómo se llaman ustedes?"
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "id": "s_342133",
+   "nivel": "A1",
+   "it": "Mi chiamo Andrea.",
+   "es": "Me llamo Andrea."
+  },
+  {
+   "codigo": "ERR_SI_IMPERSONALE",
+   "id": "s_12938886",
+   "nivel": "A2",
+   "it": "Sulla Terra si parlano molte lingue.",
+   "es": "En la Tierra se hablan muchos idiomas."
+  },
+  {
+   "codigo": "ERR_SI_IMPERSONALE",
+   "id": "s_4226312",
+   "nivel": "A2",
+   "it": "Quante lingue si parlano sulla Terra?",
+   "es": "¿Cuántos idiomas se hablan en la Tierra?"
+  },
+  {
+   "codigo": "ERR_SI_IMPERSONALE",
+   "id": "s_13418227",
+   "nivel": "A2",
+   "it": "Come si dice in coreano?",
+   "es": "¿Cómo se dice en coreano?"
+  }
+ ],
+ "rechazadas": []
+}

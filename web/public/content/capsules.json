@@ -819,83 +819,91 @@
     "id": "cap_err_essere_stare",
     "retrieval": [
       {
-        "id": "it_choice_s_3192672_ERR_ESSERE_STARE",
+        "id": "it_choice_s_1535407_ERR_ESSERE_STARE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_ESSERE_STARE",
-            "text": "Sta d'accordo."
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Stai bien?"
           },
           {
             "correct": true,
-            "text": "È d'accordo."
+            "text": "Stai bene?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_ESSERE_STARE",
+            "text": "Sei bene?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1535407",
+        "target_error_codes": [
+          "ERR_ESSERE_STARE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "È",
+          "Lei è",
+          "Lui è"
+        ],
+        "hint_es": "Está de acuerdo.",
+        "id": "it_cloze_s_3192672_ERR_ESSERE_STARE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3192672",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
-        "type": "choice_l1_distractor"
+        "text": "___ d'accordo.",
+        "type": "cloze"
       },
       {
-        "answers": [
-          "è"
+        "answer": [
+          "chi",
+          "è",
+          "triste"
         ],
-        "hint_es": "¿Quién está triste?",
-        "id": "it_cloze_s_11839895_ERR_ESSERE_STARE",
+        "end": "?",
+        "id": "it_reorder_s_11839895_ERR_ESSERE_STARE",
+        "prompt_es": "Ordena las palabras: «¿Quién está triste?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11839895",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
-        "text": "Chi ___ triste?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "Tom",
-          "è",
-          "triste"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2009114_ERR_ESSERE_STARE",
-        "prompt_es": "Ordena las palabras: «Tom está triste.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2009114",
-        "target_error_codes": [
-          "ERR_ESSERE_STARE"
-        ],
         "tokens": [
-          "Tom",
+          "è",
           "triste",
-          "è"
+          "chi"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2190938_ERR_ESSERE_STARE",
+        "id": "it_choice_s_2009114_ERR_ESSERE_STARE",
         "options": [
+          {
+            "correct": true,
+            "text": "Tom è triste."
+          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_ESSERE_STARE",
-            "text": "Tom sta stanco."
-          },
-          {
-            "correct": true,
-            "text": "Tom è stanco."
+            "text": "Tom sta triste."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2190938",
+        "sentence_id": "s_2009114",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
@@ -903,38 +911,38 @@
       },
       {
         "answers": [
-          "sei"
+          "è"
         ],
-        "hint_es": "Estás triste.",
-        "id": "it_cloze_s_2515071_ERR_ESSERE_STARE",
+        "hint_es": "Tom está cansado.",
+        "id": "it_cloze_s_2190938_ERR_ESSERE_STARE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2190938",
+        "target_error_codes": [
+          "ERR_ESSERE_STARE"
+        ],
+        "text": "Tom ___ stanco.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "tu",
+          "sei",
+          "triste"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2515071_ERR_ESSERE_STARE",
+        "prompt_es": "Ordena las palabras: «Estás triste.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2515071",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
-        "text": "Tu ___ triste.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "lui",
-          "è",
-          "ubriaco"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2524448_ERR_ESSERE_STARE",
-        "prompt_es": "Ordena las palabras: «Él está borracho.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2524448",
-        "target_error_codes": [
-          "ERR_ESSERE_STARE"
-        ],
         "tokens": [
-          "lui",
-          "ubriaco",
-          "è"
+          "sei",
+          "tu",
+          "triste"
         ],
         "type": "reorder"
       }
@@ -3447,23 +3455,29 @@
     "id": "cap_err_chiamarsi",
     "retrieval": [
       {
-        "id": "it_choice_s_14070041_ERR_CHIAMARSI",
+        "id": "it_choice_s_2695325_ERR_CHIAMARSI",
         "options": [
           {
             "correct": true,
-            "text": "So come ti chiami."
+            "text": "Io mi chiamo Shu."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo mi chiamo Shu."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CHIAMARSI",
-            "text": "So come te chiami."
+            "text": "Io me chiamo Shu."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_14070041",
+        "sentence_id": "s_2695325",
         "target_error_codes": [
           "ERR_CHIAMARSI"
         ],
@@ -3539,17 +3553,17 @@
       },
       {
         "answers": [
-          "mi"
+          "ti"
         ],
-        "hint_es": "Yo me llamo Andrea.",
-        "id": "it_cloze_s_2695177_ERR_CHIAMARSI",
+        "hint_es": "¿Tú cómo te llamas?",
+        "id": "it_cloze_s_2795458_ERR_CHIAMARSI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2695177",
+        "sentence_id": "s_2795458",
         "target_error_codes": [
           "ERR_CHIAMARSI"
         ],
-        "text": "Io ___ chiamo Andrea.",
+        "text": "Tu come ___ chiami?",
         "type": "cloze"
       },
       {
@@ -3583,13 +3597,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io mi chiamo Shu."
+        "Ti chiami Marco?"
       ],
-      "id": "it_translate_s_2695325_ERR_CHIAMARSI",
+      "id": "it_translate_a_e4256afc_ERR_CHIAMARSI",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_2695325",
-      "source_es": "Yo me llamo Shu.",
+      "sentence_id": "a_e4256afc",
+      "source_es": "¿Te llamas Marco?",
       "target_error_codes": [
         "ERR_CHIAMARSI"
       ],
@@ -4431,29 +4445,29 @@
     "id": "cap_err_ora_es",
     "retrieval": [
       {
-        "id": "it_choice_s_8803542_ERR_ORA_ES",
+        "id": "it_choice_s_1649934_ERR_ORA_ES",
         "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ORA_ES",
+            "text": "Che ore è?"
+          },
+          {
+            "correct": true,
+            "text": "Che ora è?"
+          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "È l'una y mezza."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_ORA_ES",
-            "text": "Sono le una e mezza."
-          },
-          {
-            "correct": true,
-            "text": "È l'una e mezza."
+            "text": "Che ora es?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la hora.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_8803542",
+        "sentence_id": "s_1649934",
         "target_error_codes": [
           "ERR_ORA_ES"
         ],
@@ -4461,73 +4475,63 @@
       },
       {
         "answers": [
-          "mezza",
-          "mezzo",
-          "trenta"
+          "È l'una"
         ],
-        "hint_es": "Son las tres y media.",
-        "id": "it_cloze_s_1876918_ERR_ORA_ES",
+        "hint_es": "Es la una y media.",
+        "id": "it_cloze_s_8803542_ERR_ORA_ES",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1876918",
+        "sentence_id": "s_8803542",
         "target_error_codes": [
           "ERR_ORA_ES"
         ],
-        "text": "Sono le tre e ___.",
+        "text": "___ e mezza.",
         "type": "cloze"
       },
       {
         "answer": [
           "sono",
           "le",
-          "due",
+          "tre",
           "e",
-          "un",
-          "quarto"
+          "mezza"
         ],
         "end": ".",
-        "id": "it_reorder_s_13045702_ERR_ORA_ES",
-        "prompt_es": "Ordena las palabras: «Son las dos y cuarto.»",
+        "id": "it_reorder_s_1876918_ERR_ORA_ES",
+        "prompt_es": "Ordena las palabras: «Son las tres y media.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_13045702",
+        "sentence_id": "s_1876918",
         "target_error_codes": [
           "ERR_ORA_ES"
         ],
         "tokens": [
-          "le",
-          "quarto",
-          "due",
-          "un",
+          "e",
+          "tre",
+          "mezza",
           "sono",
-          "e"
+          "le"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_13045506_ERR_ORA_ES",
+        "id": "it_choice_s_4702830_ERR_ORA_ES",
         "options": [
           {
-            "correct": true,
-            "text": "Sono le dodici e un quarto."
-          },
-          {
             "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Sono las dodici e un quarto."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
+            "distractor_kind": "morphological",
             "error_code": "ERR_ORA_ES",
-            "text": "Sono le dodici e quarto."
+            "text": "Che ora sono a Boston?"
+          },
+          {
+            "correct": true,
+            "text": "Che ore sono a Boston?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la hora.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_13045506",
+        "sentence_id": "s_4702830",
         "target_error_codes": [
           "ERR_ORA_ES"
         ],
@@ -4537,55 +4541,40 @@
         "answers": [
           "meno un"
         ],
-        "hint_es": "Son las ocho menos cuarto ahora.",
-        "id": "it_cloze_s_1611761_ERR_ORA_ES",
+        "hint_es": "Es la una menos cuarto.",
+        "id": "it_cloze_s_12656259_ERR_ORA_ES",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1611761",
+        "sentence_id": "s_12656259",
         "target_error_codes": [
           "ERR_ORA_ES"
         ],
-        "text": "Sono le otto ___ quarto ora.",
+        "text": "È l'una ___ quarto.",
         "type": "cloze"
       },
       {
-        "alt_answers": [
-          [
-            "adesso",
-            "sono",
-            "le",
-            "otto",
-            "meno",
-            "un",
-            "quarto"
-          ]
-        ],
         "answer": [
           "sono",
           "le",
-          "otto",
+          "nove",
           "meno",
-          "un",
-          "quarto",
-          "adesso"
+          "dieci"
         ],
         "end": ".",
-        "id": "it_reorder_s_1611762_ERR_ORA_ES",
-        "prompt_es": "Ordena las palabras: «Son las ocho menos cuarto ahora.»",
+        "id": "it_reorder_s_5393591_ERR_ORA_ES",
+        "prompt_es": "Ordena las palabras: «Son las nueve menos diez.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1611762",
+        "sentence_id": "s_5393591",
         "target_error_codes": [
           "ERR_ORA_ES"
         ],
         "tokens": [
-          "quarto",
-          "adesso",
-          "sono",
+          "nove",
           "le",
-          "meno",
-          "un",
-          "otto"
+          "dieci",
+          "sono",
+          "meno"
         ],
         "type": "reorder"
       }
@@ -4596,13 +4585,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Che ore sono?"
+        "È l'una."
       ],
-      "id": "it_translate_s_4426_ERR_ORA_ES",
+      "id": "it_translate_s_653792_ERR_ORA_ES",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_4426",
-      "source_es": "¿Qué hora es?",
+      "sentence_id": "s_653792",
+      "source_es": "Es la una.",
       "target_error_codes": [
         "ERR_ORA_ES"
       ],
@@ -12671,52 +12660,46 @@
       },
       {
         "answer": [
-          "con",
-          "chi",
-          "sei",
-          "venuto"
+          "sono",
+          "nato",
+          "a",
+          "Kyoto"
         ],
-        "end": "?",
-        "id": "it_reorder_s_4406037_ERR_AUX_ESSERE",
-        "prompt_es": "Ordena las palabras: «¿Con quién viniste?»",
+        "end": ".",
+        "id": "it_reorder_s_653820_ERR_AUX_ESSERE",
+        "prompt_es": "Ordena las palabras: «Nací en Kioto.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4406037",
+        "sentence_id": "s_653820",
         "target_error_codes": [
           "ERR_AUX_ESSERE"
         ],
         "tokens": [
-          "chi",
-          "sei",
-          "venuto",
-          "con"
+          "a",
+          "nato",
+          "sono",
+          "Kyoto"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_1152783_ERR_AUX_ESSERE",
+        "id": "it_choice_s_4406037_ERR_AUX_ESSERE",
         "options": [
           {
             "correct": true,
-            "text": "Sei venuto in città?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_ACCENT_TRANSFER",
-            "text": "Sei venuto in citta?"
+            "text": "Con chi sei venuto?"
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_AUX_ESSERE",
-            "text": "Hai venuto in città?"
+            "text": "Con chi hai venuto?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1152783",
+        "sentence_id": "s_4406037",
         "target_error_codes": [
           "ERR_AUX_ESSERE"
         ],
@@ -12726,38 +12709,46 @@
         "answers": [
           "Sei"
         ],
-        "hint_es": "¿Viniste en tren?",
-        "id": "it_cloze_s_3780837_ERR_AUX_ESSERE",
+        "hint_es": "¿Viniste a la ciudad?",
+        "id": "it_cloze_s_1152783_ERR_AUX_ESSERE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1152783",
+        "target_error_codes": [
+          "ERR_AUX_ESSERE"
+        ],
+        "text": "___ venuto in città?",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "in",
+            "treno",
+            "sei",
+            "venuto"
+          ]
+        ],
+        "answer": [
+          "sei",
+          "venuto",
+          "in",
+          "treno"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_3780837_ERR_AUX_ESSERE",
+        "prompt_es": "Ordena las palabras: «¿Viniste en tren?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3780837",
         "target_error_codes": [
           "ERR_AUX_ESSERE"
         ],
-        "text": "___ venuto in treno?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "sei",
-          "andato",
-          "a",
-          "scuola"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_7886288_ERR_AUX_ESSERE",
-        "prompt_es": "Ordena las palabras: «¿Fuiste a la escuela?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_7886288",
-        "target_error_codes": [
-          "ERR_AUX_ESSERE"
-        ],
         "tokens": [
-          "a",
+          "venuto",
+          "treno",
           "sei",
-          "scuola",
-          "andato"
+          "in"
         ],
         "type": "reorder"
       }
@@ -13046,53 +13037,56 @@
       {
         "alt_answers": [
           [
-            "ancora",
             "non",
-            "sono",
-            "pronto"
+            "sei",
+            "più",
+            "amico",
+            "mio"
           ]
         ],
         "answer": [
           "non",
-          "sono",
-          "ancora",
-          "pronto"
+          "sei",
+          "più",
+          "mio",
+          "amico"
         ],
         "end": ".",
-        "id": "it_reorder_s_351263_ERR_AVVERBI_PASSATO",
-        "prompt_es": "Ordena las palabras: «Todavía no estoy listo.»",
+        "id": "it_reorder_s_1653296_ERR_AVVERBI_PASSATO",
+        "prompt_es": "Ordena las palabras: «Ya no eres mi amigo.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_351263",
+        "sentence_id": "s_1653296",
         "target_error_codes": [
           "ERR_AVVERBI_PASSATO"
         ],
         "tokens": [
-          "pronto",
+          "più",
           "non",
-          "sono",
-          "ancora"
+          "sei",
+          "mio",
+          "amico"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_663766_ERR_AVVERBI_PASSATO",
+        "id": "it_choice_s_351263_ERR_AVVERBI_PASSATO",
         "options": [
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_AVVERBI_PASSATO",
-            "text": "Già non sei un bambino."
+            "text": "Non sono anchora pronto."
           },
           {
             "correct": true,
-            "text": "Non sei più un bambino."
+            "text": "Non sono ancora pronto."
           }
         ],
-        "prompt_es": "¿Cuál dice esto en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_663766",
+        "sentence_id": "s_351263",
         "target_error_codes": [
           "ERR_AVVERBI_PASSATO"
         ],
@@ -17078,29 +17072,29 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_5725017_ERR_SI_IMPERSONALE",
+        "id": "it_choice_s_1490035_ERR_SI_IMPERSONALE",
         "options": [
-          {
-            "correct": true,
-            "text": "Dove si usa il francese?"
-          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SI_IMPERSONALE",
-            "text": "Dove se usa il francese?"
+            "text": "Lì se mangia molto bene."
+          },
+          {
+            "correct": true,
+            "text": "Lì si mangia molto bene."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Dove si usa el francese?"
+            "text": "Lì si mangia molto bien."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5725017",
+        "sentence_id": "s_1490035",
         "target_error_codes": [
           "ERR_SI_IMPERSONALE"
         ],
@@ -17110,49 +17104,49 @@
         "answers": [
           "si"
         ],
-        "hint_es": "En Egipto se habla árabe.",
-        "id": "it_cloze_s_11896096_ERR_SI_IMPERSONALE",
+        "hint_es": "¿Dónde se usa el francés?",
+        "id": "it_cloze_s_5725017_ERR_SI_IMPERSONALE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5725017",
+        "target_error_codes": [
+          "ERR_SI_IMPERSONALE"
+        ],
+        "text": "Dove ___ usa il francese?",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "si",
+            "parla",
+            "arabo",
+            "in",
+            "Egitto"
+          ]
+        ],
+        "answer": [
+          "in",
+          "Egitto",
+          "si",
+          "parla",
+          "arabo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_11896096_ERR_SI_IMPERSONALE",
+        "prompt_es": "Ordena las palabras: «En Egipto se habla árabe.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11896096",
         "target_error_codes": [
           "ERR_SI_IMPERSONALE"
         ],
-        "text": "In Egitto ___ parla arabo.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "qui",
-            "si",
-            "parla",
-            "il",
-            "francese"
-          ]
-        ],
-        "answer": [
-          "si",
-          "parla",
-          "il",
-          "francese",
-          "qui"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_5836991_ERR_SI_IMPERSONALE",
-        "prompt_es": "Ordena las palabras: «Aquí se habla francés.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5836991",
-        "target_error_codes": [
-          "ERR_SI_IMPERSONALE"
-        ],
         "tokens": [
-          "qui",
-          "il",
-          "francese",
           "parla",
-          "si"
+          "si",
+          "in",
+          "Egitto",
+          "arabo"
         ],
         "type": "reorder"
       }
@@ -17368,63 +17362,61 @@
       },
       {
         "answers": [
-          "perché"
+          "per"
         ],
-        "hint_es": "Sé por qué está aquí.",
-        "id": "it_cloze_s_2347422_ERR_SUBORDINATE",
+        "hint_es": "Estoy aquí para aprender.",
+        "id": "it_cloze_s_5992964_ERR_SUBORDINATE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5992964",
+        "target_error_codes": [
+          "ERR_SUBORDINATE"
+        ],
+        "text": "Sono qui ___ imparare.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "so",
+          "perché",
+          "è",
+          "qui"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2347422_ERR_SUBORDINATE",
+        "prompt_es": "Ordena las palabras: «Sé por qué está aquí.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2347422",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
-        "text": "So ___ è qui.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "sono",
-          "troppo",
-          "occupato",
-          "per",
-          "andare"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_433298_ERR_SUBORDINATE",
-        "prompt_es": "Ordena las palabras: «Estoy demasiado ocupado para ir.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_433298",
-        "target_error_codes": [
-          "ERR_SUBORDINATE"
-        ],
         "tokens": [
-          "sono",
-          "per",
-          "andare",
-          "occupato",
-          "troppo"
+          "è",
+          "perché",
+          "qui",
+          "so"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_8011656_ERR_SUBORDINATE",
+        "id": "it_choice_s_433298_ERR_SUBORDINATE",
         "options": [
+          {
+            "correct": true,
+            "text": "Sono troppo occupato per andare."
+          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SUBORDINATE",
-            "text": "Per che sei così forte?"
-          },
-          {
-            "correct": true,
-            "text": "Perché sei così forte?"
+            "text": "Sono troppo occupato para andare."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se unen las frases.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_8011656",
+        "sentence_id": "s_433298",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
@@ -17434,38 +17426,38 @@
         "answers": [
           "Perché"
         ],
-        "hint_es": "¿Por qué estoy tan cansada?",
-        "id": "it_cloze_s_3784104_ERR_SUBORDINATE",
+        "hint_es": "¿Por qué eres tan fuerte?",
+        "id": "it_cloze_s_8011656_ERR_SUBORDINATE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_8011656",
+        "target_error_codes": [
+          "ERR_SUBORDINATE"
+        ],
+        "text": "___ sei così forte?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "perché",
+          "sono",
+          "così",
+          "stanca"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_3784104_ERR_SUBORDINATE",
+        "prompt_es": "Ordena las palabras: «¿Por qué estoy tan cansada?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3784104",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
-        "text": "___ sono così stanca?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "perché",
-          "nessuno",
-          "aiuta",
-          "Tom"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_2681664_ERR_SUBORDINATE",
-        "prompt_es": "Ordena las palabras: «¿Por qué no ayuda nadie a Tom?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2681664",
-        "target_error_codes": [
-          "ERR_SUBORDINATE"
-        ],
         "tokens": [
-          "nessuno",
+          "così",
+          "sono",
           "perché",
-          "aiuta",
-          "Tom"
+          "stanca"
         ],
         "type": "reorder"
       }
@@ -17578,29 +17570,29 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_1083201_ERR_TEMPO_FA_DA",
+        "id": "it_choice_s_3473741_ERR_TEMPO_FA_DA",
         "options": [
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Vado en vacanza per due mesi."
-          },
-          {
-            "correct": true,
-            "text": "Vado in vacanza per due mesi."
+            "text": "Yo esco tra dieci minuti."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_TEMPO_FA_DA",
-            "text": "Vado in vacanza durante due mesi."
+            "text": "Io esco dentro di dieci minuti."
+          },
+          {
+            "correct": true,
+            "text": "Io esco tra dieci minuti."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la expresión de tiempo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1083201",
+        "sentence_id": "s_3473741",
         "target_error_codes": [
           "ERR_TEMPO_FA_DA"
         ],
@@ -17608,54 +17600,51 @@
       },
       {
         "answers": [
-          "da tre anni"
+          "per"
         ],
-        "hint_es": "Estudia francés desde hace tres años.",
-        "id": "it_cloze_s_6606234_ERR_TEMPO_FA_DA",
+        "hint_es": "Me voy de vacaciones por dos meses.",
+        "id": "it_cloze_s_1083201_ERR_TEMPO_FA_DA",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_6606234",
+        "sentence_id": "s_1083201",
         "target_error_codes": [
           "ERR_TEMPO_FA_DA"
         ],
-        "text": "Studia il francese ___.",
+        "text": "Vado in vacanza ___ due mesi.",
         "type": "cloze"
       },
       {
         "alt_answers": [
           [
-            "per",
-            "due",
-            "giorni",
-            "siamo",
-            "stati",
-            "qui"
+            "da",
+            "tre",
+            "anni",
+            "studiamo",
+            "inglese"
           ]
         ],
         "answer": [
-          "siamo",
-          "stati",
-          "qui",
-          "per",
-          "due",
-          "giorni"
+          "studiamo",
+          "inglese",
+          "da",
+          "tre",
+          "anni"
         ],
         "end": ".",
-        "id": "it_reorder_s_4415930_ERR_TEMPO_FA_DA",
-        "prompt_es": "Ordena las palabras: «Estuvimos aquí dos días.»",
+        "id": "it_reorder_s_603418_ERR_TEMPO_FA_DA",
+        "prompt_es": "Ordena las palabras: «Llevamos tres años estudiando inglés.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4415930",
+        "sentence_id": "s_603418",
         "target_error_codes": [
           "ERR_TEMPO_FA_DA"
         ],
         "tokens": [
-          "siamo",
-          "qui",
-          "due",
-          "giorni",
-          "stati",
-          "per"
+          "inglese",
+          "tre",
+          "da",
+          "studiamo",
+          "anni"
         ],
         "type": "reorder"
       }
@@ -17859,145 +17848,148 @@
     "id": "cap_err_date_orari",
     "retrieval": [
       {
-        "id": "it_choice_s_1708391_ERR_DATE_ORARI",
+        "id": "it_choice_s_822438_ERR_DATE_ORARI",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Oggi es il primo settembre."
+          },
+          {
             "correct": true,
-            "text": "Parto alle dieci."
+            "text": "Oggi è il primo settembre."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_DATE_ORARI",
-            "text": "Parto a le dieci."
+            "text": "Oggi è il uno settembre."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_822438",
+        "target_error_codes": [
+          "ERR_DATE_ORARI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "il cinque ottobre"
+        ],
+        "hint_es": "El curso de alemán empieza el cinco de octubre.",
+        "id": "it_cloze_s_508080_ERR_DATE_ORARI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_508080",
+        "target_error_codes": [
+          "ERR_DATE_ORARI"
+        ],
+        "text": "Il corso di tedesco inizia ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "parto",
+          "alle",
+          "dieci"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_1708391_ERR_DATE_ORARI",
+        "prompt_es": "Ordena las palabras: «Salgo a las diez.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1708391",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
-        "type": "choice_l1_distractor"
+        "tokens": [
+          "alle",
+          "parto",
+          "dieci"
+        ],
+        "type": "reorder"
       },
       {
-        "answers": [
-          "alle quattro"
+        "id": "it_choice_s_1708386_ERR_DATE_ORARI",
+        "options": [
+          {
+            "correct": true,
+            "text": "Parto alle quattro."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_DATE_ORARI",
+            "text": "Parto a le quattro."
+          }
         ],
-        "hint_es": "Salgo a las cuatro.",
-        "id": "it_cloze_s_1708386_ERR_DATE_ORARI",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1708386",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
-        "text": "Parto ___.",
-        "type": "cloze"
+        "type": "choice_l1_distractor"
       },
       {
-        "alt_answers": [
-          [
-            "alle",
-            "cinque",
-            "sarò",
-            "lì"
-          ]
+        "answers": [
+          "alle cinque"
         ],
-        "answer": [
-          "sarò",
-          "lì",
-          "alle",
-          "cinque"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_612198_ERR_DATE_ORARI",
-        "prompt_es": "Ordena las palabras: «Estaré allí a las cinco.»",
+        "hint_es": "Estaré allí a las cinco.",
+        "id": "it_cloze_s_612198_ERR_DATE_ORARI",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_612198",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
-        "tokens": [
-          "cinque",
-          "sarò",
-          "alle",
-          "lì"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_1389527_ERR_DATE_ORARI",
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_DATE_ORARI",
-            "text": "Aspetta fino a le sei."
-          },
-          {
-            "correct": true,
-            "text": "Aspetta fino alle sei."
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1389527",
-        "target_error_codes": [
-          "ERR_DATE_ORARI"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "alle nove"
-        ],
-        "hint_es": "El museo abre a las nueve.",
-        "id": "it_cloze_s_521379_ERR_DATE_ORARI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_521379",
-        "target_error_codes": [
-          "ERR_DATE_ORARI"
-        ],
-        "text": "Il museo apre ___.",
+        "text": "Sarò lì ___.",
         "type": "cloze"
       },
       {
         "alt_answers": [
           [
             "alle",
-            "due",
-            "manca",
-            "un",
-            "quarto"
+            "sei",
+            "parte",
+            "il",
+            "treno"
+          ],
+          [
+            "alle",
+            "sei",
+            "il",
+            "treno",
+            "parte"
           ]
         ],
         "answer": [
-          "manca",
-          "un",
-          "quarto",
+          "il",
+          "treno",
+          "parte",
           "alle",
-          "due"
+          "sei"
         ],
         "end": ".",
-        "id": "it_reorder_s_1545913_ERR_DATE_ORARI",
-        "prompt_es": "Ordena las palabras: «Falta un cuarto para las dos.»",
+        "id": "it_reorder_s_1708390_ERR_DATE_ORARI",
+        "prompt_es": "Ordena las palabras: «El tren sale a las seis.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1545913",
+        "sentence_id": "s_1708390",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
         "tokens": [
-          "un",
+          "parte",
           "alle",
-          "manca",
-          "due",
-          "quarto"
+          "il",
+          "treno",
+          "sei"
         ],
         "type": "reorder"
       }

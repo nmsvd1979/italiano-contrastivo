@@ -183,6 +183,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3a7838eaae5e",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¿Tú también te llamas Anna?",
+    "es_author": "IA (Claude)",
+    "id": "a_1ed26e5e",
+    "it": "Anche tu ti chiami Anna?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "342333b8e3c6",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -1041,6 +1053,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "385acc00812c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¿Te llamas Marco?",
+    "es_author": "IA (Claude)",
+    "id": "a_e4256afc",
+    "it": "Ti chiami Marco?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "cabcab5c4889",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -1728,6 +1752,18 @@
     "it": "Siete veramente gemelle?",
     "license": "CC BY 2.0 FR",
     "source_id": "10154084",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bdb9b135e099",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Qué están cocinando ustedes?",
+    "es_author": "IA (Claude)",
+    "id": "s_1015487",
+    "it": "Cosa state cucinando?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1015487",
     "translation_kind": "llm"
   },
   {
@@ -7015,6 +7051,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "57b8ff08522c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Qué estás comiendo?",
+    "es_author": "IA (Claude)",
+    "id": "s_1228093",
+    "it": "Cosa stai mangiando?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1228093",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c127d9ee6d59",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -7396,6 +7444,19 @@
     "it": "È molto impegnato adesso.",
     "license": "CC BY 2.0 FR",
     "source_id": "1246289",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "5a24a907dff4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estamos comiendo manzanas.",
+    "es_author": "Shishir",
+    "es_source_id": "693774",
+    "id": "s_1246423",
+    "it": "Stiamo mangiando mele.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1246423",
     "translation_kind": "direct"
   },
   {
@@ -8218,6 +8279,19 @@
     "it": "È l'una meno venticinque.",
     "license": "CC BY 2.0 FR",
     "source_id": "12656242",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "72cb37e3336c",
+    "author": "glossboss",
+    "cefr_estimate": "A1",
+    "es": "Es la una menos cuarto.",
+    "es_author": "glossboss",
+    "es_source_id": "12656268",
+    "id": "s_12656259",
+    "it": "È l'una meno un quarto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12656259",
     "translation_kind": "direct"
   },
   {
@@ -13656,6 +13730,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ac2262b4ccab",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Estás bien?",
+    "es_author": "IA (Claude)",
+    "id": "s_1535407",
+    "it": "Stai bene?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1535407",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "da417924346f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -13855,6 +13941,18 @@
     "it": "Per favore, restate seduti.",
     "license": "CC BY 2.0 FR",
     "source_id": "1543232",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "23e97b20a279",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Son las once menos diez.",
+    "es_author": "IA (Claude)",
+    "id": "s_1543468",
+    "it": "Sono le undici meno dieci.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1543468",
     "translation_kind": "llm"
   },
   {
@@ -14783,6 +14881,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1647793",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "c6c68a3140d4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Qué hora es?",
+    "es_author": "IA (Claude)",
+    "id": "s_1649934",
+    "it": "Che ora è?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1649934",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -18843,6 +18953,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a1287492c6cb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Están bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_2191600",
+    "it": "Stanno bene.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2191600",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Stanno bene.",
       "Loro si sentono bene.",
@@ -20293,6 +20415,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2455655",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "115d9a2d6aea",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "No estoy bien.",
+    "es_author": "Shishir",
+    "es_source_id": "1353201",
+    "id": "s_2455949",
+    "it": "Non sto bene.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2455949",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -23263,6 +23398,18 @@
     "it": "Lui vive a Roma.",
     "license": "CC BY 2.0 FR",
     "source_id": "2706958",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cde6b81e3421",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Cómo se llaman ustedes?",
+    "es_author": "IA (Claude)",
+    "id": "s_2707021",
+    "it": "Come vi chiamate?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2707021",
     "translation_kind": "llm"
   },
   {
@@ -26876,6 +27023,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "808af9911d39",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Están cocinando.",
+    "es_author": "Seael",
+    "es_source_id": "3791178",
+    "id": "s_3125532",
+    "it": "Stanno cucinando.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3125532",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sta indossando un maglione di lana.",
       "Porta un maglione di lana."
@@ -28875,6 +29035,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ed41eeeae472",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estamos yendo a casa.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3712941",
+    "id": "s_3377206",
+    "it": "Stiamo andando a casa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3377206",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "La sposo a giugno."
     ],
@@ -29205,6 +29378,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3420531",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "ed53e8417ae5",
+    "author": "grantortino",
+    "cefr_estimate": "A1",
+    "es": "Me llamo Andrea.",
+    "es_author": "Shishir",
+    "es_source_id": "503211",
+    "id": "s_342133",
+    "it": "Mi chiamo Andrea.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "342133",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -31038,6 +31224,18 @@
     "it": "A che ora vi alzate?",
     "license": "CC BY 2.0 FR",
     "source_id": "3589968",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0fdd84f830ce",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Sabes qué hora es?",
+    "es_author": "IA (Claude)",
+    "id": "s_3590209",
+    "it": "Sai che ore sono?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3590209",
     "translation_kind": "llm"
   },
   {
@@ -34792,6 +34990,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "f7036687c1ff",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Estoy bien, gracias.",
+    "es_author": "Shishir",
+    "es_source_id": "493008",
+    "id": "s_382281",
+    "it": "Sto bene, grazie.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "382281",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sono un tipo timido."
     ],
@@ -36577,6 +36788,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6db68e8c39b9",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Fueron a Chicago en auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_399241",
+    "it": "Sono andati a Chicago in macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "399241",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "25594a262416",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -36893,6 +37116,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "84810f9d07fd",
+    "author": "ver",
+    "cefr_estimate": "A1",
+    "es": "Fui al restaurante chino.",
+    "es_author": "IA (Claude)",
+    "id": "s_403880",
+    "it": "Sono andata al ristorante cinese.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "403880",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Passami la pala."
     ],
@@ -37147,6 +37382,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4100812",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "925d5ead0097",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Volví a casa en tren.",
+    "es_author": "IA (Claude)",
+    "id": "s_410254",
+    "it": "Sono tornato a casa in treno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "410254",
+    "translation_kind": "llm"
   },
   {
     "audio": "54cd794f6834",
@@ -41049,6 +41296,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "a0353f3cab4f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Qué hora es en Boston?",
+    "es_author": "IA (Claude)",
+    "id": "s_4702830",
+    "it": "Che ore sono a Boston?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4702830",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "6b165a127958",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -43131,6 +43390,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "981e3aea9b88",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Fui al cine con mi hermano.",
+    "es_author": "Shishir",
+    "es_source_id": "521313",
+    "id": "s_521345",
+    "it": "Sono andato al cinema con mio fratello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "521345",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Questa tavola è di legno.",
       "Questa tavola è in legno.",
@@ -44238,6 +44510,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "539113",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e2ae5d263715",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Son las nueve menos diez.",
+    "es_author": "IA (Claude)",
+    "id": "s_5393591",
+    "it": "Sono le nove meno dieci.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5393591",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -47368,6 +47652,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "47bdb700ec13",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Vine con mis amigos.",
+    "es_author": "Shishir",
+    "es_source_id": "1157498",
+    "id": "s_621060",
+    "it": "Sono venuto con i miei amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "621060",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "da4ef511cf64",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -47699,6 +47996,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "632220",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "970e0ababb95",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Fui al zoológico.",
+    "es_author": "hayastan",
+    "es_source_id": "947097",
+    "id": "s_632259",
+    "it": "Sono andato allo zoo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "632259",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -48270,6 +48580,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1f5577ecae23",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Es la una.",
+    "es_author": "IA (Claude)",
+    "id": "s_653792",
+    "it": "È l'una.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "653792",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "A lei piace il gelato."
     ],
@@ -48284,6 +48606,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "653794",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b2700bd88ee6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Nací en Kioto.",
+    "es_author": "IA (Claude)",
+    "id": "s_653820",
+    "it": "Sono nato a Kyoto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "653820",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "18ad2f4115f7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Son las nueve menos cinco.",
+    "es_author": "IA (Claude)",
+    "id": "s_6546861",
+    "it": "Sono le nove meno cinque.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6546861",
+    "translation_kind": "llm"
   },
   {
     "audio": "42dd86a4e2e0",
@@ -54896,6 +55242,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c9546429c139",
+    "author": "riccioberto",
+    "cefr_estimate": "A1",
+    "es": "Llegué a Tokio ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_876789",
+    "it": "Sono arrivato a Tokyo ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "876789",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8c679b690c07",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -55774,6 +56132,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "0de34bca505f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Qué están haciendo ustedes?",
+    "es_author": "IA (Claude)",
+    "id": "s_908382",
+    "it": "Cosa state facendo?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "908382",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Pulisci camera tua!"
     ],
@@ -56193,6 +56563,18 @@
     "it": "Sono un'impiegata d'ufficio.",
     "license": "CC BY 2.0 FR",
     "source_id": "946128",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c68dd3fc2000",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Estás buscando trabajo?",
+    "es_author": "IA (Claude)",
+    "id": "s_946738",
+    "it": "Stai cercando un lavoro?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "946738",
     "translation_kind": "llm"
   },
   {
@@ -60781,6 +61163,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "578580e350b4",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Compramos la casa en 2018.",
+    "es_author": "IA (Claude)",
+    "id": "a_9c0c5adb",
+    "it": "Abbiamo comprato la casa nel 2018.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Hai frutta? Sì, ne ho tanta.",
       "Hai della frutta? Sì, ne ho molta."
@@ -60866,6 +61260,18 @@
     "es_author": "IA (Claude)",
     "id": "a_a53f0d11",
     "it": "Ti rendi conto del problema?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5d633cb6bd0c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Mi hija nació en 2015.",
+    "es_author": "IA (Claude)",
+    "id": "a_a66a0e9b",
+    "it": "Mia figlia è nata nel 2015.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61183,6 +61589,18 @@
     "es_author": "IA (Claude)",
     "id": "a_b8039846",
     "it": "La coincidenza per Siena parte alle nove.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4e15db6781fb",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Me extrañas un poco?",
+    "es_author": "IA (Claude)",
+    "id": "a_b8755cb0",
+    "it": "Ti manco un po'?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -62730,6 +63148,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "d35e9cdbdf1c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Los extraño a ustedes.",
+    "es_author": "IA (Claude)",
+    "id": "s_1017022",
+    "it": "Mi mancate.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1017022",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lo scandalo ha distrutto la sua carriera."
     ],
@@ -62895,6 +63325,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1021057",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "641ce81610f5",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "Trabajamos de nueve a cinco.",
+    "es_author": "IA (Claude)",
+    "id": "s_1021342",
+    "it": "Lavoriamo dalle nove alle cinque.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1021342",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -63247,6 +63689,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7edfe34bd582",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Acaba de llegar.",
+    "es_author": "IA (Claude)",
+    "id": "s_1064168",
+    "it": "È appena arrivato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1064168",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sto posteggiando nel parcheggio del cinema.",
       "Sto parcheggiando al parcheggio del cinema."
@@ -63462,6 +63916,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1073182",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "e77b5c187942",
+    "author": "leonardo",
+    "cefr_estimate": "A2",
+    "es": "Él visitó Kioto el año pasado.",
+    "es_author": "Shishir",
+    "es_source_id": "454976",
+    "id": "s_1073626",
+    "it": "Lui ha visitato Kyoto l'anno scorso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1073626",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -65297,6 +65764,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "dae5ab66fbb6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Todavía no has decidido?",
+    "es_author": "IA (Claude)",
+    "id": "s_1153075",
+    "it": "Non hai ancora deciso?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1153075",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "So per che partito votare.",
       "So quale partito votare."
@@ -66170,6 +66649,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c496a5ef6ae1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy aquí desde el lunes.",
+    "es_author": "IA (Claude)",
+    "id": "s_11868017",
+    "it": "Sono qui da lunedì.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11868017",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "È uscita a fare una passeggiata.",
       "È andata a fare una passeggiata.",
@@ -66598,6 +67089,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1210737",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "4222e52c9561",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Viven aquí desde hace diez años.",
+    "es_author": "IA (Claude)",
+    "id": "s_1210810",
+    "it": "Abitano qui da dieci anni.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1210810",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -67090,6 +67593,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "19fb4694c23a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy esperando desde hace dos horas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1254494",
+    "it": "Sto aspettando da due ore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1254494",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non vivo più con lei."
     ],
@@ -67272,6 +67787,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1261611",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "4ffc1dfaffd0",
+    "author": "Adelpa",
+    "cefr_estimate": "A2",
+    "es": "¿Sabes por qué?",
+    "es_author": "ildefonk",
+    "es_source_id": "867066",
+    "id": "s_12634399",
+    "it": "Sai perché?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12634399",
+    "translation_kind": "direct"
   },
   {
     "alt": [
@@ -67527,6 +68055,18 @@
     "it": "È greco di nascita.",
     "license": "CC BY 2.0 FR",
     "source_id": "12751466",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "65302bc72dee",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Te extraño, no te veo desde hace una semana.",
+    "es_author": "IA (Claude)",
+    "id": "s_1275189",
+    "it": "Mi manchi, non ti vedo da una settimana.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1275189",
     "translation_kind": "llm"
   },
   {
@@ -67834,6 +68374,18 @@
     "it": "Se avete bisogno di lui, chiamatelo.",
     "license": "CC BY 2.0 FR",
     "source_id": "12938744",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bda10dbb3a01",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "En la Tierra se hablan muchos idiomas.",
+    "es_author": "IA (Claude)",
+    "id": "s_12938886",
+    "it": "Sulla Terra si parlano molte lingue.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12938886",
     "translation_kind": "llm"
   },
   {
@@ -68805,6 +69357,18 @@
     "it": "Ma era seduto in aereo di fianco a te?",
     "license": "CC BY 2.0 FR",
     "source_id": "1339969",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1e29c857bbff",
+    "author": "Adelpa",
+    "cefr_estimate": "A2",
+    "es": "¿Cómo se dice en coreano?",
+    "es_author": "IA (Claude)",
+    "id": "s_13418227",
+    "it": "Come si dice in coreano?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13418227",
     "translation_kind": "llm"
   },
   {
@@ -71216,6 +71780,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "991ef0750f52",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Este es el disco que compré ayer.",
+    "es_author": "cueyayotl",
+    "es_source_id": "4482018",
+    "id": "s_1546023",
+    "it": "Questo è il disco che ho comprato ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1546023",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "48cbe7dfc042",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -71585,6 +72162,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "dca3187e4f29",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "El tren acaba de salir.",
+    "es_author": "IA (Claude)",
+    "id": "s_1576672",
+    "it": "Il treno è appena partito.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1576672",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Parlo per esperienza!"
     ],
@@ -71884,6 +72473,19 @@
     "it": "Tornerò alle dieci.",
     "license": "CC BY 2.0 FR",
     "source_id": "1630544",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "c322e841993a",
+    "author": "Zaghawa",
+    "cefr_estimate": "A2",
+    "es": "Conozco a este señor.",
+    "es_author": "Pablete",
+    "es_source_id": "855516",
+    "id": "s_1639982",
+    "it": "Conosco questo signore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1639982",
     "translation_kind": "direct"
   },
   {
@@ -72729,6 +73331,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "430b2a1c5e4c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Todavía no ha escrito la carta.",
+    "es_author": "IA (Claude)",
+    "id": "s_1742250",
+    "it": "Non ha ancora scritto la lettera.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1742250",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8b1650fbde67",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -72905,6 +73519,18 @@
     "it": "L'ho vista una settimana fa.",
     "license": "CC BY 2.0 FR",
     "source_id": "1794215",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d73cadd6b0fe",
+    "author": "hitori37",
+    "cefr_estimate": "A2",
+    "es": "Yo estudio de ocho a once.",
+    "es_author": "IA (Claude)",
+    "id": "s_1794772",
+    "it": "Io studio dalle otto alle undici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1794772",
     "translation_kind": "llm"
   },
   {
@@ -75389,6 +76015,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "07020dbb8c1d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Sé por qué están aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_2347420",
+    "it": "So perché siete qui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2347420",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Quando siete nate?",
       "Quando siete nati voi?"
@@ -75484,6 +76122,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2352921",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "83ae499f77a2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nunca ha pasado.",
+    "es_author": "IA (Claude)",
+    "id": "s_2356428",
+    "it": "Non è mai successo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2356428",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -77134,6 +77784,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1186657ebd9b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Cómo conociste a mis padres?",
+    "es_author": "IA (Claude)",
+    "id": "s_2584496",
+    "it": "Come hai conosciuto i miei genitori?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2584496",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dedico al mio popolo questa canzone."
     ],
@@ -78388,6 +79050,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ac5669be0b8d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Conozco muy bien a tu hermano.",
+    "es_author": "IA (Claude)",
+    "id": "s_2804580",
+    "it": "Conosco molto bene tuo fratello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2804580",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "acb9ad9dfd15",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -79074,6 +79748,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "871512cb3a95",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Conozco a tu padre.",
+    "es_author": "IA (Claude)",
+    "id": "s_2932778",
+    "it": "Conosco tuo padre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2932778",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Si trova in ufficio."
     ],
@@ -79241,6 +79927,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2962965",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "c98e60bc3dec",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Me voy en una hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2969463",
+    "it": "Parto tra un'ora.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2969463",
+    "translation_kind": "llm"
   },
   {
     "audio": "4f2edc1bcd04",
@@ -80059,6 +80757,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "eb790f128b25",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Te extraño mucho.",
+    "es_author": "IA (Claude)",
+    "id": "s_3137826",
+    "it": "Mi manchi tanto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3137826",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Riesco a venire alle 3.",
       "Posso venire alle tre.",
@@ -80388,6 +81098,18 @@
     "it": "Sono così delusa.",
     "license": "CC BY 2.0 FR",
     "source_id": "3241436",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d574fc160e16",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Te extrañamos.",
+    "es_author": "IA (Claude)",
+    "id": "s_3247477",
+    "it": "Ci manchi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3247477",
     "translation_kind": "llm"
   },
   {
@@ -81400,6 +82122,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "b37b2d8dcde5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Salgo en diez minutos.",
+    "es_author": "IA (Claude)",
+    "id": "s_3475432",
+    "it": "Parto tra dieci minuti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3475432",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "3bb79e869e9b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -81468,6 +82202,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3488128",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "4fb6e8a5b995",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Voy a Egipto por dos meses.",
+    "es_author": "marcosruben",
+    "es_source_id": "3493907",
+    "id": "s_3493922",
+    "it": "Vado in Egitto per due mesi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3493922",
+    "translation_kind": "direct"
   },
   {
     "audio": "d1a02562825d",
@@ -81573,6 +82320,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "350280",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "386845fb3391",
+    "author": "martin",
+    "cefr_estimate": "A2",
+    "es": "Ya salió.",
+    "es_author": "IA (Claude)",
+    "id": "s_350431",
+    "it": "È già uscito.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "350431",
+    "translation_kind": "llm"
   },
   {
     "audio": "f9b7ca2c678a",
@@ -82301,6 +83060,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3548204",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "83fc6feacd96",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Conocen a esta señora?",
+    "es_author": "IA (Claude)",
+    "id": "s_3550175",
+    "it": "Conoscete questa signora?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3550175",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -83269,6 +84040,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "7a042096a52d",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "El tren ya salió.",
+    "es_author": "IA (Claude)",
+    "id": "s_374057",
+    "it": "Il treno è già partito.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "374057",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "C'è un gatto sotto alla scrivania.",
       "Sotto la scrivania c'è un gatto.",
@@ -83423,6 +84206,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "374609",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "35d9424125fd",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Está en Japón desde hace tres años.",
+    "es_author": "IA (Claude)",
+    "id": "s_374698",
+    "it": "È in Giappone da tre anni.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "374698",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -84229,6 +85024,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1e5e55ccd0f3",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Estudié durante una hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_378715",
+    "it": "Ho studiato per un'ora.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "378715",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Se n'è andato un'ora fa.",
       "È partita un'ora fa.",
@@ -84712,6 +85519,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ff2fa6db27ad",
+    "author": "ver",
+    "cefr_estimate": "A2",
+    "es": "¿Ya comiste?",
+    "es_author": "IA (Claude)",
+    "id": "s_382976",
+    "it": "Hai già mangiato?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "382976",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Davo degli esempi.",
       "Facevo alcuni esempi."
@@ -84859,6 +85678,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "383740",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "f37dfac0dd9d",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Ya hice la tarea.",
+    "es_author": "IA (Claude)",
+    "id": "s_383742",
+    "it": "Ho già fatto i compiti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "383742",
+    "translation_kind": "llm"
   },
   {
     "audio": "ec26b2fa0568",
@@ -85656,6 +86487,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d1adb9f2f92d",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "¿Alguna vez has visto un panda?",
+    "es_author": "IA (Claude)",
+    "id": "s_397465",
+    "it": "Hai mai visto un panda?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "397465",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dopo un'ora in macchina, siamo arrivati all'aeroporto.",
       "Dopo un'ora in macchina, siamo arrivate all'aeroporto.",
@@ -85917,6 +86760,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "401639",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "716edc455efb",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "El autobús todavía no ha llegado.",
+    "es_author": "IA (Claude)",
+    "id": "s_401711",
+    "it": "L'autobus non è ancora arrivato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "401711",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -86697,6 +87552,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6246c176722a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Conocí a una chica estadounidense.",
+    "es_author": "IA (Claude)",
+    "id": "s_4190519",
+    "it": "Ho conosciuto una ragazza americana.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4190519",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e78ac2553644",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -86878,6 +87745,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "422372",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "1682ae0cf5f1",
+    "author": "BEASY8",
+    "cefr_estimate": "A2",
+    "es": "¿Cuántos idiomas se hablan en la Tierra?",
+    "es_author": "IA (Claude)",
+    "id": "s_4226312",
+    "it": "Quante lingue si parlano sulla Terra?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4226312",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -89358,6 +90237,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c0c5afb78892",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Mi cumpleaños es el veinte de julio.",
+    "es_author": "IA (Claude)",
+    "id": "s_4903395",
+    "it": "Il mio compleanno è il venti luglio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4903395",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "aa633f685ff5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -89596,6 +90487,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2b040c7bdefa",
+    "author": "ianna",
+    "cefr_estimate": "A2",
+    "es": "¿Cuántos libros leíste el año pasado?",
+    "es_author": "Shishir",
+    "es_source_id": "4991779",
+    "id": "s_4991603",
+    "it": "Quanti libri hai letto l'anno scorso?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4991603",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "890fb852cca7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -89723,6 +90627,19 @@
     "it": "Non sarà interessata.",
     "license": "CC BY 2.0 FR",
     "source_id": "5065969",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "2d57305cf212",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "El curso de alemán empieza el cinco de octubre.",
+    "es_author": "Shishir",
+    "es_source_id": "508083",
+    "id": "s_508080",
+    "it": "Il corso di tedesco inizia il cinque ottobre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "508080",
     "translation_kind": "direct"
   },
   {
@@ -91451,6 +92368,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1aaf1f59eadc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Sabes por qué el cielo es azul?",
+    "es_author": "IA (Claude)",
+    "id": "s_5530216",
+    "it": "Sai perché il cielo è blu?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5530216",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "cbb5d277c596",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -93146,6 +94075,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8a86cb15a313",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "El chico que amo no me ama.",
+    "es_author": "IA (Claude)",
+    "id": "s_607754",
+    "it": "Il ragazzo che amo non mi ama.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "607754",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Non dimenticare di chiudere il gas prima di uscire."
     ],
@@ -93932,6 +94873,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "39113246c56a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Alguna vez has estado en Francia?",
+    "es_author": "IA (Claude)",
+    "id": "s_626315",
+    "it": "Sei mai stato in Francia?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "626315",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c48b70fba7d5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -94108,6 +95061,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "634494",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "50ab556f5514",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Todavía no he desayunado.",
+    "es_author": "IA (Claude)",
+    "id": "s_635146",
+    "it": "Non ho ancora fatto colazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "635146",
+    "translation_kind": "llm"
   },
   {
     "audio": "fe2227973a81",
@@ -95826,6 +96791,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7e75be703b76",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hay una mujer que quiere verte.",
+    "es_author": "hayastan",
+    "es_source_id": "1332030",
+    "id": "s_707083",
+    "it": "C'è una donna che ti vuole vedere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "707083",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "cc54cd13407e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -96516,6 +97494,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "7321610",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b8114dd53b21",
+    "author": "rado",
+    "cefr_estimate": "A2",
+    "es": "Vine aquí para estudiar.",
+    "es_author": "IA (Claude)",
+    "id": "s_732427",
+    "it": "Sono venuto qui per studiare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "732427",
+    "translation_kind": "llm"
   },
   {
     "audio": "a77c6660efc4",
@@ -99079,6 +100069,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e71046708bf4",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "Tengo un amigo que vive en Londres.",
+    "es_author": "darinmex",
+    "es_source_id": "573399",
+    "id": "s_880141",
+    "it": "Ho un amico che vive a Londra.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "880141",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sai come si dice in francese?"
     ],
@@ -99656,6 +100659,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "851098ddba88",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Soy maestro desde hace dos años.",
+    "es_author": "IA (Claude)",
+    "id": "s_929077",
+    "it": "Faccio il maestro da due anni.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "929077",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mia moglie non si alza prima che mi alzi io."
     ],
@@ -99979,6 +100994,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "946207",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "baeedc2dff55",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ya desayuné.",
+    "es_author": "IA (Claude)",
+    "id": "s_946222",
+    "it": "Ho già fatto colazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "946222",
+    "translation_kind": "llm"
   },
   {
     "audio": "c35a278f8752",
@@ -100691,6 +101718,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "be0c2142a983",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Acabo de lavar el auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_991884",
+    "it": "Ho appena lavato la macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "991884",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7aaf42c91bc6",
     "author": "jacopofar",
     "cefr_estimate": "A2",
@@ -101015,6 +102054,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "999824",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "5161a859b668",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nunca he estado en España.",
+    "es_author": "IA (Claude)",
+    "id": "s_999992",
+    "it": "Non sono mai stato in Spagna.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "999992",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
