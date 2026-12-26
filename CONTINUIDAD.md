@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (96) — Loop: ronda 19 corregida, ronda 20 en medición (rondas 18 y 19 sin publicar)
+**Hecho:** ronda 19 (2 graves, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-19.md`. Además, dos barridos completos en vez de esperar al sorteo: 2.945 respuestas de alumno en las 124 lecciones en que se escribe y 3.151 explicaciones de huecos y de elegir.
+**Código nuevo:** `web/src/state/lessonTraps.ts` (errores típicos que las lecciones enseñan a evitar) y `web/src/state/gapNotes.ts` (qué se sabe de un hueco mal contestado). En un hueco, la app solo propone lo que está en la respuesta.
+**Decisiones:** una opción de vocabulario que es otra palabra italiana se etiqueta `different_word`, para que se vea la frase en español. «Giocare al tennis» deja de aceptarse. Una tilde de más o una letra al teclear se perdonan con aviso, salvo en lo que enseña la lección.
+**Comprobado:** web 3.947, raíz 29, Python 1.962, 150.000 frases reales sin avisos injustos nuevos salvo uno en una frase en español, compilación 16,56 MB (tope 17).
+**Pendiente:** ronda 20 y siguientes hasta dos limpias; decidir si la lección 33 se parte en dos; permiso para publicar las rondas 18 y 19; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-25 (95) — Loop: ronda 17 publicada, ronda 18 corregida, ronda 19 en medición
 **Publicado:** con permiso del usuario, la versión de la ronda 17 (57eea294) y el Worker `italiano-corrector` (98b71bec; para volver atrás, 9ddf647e). La ronda 18 **no** está publicada: el permiso se pide de nuevo.
 **Hecho:** ronda 18 (3 graves, 11 importantes), todos corregidos. Detalle en `docs/loop/ronda-18.md`. Entran o cambian de lección 110 frases de vocabulario.

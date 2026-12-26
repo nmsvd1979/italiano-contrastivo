@@ -214,3 +214,19 @@ Escrito y juzgado por una IA, sin segunda revisión ni hablante nativo.
 - **110 frases de vocabulario** (`content/audits/2026-12-25-loop-ronda-18-filas-vocab.json`): 14 las escribió la IA; las eligió y revisó una IA y las leyó otra vez la IA principal. Menos seguras: «Fa un bel tempo oggi» (real, pero lo corriente es «fa bel tempo»); «fa il sole» como error (se oye en registro informal o regional); «tanti» por «tantos», donde «molti» también sería razonable; «Per fortuna che c'è il sole».
 - **«Il» delante de un verbo** se explica como el pronombre «lo», solo con una lista cerrada de formas que no son también una cosa.
 - **«Haría», «podía», «era» sin sujeto:** si solo se acepta «io», la consigna lo dice. En «Tenía razón después de todo» y «La vi mientras cruzaba la calle» se aceptan las dos personas.
+
+## Ronda 19 del loop (2026-12-25)
+Escrito y juzgado por una IA, sin hablante nativo.
+- **378 traducciones alternativas nuevas** en `content/alt_revisadas.json`: las propusieron tres IA que hicieron de alumno en las 124 lecciones y las leyó otra vez la IA principal, que descartó 9. Menos segura: «Ho fame, allora mangio» para «Tengo hambre, así que como» (lo normal es «quindi»).
+- **«Riservare un volo»** se marca como falso amigo de «prenotare». Existe en italiano («riservare un tavolo»), pero para un viaje lo corriente es «prenotare».
+- **«Mi duole la testa»** es italiano correcto, pero de textos formales: la app la marca y propone «ho mal di testa» o «mi fa male».
+- **«Pellicola» por «film»** se acepta, aunque hoy se dice casi siempre «film» («pellicola» es también el rollo y el papel film).
+- **«Era un incubo» por «fue una pesadilla»:** la app pide «è stato». En italiano las dos se oyen según se cuente el hecho o se describa.
+- **El futuro por el presente** («Uscirò tra dieci minuti») se acepta solo si la frase dice que es después.
+- **«Mi piace» = «a me piace», «niente» = «nulla», «stipendio» = «salario», «vai» = «va'»** se aceptan como iguales. La diferencia de énfasis no se explica.
+- **«Haga como le digo»** es ahora el español de «Faccia come le dico» (antes «Haga lo que le digo»).
+- **«Giocare al tennis» y «al baseball»** se quitaron de las respuestas válidas: lo corriente es «giocare a tennis». Se oyen en italiano regional o antiguo.
+- **«Perché Lei è stanco?»** se acepta para «¿Por qué está cansado?» (puede ser usted).
+- **«Per corrispondenza» por «por correo»** se acepta en «se comunican por correo».
+- **«Subire»** se marca como falso amigo de «subir» cuando la frase pide «salire».
+- **Sin resolver:** «Sta meglio oggi di ieri» (¿mejor «che ieri»?), «Mi manchi tanto tanto» (enfático; la app lo da como repetido), «Guardate tutti alla lavagna» como frase guardada, y «ascoltarmi» por «oírme».

@@ -36,6 +36,19 @@ Detalles que los lectores anotaron y que no se corrigieron en su ronda. No cuent
 - **Ronda 18, vocabulario:** con «la compra» (español) por «la spesa» dice que quizá vale; «effettivo» pasa sin aviso en «Ahora tú»; dice que «grasie» es español.
 - **Ronda 18, explicaciones:** «faciamo» → «la forma de noi es faremo», sin decir que es futuro; a «sapiamo» le agrega «termina siempre en -iamo»; «piansero» explicado con «hanno pianto»; el párrafo de «doveresti» trae muchos verbos ajenos; «giocare al tennis» no dice que es «a tennis».
 - **Ronda 18, u107:** «Perciò» y «Per quello» por «per questo» necesitan el comodín; el hueco de «perché» avisa que pueden ir varias palabras.
+- **Ronda 19, Conversar:** «Practicar sin IA» lleva a la lista general y no a la situación elegida.
+- **Ronda 19, Hoy:** el paso hecho queda debajo del actual en 45 y 75 min, y arriba en 15.
+- **Ronda 19, Fichas:** título pegado arriba en las cerradas; «dunque», «cioè», «insomma», «boh» y «figurati» no tienen ejemplo ni audio; «-sión» se parte tras el guion.
+- **Ronda 19, Habla:** la consigna es una viñeta suelta y media pantalla queda en blanco.
+- **Ronda 19, Verbos:** al abrir una tabla, el buscador queda debajo de ella; el enlace «fuente» mide 42 × 20.
+- **Ronda 19, detalles distintos para lo mismo:** «Dijiste» y «Escribiste»; «¡Correcto!» con y sin icono; el nombre de la práctica encima o debajo de la ×.
+- **Ronda 19, «Ahora tú»:** «Corregir con IA» y «Seguir a la prueba» van los dos en verde lleno; a «digami la ora» no avisa nada.
+- **Ronda 19, lectura:** para «Roma y Florencia» solo cita «Sono di Firenze»; en la Entrada, «hay que aprenderla» es verde en la leyenda y blanca en las burbujas verdes.
+- **Ronda 19, práctica:** «Ver ficha» saca a la portada de la lección sin avisar; con dos errores a veces explica el que no es de la lección («Damme la palla»); «rapido · masculino» en un adjetivo.
+- **Ronda 19, u100:** «dalle» no está en la tabla y la prueba lo pide; «succede» va sin ayuda; la primera práctica repite dammi, dimmi y digli.
+- **Ronda 19, profesor:** al ordenar acepta «Ero io grasso» y marca mal «È uscita lei»; «Domandi a Tom dov'è» se rechaza y «Domandi a un poliziotto» no; «rispondi» por «risponda» no dice que es de tú; «Fa attenzione» no se reconoce como orden; en «Ahora tú», «io era timido e giocava» marca «era» y no «giocava»; en u06 «Sulla sedia c'è un gatto» lleva ✕ aunque la forma está bien.
+- **Ronda 19, huecos y elegir:** «quando» se glosa «cuándo» en frases con «cuando», «certo» como «claro» en «con certeza» y «caldo» como «caliente» en «fa caldo»; «di fianco a» se cita como «fianco a»; el ejemplo español de la nota de «quando» no siempre es del mismo verbo; con «di il → del» dice que el español las deja separadas; «conoscere» es «para personas y lugares» y también se usa con «la verità»; la etiqueta «error típico de hispanohablantes» sale con «cercate a nuotare».
+- **Ronda 19, lecciones cuyo error central sale sin el porqué en las opciones:** «sia» por «è» (u12), falta de «ne» (u88) y «ve» por «vai» en algunos huecos.
 
 ## Por barrer
 - Contar en cada lección cuántas preguntas de la prueba se aprueban con una variante que evita lo enseñado (así salió el partitivo en la ronda 17).
