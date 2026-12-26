@@ -1,5 +1,5 @@
 {
- "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código. 2026-12-23: 114 más del barrido completo de la ronda 8. `_sin_hueco`: huecos que no se hacen porque piden una palabra que nadie enseñó; `_pistas`: qué se añade al español del hueco.",
+ "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código. 2026-12-23: 114 más del barrido completo de la ronda 8. `_sin_hueco`: huecos que no se hacen porque piden una palabra que nadie enseñó; `_pistas`: qué se añade al español del hueco. 2026-12-26 (pasada única): unas 90 más, propuestas por una IA y leídas por otras dos.",
  "it_cloze_s_1520394_ERR_VOC_INTERROG": [
   "che cosa"
  ],

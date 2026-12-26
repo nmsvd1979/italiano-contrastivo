@@ -331,6 +331,12 @@ describe("etiqueta de grabación nativa", () => {
   });
 });
 
+it("AboutScreen cuenta las traducciones propuestas por la IA", () => {
+  const sentences = Array.from({ length: 1230 }, (_, i) => ({ ...pack().sentences[0], id: `s_${i}`, alt_ia: Array.from({ length: 10 }, (_, k) => `x${k}`) }));
+  render(<AboutScreen manifest={pack().manifest} sentences={sentences} />);
+  expect(screen.getByText(/unas 12\.300 que propuso una IA/)).toBeTruthy();
+  expect(screen.getByText(/Ninguna la revisó un hablante nativo/)).toBeTruthy();
+});
 describe("AboutScreen: voces", () => {
   it("declara la voz sintética Piper (CC BY 4.0) y las grabaciones nativas (CC BY-SA 4.0)", () => {
     render(<AboutScreen manifest={pack().manifest} sentences={[]} />);
