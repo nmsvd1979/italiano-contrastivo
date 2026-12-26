@@ -41,7 +41,7 @@ describe("volver atrás", () => {
 describe("lo fallado vuelve una vez", () => {
   it("en «Conjuga», sin contar dos veces", () => {
     const doc = verbs, essere = doc.verbs.find((v) => v.inf === "essere")!;
-    render(<VerbDrill doc={doc} verbs={[essere]} tense="presente" seed={0} size={2} onExit={vi.fn()} onMore={vi.fn()} />);
+    render(<VerbDrill store={memoryStore()} doc={doc} verbs={[essere]} tense="presente" seed={0} size={2} onExit={vi.fn()} onMore={vi.fn()} />);
     expect(screen.getByText("1 / 2")).toBeTruthy();
     for (let k = 0; k < 4 && !screen.queryByRole("button", { name: "Otra tanda" }); k++) {
       if (k === 2) expect(screen.getByText("Otra vez lo que falló")).toBeTruthy();

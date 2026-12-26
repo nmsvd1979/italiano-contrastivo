@@ -17,8 +17,8 @@ const ids = course.units.filter((u) => u.productive !== false).map((u) => u.id);
 
 describe("deferredUnits", () => {
   it("solo las completadas con la prueba hace 14 días o más; no las recientes, ni las de ubicación, ni las que solo se reconocen", () => {
-    const reco = course.units.find((u) => u.productive === false)!.id;
-    const got = deferredUnits(course, [done(ids[0], daysAgo(20)), done(ids[1], daysAgo(13)), done(ids[2], daysAgo(30), "ubicacion"), done(reco, daysAgo(30)), { unitId: ids[3], done: {}, testBest: null, completed: false }], NOW);
+    const reco = ids[4], some = { ...course, units: course.units.map((u) => (u.id === reco ? { ...u, productive: false } : u)) };   // desde la ronda 23 todas piden escribir
+    const got = deferredUnits(some, [done(ids[0], daysAgo(20)), done(ids[1], daysAgo(13)), done(ids[2], daysAgo(30), "ubicacion"), done(reco, daysAgo(30)), { unitId: ids[3], done: {}, testBest: null, completed: false }], NOW);
     expect(got.map((u) => u.id)).toEqual([ids[0]]);
   });
   it("las más antiguas primero", () => {

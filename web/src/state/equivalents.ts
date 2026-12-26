@@ -15,7 +15,8 @@ const TENS = ["", "", "venti", "trenta", "quaranta", "cinquanta", "sessanta", "s
 export const numberWord = (n: number): string => n < 20 ? UNITS[n] : n === 100 ? "cento" : n % 10 === 0 ? TENS[n / 10] : `${/^[18]$/.test(String(n % 10)) ? TENS[Math.floor(n / 10)].slice(0, -1) : TENS[Math.floor(n / 10)]}${n % 10 === 3 ? "tré" : UNITS[n % 10]}`;
 export const joinSpelling = (s: string): string =>
   s.replace(/(?<![\p{L}\d.,:])(\d{1,3})(?![\d\p{L}]|[.,:]\d)/gu, (m, d: string) => (+d >= 2 && +d <= 100 ? numberWord(+d) : m)).replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è")
-    .replace(/(?<!\p{L})(men)u(?!['’\p{L}])/giu, "$1ù");   // «menu» y «menù» son la misma palabra (Treccani trae «menu»)
+    .replace(/(?<!\p{L})(men)u(?!['’\p{L}])/giu, "$1ù")   // «menu» y «menù» son la misma palabra (Treccani trae «menu»)
+    .replace(/^(\s*)(d)ì(?=\s)/iu, "$1$2i'");   // «Dì la verità»: la orden de «dire» con acento es menos usada, no un error
 
 /** Personas que se dicen igual en masculino y en femenino: «un insegnante» es él y «un'insegnante», ella. Suenan igual. */
 export const EITHER_PERSON = /^(?:insegnante|artista|autista|atleta|amante|adolescente|assistente|agente|abitante|interprete|ospite|erede|aiutante|utente|analista|economista|elettricista|estetista|ottimista|egoista|idealista|emigrante|immigrante)$/;
@@ -71,8 +72,15 @@ const LONG_SHORT: [RegExp, string, string][] = [["mí", "a me", "mi"], ["ti", "a
 /** La hora de antes de «e mezza»: «alle due», «all'una», «mezzogiorno». */
 export const HOUR_BEFORE = /(?<!\p{L})(?:(?:le|alle|dalle|delle|sulle|verso le|per le)\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici)|(?:l|all|dall|dell|un)['’]una|mezzogiorno|mezzanotte)\s+$/iu;
 const SHOPS = ["pasticceria", "gelateria", "libreria", "macelleria", "pescheria", "tabaccheria", "profumeria", "cartoleria", "gioielleria", "lavanderia", "panetteria"];
+const MONTHS = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
+/** El número del día, justo antes del mes: «il dieci», «l'undici», «il 3», «il primo». */
+const DAY = "(?:primo|1°|\\d{1,2}|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|\\p{L}+dici|dicia\\p{L}+|vent\\p{L}+|trent\\p{L}+)";
+const DATE_DI = new RegExp(`(?<!\\p{L})((?:il\\s+|l['’])${DAY}) di (${MONTHS.join("|")})(?!\\p{L})`, "iu");
 /** «Porto i vestiti alla lavanderia» vale, pero lo de todos los días es «in lavanderia»: el aviso, si lo guardado lleva «in». */
 export function usualIn(said: string, stored: string): string | undefined {
+  // «Il dieci di novembre» existe y se marcaba como error; la lección dice que es menos frecuente (docs/loop/ronda-23-profesor.md, I4).
+  const date = DATE_DI.exec(said);
+  if (date && !DATE_DI.test(stored)) return `Vale, pero lo normal es sin «di»: «${date[1].toLowerCase()} ${date[2].toLowerCase()}».`;
   const m = new RegExp(`(?<!\\p{L})(alla|nella) (${SHOPS.join("|")})(?!\\p{L})`, "iu").exec(said);
   return m && new RegExp(`(?<!\\p{L})in ${m[2]}(?!\\p{L})`, "iu").test(stored) ? `Vale: «${m[0].toLowerCase()}» se dice si piensas en una en particular. Lo habitual con las tiendas es «in ${m[2].toLowerCase()}», sin artículo.` : undefined;
 }
@@ -102,6 +110,7 @@ const RULES: Rule[] = [
   // «Todos los sábados»: «ogni sabato» o «tutti i sabati» (barrido de pruebas de la ronda 22).
   { es: /\btodos los (?:lunes|martes|miércoles|jueves|viernes|sábados|domingos)\b|\bcada (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\b/iu, sets: [...["lunedì", "martedì", "mercoledì", "giovedì", "venerdì"].map((d) => [`ogni ${d}`, `tutti i ${d}`]), ["ogni sabato", "tutti i sabati"], ["ogni domenica", "tutte le domeniche"]] },
   { es: /./, sets: [["tra", "fra"]] },
+  { es: /\bde (?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\b/i, sets: MONTHS.map((m) => [m, `di ${m}`]), when: (c) => c.to.startsWith("di ") && new RegExp(`(?<!\\p{L})(?:il\\s+|l['’])${DAY}\\s+$`, "iu").test(c.before) },
   { es: /\bmuch[oa]s?\b/i, sets: [["molto", "tanto"], ["molta", "tanta"], ["molti", "tanti"], ["molte", "tante"]], when: (c) => !/\bmuy\b|\btant[oa]s?\b/i.test(c.es) && !COMPARATIVE.test(c.after) && !/\btant[oaie]\b.*\bquant[oaie]\b/i.test(c.it) },
   { es: /\bahora\b/i, sets: [["adesso", "ora"]], when: (c) => !/\bhoras?\b/i.test(c.es) && !/['’]\s*$/.test(c.before) && !/\bogni\s+$/i.test(c.before) },
   { es: /(?<!\p{L})(aquí|acá)(?!\p{L})/iu, sets: [["qui", "qua"]] },
@@ -592,6 +601,8 @@ export const asClose = (mine: string, main: string, other: string): boolean => {
 export const closest = (mine: string, all: readonly string[]): string => {
   // «Ci è un gatto» es «c'è» sin juntar: comparado con «vi è», que también valía, se explicaba «vi» como «os» (docs/loop/ronda-21-profesor.md, G2).
   if (/(?<!\p{L})ci\s+(?:è|e|era|erano)(?!\p{L})/iu.test(mine)) { const there = all.filter((x) => /(?<!\p{L})c['’](?:è|era|erano)(?!\p{L})/iu.test(x)); if (there.length && there.length < all.length) return closest(mine, there); }
+  // «L'uno settembre»: el modelo es «il primo», no «l'1» (docs/loop/ronda-23-profesor.md, I5).
+  if (new RegExp(`(?<!\\p{L})uno (?:di )?(?:${MONTHS.join("|")})(?!\\p{L})`, "iu").test(mine)) { const first = all.filter((x) => /(?<!\p{L})il primo(?!\p{L})/iu.test(x)); if (first.length && first.length < all.length) return closest(mine, first); }
   let best = all[0], top = -1;
   for (const x of all) { const n = closeness(mine, x); if (n > top + 1e-9 && !(top >= 0 && asClose(mine, all[0], x))) { best = x; top = n; } }
   return samePerson(mine, best, all);

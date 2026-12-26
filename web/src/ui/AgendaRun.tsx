@@ -3,12 +3,15 @@ import { useMemo, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { Speaking } from "../content/load";
 import { agendaRound, fill } from "../state/agenda";
+import type { Store } from "../state/store";
+import { useStrandTimer } from "./kit/useStrandTimer";
 import { useRecorder } from "./recorder";
 
 /** «¿Qué día nos vemos?»: escuchas qué días puede la otra persona, miras tu agenda y propones en voz alta el día que sirve a los dos. */
-export function AgendaRun({ agenda, onExit, seed: fixed }: { agenda: NonNullable<Speaking["agenda"]>; onExit: () => void; seed?: number }) {
+export function AgendaRun({ store, agenda, onExit, seed: fixed }: { store: Store; agenda: NonNullable<Speaking["agenda"]>; onExit: () => void; seed?: number }) {
   const [seed] = useState(() => fixed ?? Date.now());   // una sola vez al abrir: con un valor por defecto se volvía a sortear en cada repintado (docs/loop/ronda-08-disenador.md, G1)
   const [n, setN] = useState(0);
+  useStrandTimer(store, "salida");
   const round = useMemo(() => agendaRound(seed + n * 7919, agenda.days.length), [seed, n, agenda.days.length]);
   const player = usePlayer();
   const rec = useRecorder();

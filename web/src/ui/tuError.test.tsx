@@ -1,3 +1,4 @@
+import { memoryStore } from "../state/store";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -24,7 +25,7 @@ describe("la corrección explica el error concreto («Tu error»)", () => {
   });
   it("en Verbos, una forma de otra persona explica qué persona es y cuál va", () => {
     const essere = verbs.verbs.find((v) => v.inf === "essere")!;
-    render(<VerbDrill doc={verbs} verbs={[essere]} tense="presente" seed={0} size={1} onExit={vi.fn()} />);
+    render(<VerbDrill store={memoryStore()} doc={verbs} verbs={[essere]} tense="presente" seed={0} size={1} onExit={vi.fn()} />);
     const person = verbs.persons.findIndex((p) => screen.queryByText(`${p} · essere`));
     const wrong = essere.tenses.presente.find((f) => f !== essere.tenses.presente[person])!;
     fireEvent.change(screen.getByLabelText("La forma conjugada"), { target: { value: wrong } });

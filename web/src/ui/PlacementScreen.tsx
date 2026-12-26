@@ -6,6 +6,7 @@ import { blockKey, clearPlacement, loadPlacement, savePlacement } from "../state
 import { placeUnits } from "../state/progress";
 import { clearRun } from "../state/runState";
 import { localDate, type Store } from "../state/store";
+import { useStrandTimer } from "./kit/useStrandTimer";
 import { fromItems, ItemRunner } from "./ItemRunner";
 
 /** En qué módulo vas y cuántos hay: contando también las lecciones que se revisan, el total crecía a mitad de la prueba (de 22 a 26). */
@@ -29,6 +30,7 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   const [result, setResult] = useState<Result | null>(null);
   const [attempt, setAttempt] = useState<number | null>(null);   // cuántas veces ya la terminaste: cada vez salen otras frases
   useTopOn(result ? "result" : started ? idx : "intro");
+  useStrandTimer(store, "foco", started && !result);
   useEffect(() => { void store.allLevels().then((all) => setAttempt(all.filter((l) => l.kind === "diagnostico").length)); }, [store]);
 
   const list = useMemo(() => blockItems(queue.slice(0, idx + 1), pack, attempt ?? 0), [queue, idx, pack, attempt]);

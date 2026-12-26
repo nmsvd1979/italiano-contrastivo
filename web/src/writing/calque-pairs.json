@@ -5645,11 +5645,6 @@
     "wrong": "Il mio ufficio è a il quinto piano."
   },
   {
-    "code": "ERR_AUX_ESSERE",
-    "correct": "Jack è nato il dieci di agosto.",
-    "wrong": "Jack ha nato il dieci di agosto."
-  },
-  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Il mio software non è compatibile con Windows.",
     "wrong": "Mio software non è compatibile con Windows."

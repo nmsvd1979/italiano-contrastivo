@@ -202,7 +202,7 @@ export function App() {
         : hash === "#/acento" ? <AcentoScreen pack={ready.pack} store={ready.store} />
         : hash === "#/leer" ? <LeerMasScreen pack={ready.pack} store={ready.store} />
         : hash === "#/fichas" ? <FichasExtraScreen />
-        : hash === "#/verbos" ? <VerbsScreen doc={ready.pack.verbs} />
+        : hash === "#/verbos" ? <VerbsScreen doc={ready.pack.verbs} store={ready.store} />
         : hash.startsWith("#/leer/") ? <FreeReadingScreen key={hash} pack={ready.pack} store={ready.store} id={hash.slice("#/leer/".length)} />
         : hash === "#/practicar" ? <Practice {...ready} />
         : hash === "#/progreso" ? <Progress {...ready} />

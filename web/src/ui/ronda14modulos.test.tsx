@@ -97,7 +97,7 @@ describe("hablar", () => {
     expect((await screen.findByRole("heading", { level: 1 })).textContent).toBe("Autoevaluación");
   });
   it("cada semana nueva de la agenda empieza sin la respuesta a la vista", async () => {
-    render(<AgendaRun agenda={speaking.agenda!} onExit={() => undefined} seed={3} />);
+    render(<AgendaRun store={memoryStore()} agenda={speaking.agenda!} onExit={() => undefined} seed={3} />);
     const d = () => document.querySelector<HTMLDetailsElement>("details")!;
     const before = d();
     before.open = true;

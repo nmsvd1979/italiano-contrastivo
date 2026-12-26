@@ -47,7 +47,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
   if (view.kind === "fluency") return <FluencyRun reading={view.reading} store={store} onExit={back} />;
   if (view.kind === "phrases" && sp.phrases) return <PhrasesPanel phrases={sp.phrases} onExit={back} />;
   if (view.kind === "alphabet") return <AlphabetPanel speaking={sp} onExit={back} />;
-  if (view.kind === "agenda" && sp.agenda) return <AgendaRun agenda={sp.agenda} onExit={back} />;
+  if (view.kind === "agenda" && sp.agenda) return <AgendaRun store={store} agenda={sp.agenda} onExit={back} />;
   const fluent = fluencyReadings(pack, done);
   const titleOf = (id: string) => pack.course.units.find((u) => u.id === id)?.title ?? id;
   // Lista corta: lo que ya puedes hacer (las 4 más recientes) o, al empezar, las 3 primeras; el resto, plegado.

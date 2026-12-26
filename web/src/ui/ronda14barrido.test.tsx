@@ -1,4 +1,5 @@
 /** Hallazgos del barrido de pantallas de la ronda 14 (docs/loop/ronda-14.md). */
+import { memoryStore } from "../state/store";
 import { readFileSync } from "node:fs";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -32,7 +33,7 @@ describe("conjugar", () => {
     for (let seed = 0; seed < 20; seed++) for (const p of drill(some, "presente", 6, seed, verbs.verbs)) expect([2, 5]).toContain(p.person);
   });
   it("se busca también por la forma conjugada, y el error de pronombre se explica", () => {
-    render(<VerbsScreen doc={verbs} />);
+    render(<VerbsScreen store={memoryStore()} doc={verbs} />);
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: "capisco" } });
     fireEvent.click(screen.getByRole("button", { name: /^capire/ }));
     fireEvent.click(screen.getByRole("button", { name: /Practicar «capire»/ }));

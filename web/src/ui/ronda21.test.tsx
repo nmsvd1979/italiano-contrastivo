@@ -65,7 +65,7 @@ describe("principiante, I2: respuestas correctas con cruz roja", () => {
   });
   it("pero el error de la lección sigue siendo un fallo", () => {
     render(<RunProvider value={{ retry: true }}><Write item={writeItemOf(sentence("Il corso di tedesco inizia il cinque ottobre."), "ERR_DATE_ORARI", "il cinque ottobre")} onAnswer={() => {}} /></RunProvider>);
-    type("Il corso di tedesco comincia il cinque di ottobre.");
+    type("Il corso di tedesco comincia cinque ottobre.");   // «il cinque di ottobre» existe y vale con aviso desde la ronda 23
     expect(document.body.textContent).toContain("Todavía no"); expect(document.body.textContent).not.toContain("______ il cinque");
   });
   it("un hueco que la app no sabe juzgar no se titula «No es así»", () => {

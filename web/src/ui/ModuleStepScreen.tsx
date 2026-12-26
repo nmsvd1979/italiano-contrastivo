@@ -203,7 +203,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
   // La prueba se guarda al ir respondiendo: salir con la × o recargar borraba las 20 frases (docs/loop/ronda-13-disenador.md, I4).
   const runKey = `cierre:${module.id}:${view.progress.tries ?? 0}`, half = phase === "checklist" ? loadRunFrozen(runKey) : null;
   const list = useRef<RunItem[]>([]);
-  useStrandTimer(store, "salida", phase === "test");
+  useStrandTimer(store, phase === "warmup" ? "entrada" : "salida", phase === "test" || phase === "warmup");
   const lib = (pack.library ?? []).find((r) => r.id === module.library);
   if (phase === "warmup") return <main className="focus"><PhraseLesson steps={warmup} meanings={meaningsOf([], undefined, pack.speakingAnswers)} exitHref={exit} onExit={() => setPhase("checklist")} onFinish={() => { setWarmed(true); setPhase("checklist"); }} /></main>;
   if (phase === "checklist") {

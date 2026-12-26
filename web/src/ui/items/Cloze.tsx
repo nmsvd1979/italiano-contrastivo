@@ -13,6 +13,7 @@ import { personHint } from "../../state/write";
 import { equivalents, gapAccepts, likeness } from "../../state/equivalents";
 import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
 import { lessonError, registerNote } from "../../state/diagnose";
+import { gapMisfit } from "../../state/gapFit";
 
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
 
@@ -88,9 +89,10 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
   const right = () => gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
   const same = retried && value === first?.said;   // un doble toque no gasta el segundo intento
+  const misfit = () => (listen ? undefined : gapMisfit(item.answers, value, item.hint_es ?? sentence?.es, { gloss, verbs, tongue }));
   const check = () => {
     const ok = right();
-    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setFirst({ said: value, hint: keepEndings(registerNote(value, best, item.text.replace("___", best), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: best, codes: item.target_error_codes, trap: card?.trap, verbs })) ?? pronounHint(value, best) ?? clozeHint(best, value)) }); return; }
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setFirst({ said: value, hint: keepEndings(registerNote(value, best, item.text.replace("___", best), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: best, codes: item.target_error_codes, trap: card?.trap, verbs })) ?? pronounHint(value, best) ?? misfit()?.hint ?? clozeHint(best, value)) }); return; }
     setResult(ok);
   };
   return (
@@ -118,7 +120,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
           <button type="button" className="primary block" disabled={!value.trim() || same} onClick={check}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={result} heard={!!listen} exact={!!listen} gap cause={result || listen ? undefined : gapNote(item.text, item.answers, value, item.hint_es, gloss)} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
+        <Feedback ok={result} heard={!!listen} exact={!!listen} gap cause={result || listen ? undefined : gapNote(item.text, item.answers, value, item.hint_es, gloss)} misfit={result ? undefined : misfit()?.why} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
           said={result ? undefined : `${before}${spaced(value, before, after, (w) => tongue?.(w.toLowerCase()) === "it", best)}${after}`} right={listen ? undefined : full(best)} accepted={listen ? undefined : item.answers.flatMap((a) => equivalents(full(a), item.hint_es))}
           speak={listen ?? full(best)} es={item.hint_es ?? sentence?.es} codes={item.target_error_codes}
           extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}

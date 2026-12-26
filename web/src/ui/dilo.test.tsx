@@ -14,8 +14,7 @@ const unit = pack.course.units.find((u) => u.productive !== false && !u.words?.l
 describe("«Ahora tú»: producción propia antes de la prueba", () => {
   it("va justo antes de la prueba en las lecciones que piden producir, y no existe en las que solo se reconocen", () => {
     expect(stepsFor(unit).slice(-2)).toEqual(["dilo", "prueba"]);
-    const recognise = pack.course.units.find((u) => u.productive === false);
-    if (recognise) expect(stepsFor(recognise)).not.toContain("dilo");
+    expect(stepsFor({ ...unit, productive: false })).not.toContain("dilo");
   });
   it("el modelo no usa frases de la prueba y solo se muestra después de escribir", () => {
     const models = diloModels(unit, pack);

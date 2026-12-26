@@ -24,7 +24,7 @@ afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
 describe("Verbos (docs/loop/ronda-12-disenador.md, I1)", () => {
   it("la «×» cierra la práctica y vuelve a la lista con el verbo y el tiempo elegidos", () => {
-    render(<VerbsScreen doc={verbs} />);
+    render(<VerbsScreen store={memoryStore()} doc={verbs} />);
     fireEvent.click(screen.getByRole("button", { name: "Futuro" }));
     fireEvent.click(screen.getByRole("button", { name: "andare" }));
     fireEvent.click(screen.getByRole("button", { name: /Practicar «andare»/ }));
@@ -34,7 +34,7 @@ describe("Verbos (docs/loop/ronda-12-disenador.md, I1)", () => {
     expect(screen.getByRole("table", { name: /andare: Futuro/ })).toBeTruthy();
   });
   it("con el passato prossimo elegido se practica el passato prossimo, y vale el masculino o el femenino", () => {
-    render(<VerbsScreen doc={verbs} />);
+    render(<VerbsScreen store={memoryStore()} doc={verbs} />);
     fireEvent.click(screen.getByRole("button", { name: "Passato prossimo" }));
     fireEvent.click(screen.getByRole("button", { name: "andare" }));
     fireEvent.click(screen.getByRole("button", { name: "Practicar «andare» (Passato prossimo)" }));
@@ -45,14 +45,14 @@ describe("Verbos (docs/loop/ronda-12-disenador.md, I1)", () => {
     expect(screen.getByText("¡Correcto!")).toBeTruthy();
   });
   it("«piacere» avisa que va al revés y con qué concuerda el participio", () => {
-    render(<VerbsScreen doc={verbs} />);
+    render(<VerbsScreen store={memoryStore()} doc={verbs} />);
     fireEvent.click(screen.getByRole("button", { name: "piacere" }));
     expect(screen.getByText(/mi piacciono i gatti/)).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Passato prossimo" }));
     expect(screen.getByText(/concuerda con lo que gusta/)).toBeTruthy();
   });
   it("se busca un verbo en español, con o sin acento", () => {
-    render(<VerbsScreen doc={verbs} />);
+    render(<VerbsScreen store={memoryStore()} doc={verbs} />);
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: "comer" } });
     expect(screen.getByRole("button", { name: /mangiare/ })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "andare" })).toBeNull();

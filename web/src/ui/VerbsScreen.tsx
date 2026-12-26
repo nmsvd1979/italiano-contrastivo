@@ -4,7 +4,9 @@ import { useBackCloses } from "./kit/useBackCloses";
 import { bothGenders, drill, formsOf, GROUP_LABEL, GROUP_ORDER, passato, sameVerbForm, TENSE_LABEL, THIRD_ONLY, withoutPronoun, type AnyTense, type Tense, type Verb, type VerbsDoc } from "../state/verbs";
 import { playCue } from "../state/sound";
 import { diagnose } from "../state/diagnose";
+import type { Store } from "../state/store";
 import { FocusHead } from "./kit/FocusHead";
+import { useStrandTimer } from "./kit/useStrandTimer";
 import { SpeakButton } from "./SpeakButton";
 
 /** Verbos que van al revés, como «gustar»: el sujeto es la cosa. */
@@ -28,14 +30,14 @@ export function VerbTable({ verb, tense, doc }: { verb: Verb; tense: Tense | "pa
 }
 
 /** «Verbos»: los más usados, con su tabla en cuatro tiempos y una práctica de conjugar. Las formas vienen de Morph-it! (se declara abajo). */
-export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
+export function VerbsScreen({ doc, store }: { doc?: VerbsDoc; store: Store }) {
   const [open, setOpen] = useState<string | null>(null);
   const [tense, setTense] = useState<Tense | "passato">("presente");
   const [practice, setPractice] = useState<{ verbs: Verb[]; tense: AnyTense; seed: number } | null>(null);
   const [find, setFind] = useState("");
   useBackCloses(practice !== null, () => setPractice(null));
   if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
-  if (practice) return <VerbDrill key={practice.seed} doc={doc} {...practice} onExit={() => setPractice(null)} onMore={() => setPractice({ ...practice, seed: practice.seed + 10 })} />;
+  if (practice) return <VerbDrill key={practice.seed} store={store} doc={doc} {...practice} onExit={() => setPractice(null)} onMore={() => setPractice({ ...practice, seed: practice.seed + 10 })} />;
   const verb = doc.verbs.find((v) => v.inf === open);
   const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), wanted = plain(find.trim());
   // «mangio», «sono», «capisco»: también se encuentra por una forma conjugada.
@@ -79,7 +81,7 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
 }
 
 /** «Conjuga»: ves el pronombre y el infinitivo y escribes la forma. Diez por tanda; al fallar se ve la forma y la tabla entera. */
-export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }: { doc: VerbsDoc; verbs: Verb[]; tense: AnyTense; seed: number; onExit: () => void; onMore?: () => void; size?: number }) {
+export function VerbDrill({ store, doc, verbs, tense, seed, onExit, onMore, size = 10 }: { store: Store; doc: VerbsDoc; verbs: Verb[]; tense: AnyTense; seed: number; onExit: () => void; onMore?: () => void; size?: number }) {
   const first = useMemo(() => drill(verbs, tense, size, seed, doc.verbs), [verbs, tense, size, seed, doc]);
   const [retry, setRetry] = useState<typeof first>([]);   // lo fallado vuelve una vez al final, como en Transformar
   const prompts = [...first, ...retry];
@@ -88,6 +90,7 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }
   const [checked, setChecked] = useState<boolean | null>(null);
   const [right, setRight] = useState(0);
   const [missed, setMissed] = useState<{ it: string; es: string }[]>([]);
+  useStrandTimer(store, "foco", i < prompts.length);   // no sumaba a Progreso (docs/loop/ronda-23-disenador.md, I1)
   if (i >= prompts.length) {
     return (
       <main className="center fin">

@@ -18,7 +18,7 @@ const STAY = new Set("sto stai sta stiamo state stanno stavo stavi stava stavamo
 const HOLD = new Set("tengo tieni tiene teniamo tenete tengono tenevo tenevi teneva tenevamo tenevate tenevano".split(" "));
 const PARTICIPLE = /(?:[aiu]t|tt|s|st|rt|lt|nt)[oaie]$/, isPart = (w = "") => PARTICIPLE.test(w) && (adjOf(w)?.kind === "P" || !!adjOf(w));
 /** Llevan los dos auxiliares según el sentido: ahí no se afirma nada. */
-const BOTH_AUX = /^(?:cambiat|finit|cominciat|iniziat|passat|cors|salit|sces|saltat|vissut|piovut|nevicat|aumentat|continuat|guarit|volat|migliorat|terminat|suonat|dovut|potut|volut)[oaie]$/;
+export const BOTH_AUX = /^(?:cambiat|finit|cominciat|iniziat|passat|cors|salit|sces|saltat|vissut|piovut|nevicat|aumentat|continuat|guarit|volat|migliorat|terminat|suonat|dovut|potut|volut)[oaie]$/;
 /** «Far colazione», «aver detto»: estos sí se cortan. */
 const SHORTENED = /^(?:far|aver|voler|poter|dover|saper|andar|star|dar|dir|esser|venir|lasciar)$/;
 const PLACE = /^(?:in|a|ad|al|allo|alla|ai|agli|alle|all'|nel|nello|nella|nei|nelle|nell'|sul|sulla|sui|sulle|sull'|su|dal|dalla|da|dall'|qui|qua|lì|là|accanto|vicino|lontano|davanti|dietro|sopra|sotto|dentro|fuori|di|bene|male|meglio|peggio|per|zitt[oaie]|ferm[oaie]|attent[oaie]|tranquill[oaie]|calm[oaie]|insieme|con|senza|sempre|ancora|tutt[oaie]|nascost[oaie]|sedut[oaie]|sdraiat[oaie]|appes[oaie])$/;

@@ -14,6 +14,7 @@ import { detectErrors } from "../../writing/detect";
 import { wideSlip, spellingSlip, themeSlip } from "../../state/themeSlip";
 import { capitalNote, taughtError } from "../../state/typicalErrors";
 import { closest, distance, usualIn } from "../../state/equivalents";
+import { leftOut } from "../../state/gapFit";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 
 /**
@@ -69,7 +70,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const [lenient, setLenient] = useState(false);
   // «La camisa» → «camicia»: el artículo es lo que enseña la lección de palabras. Omitirlo daba «¡Correcto!» y ponerlo mal era un fallo, así que
   // convenía no ponerlo (docs/loop/ronda-20-principiante.md, I1). Se recuerda una vez, sin castigo; si vuelve a faltar, no cuenta.
-  const wantsArticle = item.id.startsWith("word_") && ARTICLE.test(item.accepted_it[0]) && /^(?:el|la|los|las) /i.test(item.source_es);
+  // «El lunes» de una frase es «lunedì», sin artículo: es justo lo que enseña la lección (docs/loop/ronda-23-profesor.md, I7).
+  const weekday = item.id.startsWith("word_") && /^el (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)$/i.test(item.source_es.trim());
+  const wantsArticle = !weekday && item.id.startsWith("word_") && ARTICLE.test(item.accepted_it[0]) && /^(?:el|la|los|las) /i.test(item.source_es);
   const noArticle = (said: string) => wantsArticle && !ARTICLE.test(said.trim());
   const [ai, setAi] = useState<{ busy: true } | { verdict: CheckVerdict } | { error: string } | null>(null);
   const run = useRun();
@@ -118,7 +121,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   };
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
-  const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isCertain);
+  /** «Ha tre.»: la palabra que no se sabía quedó fuera, y se daba por «otra versión» (docs/loop/ronda-23.md). */
+  const skipped = (said: string) => leftOut(said, item.accepted_it, item.source_es, diag);
+  const known = (said: string) => !!lesson(said) || !!skipped(said) || detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isCertain);
   /** Trae la forma de la lección y no le falta casi toda la frase («Grazie, tante» no es otra forma de decir «Solo estoy mirando, gracias»). */
   const enough = (said: string, right: string) => said.trim().split(/\s+/).length * 2 > right.trim().split(/\s+/).length;
   /** Tu frase se parece y la app no reconoce nada concreto que falle (ni siquiera una preposición o una palabra que falta): no puede afirmar que esté mal. */
@@ -277,7 +282,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   };
   // «Una banana è giallo»: la pista tapaba la palabra sin decir qué fallaba (docs/loop/ronda-16-profesor.md, menor 13).
   const agrees = (g: WriteResult, said: string) => !diagnose(said, g.best, diag).some((c) => /^Concordancia: /.test(c));
-  const firstWhy = firstTry ? lesson(firstTry.said) ?? (agrees(firstTry.g, firstTry.said) ? "" : "Falla una concordancia: revisa si va en masculino o femenino, y en singular o plural.") : "";
+  const firstWhy = firstTry ? lesson(firstTry.said) ?? skipped(firstTry.said)?.hint ?? (agrees(firstTry.g, firstTry.said) ? "" : "Falla una concordancia: revisa si va en masculino o femenino, y en singular o plural.") : "";
   return (
     <div className="item">
       {fix
@@ -307,6 +312,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           said={exact || missed ? undefined : value} right={graded.best} accepted={graded.only ? [graded.best] : accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
           cause={exact ? undefined : missed ? (wantsArticle ? `Una palabra se aprende con su artículo: «${graded.best}», no solo «${value.trim()}».` : `«${value.trim()}» es italiano correcto. Esta prueba pide la otra forma, la de la lección.`) : upsideDown(value) ? UPSIDE_DOWN : swapped(value, graded.best) /* contra la frase que se muestra: docs/loop/ronda-17-profesor.md, I4 */}
+          misfit={exact || missed ? undefined : skipped(value)?.why}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesLesson(value, graded.best, item.target ?? "", item.target_error_codes ?? []) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
@@ -314,6 +320,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {item.id.startsWith("word_") && graded.result === "ok" && graded.best.replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") !== item.accepted_it[0].replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {!item.id.startsWith("word_") && graded.result === "ok" && item.target && !hasTarget(graded.best, item.target) && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {monthNote && <p className="note">{monthNote}</p>}
+            {ok && weekday && <p className="note">«El lunes voy» es «lunedì vado», sin artículo. «Il lunedì» son todos los lunes.</p>}
             {ok && usualIn(value, item.accepted_it[0]) && <p className="note">{usualIn(value, item.accepted_it[0])}</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}

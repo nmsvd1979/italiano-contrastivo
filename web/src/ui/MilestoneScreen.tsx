@@ -9,6 +9,7 @@ import { formatDuration, estimateSeconds } from "../state/timing";
 import { fromDictations, fromItems, ItemRunner, type RunItem } from "./ItemRunner";
 import { Ring } from "./kit/Ring";
 import { ExamClock, clock } from "./kit/ExamClock";
+import { useStrandTimer } from "./kit/useStrandTimer";
 import { kindOf } from "../state/steps";
 import { TaskRun } from "./SpeakingScreen";
 import { ReadingStep } from "./ReadingStep";
@@ -84,6 +85,8 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     ...milestoneReadings(pack, level, tries).map((r) => ({ r, part: "read" as Part, listenOnly: false })),
   ], [pack, level, tries]);
   const examSecs = exam.run.reduce((s, i) => s + estimateSeconds(i.kind), 0) + readings.length * 240 + texts.reduce((n, t) => n + t.minutes * 60, 0) + (task ? 10 * 60 : 0);   // un tiempo fijo por pregunta, más margen por lectura, texto y parte oral. Con tus propios tiempos cambiaba cada vez que se abría (de 104 a 91 min)
+  // La hora de examen no sumaba ni un minuto a Progreso (docs/loop/ronda-23-disenador.md, I1). La parte oral cuenta lo suyo aparte (TaskRun, PartnerOral).
+  useStrandTimer(store, phase === "text" ? "salida" : phase === "read" ? "entrada" : "foco", phase === "run" || phase === "read" || phase === "text");
   if (open === null) return <p>Cargando…</p>;
   if (!open) return <main><p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
 

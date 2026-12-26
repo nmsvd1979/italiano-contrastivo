@@ -9,7 +9,7 @@
 import { menteFix } from "./adverbs";
 import { closeness, closest, distance, EITHER_PERSON, formal, likeness, NEAR_ENOUGH, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
-import { formErrors } from "./formErrors";
+import { BOTH_AUX, formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
 import { clearPerson, otherClitic } from "./otherPerson";
 import { adjOf, GERUND_WHY, gerundFix, isInfinitive, isVerbForm, nounOf, verbForms, isItalian } from "./lexicon";
@@ -85,7 +85,7 @@ const prepBase = (p: string): string =>
   /^(a|al|allo|alla|all'|ai|agli|alle)$/.test(p) ? "a" : /^(di|del|dello|della|dell'|dei|degli|delle)$/.test(p) ? "di" : /^(da|dal|dallo|dalla|dall'|dai|dagli|dalle)$/.test(p) ? "da"
     : /^(in|nel|nello|nella|nell'|nei|negli|nelle)$/.test(p) ? "in" : /^(su|sul|sullo|sulla|sull'|sui|sugli|sulle)$/.test(p) ? "su" : p;
 
-type Place = { /** La palabra que va después de la siguiente. */ after?: string; prev?: string; prev2?: string; prev3?: string; next?: string; /** ¿Tu frase sigue con la misma palabra que la respuesta? */ sameNext?: boolean; /** ¿Y venía de la misma? */ samePrev?: boolean; /** Dos palabras antes, en tu frase. */ minePrev2?: string; /** ¿O con otra forma de la misma? */ kinNext?: boolean; /** La frase correcta es una pregunta. */ question: boolean; /** La frase correcta entera. */ sentence?: string };
+type Place = { /** La palabra que sigue a la tuya, en tu frase. */ mineNext?: string; /** La palabra que va después de la siguiente. */ after?: string; prev?: string; prev2?: string; prev3?: string; next?: string; /** ¿Tu frase sigue con la misma palabra que la respuesta? */ sameNext?: boolean; /** ¿Y venía de la misma? */ samePrev?: boolean; /** Dos palabras antes, en tu frase. */ minePrev2?: string; /** ¿O con otra forma de la misma? */ kinNext?: boolean; /** La frase correcta es una pregunta. */ question: boolean; /** La frase correcta entera. */ sentence?: string };
 const persons = (hits: VerbHit[]): string => [...new Set(hits.map((h) => h.person))].map((p) => PERSON_ES[p]).join(", o ");
 /**
  * «Guarda» y «guardi» son presente (él / tú) y también imperativo (tú / usted), justo al revés: al comienzo de una frase que no pregunta no se
@@ -144,7 +144,7 @@ const phraseNote = (a: readonly string[], b: readonly string[]): string | undefi
   return PHRASES.find(([bad, good]) => bad.test(said) && good.test(right) && !bad.test(right))?.[2];
 };
 /** Falsos amigos que se confunden al escribir: lo que sale del español → lo que va. Solo cuenta si la respuesta era justo la otra palabra. */
-const FALSE_PAIR: Record<string, string> = { largo: "lungo", larga: "lunga", larghi: "lunghi", larghe: "lunghe", salire: "uscire", salgo: "esco", sali: "esci", sale: "esce", saliamo: "usciamo", salite: "uscite", salgono: "escono", vaso: "bicchiere", vasi: "bicchieri", officina: "ufficio", pronto: "presto", burro: "asino", carta: "lettera", falda: "gonna", banco: "banca", banchi: "banche", sonno: "sogno", sonni: "sogni", stazione: "stagione", stazioni: "stagioni", copertura: "copertina" };
+export const FALSE_PAIR: Record<string, string> = { presto: "pronto", largo: "lungo", larga: "lunga", larghi: "lunghi", larghe: "lunghe", salire: "uscire", salgo: "esco", sali: "esci", sale: "esce", saliamo: "usciamo", salite: "uscite", salgono: "escono", vaso: "bicchiere", vasi: "bicchieri", officina: "ufficio", pronto: "presto", burro: "asino", carta: "lettera", falda: "gonna", banco: "banca", banchi: "banche", sonno: "sogno", sonni: "sogni", stazione: "stagione", stazioni: "stagioni", copertura: "copertina" };
 /** Palabras cortas del español que se cuelan → lo que suelen ser. */
 const SPANISH_SHORT = new Set(["el", "él", "los", "las", "de", "y", "que", "nos", "os", "por", "une", "unos", "unas"]);
 /** Plurales irregulares y femeninos: «uovo» → «uova». */
@@ -168,7 +168,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (ger?.good === r) return `Forma del verbo: el gerundio es «${r}», no «${w}». ${GERUND_WHY(ger.inf, r)}`;
   const trato = registerNote(w, r, at.sentence);
   if (trato) return trato;
-  if (toUsted(w, r) && (!prev || prev === "non")) return `Trato: «${w}» es de tú; aquí se habla de usted (Lei): «${r}».`;
+  // «Impara a camminare» por «Aprendes a caminar»: no es un pedido, y «impari» es la forma de tú (docs/loop/ronda-23.md).
+  if (toUsted(w, r) && (!prev || prev === "non") && !/^[¿¡"«\s]*(?:(?:tú|no)\s+)*\p{L}+[aeáé]s(?!\p{L})/iu.test(ctx.es ?? "")) return `Trato: «${w}» es de tú; aquí se habla de usted (Lei): «${r}».`;
   const idx = ctx.verbs ? verbIndex(ctx.verbs) : undefined;
   const noun = (x: string) => ALSO_NOUN.has(x) || (!!ctx.gloss?.(x) && !(isVerbForm(x) && !nounOf(x)));
   const isVerb = (x?: string) => !!x && !!idx?.has(x) && !noun(x);
@@ -266,6 +267,9 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       const { x, y } = pair;
       // «Era un incubo» por «è stato un incubo»: las dos existen y cuentan cosas distintas; no es que falte un presente (docs/loop/ronda-19.md).
       if (y.inf === "essere" && x.tense.startsWith("i") && /^stat[oaie]$/.test(next ?? "")) return `La respuesta de la app dice «${r} ${next}»: algo que pasó y terminó, como «fue». «${w}» describe cómo eran las cosas, como «era» o «estaba».`;
+      // «Quando sono stati giovani», «è stato tardi»: «sono» ahí no es presente, es la mitad del pasado (docs/loop/ronda-23-profesor.md, I1).
+      const past = x.inf === "essere" ? /^stat[oaie]$/ : x.inf === "avere" ? /^avut[oaie]$/ : undefined;
+      if (x.tense === "presente" && y.tense === "imperfetto" && past?.test(at.mineNext ?? "")) return /(?<!\p{L})(?:era[ns]?|éramos|estaba\p{L}*|estábamos|había\p{L}*|tenía\p{L}*)(?!\p{L})/iu.test(ctx.es ?? "") ? `Tiempo verbal: «${w} ${at.mineNext}» es passato prossimo: algo que pasó y terminó. Aquí se dice cómo era todo en ese momento, y eso va en imperfetto: «${r}».` : `La respuesta de la app dice «${r}»: cómo eran las cosas. «${w} ${at.mineNext}» es algo que pasó y terminó.`;
       if (x.tense !== y.tense) return `Tiempo verbal: «${w}» es ${TENSE_ES[x.tense]} de «${y.inf}»; aquí va ${TENSE_ES[y.tense]}: «${r}».`;
       // «Lasci un messaggio» por «lascia»: se dice qué es cada una, sin suponer si la frase cuenta algo o lo pide.
       if (!at.prev && maybeImperative(x, at) && maybeImperative(y, at) && x.person !== y.person) { const [tu, lui] = x.person === 1 ? [w, r] : [r, w]; if (/^(?:vai|fai|dai|stai)$/.test(tu)) return `Las dos son de «${y.inf}» (${y.es}): «${tu}» es de tú y también la orden a un amigo; «${lui}» es de él o ella. Aquí va «${r}».`; return `Las dos son de «${y.inf}» (${y.es}): «${lui}» es de él o ella y también la orden a un amigo (tú); «${tu}» es de tú y también la orden a usted (Lei). Aquí va «${r}».`; }
@@ -278,6 +282,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     if (hw?.some((x) => x.inf === "venire" && hr.some((y) => y.inf === "andare" && y.person === x.person)) && /(?<!\p{L})(?:voy|vas|va|vamos|van)(?!\p{L})/iu.test(ctx.es ?? "") && !/(?<!\p{L})(?:contigo|conmigo|consigo|ti|tu|tus|usted|ustedes)(?!\p{L})/iu.test(ctx.es ?? "")) return `Significado: «${w}» es de «venire» (venir). «Ir» es «andare»: «${r}».`;
     const aux = (h?: VerbHit[]) => h?.find((x) => x.inf === "essere" || x.inf === "avere")?.inf;
     if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext && /^(?:dov|pot|vol)ut[oaie]$/.test(next) && isInfinitive(at.after ?? "")) return `Auxiliar: con «${next.replace(/ut[oaie]$/, "ere")}» manda el verbo que sigue: «${at.after}» va con «${aux(hr)}», así que es «${r} ${next} ${at.after}».`;
+    // «È cominciato a piovere» también se dice: estos verbos van con los dos (docs/loop/ronda-23-profesor.md, G1).
+    if (next && aux(hw) && aux(hr) && aux(hw) !== aux(hr) && after && at.kinNext && BOTH_AUX.test(next)) return /^(?:cominciat|iniziat|finit|terminat|cambiat|passat|migliorat|aumentat|continuat)/.test(next) ? `Auxiliar: este verbo va con «essere» si algo empieza, acaba o cambia solo, y con «avere» si alguien lo hace. Aquí la respuesta de la app dice «${r} ${next}».` : `La respuesta de la app dice «${r} ${next}». Este verbo forma el pasado con los dos, «essere» y «avere», según el sentido.${ctx.tongue ? UNSURE : ""}`;
     if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext) return `Auxiliar: este verbo forma el pasado con «${aux(hr)}», no con «${aux(hw)}». Va «${r} ${next}».`;
     if (aux(hw) === "avere" && after && at.kinNext && prev && next && REFLEXIVE_ESSERE[prev]?.test(r) && /[aiu]t[oaie]$|(?:s|rt|tt)[oaie]$/.test(next)) return `Auxiliar: con «${prev}» (verbo reflexivo) el pasado se forma con «essere», no con «avere». Va «${prev} ${r} ${next}».`;
     // «Un viaggo», «i viaggii»: detrás de un artículo es la cosa, no «yo viajo» (docs/loop/ronda-19.md).
@@ -348,7 +354,7 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 export const isCertain = (cause: string): boolean => isSure(cause) || /^Terminación: «[^»]+», no «[^»]+»\. Concuerda/.test(cause);
 /** Lo mismo, sin la terminación suelta: dentro de `diagnose`, si otra regla sabe con qué palabra concuerda, lo dice ella. */
 const isSure = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: (?!la respuesta)|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Forma del adverbio|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»|Mandato negativo|Verbo equivocado|Expresión|Relativo: |Número: |Significado: |Comparación: |Orden de las palabras|Tiempo: |Bien o bueno|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: (?!la respuesta)|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Forma del adverbio|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»|Mandato negativo|Verbo equivocado|Expresión|Relativo: |Número: |Significado: |Tipo de palabra: |Comparación: |Orden de las palabras|Tiempo: |Bien o bueno|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
@@ -453,7 +459,7 @@ function explain(said: string, right: string, ctx: DiagnoseCtx, general = false,
   // Primero lo que se sabe seguro: es lo único que se ve sin desplegar. El artículo que cambia porque cambió la palabra va después de la palabra.
   const rank = (n: Note) => (!isSure(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
   const firm = told.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = told.filter((n) => n.maybe);
-  const doubts = [...new Set(maybe.filter((n) => words(n.maybe!).every((w) => mine.includes(w))).map((n) => `«${n.maybe}»`))];
+  const doubts = [...new Set(maybe.filter((n) => words(n.maybe!).every((w) => mine.includes(w)) && !firm.some((f) => /^Tiempo verbal/.test(f.text) && words(n.maybe!).every((w) => words(/«([^»]+)»/.exec(f.text)?.[1] ?? "").includes(w))) /* «sono stati»: ya se explicó entero */).map((n) => `«${n.maybe}»`))];
   // Si solo se sabe el artículo, porque cambió la palabra, primero va la palabra.
   if (maybe.length && firm.length && firm.every((n) => rank(n) === 1)) return [...maybe, ...firm].slice(0, 3).map((n) => n.text);
   // Con el error ya nombrado, lo demás se resume: puede ser otra forma de decirlo y no se culpa a cada palabra.
@@ -548,7 +554,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
     return ds.length === is.length ? ds.map(([del, i], k) => ({ del, i, ins: is[k][0], j: is[k][1] })) : [{ del: ds.flatMap((d) => d[0]), i: h.i + (di === 0 ? 1 : 0), ins: is.flatMap((d) => d[0]), j: h.j + (ij === 0 ? 1 : 0) }];
   }).filter((h) => h.del.length + h.ins.length > 0);
 
-  const place = (g: Gap): Place => ({ prev: b[g.j - 1], prev2: b[g.j - 2], prev3: b[g.j - 3], next: b[g.j + 1], sameNext: a[g.i + 1] === b[g.j + 1], minePrev2: a[g.i - 2], samePrev: a[g.i - 1] === b[g.j - 1] || (OPTIONAL_SUBJECT.has(b[g.j - 1]) && a[g.i - 1] === b[g.j - 2]),   /* «Beves birra?» por «tu bevi birra?»: omitir el sujeto no cambia nada */
+  const place = (g: Gap): Place => ({ prev: b[g.j - 1], prev2: b[g.j - 2], prev3: b[g.j - 3], next: b[g.j + 1], mineNext: a[g.i + 1], sameNext: a[g.i + 1] === b[g.j + 1], minePrev2: a[g.i - 2], samePrev: a[g.i - 1] === b[g.j - 1] || (OPTIONAL_SUBJECT.has(b[g.j - 1]) && a[g.i - 1] === b[g.j - 2]),   /* «Beves birra?» por «tu bevi birra?»: omitir el sujeto no cambia nada */
     after: b[g.j + 2], kinNext: a[g.i + 1]?.slice(0, 3) === b[g.j + 1]?.slice(0, 3), question, sentence: right });
   const differs = (g: Gap): Note => {
     const w = show(g.del), r = show(g.ins), one = g.ins.length === 1 ? glossOf(g.ins[0], b[g.j + 1], ctx) : "";

@@ -42,7 +42,7 @@ describe("«Traduce»: el error de la lección no cuenta como acierto, y se dice
     ["u10", "Veo a Dana y a Corina.", "Vedo Dana e a Corina.", "Sobra la «a»"],
     ["u44", "A ella también le gusta el chocolate.", "Anche lei piace la cioccolata.", "«anche a lei piace»"],
     ["u44", "Nos gustan los frijoles.", "Nos piacciono i fagioli.", "«ci piacciono»"],
-    ["u26", "Son las dos menos cuarto.", "È le due meno un quarto.", "«sono»"],
+    ["u26", "Son las dos menos cuarto.", "È le due meno un quarto.", "«sono le due»"],
     ["u80", "Hubo dos accidentes.", "C'è stato due incidenti.", "«ci sono stati»"],
     ["u57", "¿Qué tan lejos está del aeropuerto?", "Quant'è lontano dell'aeroporto?", "«lontano dall'aeroporto»"],
     ["u86", "¿Puedes repetirlo?", "Puoi ripeterelo?", "«ripeterlo»"],

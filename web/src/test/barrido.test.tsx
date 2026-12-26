@@ -98,9 +98,9 @@ describe.skipIf(!process.env.BARRIDO_RESPUESTAS)("barrido · veredictos de la ap
       fireEvent.change(box, { target: { value: row.r } });
       await act(async () => { const b = queryByText("Comprobar"); if (b) fireEvent.click(b); });
       const sheet = container.querySelector(".feedback");
-      const head = sheet?.querySelector(".head")?.textContent?.replace(/^[✓✕]/, "") ?? "", ok = sheet?.getAttribute("data-state") === "correct";
+      const head = sheet?.querySelector(".head")?.textContent?.replace(/^[✓✕≠]/, "")   /* sin «≠», todo lo «distinta» se contaba como «mal» desde la ronda 21 (docs/loop/ronda-23.md) */ ?? "", ok = sheet?.getAttribute("data-state") === "correct";
       const see = [...(sheet?.querySelectorAll(".fb-why p, .why, .note, .fb-why ~ .fb-more li") ?? [])].map((x) => x.textContent).join(" · ");
-      out.push({ ...row, app: !sheet ? "sin corrección" : ok && head.startsWith("¡Correcto") ? "correcto" : ok ? "cuenta" : head.startsWith("Tu versión") ? "distinta" : "mal", dice: see, boton: /Mi versión también/.test(sheet?.textContent ?? "") });
+      out.push({ ...row, cuenta_no: sheet?.getAttribute("data-unsure") === "true", app: !sheet ? "sin corrección" : ok && head.startsWith("¡Correcto") ? "correcto" : ok ? "cuenta" : head.startsWith("Tu versión") ? "distinta" : "mal", dice: see, boton: /Mi versión también/.test(sheet?.textContent ?? "") });
       cleanup();
     }
     writeFileSync(process.env.BARRIDO_SALIDA!, JSON.stringify(out, null, 0));
