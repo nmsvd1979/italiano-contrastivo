@@ -142,7 +142,7 @@ describe("pantallas de la ruta con el contenido real", () => {
     const views = unitViews(pack.course, []);
     render(<UnitScreen view={views[0]} pack={pack} />);
     for (const s of ["Ejemplos", "Regla", "Práctica", "Ahora tú", "Prueba"]) expect(screen.getAllByText(new RegExp(`^${s}`)).length).toBeGreaterThan(0);
-    expect(screen.getAllByRole("link", { name: /^Empezar · / }).length).toBe(1);
+    expect(screen.getAllByRole("link", { name: /^Seguir con / }).length).toBe(1);
   });
   it("un paso que no toca todavía no se abre", async () => {
     render(<StepScreen unitId={U1} step="prueba" pack={pack} store={memoryStore()} />);
@@ -219,7 +219,7 @@ describe("flujo completo de una unidad en la interfaz", () => {
       fireEvent.click(screen.getByText("Comprobar"));
       fireEvent.click(await screen.findByText("Continuar"));
     }
-    await screen.findByText("¡Lección completada!");
+    await screen.findByText("Lección completada");
     expect(screen.getByLabelText("Lo que ya puedes decir").querySelectorAll("li").length).toBeGreaterThan(0);
     const next = pack.course.units[1];
     await waitFor(() => expect(screen.getByRole("link", { name: new RegExp("^Siguiente: ") }).getAttribute("href")).toBe(`#/unidad/${next.id}`));

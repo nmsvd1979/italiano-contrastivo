@@ -5,7 +5,9 @@ import { MODULE_STEP_LABEL, MODULE_STEP_SECONDS, type ModuleNext, type ModuleSte
 import { stepSeconds } from "../state/steps";
 import type { Strand } from "../state/strands";
 import { formatDuration, loadSamples, type Samples } from "../state/timing";
-import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
+import { moduleTeaches } from "../state/phraseLesson";
+import { toneOf } from "./kit/tone";
+import { houseOf, StreetScene } from "./kit/Street";
 import { Tag } from "./kit/Tag";
 import { ModuleAudio } from "./ModuleAudio";
 
@@ -17,9 +19,9 @@ export function moduleAction(view: ModuleView, pack: ContentPack, samples: Sampl
   if (view.next === "capsulas") {
     const u = view.units.find((x) => x.state === "current" && x.next);
     if (!u || !u.next) return null;
-    return { href: `#/unidad/${u.unit.id}/${u.next}`, label: `${STEP_LABEL[u.next]} · ${formatDuration(stepSeconds(u.unit, u.next, pack, samples))}` };
+    return { href: `#/unidad/${u.unit.id}/${u.next}`, label: `${STEP_LABEL[u.next]}, ${formatDuration(stepSeconds(u.unit, u.next, pack, samples))}` };
   }
-  return { href: `#/modulo/${view.module.id}/${view.next}`, label: `${MODULE_STEP_LABEL[view.next]} · ${formatDuration(MODULE_STEP_SECONDS[view.next as ModuleStepId])}` };
+  return { href: `#/modulo/${view.module.id}/${view.next}`, label: `${MODULE_STEP_LABEL[view.next]}, ${formatDuration(MODULE_STEP_SECONDS[view.next as ModuleStepId])}` };
 }
 
 /** La primera unidad de sonidos (c y g): su módulo ofrece también la práctica de vocales y acento. */
@@ -116,15 +118,18 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
     { id: "fluidez", title: MODULE_STEP_LABEL.fluidez, strand: "fluidez", state: stateOf("fluidez"), href: core("fluidez")!.open ? `#/modulo/${module.id}/fluidez` : undefined, body: <><small>Escúchalo y cuéntalo, tres veces cada uno · {time("fluidez")}</small>{waits("fluidez")}</> },
     { id: "cierre", title: MODULE_STEP_LABEL.cierre, strand: "salida", state: stateOf("cierre"), href: core("cierre")!.open ? `#/modulo/${module.id}/cierre` : undefined, body: <><small>{time("cierre")}</small>{waits("cierre")}</> },
   ];
+  const t = moduleTeaches(module, pack);
+  const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "lección" : "lecciones"}`].filter(Boolean).join(", ");
   const shown = stages.filter((s): s is Stage => !!s);
   return (
     <main className="module" data-tone={toneOf(view.index)}>
-      <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
+      <StreetScene house={houseOf(view)} />
+      <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Todo el camino</a></p>
       <header className="mhead">
-        <ModuleMotif index={view.index} className="motif motif-bg" />
         <small>{module.level} · Módulo {view.number}</small>
         <h1>{module.title}</h1>
         <p>{view.state === "completed" ? "Módulo completado" : `${shown.filter((s) => s.state === "done").length} de ${shown.length} etapas hechas`}{links ? ` · ${links.weeks} ${links.weeks === 1 ? "semana" : "semanas"}` : ""}</p>
+        <p className="teaches">Aquí aprendes: {teaches}.</p>
       </header>
       {locked && <p role="status">Este módulo se abre cuando completes el anterior.</p>}
       <ol className="tl" aria-label="Etapas del módulo">
@@ -165,7 +170,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
       {progress.testBest !== null && <p><small>Mejor nota en la prueba final: {Math.round(progress.testBest * 100)} %.</small></p>}
       {action && (
         <div className="actions-bottom above-tabs">
-          <a className="button primary block" href={action.href}>Continuar · {action.label}</a>
+          <a className="button primary block" href={action.href}>Seguir con {action.label}</a>
         </div>
       )}
     </main>

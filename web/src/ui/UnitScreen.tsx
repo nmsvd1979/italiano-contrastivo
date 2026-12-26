@@ -4,7 +4,7 @@ import { canDoStep, EXTRA_STEPS, STEP_LABEL, stepsFor, type UnitView } from "../
 import { stepSeconds } from "../state/steps";
 import { formatDuration, loadSamples } from "../state/timing";
 import { ContrastCard, contrastCards } from "./kit/ContrastCard";
-import { toneOf } from "./kit/ModuleMotif";
+import { toneOf } from "./kit/tone";
 import { UnitStrip } from "./kit/UnitStrip";
 import { UNIT_VERBS } from "../state/verbs";
 import { tenseName, VerbTable } from "./VerbsScreen";
@@ -20,7 +20,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
   const next = view.next && canDoStep(view, view.next) ? view.next : null;
   return (
     <main className="unit" data-tone={module ? toneOf(modules.indexOf(module)) : undefined}>
-      <p><a className="tap" href={module ? `#/modulo/${module.id}` : "#/ruta"} style={{ textDecoration: "none" }}>‹ {module ? module.title : "Ruta"}</a></p>
+      <p><a className="tap" href={module ? `#/modulo/${module.id}` : "#/ruta"} style={{ textDecoration: "none" }}>‹ {module ? module.title : "Todo el camino"}</a></p>
       <p><small>{unit.level} · Lección {view.index + 1}</small></p>
       <h1 lang="it">{keepEndings(unit.title)}</h1>
       <p>{keepEndings(unit.goal_es)}</p>
@@ -61,7 +61,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
       {progress.mastery === "ubicacion" ? <p><small>Saltada con la prueba de ubicación. Puedes hacerla igual.</small></p> : progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
       {next && (
         <div className="actions-bottom above-tabs">
-          <a className="button primary block" href={`#/unidad/${unit.id}/${next}`}>Empezar · {STEP_LABEL[next]} · {formatDuration(stepSeconds(unit, next, pack, samples))}</a>
+          <a className="button primary block" href={`#/unidad/${unit.id}/${next}`}>Seguir con {STEP_LABEL[next]}, {formatDuration(stepSeconds(unit, next, pack, samples))}</a>
         </div>
       )}
     </main>

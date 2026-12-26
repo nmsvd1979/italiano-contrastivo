@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { STEP_LABEL } from "../state/course";
-import { MODULE_STEP_LABEL } from "../state/modules";
+import { MODULE_STEP_LABEL, type ModuleView } from "../state/modules";
 import type { TodayPlan } from "../state/session";
 import type { DayMinutes } from "../state/store";
 import { DAY_OPTIONS, WEEK_HINT, WEEKDAYS, type WeekPlan } from "../state/weekplan";
-import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
+import { toneOf } from "./kit/tone";
 import { PathList } from "./kit/PathList";
+import { houseOf, StreetScene } from "./kit/Street";
 
 /** El siguiente paso cuando el plan del día no deja ninguna fila: primero el repaso vencido, luego la ruta. */
 export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPending = false): { href: string; label: string } {
@@ -17,7 +18,7 @@ export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPen
   if (plan.module) return { href: `#/modulo/${plan.module.view.module.id}/${plan.module.step}`, label: MODULE_STEP_LABEL[plan.module.step] };
   if (plan.milestone && !plan.milestone.passed) return { href: `#/hito/${plan.milestone.level}`, label: `Examen de nivel ${plan.milestone.level}` };
   if (pending + plan.review.filler > 0) return { href: "#/repaso", label: "Repaso" };
-  return { href: "#/ruta", label: "Ver la ruta" };
+  return { href: "#/ruta", label: "Ver todo el camino" };
 }
 
 type Props = {
@@ -27,8 +28,20 @@ type Props = {
   storeError?: string | null; firstTime?: boolean; /** Hace 14 días o más que no guardas una copia del progreso. */ backupReminder?: boolean;
 };
 
-/** «Hoy»: el módulo en que vas, cuánto tiempo tienes, qué hacer en ese tiempo y la semana. Pantalla aprobada el 2026-12-22. */
+/** Lo que queda del módulo después de lo de hoy, en orden: lecciones y etapas. Lo que ya está en el plan del día no se repite. */
+export function laterRows(view: ModuleView, today: { href: string }[]): { id: string; label: string }[] {
+  const inPlan = (id: string) => today.some((r) => r.href.split("/").includes(id));
+  return view.steps.flatMap((s) => s.id === "capsulas"
+    ? view.units.filter((u) => u.state !== "completed" && !inPlan(u.unit.id)).map((u) => ({ id: u.unit.id, label: u.unit.title }))
+    : s.done || inPlan(s.id) ? [] : [{ id: s.id, label: MODULE_STEP_LABEL[s.id] }]);
+}
+/** Días de estudio que se proponen por semana. Es una referencia: no se pierde nada si no se llega. */
+const WEEK_GOAL = 5;
+
+/** Inicio («Camino»): la casa del módulo en curso, lo que toca hoy, lo que viene después y la semana. Diseño aprobado el 2026-12-26 (DESIGN.md). */
 export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, firstTime, backupReminder }: Props) {
+  const studied = today.week.filter((d) => d === "done").length;
+  const later = plan.place ? laterRows(plan.place.view, today.rows) : [];
   const [shown, setShown] = useState(today.today);
   const { rows } = today;
   const next = rows.findIndex((r) => !r.done);
@@ -39,7 +52,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
   const exam = plan.milestone && !plan.unit && !plan.module ? plan.milestone : null;
   return (
     <main className="today" data-tone={index === undefined ? undefined : toneOf(index)}>
-      <div className="top"><h1>Hoy</h1></div>
+      {place && <StreetScene house={houseOf(place.view)} />}
       {storeError && <p role="alert" className="alert">{storeError}</p>}
       {backupReminder && <p className="note"><small>Hace más de dos semanas que no guardas una copia de tu progreso, que vive solo en este teléfono. <a href="#/ajustes">Guardar copia</a></small></p>}
       {firstTime && (
@@ -49,31 +62,24 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
         </details>
       )}
       <div className="hero">
-        {index !== undefined && <ModuleMotif index={index} className="motif motif-bg" />}
         {place ? (
           <>
-            <div className="eyebrow">{place.level} · Módulo {place.module} de {place.modules}{week ? ` · Semana ${week.n}${week.of ? ` de ${week.of}` : ""}` : ""}</div>
-            <div className="title">{place.title}</div>
-            {goal && <p className="gloss goal">Meta: {goal}.</p>}
+            <h1>{place.title}</h1>
+            <p className="where"><span>{place.level}, módulo {place.module} de {place.modules}</span><span>{studied < WEEK_GOAL ? `${studied} de ${WEEK_GOAL} días esta semana` : `${studied} días esta semana`}</span></p>
           </>
         ) : exam && !exam.passed ? (
           <>
-            <div className="eyebrow">{exam.level} · Último paso</div>
-            <div className="title">Examen de nivel {exam.level}</div>
+            <h1>Examen de nivel {exam.level}</h1>
             <p><small>Completaste los módulos. Ahora la prueba de todo el nivel.</small></p>
           </>
         ) : exam ? (
-          <div className="title">{exam.level} completo. El siguiente nivel está en construcción. <a href="#/ruta">Ver la ruta</a></div>
+          <><h1>{exam.level} completo</h1><p>El siguiente nivel está en construcción.</p></>
         ) : plan.unit ? (
-          <div className="title">{plan.unit.view.unit.title}</div>
+          <h1>{plan.unit.view.unit.title}</h1>
         ) : (
-          <div className="title">Completaste todas las lecciones disponibles. <a href="#/ruta">Ver la ruta</a></div>
+          <h1>Completaste todas las lecciones disponibles</h1>
         )}
       </div>
-      <fieldset className="time">
-        <legend>¿Cuánto tiempo tienes hoy?</legend>
-        <div>{DAY_OPTIONS.map((o) => <button key={o.minutes} type="button" aria-pressed={today.minutes === o.minutes} onClick={() => onMinutes(o.minutes)}><b>{o.minutes} min</b><small>{o.label}</small></button>)}</div>
-      </fieldset>
       <section aria-label="Tu plan de hoy">
         <h2>Tu plan de hoy</h2>
         {today.note && <p className="note"><small>{today.note}</small></p>}
@@ -81,10 +87,17 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
         {rows.length > 0
           ? <PathList label="Tu plan de hoy" items={rows.map((r, i) => ({ key: r.id, label: r.label, subtitle: r.subtitle, state: r.done ? "done" : i === next ? "now" : "todo", href: r.href, tag: <span className="mins">{r.minutes} min</span> }))} />
           : <p>Hoy no queda nada pendiente.</p>}
+        {later.length > 0 && <><h3>Después, en este módulo</h3><PathList label="Después, en este módulo" items={later.map((r) => ({ key: r.id, label: r.label, state: "todo" }))} /></>}
+        <p><a className="tap" href="#/ruta">Ver todo el camino</a></p>
         {allDone && <p role="status"><strong>Listo por hoy.</strong> <small>Si te sobra tiempo, puedes seguir; no hace falta.</small></p>}
       </section>
+      <fieldset className="time">
+        <legend>¿Cuánto tiempo tienes hoy?</legend>
+        <div>{DAY_OPTIONS.map((o) => <button key={o.minutes} type="button" aria-pressed={today.minutes === o.minutes} onClick={() => onMinutes(o.minutes)}><b>{o.minutes} min</b><small>{o.label}</small></button>)}</div>
+      </fieldset>
       <section aria-label="Tu semana">
         <h2>Tu semana</h2>
+        {place && goal && <p>Meta{week ? ` de ${week.of && week.of > 1 ? `estas ${week.of} semanas` : "esta semana"}` : ""}: {goal}.</p>}
         <div className="wkstrip" role="group" aria-label="Días de la semana">
           {WEEKDAYS.map((name, i) => (
             <button key={name} type="button" data-state={today.week[i]} aria-pressed={shown === i} aria-label={`${name}${today.week[i] === "done" ? ", estudiaste" : i === today.today ? ", hoy" : ""}`} onClick={() => setShown(i)}><i aria-hidden="true" />{name[0]}</button>
@@ -94,9 +107,8 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
         {shown === 6 && today.focus && <p><a className="button block" href={`#/pareja/${today.focus.id}`}>Ver el guion</a></p>}
       </section>
       <p><small>Si un día no puedes, sigue con el plan del día siguiente. Nada se acumula.</small></p>
-      <p><a className="button block" href="#/practicar">Práctica extra</a></p>
       <div className="actions-bottom above-tabs">
-        <a className="button primary block" href={action.href}>{action.href === "#/ruta" ? action.label : `${rows.some((r) => r.done) ? "Continuar" : "Empezar"} · ${action.label}`}</a>
+        <a className="button primary block" href={action.href}>{action.href === "#/ruta" ? action.label : `${rows.some((r) => r.done) ? "Seguir con" : "Empezar con"} ${action.label}`}</a>
       </div>
     </main>
   );

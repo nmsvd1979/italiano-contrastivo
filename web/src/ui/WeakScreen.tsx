@@ -29,7 +29,7 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
   }, [store, pack, byId]);
   if (!items) return <p>Cargando…</p>;
   if (items.length === 0) {
-    return <main><h1>Lo que más te cuesta</h1><p>{measured ? "No tienes puntos débiles ahora: ningún tema con al menos 5 intentos está por debajo del 80 % en las últimas 3 semanas." : "Todavía no hay datos suficientes. Un tema se puede juzgar cuando llevas al menos 5 intentos en él; con unas lecciones más, aquí saldrán los que más te cuestan."}</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
+    return <main><h1>Lo que más te cuesta</h1><p>{measured ? "No tienes puntos débiles ahora: ningún tema con al menos 5 intentos está por debajo del 80 % en las últimas 3 semanas." : "Todavía no hay datos suficientes. Un tema se puede juzgar cuando llevas al menos 5 intentos en él; con unas lecciones más, aquí saldrán los que más te cuestan."}</p><p><a className="button" href="#/">Volver al camino</a></p></main>;
   }
   if (result) {
     return (
@@ -38,7 +38,7 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
         <p>Acertaste {result.correct} de {result.total} a la primera. Cada intento cuenta para saber qué te cuesta menos con el tiempo.</p>
         <MissedList items={items.filter((_, i) => result.answers[i] === false)} byId={byId} />
         <div className="actions-bottom" style={{ gap: 10 }}>
-          <a className="button primary" style={{ flex: 1 }} href="#/">Volver a Hoy</a>
+          <a className="button primary" style={{ flex: 1 }} href="#/">Volver al camino</a>
           <a className="button" style={{ flex: 1 }} href="#/progreso">Ver Progreso</a>
         </div>
       </main>

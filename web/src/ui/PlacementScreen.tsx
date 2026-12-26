@@ -92,7 +92,7 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   if (!started) {
     return (
       <main>
-        <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Hoy</a></p>
+        <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Camino</a></p>
         <h1>Qué sabes y qué no</h1>
         <p>Recorre los módulos con frases que todavía no viste. En cada módulo hay 6 preguntas: la mitad te pide <strong>escribir en italiano</strong>, así no se aciertan adivinando.</p>
         <p>Si sabes 5 de 6, el módulo queda sabido. Si sale a medias, revisamos sus lecciones una por una. Tras tres módulos seguidos por estudiar, se detiene. Puedes salir y seguir después: se guarda 7 días.</p>

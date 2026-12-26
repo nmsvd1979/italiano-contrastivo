@@ -4,12 +4,9 @@ import { isOptional, STEP_LABEL, stepsFor, summary, type UnitView } from "../sta
 import { stepSeconds } from "../state/steps";
 import { formatDuration, loadSamples } from "../state/timing";
 import { hitoId, milestoneOpen } from "../state/milestone";
-import { moduleTeaches } from "../state/phraseLesson";
 import { isPreview } from "../state/preview";
 import { MODULE_STEP_LABEL, moduleSummary, type ModuleView } from "../state/modules";
-import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
-import { ModuleStrip } from "./kit/ModuleStrip";
-import { Stamp } from "./kit/Stamp";
+import { houseOf, StreetRow } from "./kit/Street";
 
 const ICON = { completed: "✓", current: "▶", locked: <Icon name="candado" /> } as const;
 
@@ -37,32 +34,24 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
   const mainId = modules.find((m) => m.state === "current")?.module.id;
   // El nivel en curso se ve abierto; los demás, plegados.
   const openLevel = modules.find((m) => m.state === "current")?.module.level ?? modules.find((m) => m.state !== "completed")?.module.level;
-  const moduleRow = (m: ModuleView) => {
-    if (m.state === "current" && m.module.id === mainId) {
-      const title = `${m.number}. ${m.module.title}`;
-      const t = moduleTeaches(m.module, pack);
-      const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "lección" : "lecciones"}`].filter(Boolean).join(" · ");
-      return (
-        <li key={m.module.id} className="mod-card" data-state="current" data-tone={toneOf(m.index)}>
-          <ModuleMotif index={m.index} className="motif motif-bg" />
-          <a href={`#/modulo/${m.module.id}`}><strong>{title}</strong></a>
-          <small>{m.module.can_do_es[0]}</small>
-          <small className="teaches">Aquí aprendes: {teaches}</small>
-          <ModuleStrip view={m} />
-          <a className="button primary block" href={m.next && m.next !== "capsulas" ? `#/modulo/${m.module.id}/${m.next}` : `#/modulo/${m.module.id}`}>Continuar · {m.next ? MODULE_STEP_LABEL[m.next] : "Ver el módulo"}</a>
-        </li>
-      );
-    }
-    return (
-      <li key={m.module.id} className="mod-row" data-state={m.state}>
-        <Stamp index={m.index} earned={m.state === "completed"} size="sm" />
-        <span className="label">
-          {m.state === "locked" ? <strong>{m.number}. {m.module.title}</strong> : <a href={`#/modulo/${m.module.id}`}><strong>{m.number}. {m.module.title}</strong></a>}
-          <small>{m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.state === "current" ? `En curso · ${m.module.can_do_es[0]}` : m.module.can_do_es[0]}</small>
-        </span>
-      </li>
-    );
-  };
+  /** La calle de un nivel, de tres en tres casas; debajo de cada una, su nombre. */
+  const street = (mine: ModuleView[]) => Array.from({ length: Math.ceil(mine.length / 3) }, (_, k) => mine.slice(3 * k, 3 * k + 3)).map((group) => (
+    <li key={group[0].module.id} className="street-block">
+      <StreetRow houses={group.map(houseOf)} />
+      <ul className="house-names">
+        {group.map((m) => {
+          const title = `${m.number}. ${m.module.title}`;
+          const state = m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.module.id === mainId ? "Vas aquí" : m.state === "current" ? "En curso" : "";
+          return (
+            <li key={m.module.id} data-state={m.module.id === mainId ? "now" : m.state}>
+              {m.state === "locked" ? <span>{title}<span className="sr"> · bloqueado</span></span> : <a href={`#/modulo/${m.module.id}`}>{title}</a>}
+              {state && <small>{state}</small>}
+            </li>
+          );
+        })}
+      </ul>
+    </li>
+  ));
   /** Unidades de los niveles que aún no tienen módulos (A2, B1): misma fila compacta que los módulos. */
   const unitRow = (v: UnitView) => (
     <li key={v.unit.id} className="mod-row" data-state={v.state}>
@@ -77,9 +66,10 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       </span>
     </li>
   );
+  const main = modules.find((m) => m.module.id === mainId);
   return (
-    <main>
-      <h1>Ruta</h1>
+    <main className="route">
+      <h1>Todo el camino</h1>
       <div className="route-head">
         {byModules
           ? <p><b>{ms.done} de {ms.total} módulos completados</b> <small>({done} de {total} lecciones)</small></p>
@@ -115,7 +105,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
               {(() => {
                 const list = (
                   <ul className="mod-list">
-                    {mine.length > 0 ? mine.map(moduleRow) : units.map(unitRow)}
+                    {mine.length > 0 ? street(mine) : units.map(unitRow)}
                     {mine.length > 0 && level.milestone === true && hitoRow(level.id)}
                     {plannedRows}
                   </ul>
@@ -191,6 +181,11 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
             );
           })}
         </details>
+      )}
+      {main?.next && (
+        <div className="actions-bottom above-tabs">
+          <a className="button primary block" href={main.next !== "capsulas" ? `#/modulo/${main.module.id}/${main.next}` : `#/modulo/${main.module.id}`}>Seguir con {main.next === "capsulas" ? "las lecciones" : MODULE_STEP_LABEL[main.next]}</a>
+        </div>
       )}
     </main>
   );

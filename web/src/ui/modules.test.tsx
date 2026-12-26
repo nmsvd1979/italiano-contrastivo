@@ -25,19 +25,18 @@ const withUnits = async (store: ReturnType<typeof memoryStore>, m: (typeof mods)
 const putMod = (store: ReturnType<typeof memoryStore>, id: string, done: Record<string, string>) => store.putUnit({ ...emptyProgress(moduleProgressId(id)), done });
 
 describe("pantallas de módulo", () => {
-  it("la ruta lista los módulos de A1 con lo que sabrás hacer, y solo el primero está abierto", () => {
+  it("el camino lista los módulos de A1 y solo el primero está abierto", () => {
     const v = moduleViews(pack.course, [], false);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
     expect(screen.getByText(new RegExp(`0 de ${mods.length} módulos completados`))).toBeTruthy();
     expect(screen.getAllByRole("link", { name: /^\d+\. / }).length).toBe(1);           // un solo módulo con enlace
-    expect(screen.getByText(mods[0].can_do_es[0])).toBeTruthy();
   });
   it("el módulo muestra qué sabrás hacer, sus cinco pasos y las lecciones bloqueadas", () => {
     const view = moduleViews(pack.course, [], false).modules[0];
     render(<ModuleScreen view={view} pack={pack} />);
     for (const c of mods[0].can_do_es) expect(screen.getByText(c)).toBeTruthy();
     for (const label of ["Entrada", "Lecciones", "Hablar y escribir", "Soltura", "Prueba final"]) expect(screen.getAllByText(new RegExp(`${label}$`)).length).toBeGreaterThan(0);
-    expect(screen.getByRole("link", { name: /^Continuar · Entrada/ }).getAttribute("href")).toBe(`#/modulo/${mods[0].id}/entrada`);
+    expect(screen.getByRole("link", { name: /^Seguir con Entrada/ }).getAttribute("href")).toBe(`#/modulo/${mods[0].id}/entrada`);
   });
   it("«Hoy» propone la Entrada al empezar, la escucha (Textos reales) al terminar las lecciones y luego la Salida", () => {
     const base = { pack, cards: [], day: { date: "2026-11-24", reviewsDone: 0, capsulesDone: [] }, now: NOW };

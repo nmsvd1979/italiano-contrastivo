@@ -142,7 +142,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
         <h1>Conversar con la IA</h1>
         <p role="status">La IA de la app está apagada. Enciéndela en <a href="#/ajustes">Ajustes</a> o conversa con la que ya usas.</p>
         <OtherAi module={module} store={store} level={level} />
-        <p><a href="#/">‹ Volver a Hoy</a></p>
+        <p><a href="#/">‹ Volver al camino</a></p>
       </main>
     );
   }

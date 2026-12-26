@@ -1,3 +1,4 @@
+import { type House, StreetScene } from "./kit/Street";
 import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { useRef, useState } from "react";
@@ -67,7 +68,8 @@ const alike = (form: string, w?: ReadingWord): ReadingWord | undefined => {
   const plain = (t: string) => t.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
   return w && !w.ff && w.k !== "transparente" && plain(w.g) === plain(form) ? { ...w, k: "transparente" } : w;
 };
-export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false, upTo = 1 }: {
+export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false, upTo = 1, scene }: {
+  /** La casa del módulo: su planta baja encabeza el texto de la Entrada. */ scene?: House;
   /** Hasta dónde llena la barra, si después viene otra parte (las frases clave de la Entrada). */
   upTo?: number;
   reading: Reading; words?: Record<string, ReadingWord>; onFinish: (correct: number, total: number, missed: MissedAnswer[]) => void; exitHref?: string;
@@ -127,6 +129,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
     return (
       <div>
         <FocusHead progress={0.1 * upTo} exitHref={exitHref} />
+        {scene && <StreetScene house={scene} band />}
         {/* De oído, el título («un biglietto per Firenze») contestaba una pregunta (ronda 20, diseñador, m6). */}
         {listenOnly ? <h2>Escucha y responde</h2> : <h2 lang="it">{reading.title}</h2>}
         {!hideTranslation && aboveLevel(reading, learnerLevel) && (

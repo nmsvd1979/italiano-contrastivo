@@ -20,7 +20,7 @@ export function HablaDiariaScreen({ pack, store, moduleId }: { pack: ContentPack
   useEffect(() => {
     void store.allUnits().then((all) => { const mine = new Set(module?.units ?? []); setDoneUnits(all.filter((u) => u.completed && mine.has(u.unitId)).length); });
   }, [store, module]);
-  if (!module) return <main><p>No encuentro ese módulo.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
+  if (!module) return <main><p>No encuentro ese módulo.</p><p><a className="button" href="#/">Volver al camino</a></p></main>;
   if (doneUnits === null) return <p>Cargando…</p>;
   return (
     <TalkRun topics={talkTopics(module, doneUnits)} rounds={talkRounds(module.level)} store={store} exitHref="#/"

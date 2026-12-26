@@ -6,7 +6,7 @@ const LIST = /^#\/(?:ruta|biblioteca|progreso|practica|modulo\/[^/]+)$/;
 
 /**
  * Al cambiar de pantalla (cambia el hash) vuelve al inicio; en el primer render no toca el desplazamiento. Si se regresa a la lista de la que se
- * venía (con «atrás» o con «‹ Ruta»), queda donde estaba (docs/loop/ronda-17-disenador.md, menor 1).
+ * venía (con «atrás» o con «‹ Todo el camino»), queda donde estaba (docs/loop/ronda-17-disenador.md, menor 1).
  */
 export function useScrollTop(hash: string): void {
   const previous = useRef(hash), trail = useRef<string[]>([hash]), places = useRef(new Map<string, number>());

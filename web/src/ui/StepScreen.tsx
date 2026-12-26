@@ -17,9 +17,10 @@ import { CapsuleScreen } from "./CapsuleScreen";
 import { fromDictations, fromItems, fromVoice, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
 import { DiloStep } from "./DiloStep";
 import { contrastCards, takeaway } from "./kit/ContrastCard";
-import { ScoreRing, SessionSummary } from "./kit/SessionSummary";
+import { SessionSummary } from "./kit/SessionSummary";
 import { STRAND_OF_STEP } from "../state/strands";
-import { toneOf } from "./kit/ModuleMotif";
+import { toneOf } from "./kit/tone";
+import { WindowScene } from "./kit/Street";
 import { totalSeconds } from "../state/strands";
 import { localDate } from "../state/store";
 import { useStrandTimer } from "./kit/useStrandTimer";
@@ -61,7 +62,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   }, [store, pack, done]);
   if (!views) return <Loading />;
   const view = views.find((v) => v.unit.id === unitId);
-  if (!view || !allStepsFor(view.unit).includes(step)) return <main><p>Esa lección o paso no existe.</p><p><a className="button" href="#/ruta">Ir a la ruta</a></p></main>;
+  if (!view || !allStepsFor(view.unit).includes(step)) return <main><p>Esa lección o paso no existe.</p><p><a className="button" href="#/ruta">Ver todo el camino</a></p></main>;
   // El resultado va primero: al reprobar la prueba hay que rehacer la práctica, y este paso deja de estar permitido justo cuando hay que mostrar la nota.
   if (done) return <StepDone views={views} view={view} step={step} done={done} pack={pack} store={store} />;
   if (!canDoStep(view, step)) return <EmptyState title="Todavía no puedes hacer este paso" body="Completa antes los anteriores." action={{ href: `#/unidad/${unitId}`, label: "Ver la lección" }} />;
@@ -111,7 +112,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
 
 /** Lo que sigue al aprobar: la próxima lección abierta del módulo o, si ya no quedan, el módulo (sus textos, hablar y escribir). */
 export function afterLesson(unitId: string, module: { id: string; units: string[] } | undefined, views: UnitView[]): { href: string; label: string } {
-  if (!module) return { href: "#/ruta", label: "Ver la ruta" };
+  if (!module) return { href: "#/ruta", label: "Ver todo el camino" };
   const from = module.units.indexOf(unitId);
   const next = [...module.units.slice(from + 1), ...module.units.slice(0, from)].map((id) => views.find((v) => v.unit.id === id)).find((v) => v && v.state !== "completed" && v.state !== "locked");
   return next ? { href: `#/unidad/${next.unit.id}`, label: `Siguiente: ${next.unit.title}` } : { href: `#/modulo/${module.id}`, label: "Seguir con el módulo" };
@@ -138,7 +139,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
         <FailedReview unit={unit} byId={new Map(pack.sentences.map((s) => [s.id, s]))} items={(done.failed ?? []).map((i) => done.test?.[i]).filter((x): x is Item => !!x)} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 2 }} href={`#/unidad/${unit.id}/practica`}>Practicar otra vez</a>
-          <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
+          <a className="button" style={{ flex: 1 }} href="#/">Camino</a>
         </div>
       </main>
     );
@@ -147,8 +148,9 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
     const lessonsDone = inModule.filter((v) => v.state === "completed" || v.unit.id === unit.id).length;
     return (
       <main className="center fin win" data-tone={tone}>
-        <ScoreRing correct={done.correct ?? 0} total={done.total ?? 0} />
-        <h1>¡Lección completada!</h1>
+        {inModule.length > 0 && <WindowScene lesson={inModule.findIndex((v) => v.unit.id === unit.id)} house={{ index: moduleIndex, lessons: inModule.map((v) => (v.state === "completed" ? 2 : 0)), arches: [2, 0, 0, 0] }} />}
+        <h1>Lección completada</h1>
+        <p>Acertaste {done.correct ?? 0} de {done.total ?? 0}.</p>
         <section className="learned" aria-label="Lo que ya puedes decir">
           <h2>Ya puedes decir</h2>
           <ul>{unit.card?.model && <li><span lang="it">{unit.card.model.it}</span><small>{unit.card.model.es}</small></li>}{contrastCards(unit, pack, unit.card?.model ? 2 : 3).map((c) => <li key={c.id}><span lang="it">{c.before}<mark>{c.changed}</mark>{c.after}</span><small>{c.es}</small></li>)}</ul>
@@ -161,7 +163,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
         )}
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 3 }} href={go.href}>{go.label}</a>
-          <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
+          <a className="button" style={{ flex: 1 }} href="#/">Camino</a>
         </div>
       </main>
     );
@@ -178,7 +180,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
       {low && <section aria-label="La regla"><h2>La regla</h2><RuleCard card={unit.card} text={unit.explanation_es} /></section>}
       <div className="actions-bottom" style={{ gap: 10 }}>
         {nextStep && <a className="button primary" style={{ flex: 1 }} href={`#/unidad/${unit.id}/${nextStep}`}>Seguir</a>}
-        <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
+        <a className="button" style={{ flex: 1 }} href="#/">Camino</a>
       </div>
     </main>
   );

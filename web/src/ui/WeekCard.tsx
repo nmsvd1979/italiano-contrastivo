@@ -36,7 +36,7 @@ export function WeekCard({ week }: { week: Seconds }) {
               <span className="t"><b title={STRAND_HELP[s]}>{STRAND_LABEL[s]}</b> <span>{met ? `${mins(week[s] ?? 0)} min ✓` : `${mins(week[s] ?? 0)} de ~${STRAND_GUIDE_MIN} min`}</span></span>
               <span className="bar" aria-hidden="true"><i style={{ width: `${Math.min(100, Math.round((m / STRAND_GUIDE_MIN) * 100))}%` }} /></span>
               {met
-                ? <small>{s === "foco" ? "Cubierto: la ruta de Hoy se encarga." : "Cubierto esta semana."}</small>
+                ? <small>{s === "foco" ? "Cubierto: el plan del día se encarga." : "Cubierto esta semana."}</small>
                 : <small><a href={WHERE[s].href}>Te faltan ~{missing} min · {WHERE[s].label}</a></small>}
             </li>
           );

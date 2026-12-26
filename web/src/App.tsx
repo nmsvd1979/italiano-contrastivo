@@ -153,7 +153,7 @@ function Routes({ ready, hash }: { ready: Ready; hash: string }) {
   if (m && m[2]) return <StepScreen key={hash} unitId={m[1]} step={m[2] as StepId} pack={ready.pack} store={ready.store} />;
   const view = m && views.units.find((v) => v.unit.id === m[1]);
   if (view) return <UnitScreen view={view} pack={ready.pack} />;
-  return <main><p>No encontré esa pantalla.</p><p><a className="button" href="#/ruta">Ir a la ruta</a></p></main>;
+  return <main><p>No encontré esa pantalla.</p><p><a className="button" href="#/ruta">Ver todo el camino</a></p></main>;
 }
 
 export function App() {

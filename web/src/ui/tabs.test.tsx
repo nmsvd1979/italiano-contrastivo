@@ -9,14 +9,14 @@ afterEach(cleanup);
 const review = (due: number) => ({ due, newAvailable: 0, doneToday: 0, cap: 30, seconds: due * 30, filler: 0 });
 
 describe("barra de pestañas", () => {
-  it("hay tres pestañas en orden: la Biblioteca salió de la barra (vive en Práctica extra)", () => {
+  it("hay tres pestañas en orden: Camino, Practicar y Progreso", () => {
     render(<TabBar hash="#/" />);
     const links = screen.getByRole("navigation").querySelectorAll("a");
-    expect([...links].map((a) => a.textContent)).toEqual(["Hoy", "Ruta", "Progreso"]);
+    expect([...links].map((a) => a.textContent)).toEqual(["Camino", "Practicar", "Progreso"]);
   });
-  it.each(["#/practicar", "#/hablar", "#/escribir", "#/biblioteca"])("Hoy está activa en la práctica extra (%s), que se abre desde Hoy", (hash) => {
+  it.each(["#/practicar", "#/hablar", "#/escribir", "#/biblioteca"])("Practicar está activa en la práctica libre (%s)", (hash) => {
     render(<TabBar hash={hash} />);
-    expect(screen.getByText("Hoy").closest("a")?.getAttribute("aria-current")).toBe("page");
+    expect(screen.getByText("Practicar").closest("a")?.getAttribute("aria-current")).toBe("page");
   });
   it.each(["#/progreso", "#/ajustes", "#/acerca"])("Progreso está activa en %s", (hash) => {
     render(<TabBar hash={hash} />);

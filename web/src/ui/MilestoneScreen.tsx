@@ -88,7 +88,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   // La hora de examen no sumaba ni un minuto a Progreso (docs/loop/ronda-23-disenador.md, I1). La parte oral cuenta lo suyo aparte (TaskRun, PartnerOral).
   useStrandTimer(store, phase === "text" ? "salida" : phase === "read" ? "entrada" : "foco", phase === "run" || phase === "read" || phase === "text");
   if (open === null) return <p>Cargando…</p>;
-  if (!open) return <main><p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
+  if (!open) return <main><p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Todo el camino</a></p><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver todo el camino</a></p></main>;
 
   const draftKey = (k: number) => `hito:${level}:${tries}:${k}`;
   const save = async (s: ReturnType<typeof scoreMilestone>, oral: Oral | null) => {
@@ -151,7 +151,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <Missed ids={res.missed} pack={pack} />
         {(res.oral || res.texts.length > 0) && <p><small>{res.oral?.by === "pareja" ? "Los textos los evaluaste tú y la parte oral, tu pareja" : res.texts.length ? "Los textos y la parte oral los evaluaste tú" : "La parte oral la evalúas tú"}: la app no mide la calidad de tu italiano ni tu pronunciación.</small></p>}
         {startedAt.current > 0 && !resumed.current && <p><small>Tiempo total: {clock((finishedAt.current - startedAt.current) / 1000)} (sugerido: unos {Math.round(examSecs / 60)} min).</small></p>}
-        <div className="actions-bottom" style={{ gap: 10 }}><a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver la ruta</a>{!res.passedAll && <button type="button" style={{ flex: 1 }} onClick={() => { setTries(saved.current?.tries ?? tries + 1); setLast(saved.current?.lastExam); setRunDone(null); setPartial(null); setReadIdx(0); textRes.current = []; readAcc.current = []; resumed.current = false; setRes(null); setPhase("intro"); }}>Reintentar</button>}</div>
+        <div className="actions-bottom" style={{ gap: 10 }}><a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver todo el camino</a>{!res.passedAll && <button type="button" style={{ flex: 1 }} onClick={() => { setTries(saved.current?.tries ?? tries + 1); setLast(saved.current?.lastExam); setRunDone(null); setPartial(null); setReadIdx(0); textRes.current = []; readAcc.current = []; resumed.current = false; setRes(null); setPhase("intro"); }}>Reintentar</button>}</div>
       </main>
     );
   }
@@ -179,7 +179,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     const minutes = readLeft * 4 + texts.slice(p.texts.length).reduce((n, t) => n + t.minutes, 0);
     return (
       <main>
-        <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Hoy</a></p>
+        <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Camino</a></p>
         <h1>{rest.length === 1 && task ? "Te falta la parte oral" : "Sigue tu examen"}</h1>
         <p>Lo que ya entregaste del examen de {level} quedó guardado el {new Date(p.at).toLocaleDateString("es")}.{rest.length > 1 && ` Te falta: ${rest.slice(0, -1).join(", ")} y ${rest.at(-1)}.`}{minutes > 0 && ` Son unos ${minutes} minutos${task ? ", más la parte oral" : ""}.`}{texts.length > 0 && " La parte oral son unos 10 minutos con tu pareja, dentro de los 30 de la semana."}</p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={resume}>{rest.length === 1 && task ? "Hacer la parte oral" : "Seguir el examen"}</button></div>
@@ -193,7 +193,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     const secs = exam.run.reduce((s, i) => s + estimateSeconds(i.kind), 0), half = loadRunFrozen(`hito:${level}:${tries}`);
     return (
       <main>
-        <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
+        <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Todo el camino</a></p>
         <h1>Examen de nivel {level}</h1>
         <ul className="exam-parts" aria-label="Partes del examen">
           <li><strong>{exam.recognition} preguntas</strong> de elegir, completar y ordenar</li>

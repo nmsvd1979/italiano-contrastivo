@@ -95,7 +95,7 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       {state.phase === "done" && (
         <section>
           <h2>Lección completada.</h2>
-          <p><a className="button primary" href="#/">Volver a Hoy</a></p>
+          <p><a className="button primary" href="#/">Volver al camino</a></p>
         </section>
       )}
       </RunProvider>

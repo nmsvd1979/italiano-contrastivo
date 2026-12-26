@@ -28,7 +28,7 @@ describe("acción del módulo", () => {
   });
   it("sin la Entrada hecha apunta a la Entrada del módulo", () => {
     expect(moduleAction(m1([]), pack)).toMatchObject({ href: `#/modulo/${M1.id}/entrada` });
-    expect(moduleAction(m1([]), pack)?.label).toMatch(/^Entrada · /);
+    expect(moduleAction(m1([]), pack)?.label).toMatch(/^Entrada, /);
   });
   it("un módulo bloqueado o completado no tiene acción", () => {
     expect(moduleViews(pack.course, [], false).modules[1].state).toBe("locked");
@@ -65,17 +65,17 @@ describe("módulo como línea de tiempo", () => {
   it("hay un botón fijo «Continuar» con la acción del módulo", () => {
     render(<ModuleScreen view={m1([entradaHecha])} pack={pack} />);
     const u = m1([entradaHecha]).units[0];
-    expect(screen.getByRole("link", { name: /^Continuar · / }).getAttribute("href")).toBe(`#/unidad/${u.unit.id}/${u.next}`);
+    expect(screen.getByRole("link", { name: /^Seguir con / }).getAttribute("href")).toBe(`#/unidad/${u.unit.id}/${u.next}`);
   });
   it("un módulo completado deja repetir sus pasos y no ofrece «Continuar»", () => {
     render(<ModuleScreen view={m1(M1.units.map(placed))} pack={pack} />);
-    expect(screen.queryByRole("link", { name: /^Continuar · / })).toBeNull();
+    expect(screen.queryByRole("link", { name: /^Seguir con / })).toBeNull();
     expect(screen.getByRole("link", { name: /^Entrada/ }).getAttribute("href")).toBe(`#/modulo/${M1.id}/entrada`);
   });
   it("un módulo bloqueado lo dice y no ofrece pasos", () => {
     render(<ModuleScreen view={moduleViews(pack.course, [], false).modules[1]} pack={pack} />);
     expect(screen.getByRole("status").textContent).toMatch(/se abre cuando completes el anterior/);
-    expect(screen.queryByRole("link", { name: /^Continuar · / })).toBeNull();
+    expect(screen.queryByRole("link", { name: /^Seguir con / })).toBeNull();
   });
   const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const capLinks = (v: ReturnType<typeof m1>) => v.units.map((u) => screen.queryByRole("link", { name: new RegExp(`^${esc(u.unit.title)}`) }));

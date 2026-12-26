@@ -64,7 +64,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   useEffect(() => { if (finished) void load().then((q) => setMore(q.some((e) => "card" in e) ? q : [])); }, [finished]);
   const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);
   if (!queue) return <Loading />;
-  if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={back} />;
+  if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Camino." action={back} />;
   if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2>{lost.length > 0 && <p>{lost.length === 1 ? "Una se te escapó: volverá" : `${lost.length} se te escaparon: volverán`} en los próximos días.</p>}<MissedList items={lost} />{more.length > 0 && <p><button type="button" className="block" onClick={() => { setQueue(more); setMore([]); setRevealed(false); setLost([]); setI(0); }}>Hacer otra tanda · {formatDuration(more.reduce((t, e) => t + entrySeconds(e, loadSamples()), 0))}</button></p>}<div className="actions-bottom"><a className="button primary block" href={back.href}>{back.label}</a></div></main>;
 
   const today = localDate(now ?? new Date());

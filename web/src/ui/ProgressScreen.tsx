@@ -155,7 +155,7 @@ function PaceCard({ pace, today }: { pace: Pace; today: string }) {
       <details className="fine"><summary>De dónde salen estas cifras</summary>
         {goal && <p><small>Para {goal.id} se toman ≈ {goal.refHours} h de estudio en total; el FSI da 600–750 h de clase para el italiano.</small></p>}
         {level && <p><small>Nivel {level.id}: referencia de ≈ {level.refHours} h acumuladas (Cambridge, para quien aprende inglés; para un hispanohablante con italiano no hay una cifra medida). Las horas no son el nivel: lo decide el examen de hito.</small></p>}
-        <p><small>La guía de Hoy son 45 min diarios más 30 a la semana con tu pareja: a ese ritmo, A1 y A2 toman cerca de un año. Es una estimación, no una promesa.</small></p>
+        <p><small>La guía diaria son 45 min diarios más 30 a la semana con tu pareja: a ese ritmo, A1 y A2 toman cerca de un año. Es una estimación, no una promesa.</small></p>
       </details>
     </section>
   );

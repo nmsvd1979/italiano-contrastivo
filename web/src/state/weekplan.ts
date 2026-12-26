@@ -246,7 +246,7 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   if (lastUnit) {
     const repeat: WeekRow = { id: "repetir-leccion", label: "Repetir tu última lección", subtitle: done.has(`${lastUnit.id}:practica`) ? "Hecho hoy" : lastUnit.title, minutes: 15, href: `#/unidad/${lastUnit.id}/practica`, done: done.has(`${lastUnit.id}:practica`) };
     const rows = minutes === 15 ? review(15) : [...review(15), repeat, ...listen("reoir", 7), ...(minutes === 75 ? [...useRow("ia", 15), ...listen("facil", 15)] : [])];
-    return { ...base, rows: rows.length ? rows : [repeat], note: `Volviste después de ${missed} días. Hoy se repasa y se repite tu última lección, sin palabras nuevas. Nada se acumula.` };
+    return { ...base, rows: rows.length ? rows : [repeat], note: `Volviste después de ${missed} días. Esta vez se repasa y se repite tu última lección, sin palabras nuevas. Nada se acumula.` };
   }
   const note = catchingUp(days, day.date) && missed >= PAUSE_AFTER ? `Pasaron ${missed} días. Hasta que termines el repaso no entran palabras nuevas. Nada se acumula.` : undefined;
 

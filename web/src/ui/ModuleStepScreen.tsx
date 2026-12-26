@@ -15,8 +15,9 @@ import { INTONATION_SIZE, intonationRound, isIntonation } from "../state/intonat
 import { IntonationRun } from "./IntonationRun";
 import { useHasHuman } from "../audio/AudioContext";
 import { Ring } from "./kit/Ring";
-import { toneOf } from "./kit/ModuleMotif";
+import { toneOf } from "./kit/tone";
 import { Stamp } from "./kit/Stamp";
+import { houseOf } from "./kit/Street";
 import { ScoreRing } from "./kit/SessionSummary";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { MissedList } from "./kit/MissedList";
@@ -41,7 +42,7 @@ export function ModuleStepScreen({ moduleId, step, pack, store }: { moduleId: st
   useEffect(() => { store.allUnits().then((all) => setView(moduleViews(pack.course, all).modules.find((m) => m.module.id === moduleId) ?? null)); }, [store, pack, moduleId, tick]);
   if (!view) return <p>Cargando…</p>;
   const stepState = view.steps.find((s) => s.id === step);
-  if (!stepState) return <main><p>Ese paso no existe.</p><p><a className="button" href="#/ruta">Ir a la ruta</a></p></main>;
+  if (!stepState) return <main><p>Ese paso no existe.</p><p><a className="button" href="#/ruta">Ver todo el camino</a></p></main>;
   if (!stepState.open) return <main><p>Todavía no puedes hacer este paso: completa antes los anteriores del módulo.</p><p><a className="button" href={`#/modulo/${moduleId}`}>Ver el módulo</a></p></main>;
   const exit = `#/modulo/${moduleId}`;
   const reload = () => setTick((t) => t + 1);
@@ -77,7 +78,7 @@ function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   const finish = () => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); };
   // Después del texto vienen las frases clave de la situación y «completa el diálogo» (si el módulo las tiene); con eso se cierra la Entrada.
   if (phrases) return <main className="focus"><PhraseLesson steps={phrases} meanings={meaningsOf(keyPhrases(view.module, reading, pack.speaking), reading, pack.speakingAnswers)} exitHref={exit} from={0.5} onFinish={finish} /></main>;
-  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} upTo={0.5} learnerLevel={view.module.level} writeAnswer onFinish={() => { const steps = phraseSteps(keyPhrases(view.module, reading, pack.speaking), reading, answerSteps(view.module, pack.speaking, pack.speakingAnswers)); if (steps.length) setPhrases(steps); else finish(); }} /></main>;
+  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} upTo={0.5} scene={houseOf(view)} learnerLevel={view.module.level} writeAnswer onFinish={() => { const steps = phraseSteps(keyPhrases(view.module, reading, pack.speaking), reading, answerSteps(view.module, pack.speaking, pack.speakingAnswers)); if (steps.length) setPhrases(steps); else finish(); }} /></main>;
 }
 
 /** Los textos reales del módulo (carteles, menús, horarios…): cada uno se lee sin traducción; con todos leídos se sigue con la Salida. */
@@ -267,7 +268,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
         {res && !res.passed
           ? <><a className="button primary" style={{ flex: 1 }} href={res.missed[0] ? `#/unidad/${res.missed[0]}` : exit}>{res.missed[0] ? "Repasar la primera" : "Ver el módulo"}</a>
             <button type="button" style={{ flex: 1 }} onClick={() => { setRes(null); setPhase("checklist"); }}>Reintentar</button></>
-          : <><a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver la ruta</a>
+          : <><a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver todo el camino</a>
             <a className="button" style={{ flex: 1 }} href={exit}>Ver el módulo</a></>}
       </div>
     </main>

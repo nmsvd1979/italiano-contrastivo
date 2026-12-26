@@ -1,16 +1,13 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { EmptyState } from "./EmptyState";
-import { MOTIF_COUNT, toneOf } from "./ModuleMotif";
 import { PathList } from "./PathList";
 import { Stamp } from "./Stamp";
+import { toneOf } from "./tone";
 
 afterEach(cleanup);
 
-describe("tono y dibujo por módulo", () => {
-  it("hay un dibujo propio por cada uno de los 22 módulos de A1 y A2", () => {
-    expect(MOTIF_COUNT).toBe(22);
-  });
+describe("tono por módulo", () => {
   it("los seis tonos rotan: el módulo 7 repite el tono del 1", () => {
     expect([0, 1, 2, 3, 4, 5, 6, 11].map(toneOf)).toEqual(["1", "2", "3", "4", "5", "6", "1", "6"]);
   });
@@ -51,8 +48,8 @@ describe("camino del plan", () => {
 
 describe("pantalla de estado", () => {
   it("dice qué pasa y ofrece una salida", () => {
-    render(<EmptyState title="Sin repasos por ahora" body="Vuelve mañana." action={{ href: "#/", label: "Volver a Hoy" }} />);
+    render(<EmptyState title="Sin repasos por ahora" body="Vuelve mañana." action={{ href: "#/", label: "Volver al camino" }} />);
     expect(screen.getByRole("heading", { name: "Sin repasos por ahora" })).toBeTruthy();
-    expect(screen.getByRole("link", { name: "Volver a Hoy" }).getAttribute("href")).toBe("#/");
+    expect(screen.getByRole("link", { name: "Volver al camino" }).getAttribute("href")).toBe("#/");
   });
 });

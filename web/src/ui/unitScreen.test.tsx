@@ -14,13 +14,13 @@ const first = () => unitViews(pack.course, [], false)[0];
 const iso = "2026-11-24T10:00:00.000Z";
 
 describe("ficha de la lección", () => {
-  it("muestra la tira de pasos y un solo botón «Empezar» al paso siguiente", () => {
+  it("muestra la tira de pasos y un solo botón «Seguir con» al paso siguiente", () => {
     const v = first();
     const { container } = render(<UnitScreen view={v} pack={pack} />);
     expect(container.querySelector("ol.ustrip")).not.toBeNull();
-    const go = screen.getByRole("link", { name: /^Empezar · / });
+    const go = screen.getByRole("link", { name: /^Seguir con / });
     expect(go.getAttribute("href")).toBe(`#/unidad/${v.unit.id}/${v.next}`);
-    expect(screen.getAllByRole("link", { name: /^Empezar/ })).toHaveLength(1);
+    expect(screen.getAllByRole("link", { name: /^Seguir con/ })).toHaveLength(1);
   });
   it("la vuelta lleva al módulo de la unidad", () => {
     const v = first();
@@ -44,14 +44,14 @@ describe("ficha de la lección", () => {
     const v = first();
     const done = { ...v, state: "completed" as const, next: null, progress: { ...v.progress, completed: true, done: Object.fromEntries(STEPS.map((s) => [s, iso])) } };
     render(<UnitScreen view={done} pack={pack} />);
-    expect(screen.queryByRole("link", { name: /^Empezar/ })).toBeNull();
+    expect(screen.queryByRole("link", { name: /^Seguir con/ })).toBeNull();
     expect(screen.getByRole("link", { name: /^Ejemplos.*hecho/ })).toBeTruthy();
   });
   it("una unidad bloqueada lo dice y no ofrece botón ni pasos abiertos", () => {
     const v = first();
     render(<UnitScreen view={{ ...v, state: "locked", next: null }} pack={pack} />);
     expect(screen.getByRole("status").textContent).toMatch(/se abre cuando completes la Entrada de su módulo y la lección anterior/);
-    expect(screen.queryByRole("link", { name: /^Empezar/ })).toBeNull();
+    expect(screen.queryByRole("link", { name: /^Seguir con/ })).toBeNull();
     expect(screen.queryByRole("link", { name: /^Descubre/ })).toBeNull();
   });
 });

@@ -130,7 +130,7 @@ describe("TodayScreen", () => {
   };
   it("con tarjetas vencidas el botón principal lleva primero al repaso", () => {
     show(pack(), [], [newCard({ kind: "error_code", ref: "ERR_TENERE_AVERE" }, "not_applicable", new Date("2026-11-01T00:00:00Z"))]);
-    expect(screen.getByText(/^(Empezar|Continuar) · Repaso/).getAttribute("href")).toBe("#/repaso");
+    expect(screen.getByText(/^(Empezar|Seguir) con Repaso/).getAttribute("href")).toBe("#/repaso");
   });
   it("con todas las lecciones completas lo dice", () => {
     show(pack(), [masterByPlacement(emptyProgress("u01"), NOW)]);

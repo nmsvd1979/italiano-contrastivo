@@ -86,8 +86,8 @@ describe("modo concentrado", () => {
     expect(["#/unidad/u03/practica", "#/repaso", "#/capsula/cap_x", "#/ubicacion"].every(isFocusRoute)).toBe(true);
     expect(["#/", "#/ruta", "#/unidad/u03", "#/escribir", "#/ajustes"].some(isFocusRoute)).toBe(false);
     render(<TabBar hash="#/ruta" />);
-    expect(screen.getByText("Ruta").closest("a")?.getAttribute("aria-current")).toBe("page");
-    expect(screen.getByText("Hoy").closest("a")?.getAttribute("aria-current")).toBeNull();
+    expect(screen.getByText("Camino").closest("a")?.getAttribute("aria-current")).toBe("page");
+    expect(screen.getByText("Practicar").closest("a")?.getAttribute("aria-current")).toBeNull();
   });
 });
 

@@ -37,7 +37,7 @@ export function ListeningScreen({ pack, store, moduleId, linkId, mode, back }: {
     return () => { window.removeEventListener("online", on); window.removeEventListener("offline", on); };
   }, []);
   useEffect(() => { void store.getUnit(moduleProgressId(moduleId)).then((p) => setHeard(!!p?.done[audioKey(linkId)])); }, [store, moduleId, linkId]);
-  if (!link || !module) return <main><p>No encuentro ese audio.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
+  if (!link || !module) return <main><p>No encuentro ese audio.</p><p><a className="button" href="#/">Volver al camino</a></p></main>;
   const finish = async () => {
     if (saving.current) return;
     saving.current = true;

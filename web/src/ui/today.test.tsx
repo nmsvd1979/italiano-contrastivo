@@ -14,7 +14,8 @@ const row = (over: Partial<WeekRow>): WeekRow => ({ id: "repaso", label: "Repaso
 const ROWS = [row({}), row({ id: "escucha-nuevo", label: "Escucha", minutes: 15, href: "#/escucha/m02/m02-a1/nuevo" }), row({ id: "leccion", label: "Lección", minutes: 22, href: "#/unidad/u01/descubre" })];
 const week = (over: Partial<WeekPlan> = {}): WeekPlan => ({ minutes: 45, rows: ROWS, today: 2, focus: { id: "m02" } as WeekPlan["focus"], week: ["done", "todo", "today", "todo", "todo", "todo", "todo"], finished: [], ...over });
 const show = (p: TodayPlan, w: WeekPlan, over: Partial<Parameters<typeof TodayScreen>[0]> = {}) => render(<TodayScreen plan={p} today={w} onMinutes={() => undefined} {...over} />);
-const moduleView = { module: { id: "m03", level: "A1", title: "Presentarte" }, index: 2 } as never;
+const moduleView = { module: { id: "m03", level: "A1", title: "Presentarte" }, index: 2, steps: [{ id: "entrada", done: true, open: true }, { id: "capsulas", done: false, open: true }, { id: "salida", done: false, open: false }],
+  units: [{ unit: { id: "u01", title: "La primera" }, state: "current" }, { unit: { id: "u02", title: "La segunda" }, state: "locked" }] } as never;
 
 describe("Hoy: el plan del día", () => {
   it("muestra las partes en orden, con sus minutos, y cada una se abre", () => {
@@ -25,17 +26,17 @@ describe("Hoy: el plan del día", () => {
     expect(items.map((li) => li.querySelector("a")!.getAttribute("href"))).toEqual(ROWS.map((r) => r.href));
     expect(items.map((li) => li.getAttribute("data-state"))).toEqual(["now", "todo", "todo"]);
   });
-  it("«Empezar» si hoy no hiciste nada; «Continuar» va a la primera parte que falta", () => {
+  it("«Empezar con» si hoy no hiciste nada; «Seguir con» va a la primera parte que falta", () => {
     show(plan({}, 6), week());
-    expect(screen.getByText("Empezar · Repaso").getAttribute("href")).toBe("#/repaso");
+    expect(screen.getByText("Empezar con Repaso").getAttribute("href")).toBe("#/repaso");
     cleanup();
     show(plan({}, 6), week({ rows: [{ ...ROWS[0], done: true }, ...ROWS.slice(1)] }));
-    expect(screen.getByText("Continuar · Escucha").getAttribute("href")).toBe("#/escucha/m02/m02-a1/nuevo");
+    expect(screen.getByText("Seguir con Escucha").getAttribute("href")).toBe("#/escucha/m02/m02-a1/nuevo");
   });
   it("todo hecho: lo dice y ofrece seguir sin exigirlo", () => {
     show(plan(), week({ rows: ROWS.map((r) => ({ ...r, done: true })) }));
     expect(screen.getByRole("status").textContent).toContain("Listo por hoy.");
-    expect(screen.getAllByText("Ver la ruta").some((el) => el.getAttribute("href") === "#/ruta")).toBe(true);
+    expect(screen.getAllByText("Ver todo el camino").some((el) => el.getAttribute("href") === "#/ruta")).toBe(true);
   });
   it("sin filas no falla y ofrece el siguiente paso", () => {
     show(plan(), week({ rows: [] }));
@@ -45,21 +46,28 @@ describe("Hoy: el plan del día", () => {
     show(plan(), week({ note: "Pasaron 3 días." }));
     expect(screen.getByText("Pasaron 3 días.")).toBeTruthy();
   });
-  it("hay un solo acceso a Práctica extra", () => {
+  it("no repite el acceso a Practicar, que está en la barra", () => {
     show(plan(), week());
-    expect(document.querySelectorAll('a[href="#/practicar"]')).toHaveLength(1);
+    expect(document.querySelectorAll('a[href="#/practicar"]')).toHaveLength(0);
   });
 });
 
 describe("Hoy: encabezado", () => {
   it("dice módulo, semana y meta", () => {
     show(plan({ place: { level: "A1", module: 3, modules: 12, title: "Presentarte", capsule: 2, capsules: 5, view: moduleView } }), week(), { goal: "dices quién eres", week: { n: 1, of: 2 } });
-    expect(screen.getByText("A1 · Módulo 3 de 12 · Semana 1 de 2")).toBeTruthy();
-    expect(screen.getByText("Meta: dices quién eres.")).toBeTruthy();
+    expect(screen.getByText("A1, módulo 3 de 12")).toBeTruthy();
+    expect(screen.getByText("1 de 5 días esta semana")).toBeTruthy();
+    expect(screen.getByText("Meta de estas 2 semanas: dices quién eres.")).toBeTruthy();
   });
-  it("pasado el plazo del módulo solo dice la semana, sin tono de atraso", () => {
-    show(plan({ place: { level: "A1", module: 3, modules: 12, title: "Presentarte", capsule: 2, capsules: 5, view: moduleView } }), week(), { week: { n: 3 } });
-    expect(screen.getByText("A1 · Módulo 3 de 12 · Semana 3")).toBeTruthy();
+  it("después de lo de hoy dice qué queda del módulo, sin repetir lo que ya está en el plan", () => {
+    show(plan({ place: { level: "A1", module: 3, modules: 12, title: "Presentarte", capsule: 2, capsules: 5, view: moduleView } }), week());
+    const later = within(screen.getByRole("list", { name: "Después, en este módulo" })).getAllByRole("listitem");
+    expect(later.map((li) => li.querySelector("b")!.textContent)).toEqual(["La segunda", "Hablar y escribir"]);
+  });
+  it("pasado el plazo del módulo no cuenta semanas de atraso", () => {
+    show(plan({ place: { level: "A1", module: 3, modules: 12, title: "Presentarte", capsule: 2, capsules: 5, view: moduleView } }), week(), { goal: "dices quién eres", week: { n: 3 } });
+    expect(screen.getByText("Meta de esta semana: dices quién eres.")).toBeTruthy();
+    expect(document.body.textContent).not.toMatch(/Semana 3|atras/);
   });
   it("con los módulos hechos muestra el examen y, aprobado, que el nivel está completo", () => {
     show(plan({ milestone: { level: "A2", passed: false } as TodayPlan["milestone"] }), week({ rows: [] }));
@@ -95,6 +103,6 @@ describe("siguiente paso sin filas", () => {
     expect(nextAction(plan({}, 4), true)).toEqual({ href: "#/repaso", label: "Repaso" });
     expect(nextAction(plan(), true, true)).toEqual({ href: "#/debiles", label: "Refuerzo" });
     expect(nextAction(plan(), false, true)).toEqual({ href: "#/diferida", label: "Prueba diferida" });
-    expect(nextAction(plan())).toEqual({ href: "#/ruta", label: "Ver la ruta" });
+    expect(nextAction(plan())).toEqual({ href: "#/ruta", label: "Ver todo el camino" });
   });
 });

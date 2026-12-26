@@ -4,7 +4,7 @@ import { fixCard, fixFor } from "../state/fixes";
 import { advance, keepSession, leftNow, loadSession, MAX_NOTES, pairsThisTime, PHASES, startSession, toggle, turnOf, type Session } from "../state/partnerSession";
 import { finishPartnerSession } from "../state/progress";
 import type { Achieved, Store } from "../state/store";
-import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
+import { toneOf } from "./kit/tone";
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 /** Menos que esto no cuenta como conversación: al empezar y terminar de inmediato decía «Hablaron 1 min» y dejaba la etapa hecha (docs/loop/ronda-20-disenador.md, m4). */
@@ -38,7 +38,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
   const latest = useRef<{ s: Session | null; open: boolean }>({ s: null, open: false });
   latest.current = { s: session, open };
   useEffect(() => () => { const { s, open: was } = latest.current; if (was && s && s.since !== null && s.phase < PHASES) keepSession(moduleId, toggle(s, Date.now())); }, [moduleId]);   // salir con × pausa; bloquear la pantalla, no
-  if (index < 0 || !doc || !script) return <main><p>Este módulo todavía no tiene guion.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
+  if (index < 0 || !doc || !script) return <main><p>Este módulo todavía no tiene guion.</p><p><a className="button" href="#/">Volver al camino</a></p></main>;
   const module = modules[index];
   const tone = toneOf(index);
   const put = (s: Session | null) => { setSession(s); keepSession(moduleId, s); setNow(Date.now()); };
@@ -50,7 +50,6 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
       <main className="focus pair module" data-tone={tone}>
         <p><a className="tap" href={`#/modulo/${moduleId}`} style={{ textDecoration: "none" }}>‹ Módulo</a></p>
         <header className="mhead">
-          <ModuleMotif index={index} className="motif motif-bg" />
           <small>{module.title}</small>
           <h1>30 minutos con tu pareja</h1>
           <p>En italiano, con guion y reloj.</p>
