@@ -7,6 +7,7 @@ import { Feedback, Marked } from "../kit/Feedback";
 import { NewWords } from "../kit/NewWords";
 import { keepEndings } from "../kit/ending";
 import { reveal } from "../kit/reveal";
+import { gapNote } from "../../state/gapNotes";
 import { useRun } from "../kit/RunContext";
 import { personHint } from "../../state/write";
 import { equivalents, gapAccepts, likeness } from "../../state/equivalents";
@@ -73,7 +74,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const [trato, setTrato] = useState<string>();   // el primer intento falló en el trato o en lo que enseña la lección: la pista lo dice
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
-  const { verbs, tongue } = useDiagnoseCtx();
+  const { verbs, tongue, gloss } = useDiagnoseCtx();
   const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
   const before_said = (item as ClozeItem & { said_before?: string }).said_before;   // repaso de una corrección: tu frase, tal como la dijiste
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
@@ -112,7 +113,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
           {retried && <button type="button" className="block" onClick={() => setResult(false)}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={result} heard={!!listen} exact={!!listen} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
+        <Feedback ok={result} heard={!!listen} exact={!!listen} gap cause={result || listen ? undefined : gapNote(item.text, item.answers, value, item.hint_es, gloss)} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
           said={result ? undefined : `${before}${spaced(value, before, after, (w) => tongue?.(w.toLowerCase()) === "it", best)}${after}`} right={listen ? undefined : full(best)} accepted={listen ? undefined : item.answers.flatMap((a) => equivalents(full(a), item.hint_es))}
           speak={listen ?? full(best)} es={item.hint_es ?? sentence?.es} codes={item.target_error_codes}
           extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}

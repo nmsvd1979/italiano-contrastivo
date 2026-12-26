@@ -7,6 +7,7 @@ import { RuleCard } from "./RuleCard";
 import { useCardFor, useDiagnoseCtx, useRuleFor } from "./RulesContext";
 import { diagnose, isCertain } from "../../state/diagnose";
 import { keepEndings } from "./ending";
+import { isItalian } from "../../state/lexicon";
 import { diffWords, type Seg } from "./diff";
 import { AiExplain } from "../AiExplain";
 import { loadAi } from "../../state/ai";
@@ -30,7 +31,7 @@ function Struck({ said, right }: { said: string; right?: string }) {
  * aviso de que volverá. «¿Por qué?» abre lo demás: otras causas, la regla, la IA y la ficha (`noAi`: el ejercicio consulta la IA por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, title, mine, partial, differs, taught = true, answer, said, right, accepted, why, extra, analysis, lang = "it", speak, es, codes, noAi, noRule, exact, heard, orderOnly, cause, onContinue }: { /** Ejercicio de escucha. */ heard?: boolean; /** El error, si el ejercicio ya lo sabe: va primero. */ cause?: string; /** Las fichas vienen dadas: solo puede fallar el orden, no se corrige ninguna palabra. */ orderOnly?: boolean; ok: boolean; /** Lo aceptaste tú con el comodín: la app no afirma que sea correcto. */ mine?: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; /** Tu versión trae la forma de la lección. */ taught?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; /** Todas las respuestas que valen: el error se explica contra la más parecida. */ accepted?: readonly string[]; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; /** La regla del bloque no trata de lo que se falló: no se muestra. */ noRule?: boolean; /** Solo vale una respuesta (dictado, de oído, opción): lo tuyo no es «otra forma de decirlo». */ exact?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, title, mine, partial, differs, taught = true, answer, said, right, accepted, why, extra, analysis, lang = "it", speak, es, codes, noAi, noRule, exact, heard, orderOnly, cause, gap, onContinue }: { /** Un hueco: lo que se propone tiene que ser la respuesta. */ gap?: boolean; /** Ejercicio de escucha. */ heard?: boolean; /** El error, si el ejercicio ya lo sabe: va primero. */ cause?: string; /** Las fichas vienen dadas: solo puede fallar el orden, no se corrige ninguna palabra. */ orderOnly?: boolean; ok: boolean; /** Lo aceptaste tú con el comodín: la app no afirma que sea correcto. */ mine?: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; /** Tu versión trae la forma de la lección. */ taught?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; /** Todas las respuestas que valen: el error se explica contra la más parecida. */ accepted?: readonly string[]; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; /** La regla del bloque no trata de lo que se falló: no se muestra. */ noRule?: boolean; /** Solo vale una respuesta (dictado, de oído, opción): lo tuyo no es «otra forma de decirlo». */ exact?: boolean; onContinue: () => void }) {
   const run = useRun();
   const lessonCard = useCardFor(codes);
   const lessonRule = useRuleFor(codes);
@@ -43,9 +44,11 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const rule = vocab && lessonCard ? (card ? `${card.rows[0][1]}: ${card.rows[0][2] ?? card.rows[0][0]}` : undefined) : card?.lead ?? ruleText ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
   const diag = useDiagnoseCtx();
   const target = right ?? speak;
-  const all = (!ok || partial) && lang === "it" && typeof said === "string" && target ? diagnose(said, target, { ...diag, accepted, es, exact, heard }) : [];
+  const all = (!ok || partial) && lang === "it" && typeof said === "string" && target ? diagnose(said, target, { ...diag, accepted, es, exact, heard, gap }) : [];
   const found = orderOnly ? all.filter((c) => /^(?:Orden|Son las mismas palabras)/.test(c)) : differs || partial ? all.filter(isCertain) : all;   // sin certeza no se llama error a una diferencia (docs/loop/ronda-01-profesor.md, G1)
   const causes = cause ? [cause, ...found.filter((c) => isCertain(c) && !/^Artículo: con/.test(c) && c !== cause)] : found;
+  // «Saccio che hai ragione», «deixa un messaggio»: si una palabra no sale en ningún sitio, se dice cuál (barrido de la ronda 19).
+  const strange = partial && typeof said === "string" && diag.tongue ? [...new Set(said.replace(/(?<=[\p{L}\d,;:»] )\p{Lu}\p{L}*/gu, "").toLowerCase().match(/\p{L}{4,}/gu) ?? [])].filter((w) => diag.tongue!(w) !== "it" && !isItalian(w)).slice(0, 2) : [];
   const soft = !ok && !!differs && !causes.length;
   const askAi = !ok && !noAi && lang === "it" && !!es && !!speak && typeof said === "string" && !!said.trim() && !!loadAi();
   // A la vista va UNA explicación, la más concreta que haya (tu error → la regla → la IA). El resto queda en «¿Por qué?»: antes la hoja repetía lo
@@ -67,7 +70,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
         <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
-        {partial && said && <p className="why">{causes.length ? `Cuenta como acierto, pero el resto de la frase tiene ${causes.length > 1 ? `${causes.length} errores` : "un error"}:` : "Cuenta como acierto. El resto no es como la frase que tiene la app: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
+        {partial && said && <p className="why">{causes.length ? `Cuenta como acierto, pero el resto de la frase tiene ${causes.length > 1 ? `${causes.length} errores` : "un error"}:` : strange.length ? `Cuenta como acierto. La app no conoce «${strange.join("», «")}» como palabra italiana: mira la diferencia.` : "Cuenta como acierto. El resto no es como la frase que tiene la app: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
         {partial && said && answer && (
           <dl className="cmp">
             <dt>Escribiste</dt><dd lang={lang}>{said}</dd>

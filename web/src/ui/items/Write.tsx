@@ -90,6 +90,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     return showsForm(text, ref, target, codes) && !missesRow(text, ref, card?.rows);
   };
   const taughtWords = useMemo(() => new Set([...lessonVocab.keys(), ...(card?.rows ?? []).flatMap((r) => (r[1] ?? "").toLowerCase().match(/\p{L}{3,}/gu) ?? [])]), [lessonVocab, card]);
+  /** La frase guardada trae una palabra de la tabla de esta lección que lo escrito no trae. */
+  const lacksLessonWord = (said: string) => { const mine = new Set(said.toLowerCase().match(/\p{L}+/gu) ?? []); return (item.accepted_it[0].toLowerCase().match(/\p{L}{3,}/gu) ?? []).some((w) => taughtWords.has(w) && !mine.has(w)); };
   /** «¿Dove abiti?» en la lección que enseña que ese signo no existe. En las demás se avisa, y vale. */
   const upsideDown = (said: string) => /[¿¡]/.test(said) && /[¿¡]/.test(card?.trap?.wrong ?? "");
   /**
@@ -105,7 +107,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const taughtSlip = (said: string) => {
     if (upsideDown(said)) return UPSIDE_DOWN;
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
-    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? afterSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? wideSlip(diagnose(said, closest(said, [item.accepted_it[0], ...accepted]), diag), item.target_error_codes, taughtWords);
+    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? afterSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? wideSlip(diagnose(said, closest(said, [item.accepted_it[0], ...accepted]), diag), item.target_error_codes, taughtWords, lacksLessonWord(said));
   };
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */

@@ -47,7 +47,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
           </label>
         ))}
         <button type="button" className="primary block" onClick={() => void save()}>Guardar resultado</button>
-        {missing && <p role="status">Falta algo: escribe el nombre del examen y elige el nivel de al menos una habilidad.</p>}
+        {missing && <p role="status" style={{ marginTop: 10 }}>Falta algo: escribe el nombre del examen y elige el nivel de al menos una habilidad.</p>}
         {saved && <p className="muted" role="status">Guardado.</p>}
       </details>
 

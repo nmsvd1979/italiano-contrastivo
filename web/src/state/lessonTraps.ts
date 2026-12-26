@@ -23,9 +23,14 @@ const join = (...ws: string[]) => ws.join(" ").replace(/' /g, "'");
 /** Una cosa, un animal o un nombre propio detrás de «al»: a quién va dirigido. */
 const nounOrName = (w = ""): boolean => !!nounOf(w) || (!isVerbForm(w) && !isInfinitive(w) && !adjOf(w) && w.length > 2);
 /** `a`: lo escrito; `b`: la respuesta más parecida; `all`: todas las aceptadas, en palabras; `es`: la consigna en minúsculas. */
+const BODY = /^(?:man[oi]|dent[ei]|capelli|facci[ae]|viso|testa|piedi?|occhi[o]?|bocca|gamb[ae]|bracci[ao]|collo|nas[oi]|orecchi[oe]?)$/;
+const PART = /(?:[aiu]t|s|rt|tt|st)[oaie]$/;
+const VOLERCI = /^(?:vuole|vogliono|voleva|volevano|vorrà|vorranno|voluto|volute|voluti|voluta)$/, METTERCI = /^mett(?:o|i|e|iamo|ete|ono|er(?:ò|ai|à|emo|ete|anno)|ev\p{L}+)$/u;
+const ORDER_TO = /^(di|da|fa|sta)(mmi|gli|lle|cci)$/, TO_WHOM: Record<string, string> = { mmi: "a mí", gli: "a él", lle: "a ella", cci: "a nosotros" };
 export function lessonTraps(a: readonly string[], b: readonly string[], all: readonly (readonly string[])[], es: string, isVerb: (w: string) => boolean = isVerbForm): Trap[] {
   const out: Trap[] = [], texts = all.map((x) => ` ${x.join(" ")} `), has = (...seq: string[]) => { const s = ` ${seq.join(" ")} `; return texts.some((t) => t.includes(s)); };
   const say = (kind: string, text: string, from: number, to = from, want: string[] = []) => out.push({ kind, text, from, to, want });
+  const anyHas = (x: string) => all.some((ws) => ws.includes(x));
   for (let i = 0; i < a.length; i++) {
     const w = a[i], next = a[i + 1] ?? "", after = a[i + 2] ?? "";
     // «Sto per lavandomi i denti»
@@ -99,7 +104,7 @@ export function lessonTraps(a: readonly string[], b: readonly string[], all: rea
     // «Ho molto fame»: delante de una cosa cambia con ella. Decía que «molto» y «tanta» significaban cosas distintas.
     if (QUANT.test(w)) { const noun = nounOf(next); if (noun && !/[^aeio]$|^(?:foto|moto|auto|radio|cinema|analisi|crisi|tesi)$/.test(next) && (SURE_NOUN.test(next) || !adjOf(next)) && b.includes(next) && !has(w, next)) { const good = `${w.slice(0, -1)}${{ ms: "o", fs: "a", mp: "i", fp: "e" }[`${noun.g}${noun.n ?? "s"}`]}`; if (good !== w) say("agr", `Concordancia: delante de una cosa cambia con ella: «${good} ${next}», no «${w} ${next}».`, i, i, [good, b[b.indexOf(next) - 1] ?? ""]); } }
     // «Molte amici»
-    if (/^(?:molt|tant|poc|poch|quant)[ie]$/.test(w) && next && b.includes(w) && !has(w, next)) { const good = b[b.indexOf(w) + 1] ?? ""; if (good !== next && good.replace(/h?[aeio]$/, "") === next.replace(/h?[aeio]$/, "") && /[ie]$/.test(next)) say("quant-gen", `Concordancia: «${w}» es ${/e$/.test(w) ? "femenino" : "masculino"}: «${w} ${good}», no «${w} ${next}».`, i + 1, i + 1, [good]); }
+    if (/^(?:molt|tant|poc|poch|quant)[ie]$/.test(w) && next && b.includes(w) && !has(w, next)) { const good = b[b.indexOf(w) + 1] ?? ""; if (good !== next && good.replace(/h?[aeio]$/, "") === next.replace(/h?[aeio]$/, "") && /[ie]$/.test(next)) say("quant-gen", next.replace(/([cg])h/, "$1") === good ? `Ortografía: el plural es «${good}», sin «h»: con «h», «${next.match(/[cg]h[ei]/)![0]}» suena «${next.includes("ch") ? "qu" : "gu"}${next.slice(-1)}».` : `Concordancia: «${w}» es ${/i$/.test(w) && /i$/.test(good) && /e$/.test(next) && nounOf(next)?.g !== "f" ? "plural" : /e$/.test(w) ? "femenino" : "masculino"}: «${w} ${good}», no «${w} ${next}».`, i + 1, i + 1, [good]); }
     // «Ho dolore di testa», «mi duole la testa»
     if (w === "dolore" && /^d(?:i|el|ella|ello|ei|ell'|enti)$/.test(next) && HAVE.test(a[i - 1] ?? "")) { const good = b.includes("mal") ? b.slice(b.indexOf("mal"), b.indexOf("mal") + 3).join(" ") : ""; if (!all.some((x) => x.includes("dolore")) && (good || b.includes("male"))) say("dolore", `Expresión: «tener dolor de» es «avere mal di»${good ? `: «${a[i - 1]} ${good}»` : ""}. «Dolore di» copia el español.`, i, i + 1, ["mal", "male"]); }
     if (/^(?:duole|dolgono)$/.test(w) && !all.some((x) => x.includes(w))) say("dolore", `Expresión: «${w}» existe, pero solo se usa en textos formales. Al hablar se dice «${/^dolg/.test(w) ? "mi fanno male" : "mi fa male"}» o «ho mal di…».`, i, i, ["mal", "male", "fa", "fanno"]);
@@ -123,6 +128,64 @@ export function lessonTraps(a: readonly string[], b: readonly string[], all: rea
     if (/^(?:mi|ti|si|vi)$/.test(w) && /^mett/.test(next) && has("ci", next)) say("ci", `Pronombre: «tardar» es «metterci», y ese «ci» no cambia con la persona: «ci ${next}», no «${w} ${next}».`, i, i + 1, ["ci", next]);
     if (w === "per" && next === "supposto") say("supposto", "Expresión: «por supuesto» es «certo» o «certamente», no «per supposto».", i, i + 1, ["certo", "certamente", "naturalmente"]);
     if (/^(?:d[ao]|dai|dà|dare|darmi|darti|darsi|darci|diamo|date|danno|dando)$/.test(w) && /^(?:una|la)$/.test(next) && after === "doccia") say("doccia", `Expresión: «darse una ducha» es «fare la doccia», con «fare», no con «dare».`, i, i, b.filter((x) => /^f[ao]/.test(x)));
+    // «Dicami», «portimi», «accomodisi»: con «usted» el pronombre va delante (docs/loop/ronda-19-profesor.md, I5).
+    { const m = /^(\p{L}{2,}[ia])(mi|ci|si|lo|la|li|le|gli)$/u.exec(w); if (m && !anyHas(w) && has(m[2], m[1])) say("lei-clitic", `Orden de las palabras: a alguien de usted, el pronombre va delante y separado: «${m[2]} ${m[1]}», no «${w}». Pegado va solo con «tú»${m[2] === "mi" ? ", como en «scusami»" : ""}.`, i, i, [m[2], m[1]]); }
+    // «Accomodati, professore»: es la orden a un amigo.
+    { const m = /^(\p{L}{2,}[ai])ti$/u.exec(w), k = b.indexOf("si"), good = b[k + 1] ?? ""; if (m && !anyHas(w) && k >= 0 && good.slice(0, 3) === w.slice(0, 3) && /[ia]$/.test(good) && !/at[aie]$/.test(good)) say("lei-clitic", `Trato: «${w}» es la orden a un amigo (tú). A alguien de usted: «si ${good}», con «si» delante.`, i, i, ["si", good]); }
+    // «Oggi non ha molto vento»
+    if (/^(?:ha|aveva)$/.test(w) && (next === "vento" || (/^(?:molto|tanto|poco|troppo)$/.test(next) && after === "vento")) && !anyHas(w)) say("weather", `Expresión: el viento no «tiene» ni «hace»: se dice «c'${w === "ha" ? "è" : "era"} vento» o «${w === "ha" ? "tira" : "tirava"} vento».`, i, i, b.filter((x) => /^(?:c'|è|era|tira|tirava)$/.test(x)));
+    // «Loro si sono andati»: «andare» no lleva pronombre.
+    if (/^(?:mi sono|ti sei|si è|si sono|ci siamo|vi siete)$/.test(`${w} ${next}`) && /^(?:andat|rimast|uscit|venut|partit|arrivat)[oaie]$/.test(after) && !has(w, next)) say("extra-refl", `Pronombre: «${join(w, next, after)}» sigue al español («se fue», «se quedó»). «${({ andat: "Andare", rimast: "Rimanere", uscit: "Uscire", venut: "Venire", partit: "Partire", arrivat: "Arrivare" } as Record<string, string>)[after.slice(0, -1)]}» no lleva ese pronombre: «${join(next, after)}».`, i, i, []);
+    // Ronda 19, barrido de las explicaciones de huecos y de elegir (docs/loop/ronda-19.md).
+    // «Mi sono tagliato mentre mi ho sentito»
+    if (w === "mentre") { const j = [i + 1, i + 2].find((k) => /^(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)$/.test(a[k] ?? "") && PART.test(a[k + 1] ?? "")), k = b.indexOf("mentre"), good = b.slice(k + 1, k + 4).find((x) => /(?:[aei]v(?:o|i|a|amo|ate|ano)|^er(?:o|i|a|ano|avamo|avate))$/.test(x)); if (j !== undefined && k >= 0 && good && !has(a[j], a[j + 1])) say("mentre-impf", `Tiempo: detrás de «mentre», lo que estaba en curso va en imperfecto: «${good}», no «${a[j]} ${a[j + 1]}».`, j, j + 1, [good]); }
+    // «Non si vende francobolli»: el verbo concuerda con la cosa, no con una persona.
+    // «I bambini si lava i denti» es otra cosa: ahí «si» es «se» y manda «i bambini».
+    if (w === "si" && next && !has("si", next) && /^(?:|non|qui|qua|lì|là|dove|quando|come|ora|oggi|poi)$/.test(a[i - 1] ?? "")) { const k = b.indexOf("si"), good = b[k + 1] ?? "", thing = b.slice(k + 2, k + 5).find((x) => nounOf(x)); if (k >= 0 && /no$/.test(good) && !/no$/.test(next) && good.slice(0, 3) === next.slice(0, 3) && thing && !BODY.test(thing) && nounOf(thing)!.n !== "s" && a.includes(thing) && !/(?<!\p{L})(?:ellos|ellas)(?!\p{L})/iu.test(es)) say("si-cosa", `Concordancia: con «si», el verbo concuerda con la cosa: «${thing}» es plural, así que «si ${good}», no «si ${next}».`, i + 1, i + 1, [good]); }
+    // «Dopo de la colazione», «dopo di pranzare»
+    if (w === "dopo" && /^(?:d[ie]|del|della|dello|dell'|dei|delle|degli)$/.test(next) && !has("dopo", next) && !/^(?:me|te|lui|lei|noi|voi|loro|che|ciò)$/.test(after)) { const k = b.indexOf("dopo"); if (k >= 0) say("dopo-de", isInfinitive(after) ? `Expresión: «después de» + un verbo es «dopo» + el infinitivo pasado, sin «di»: «${b.slice(k, k + 3).join(" ")}».` : `Preposición: «después de» es solo «dopo», sin «di» ni «de» detrás: «${join("dopo", ...b.slice(k + 1, k + 3))}».`, i + 1, i + 1, []); }
+    // «Quell' borsa»
+    if (/^(?:quell|dell|all|nell|sull|dall|l|un|bell)'$/.test(w) && /^[^aeiouàèéìòùh]/.test(next) && b.includes(next)) { const good = b[b.indexOf(next) - 1] ?? ""; if (good && good !== w) say("elision", `Forma corta: «${w}» va solo delante de vocal. «${next}» empieza con consonante: «${good} ${next}».`, i, i, [good]); }
+    // «Meno veloce che la luce», «più spesso della in inverno»
+    if (a.slice(0, i).some((x) => /^(?:più|meno)$/.test(x))) {
+      const k = b.findIndex((x, j) => j > 0 && (x === next || x === after) && b.slice(0, j).some((y) => /^(?:più|meno)$/.test(y))), good = b[k - 1] ?? "";
+      if (w === "che" && k > 0 && /^d(?:el|ello|ella|ell'|ei|egli|elle)$/.test(good) && !has("che", next)) say("che-di", `Comparación: al comparar a uno con otro va «di», no «che». Con el artículo se juntan: «${join(good, b[k])}».`, i, i, [good]);
+      if (/^d(?:i|el|ello|ella|ell'|ei|egli|elle)$/.test(w) && good === "che" && b[k] === next && !has(w, next)) say("che-di", `Comparación: entre dos cualidades, dos acciones, dos cantidades o con una preposición detrás va «che», no «${w}»: «che ${next}».`, i, i, ["che"]);
+    }
+    // «Ci sono una biro»
+    if (w === "ci" && /^(?:sono|erano)$/.test(next) && /^(?:un|uno|una|un'|il|lo|la|l')$/.test(after) && !has("ci", next, after)) { const one = next === "sono" ? "c'è" : "c'era"; if (has(one, after)) say("ci-uno", `Concordancia: es una sola cosa: «${one} ${join(after, a[i + 3] ?? "")}». «Ci ${next}» va con varias.`, i, i + 1, [one]); }
+    // «Dimmi» por «digli»
+    { const mine = ORDER_TO.exec(w), good = mine && !anyHas(w) ? b.find((x) => { const o = ORDER_TO.exec(x); return !!o && o[1] === mine[1] && o[2] !== mine[2] && !/^(?:gli|lle){2}$/.test(o[2] + mine[2]); }) : undefined; if (mine && good) say("order-to", `Pronombre: «${w}» es ${TO_WHOM[mine[2]]}; aquí es ${TO_WHOM[ORDER_TO.exec(good)![2]]}: «${good}».`, i, i, [good]); }
+    // «Ha stato un incidente»: «hubo» es «c'è stato».
+    if (/^(?:ha|hanno|è|sono)$/.test(w) && /^stat[oaie]$/.test(next) && !has(w, next)) { const k = b.findIndex((x) => /^stat[oaie]$/.test(x)), there = b[k - 1] === "c'è" || (b[k - 2] === "ci" && b[k - 1] === "sono"); if (there && !(/^(?:ci|vi|v')$/.test(a[i - 1] ?? "") && /^(?:è|sono)$/.test(w))) say("hubo", `Expresión: «hubo» es «c'è stato» (uno) o «ci sono stati» (varios), con «ci» y «essere».${/^(?:è|sono)$/.test(w) ? ` Sin «ci», «${w} ${next}» es «fue».` : ""}`, i, i + 1, [b[k - 1], b[k]]); }
+    // «Bisogna», «c'è bisogno di», «si deve», «serve»
+    if (w === "bisogno" && /^c'?è$/.test(a[i - 1] ?? "") && !anyHas("bisogno") && b.some((x) => x === "bisogna" || x === "deve")) { const good = b.includes("bisogna") ? "bisogna" : "si deve"; say("bisogna", `Expresión: «c'è bisogno di» es «hace falta». ${good === "bisogna" ? "«Hay que»" : "«Se debe»"} es «${good}», sin «di»: «${good} ${b[b.indexOf(good.split(" ").at(-1)!) + 1] ?? ""}».`, i - 1, next === "di" ? i + 1 : i, good.split(" ")); }
+    if (/^(?:serve|occorre)$/.test(w) && has("si", "deve") && !anyHas(w)) say("bisogna", `Expresión: «${w}» es «hace falta». «Se debe» es «si deve» o «bisogna».`, i, i, ["si", "deve"]);
+    if (w === "si" && /^dev(?:e|ono)$/.test(next) && !has("si", next)) { const no = a[i - 1] === "non" && b.some((x) => /^(?:bisogno|serve|occorre)$/.test(x)), rest = b[b.indexOf("bisogna") + 1] ?? ""; if (no) say("bisogna", "Expresión: «non si deve» es «no se debe». «No hace falta» es «non c'è bisogno di», «non serve» o «non occorre».", i, i + 1, b.filter((x) => /^(?:c'è|bisogno|serve|occorre|di)$/.test(x))); else if (b.includes("bisogna") && isInfinitive(rest) && (/si$/.test(rest) ? a.includes(rest) : next === "deve" && a.slice(i + 2).some((x) => nounOf(x)?.n === "p" && !isVerbForm(x)))) say("bisogna", /si$/.test(rest) ? `Expresión: con un verbo en «-si» no cabe «si deve» («si» quedaría dos veces). Va «bisogna»: «bisogna ${rest}».` : "Expresión: «hay que» es «bisogna», que no cambia nunca. «Si deve» concuerda con la cosa: con varias sería «si devono».", i, i + 1, ["bisogna"]); }
+    // «Ci mettiamo» y «ci vogliono»
+    if (w === "ci" && !has("ci", next)) {
+      const k = b.findIndex((x, j) => b[j - 1] === "ci" && (VOLERCI.test(x) || METTERCI.test(x))), good = b[k] ?? "";
+      if (METTERCI.test(next) && VOLERCI.test(good) && /necesit|falta/.test(es)) say("ci-tempo", `Expresión: «ci ${next}» dice quién tarda (de «metterci»: tardar). «Se necesita» es «volerci»: «ci ${good}».`, i + 1, i + 1, [good]);
+      if (VOLERCI.test(next) && METTERCI.test(good) && /(?<!\p{L})tard(?:o|as|amos|é|aste|aré|arás|aremos)(?!\p{L})/u.test(es)) say("ci-tempo", `Expresión: «ci ${next}» es «se necesita», sin decir quién. Cuando una persona tarda va «metterci»: «ci ${good}».`, i + 1, i + 1, [good]);
+    }
+    // «Per questo» y «perché»
+    if (w === "perché" && a[i - 1] !== "ecco" && !anyHas("perché") && has("per", "questo")) say("per-questo", "Expresión: «perché» es «porque» o «por qué»: dice la causa. «Por eso» es «per questo».", i, next === "questo" ? i + 1 : i, ["per", "questo"]);
+    if (w === "per" && next === "questo" && !has("per", "questo") && anyHas("perché")) say("per-questo", `Expresión: «per questo» es «por eso». «${/por qué/i.test(es) ? "Por qué" : "Porque"}» es «perché», en una sola palabra.`, i, i + 1, ["perché"]);
+    // Lo que el barrido de 2.945 respuestas aún daba por bueno sin decir nada (docs/loop/ronda-19.md).
+    // «Ti lavi le tue mani»: con una parte del cuerpo propia no va el posesivo.
+    if (/^(?:mi[oae]|miei|tu[oae]|tuoi|su[oae]|suoi)$/.test(w) && BODY.test(next) && /^(?:il|lo|la|l'|i|gli|le)$/.test(a[i - 1] ?? "") && has(a[i - 1], next) && !has(w, next) && a.slice(0, i).some((x) => /^(?:mi|ti|si)$/.test(x))) say("body-poss", `Sobra «${w}»: con «${a.slice(0, i).find((x) => /^(?:mi|ti|si)$/.test(x))}» ya se sabe de quién es, como en español: «${join(a[i - 1], next)}».`, i, i, []);
+    // «Anche è Paolo», «anche c'è Paolo»
+    if (w === "anche" && /^(?:è|c'è|sta|sono|ci)$/.test(next) && has("c'è", "anche") && !has("anche", next)) { const who = b[b.indexOf("anche") + 1] ?? ""; say("anche", `Orden de las palabras: «anche» va delante de quien se suma: «c'è anche ${who}».`, i, i + 1, ["c'è", "anche"]); }
+    // «Loro sono miei» por «ellas son mías»
+    if (/(?<!\p{L})(?:ellas|ella|nosotras)(?!\p{L})/iu.test(es) && /^(?:mio|miei|tuo|tuoi|suo|suoi|nostr[oi]|vostr[oi])$/.test(w) && /^(?:sono|è|erano|era)$/.test(a[i - 1] ?? "") && !nounOf(next) && !anyHas(w)) { const good = b.find((x) => x.slice(0, 2) === w.slice(0, 2) && /^(?:mi[ae]|tu[ae]|su[ae]|nostr[ae]|vostr[ae])$/.test(x)); if (good && !a.includes(good)) say("ellas", `Concordancia: se habla de ${/ellas|nosotras/i.test(es) ? "mujeres o cosas femeninas" : "una mujer o una cosa femenina"}: «${good}», no «${w}».`, i, i, [good]); }
+    // «Tutti in classe a tempo»
+    if (w === "a" && next === "tempo" && !has("a", "tempo") && (has("in", "tempo") || has("in", "orario"))) say("a-tempo", "Expresión: «a tiempo» es «in tempo» o «in orario». «A tempo» es al ritmo de la música, o un contrato temporal.", i, i, ["in"]);
+    // «Continuare studiando»
+    if (/^continu\p{L}+$/u.test(w) && GERUND.test(next) && b.some((x, k) => x === "a" && isInfinitive(b[k + 1] ?? ""))) { const good = b[b.findIndex((x, k) => x === "a" && isInfinitive(b[k + 1] ?? "")) + 1]; say("continuare", `Forma del verbo: «continuar» + gerundio es «continuare a» + infinitivo: «${w} a ${good}», no «${w} ${next}».`, i + 1, i + 1, ["a", good]); }
+    // «Tu ti stai lì»: «quedarse» no lleva pronombre.
+    if (/^(?:mi (?:sto|resto|rimango)|ti (?:stai|resti|rimani)|si (?:sta|resta|rimane|stanno|restano|rimangono)|ci (?:stiamo|restiamo|rimaniamo)|vi (?:state|restate|rimanete))$/.test(`${w} ${next}`) && !GERUND.test(after) && /(?<!\p{L})(?:qued)/iu.test(es) && !has(w, next) && anyHas(next)) say("extra-refl", `Pronombre: «quedarse» es «stare», «restare» o «rimanere», sin «${w}»: «${next}», no «${w} ${next}».`, i, i, []);
+    // «Non ho cane»
+    if (/^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(w) && /^(?:cane|gatto|gatta|fratello|sorella|figlio|figlia|amico|amica)$/.test(next) && !has(w, next)) { const good = ["un", "uno", "una", "un'"].find((x) => has(w, x, next)); if (good) say("falta-un", `Falta «${good}»: en italiano una cosa que se cuenta lleva «un» o «una», también con «non»: «${w} ${join(good, next)}».`, i + 1, i + 1, [good]); }
     // «Me voy» en la lección de «andarsene»: «mi vado» no existe.
     if (/^(?:mi|ti|si|ci|vi)$/.test(w) && /^(?:vado|vai|va|andiamo|andate|vanno)$/.test(next) && has("ne", next)) { const k = b.indexOf(next); if (b[k - 1] === "ne") say("andarsene", `Pronombre: «${join(w, next)}» no existe. «Irse» es «andarsene»: «${b.slice(k - 2, k + 1).join(" ")}». También se dice «${next} via».`, i, i + 1, b.slice(k - 2, k)); }
   }

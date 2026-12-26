@@ -30,7 +30,7 @@ const ENDS: Record<string, string[]> = { ar: ["o", "as", "a", "amos", "áis", "a
 const ORDERS: Record<string, string> = { abre: "apri", cierra: "chiudi", ven: "vieni", toma: "prendi", espera: "aspetta", escucha: "ascolta", hagas: "fare", hables: "parlare", vayas: "andare", abras: "aprire", grites: "gridare", corras: "correre", comas: "mangiare", bebas: "bere", olvides: "dimenticare", toques: "toccare" };
 /** Palabras sueltas que la app no tiene como traducción de una sola palabra, o que tiene con otro sentido. */
 const WORDS: Record<string, string> = {
-  ola: "onda", olas: "onde", frio: "freddo", "frío": "freddo", fria: "fredda", calor: "caldo", en: "in", euros: "euro", lunes: "lunedì", martes: "martedì", "miércoles": "mercoledì", miercoles: "mercoledì", jueves: "giovedì", viernes: "venerdì", "sábado": "sabato", domingo: "domenica",
+  listo: "pronto", listos: "pronti", ola: "onda", olas: "onde", frio: "freddo", "frío": "freddo", fria: "fredda", calor: "caldo", en: "in", euros: "euro", lunes: "lunedì", martes: "martedì", "miércoles": "mercoledì", miercoles: "mercoledì", jueves: "giovedì", viernes: "venerdì", "sábado": "sabato", domingo: "domenica",
   llaves: "chiavi", huevos: "uova", huevo: "uovo", piedra: "pietra", piedras: "pietre", carta: "lettera", grazias: "grazie", gracie: "grazie", tio: "zio", tia: "zia", "tía": "zia", "tío": "zio", stoy: "sto", piacieres: "piaceri", duele: "fa male", duelen: "fanno male", reunion: "riunione", "reunión": "riunione", ya: "già", conmigo: "con me", contigo: "con te",
   gusta: "piace", gustan: "piacciono", gustaria: "piacerebbe", "gustaría": "piacerebbe", quisiera: "vorrei", mensaje: "messaggio", mensajes: "messaggi", empresa: "azienda", falda: "gonna", cajero: "bancomat", dinero: "soldi", dejar: "lasciare", claro: "certo", "estraño": "mi manca", "extraño": "mi manca", camarera: "cameriera", filii: "figli", venticinco: "venticinque", giovana: "giovane", blus: "blu", peruano: "peruviano", peruana: "peruviana", decepcionato: "deluso", decepcionata: "delusa", suelo: "pavimento", barato: "economico", barata: "economica", descargata: "scarica", grasie: "grazie", gratzie: "grazie", ermano: "fratello", ermana: "sorella",
 };
@@ -56,6 +56,12 @@ export function spanishVerb(w: string, verbs?: VerbsDoc): { good: string; inf: s
 }
 /** Los infinitivos españoles que la app sabe decir, para «volverò» o «voy a dormir». */
 export const spanishInfinitive = (w: string): string | undefined => (Object.hasOwn(VERBS, w) ? VERBS[w] : undefined);
+
+/** «Buscavo la chiave»: el imperfecto italiano puesto a un verbo español (docs/loop/ronda-19-profesor.md, menor 6). */
+export function spanishImperfect(w: string): { es: string; inf: string } | undefined {
+  const m = /^(\p{L}{3,}[aei])v(?:o|i|a|amo|ate|ano)$/u.exec(w), es = m && `${m[1]}r`;
+  return es && Object.hasOwn(VERBS, es) && VERBS[es] !== `${m![1]}re` && VERBS[es].slice(0, 4) !== es.slice(0, 4) ? { es, inf: VERBS[es] } : undefined;
+}
 
 const plural = (it: string): string | undefined => { const n = nounOf(it); return n?.n === "s" ? inflect(it, `${n.g === "m" ? "M" : "F"}p`) : n && !n.n ? it : undefined; };
 export type Known = { tongue?: (w: string) => "it" | "es" | undefined; italian?: (w: string) => string | undefined };

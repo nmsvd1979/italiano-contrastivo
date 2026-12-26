@@ -358,7 +358,15 @@ const LEAKS = new Map<string, string>([
 ]);
 // Tras «uno», palabras con vocal inicial que no son un sustantivo («uno alla volta», «uno o l'altro», «uno anche»).
 const UNO_OK = new Set(["alla", "alle", "allo", "agli", "anche", "ancora", "oppure", "ogni", "entro", "invece", "almeno", "intanto", "ieri", "oggi", "adesso"]);
+const GREETING: [RegExp, string, string][] = [
+  [/^buen(?:o|os)?\s+d[ií]as?$/i, "buongiorno", "«Buenos días» y «buen día» se dicen «buongiorno», en una sola palabra."], [/^buon(?:o|i)?\s+d[ií]a$/i, "buongiorno", "«Día» es «giorno», y el saludo va en una sola palabra: «buongiorno»."],
+  [/^buenas\s+tardes$/i, "buonasera", "«Buenas tardes» es «buon pomeriggio» o, desde media tarde, «buonasera»."], [/^buenas\s+noches$/i, "buonasera", "«Buenas noches» al llegar es «buonasera»; al irse a dormir, «buonanotte»."],
+];
 const EXTRA_RULES: Rule[] = [
+  {
+    code: "ERR_LEXICAL_LEAK",         // «Buen día» entero, no palabra por palabra (docs/loop/ronda-19-disenador.md, G1)
+    run: (t) => all(new RegExp(`${B}(bu[eo]n[oai]?s?\\s+(?:d[ií]as?|tardes|noches))${E}`, "dgiu"), t).flatMap((m) => { const g = GREETING.find(([re]) => re.test(m[1])); return g ? [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(g[1], m[1]), message: g[2] }] : []; }),
+  },
   {
     code: "ERR_LEXICAL_LEAK",         // «ci vediamo pronto» → presto. «Sono pronto», «Pronto?» y «pronto soccorso» son italiano correcto.
     run: (t) => all(new RegExp(`${B}(?:(?:vediamo|vedremo|sentiamo|sentiremo|vediate|torno|torni|torna|tornerò|vengo|verrò|scrivo|scrivi|scrivimi|rispondi|finisco|guarisci)|a)\\s+(pronto)${E}(?!\\s+(?:soccorso|per|a)${E})`, "dgiu"), t)

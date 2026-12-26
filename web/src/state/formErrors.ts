@@ -62,6 +62,8 @@ function one(a: string[], b: string[], i: number, stops: ReadonlySet<number>): s
   }
   if (HAVE.has(r) && HOLD.has(w)) return b.some((x) => /^(?:mano|mani|braccio|braccia)$/.test(x)) ? undefined : isPart(n) || (/^(?:già|ancora|mai|sempre|appena|solo)$/.test(n ?? "") && isPart(b[i + 2])) ? `Auxiliar: el pasado se hace con «avere»: «${r} ${n}», no «${w} ${n}».` : `Verbo equivocado: «tener» casi siempre es «avere»: «${r}», no «${w}». «Tenere» es sujetar o guardar algo.`;
   if (HAVE.has(r) && BE.has(w)) return isPart(n) ? `Auxiliar: este verbo hace el pasado con «avere»: «${r} ${n}», no «${w} ${n}».` : `Verbo equivocado: «tener» es «avere»: «${r}», no «${w}», que es de «essere» (ser).`;
+  // «Hai mai stato»: el participio va detrás del adverbio (barrido de la ronda 19).
+  if (BE.has(r) && HAVE.has(w) && /^(?:già|ancora|mai|sempre|appena|più)$/.test(n ?? "") && /^(?:stat|andat|venut|arrivat|partit|uscit|tornat|rimast|nat)[oaie]$/.test(b[i + 2] ?? "")) return `Auxiliar: este pasado se hace con «essere», no con «avere»: «${r} ${n} ${b[i + 2]}», no «${w} ${n} ${b[i + 2]}».`;
   if (BE.has(r) && HAVE.has(w)) return n && isPart(n) && adjOf(n)?.kind !== "A" ? `Auxiliar: aquí va «essere»: «${r} ${n}», no «${w} ${n}».` : `Verbo equivocado: «ser» y «estar» son «essere»: «${r}», no «${w}», que es de «avere» (tener).`;
   if (/[ae]ndo$/.test(r) && p && STAY.has(p) && !/[ae]ndo$/.test(w.replace(/^comprendo$|^prendo$|^vendo$|^rendo$/, "")) && verbForms(w).length) return `Forma del verbo: detrás de «${p}» va el gerundio: «${p} ${r}», no «${p} ${w}».`;
   if (`${w}e` === r && isInfinitive(r)) return SHORTENED.test(w) ? undefined : `Forma del verbo: el infinitivo termina en «-e»: «${r}», no «${w}».`;

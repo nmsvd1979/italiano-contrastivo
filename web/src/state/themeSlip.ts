@@ -55,12 +55,14 @@ export function themeSlip(said: string, right: string, accepted: readonly string
  * El error que la lección enseña a evitar, en otra palabra de la frase: «non sapeva che lavoravi» en la del imperfecto, «apri la bocca e chiude gli
  * occhi» en la del imperativo, «il radio» en la de esas palabras. Contaba como acierto porque la palabra evaluada estaba bien (docs/loop/ronda-19.md).
  */
-export function wideSlip(causes: readonly string[], codes: readonly string[] = [], words: ReadonlySet<string> = new Set()): string | undefined {
+export function wideSlip(causes: readonly string[], codes: readonly string[] = [], words: ReadonlySet<string> = new Set(), lacks = false): string | undefined {
   const quoted = (c: string) => [...c.matchAll(/«([^»]*)»/g)].flatMap((m) => wordsOf(m[1]));
   return causes.find((c) => (codes.includes("ERR_IMPERFETTO_FORMA") && /^Conjugación/.test(c) && /«(?:\p{L}+(?:a|e|i)v(?:o|i|a|amo|ate|ano)|er(?:o|i|a|avamo|avate|ano))»/u.test(c))
     || (codes.includes("ERR_IMPERATIVO_FORMA") && /^(?:Conjugación|Las dos son|Forma del verbo: .* es el infinitivo)/.test(c))
     || (codes.includes("ERR_STARE_PER") && /«[^»]* per»|andarsene/.test(c) && /^(?:Forma del verbo|Preposición|Verbo)/.test(c))
     || (codes.includes("ERR_PRESENT_MODAL") && /va el infinitivo/.test(c))
+    || (lacks && codes.some((x) => x.startsWith("ERR_VOC_")) && /^Palabra del español/.test(c))   // «fare un paseo» en la lección de «passeggiata»
+    || (codes.includes("ERR_VOC_CLIMA") && /^Expresión: el viento/.test(c))
     || (codes.includes("ERR_VOC_DIREZIONI") && /^Lugar: tras/.test(c))
     || (codes.some((x) => x.startsWith("ERR_VOC_")) && /^(?:Concordancia: «|Artículo: delante)/.test(c) && quoted(c).some((w) => words.has(w) && !!nounOf(w))));
 }

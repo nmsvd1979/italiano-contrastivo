@@ -75,6 +75,9 @@ export function usualIn(said: string, stored: string): string | undefined {
   return m && new RegExp(`(?<!\\p{L})in ${m[2]}(?!\\p{L})`, "iu").test(stored) ? `Vale: «${m[0].toLowerCase()}» se dice si piensas en una en particular. Lo habitual con las tiendas es «in ${m[2].toLowerCase()}», sin artículo.` : undefined;
 }
 const RULES: Rule[] = [
+  // «Il mio miglior amico»: delante de un sustantivo, las dos (barrido de la ronda 19). «Miglior di» no existe.
+  { es: /./, sets: [["migliore", "miglior"], ["peggiore", "peggior"], ["maggiore", "maggior"]], when: (c) => { const w = /^\s+(\p{L}+)/u.exec(c.after)?.[1].toLowerCase(); return !!w && !!nounOf(w) && !/^(?:s[^aeiou]|z|gn|ps|x|di$|che$)/.test(w); } },
+  { es: /lo que(?!\p{L})/iu, sets: [["quello che", "quel che", "ciò che"]] },
   ...LONG_SHORT.map(([es, long, short]): Rule => ({ es, sets: [[`${long} non`, `non ${short}`], [long, short]], when: (c) => c.before === "" && /^\s+(?:è\s+|sono\s+)?(?:piac|manc|sembr|serv|interess|dispiac|bast|va di )/i.test(c.after) })),
   { es: LE_ANYONE, sets: [["gli", "le"]], when: (c) => TAKES_DATIVE.test(c.after) },
   { es: LE_ANYONE, sets: [["a lui", "a lei"]], when: (c) => c.before === "" && /^\s+(?:non\s+)?piac/i.test(c.after) },
@@ -417,6 +420,13 @@ export function gapAccepts(text: string, answers: readonly string[], value: stri
   const fill = (v: string) => normal(text.replace("___", () => v.trim()));
   if (/^\s*\d+\s*$/.test(value) && !answers.some((a) => /\d/.test(a))) return false;   // si lo que falta es el número, se pide en palabras
   const mine = fill(value);
+  // «Tu sei arrivato» en el hueco de «sei»: el sujeto se puede decir. Solo donde cabe, y si la persona es la del verbo (barrido de la ronda 19).
+  const own = /^(io|tu|noi|voi|loro)\s+((\p{L}+).*)$/iu.exec(value.trim()), before = text.split("___")[0];
+  if (own && es && /(?:^|(?<!\p{L})(?:perché|quando|che|e|ma|se|mentre)\s|,\s)$/iu.test(before) && !answers.some((a) => /^(?:io|tu|lui|lei|noi|voi|loro)\s/i.test(a)) && !(own[3].toLowerCase() === "sono" && !/(?<!\p{L})(?:yo|soy|estoy|fui|tuve|estuve)(?!\p{L})/iu.test(es))) {
+    const who = { io: 0, tu: 1, noi: 3, voi: 4, loro: 5 }[own[1].toLowerCase()];
+    const verb = own[3].toLowerCase(), short = [/^(?:ho|sono|sto)$/, /^(?:hai|sei|stai)$/, /^$/, /^(?:abbiamo|siamo|stiamo)$/, /^(?:avete|siete|state)$/, /^(?:hanno|stanno)$/][who!];
+    if ((short.test(verb) || verbForms(verb).some((v) => v.person === who && v.tense !== "s")) && gapAccepts(text, answers, own[2], es)) return true;
+  }
   return answers.some((a) => equivalents(text.replace("___", () => a.trim()), es).some((s) => normal(s) === mine));
 }
 
