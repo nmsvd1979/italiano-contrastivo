@@ -133,7 +133,7 @@ class Alumno:
 
 def main():
     from playwright.sync_api import sync_playwright
-    p = argparse.ArgumentParser(); p.add_argument("salida"); p.add_argument("--hasta", default=""); p.add_argument("--fotos", default=""); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("salida"); p.add_argument("--hasta", default=""); p.add_argument("--desde", default="", help="da por completados los módulos anteriores"); p.add_argument("--fotos", default=""); a = p.parse_args()
     curso = json.load(open(C + "course.json"))
     if a.fotos: os.makedirs(a.fotos, exist_ok=True)
     t0 = time.time()
@@ -146,9 +146,12 @@ def main():
         yo = Alumno(page, a.fotos)
         page.clock.install(time=yo.hoy); page.clock.resume()
         page.goto(URL); page.wait_for_selector("main h1", timeout=30000)
-        nivel = None
+        nivel, previos = None, []
+        if a.desde:
+            previos = curso["modules"][:[m["id"] for m in curso["modules"]].index(a.desde)]; siembra(yo, previos); nivel = previos[-1]["level"]
         for m in curso["modules"]:
             mid = m["id"]
+            if m in previos: continue
             if nivel and m["level"] != nivel:
                 examen(yo, nivel)
             nivel = m["level"]
@@ -166,6 +169,14 @@ def main():
         json.dump({"estado": yo.estado(), "fallos": yo.fallos, "errores": yo.errores, "log": yo.log}, open(a.salida, "w"), ensure_ascii=False, indent=1)
         print(f"fin · {len(yo.fallos)} fallos · {len(yo.errores)} errores de consola · {time.time() - t0:.0f} s")
         b.close()
+
+
+def siembra(yo, modulos):
+    """Avance ya hecho, para retomar un recorrido largo sin repetirlo."""
+    at = "2026-12-20T10:00:00.000Z"; fila = lambda i, pasos: {"unitId": i, "done": {k: at for k in pasos}, "testBest": 1, "completed": True, "completedAt": at, "tries": 1}
+    filas = [fila(u, ["descubre", "palabras", "lectura", "capsula", "practica", "dilo", "prueba"]) for m in modulos for u in m["units"]] + [fila("mod:" + m["id"], ["entrada", "textos", "salida", "fluidez", "cierre"]) for m in modulos]
+    yo.page.evaluate("""async (rows) => { for (const d of await indexedDB.databases()) { const db = await new Promise((r) => { const q = indexedDB.open(d.name); q.onsuccess = () => r(q.result); }); const st = [...db.objectStoreNames].find((n) => /unit/i.test(n)); if (st) { const t = db.transaction(st, 'readwrite'); for (const x of rows) t.objectStore(st).put(x); await new Promise((r) => (t.oncomplete = r)); } db.close(); } }""", filas)
+    yo.page.reload(); yo.page.wait_for_selector("main h1")
 
 
 def modulo(yo, m):
