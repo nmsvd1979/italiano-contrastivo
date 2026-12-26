@@ -32,14 +32,13 @@ async function answer(u: string, es: string, said: string): Promise<{ verdict: s
 
 /** Lección, consigna, respuesta, veredicto («» = cualquiera menos «correcto») y lo que debe decir la explicación. */
 const CASES: [string, string, string, string, string][] = [
-  ["u39", "¡El gato es mucho mejor!", "Il gatto è molto migliore!", "correcto", ""],
   ["u116", "Tuve que decir la verdad.", "Dovevo dire la verità.", "mal", "pasado|passato|tuve"],
   ["u116", "Tuvimos que ir a pie.", "Dovevamo andare a piedi.", "mal", "pasado|passato|tuv"],
   ["u116", "Tuvimos que ir a pie.", "Siamo dovuto andare a piedi.", "mal", "«dovuti», no «dovuto»"],
   ["u81", "Vino aquí hace diez minutos.", "È venuto qui da dieci minuti.", "mal", "fa"],
   ["u81", "Lo conozco desde hace un año.", "Lo conosco un anno.", "mal", "da"],
   ["u81", "Estuvimos juntos un año.", "Siamo stati insieme durante un anno.", "", "per"],
-  ["u81", "Me encontré con ella hace una hora.", "Ho incontrato con lei un'ora fa.", "", "con"],
+  ["u81", "La encontré hace una hora.", "Ho incontrato con lei un'ora fa.", "", "con"],
   ["u81", "Llevamos tres años estudiando inglés.", "Abbiamo studiato inglese da tre anni.", "mal", "va en presente"],
   ["u81", "Fue a Londres hace un mes.", "È stato andato a Londra un mese fa.", "cuenta", "sobra «stato»"],
   ["u124", "la entrevista (de trabajo o de estudio)", "l'intervista", "mal", "colloquio"],

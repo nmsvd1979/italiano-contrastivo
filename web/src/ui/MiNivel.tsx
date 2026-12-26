@@ -58,7 +58,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
             <li key={r.id}>
               <strong>{DAY(r.date)}</strong> · {r.kind === "oficial"
                 ? `${r.examen ?? "Examen"}: ${Object.entries(r.skills ?? {}).map(([k, v]) => `${SKILLS.find(([s]) => s === k)?.[1] ?? k} ${v}`).join(" · ")}`
-                : `«Qué sabes y qué no»: ${r.modules?.sabe ?? 0} módulos sabidos, ${r.modules?.a_medias ?? 0} a medias, ${r.modules?.por_estudiar ?? 0} por estudiar`}
+                : `«Qué sabes y qué no»: ${r.modules?.sabe ?? 0} ${r.modules?.sabe === 1 ? "módulo sabido" : "módulos sabidos"}, ${r.modules?.a_medias ?? 0} a medias, ${r.modules?.por_estudiar ?? 0} por estudiar`}
             </li>
           ))}
         </ul>

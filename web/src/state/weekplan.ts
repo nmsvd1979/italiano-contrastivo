@@ -168,10 +168,12 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   const done = new Set(day.stepsDone ?? []);
   const byId = new Map(units.map((u) => [u.unitId, u]));
   const modules = pack.course.modules ?? [];
-  const anyLesson = units.some((u) => u.completed && /^u\d+$/.test(u.unitId));
+  // Lo que la prueba de ubicación da por sabido no se hizo en la app: no hay audio, tema ni texto que repetir (docs/loop/ronda-22-disenador.md, I1).
+  const studied = (id: string) => { const u = byId.get(id); return !!u?.completed && u.mastery !== "ubicacion"; };
+  const anyLesson = units.some((u) => /^u\d+$/.test(u.unitId) && studied(u.unitId));
   const currentId = plan.place?.view.module.id ?? plan.module?.view.module.id;
   let at = currentId ? modules.findIndex((m) => m.id === currentId) : modules.map((m) => !!byId.get(moduleProgressId(m))?.completed).lastIndexOf(true);
-  if (currentId && at > 0 && !modules[at].units.some((id) => byId.get(id)?.completed)) at--;   // módulo recién abierto: se habla de lo que ya estudiaste
+  if (currentId && at > 0 && !modules[at].units.some((id) => byId.get(id)?.completed) && modules[at - 1].units.some(studied)) at--;   // módulo recién abierto: se habla de lo que ya estudiaste
   const focus = modules[at];
   const links = focus && pack.links?.modules[focus.id];
   const progress = focus && byId.get(moduleProgressId(focus));
@@ -208,17 +210,20 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
     const hit = (["nuevo", "segundo", "video", "dictado", "repetir", "reoir"] as ListenMode[]).find((x) => mode !== "facil" && done.has(listenKey(x)));
     return [row(picked.link, picked.mode, hit ?? picked.mode)];
   };
+  /** El último día, de los `back` anteriores, en que se hizo algo: solo se pide repetir lo que consta. */
+  const lastTime = (back: number, did: (key: string) => boolean) => days.filter((d) => d.date < day.date && dayNumber(d.date) >= dayNumber(day.date) - back && (d.stepsDone ?? []).some(did)).map((d) => d.date).sort().at(-1);
   const useRow = (use: Use, m: number): WeekRow[] => {
     if (!focus) return [];
     const one = (id: string, label: string, subtitle: string, href: string, key: string): WeekRow[] => [{ id, label, subtitle: done.has(key) ? "Hecho hoy" : subtitle, minutes: m, href, done: done.has(key) }];
-    if (use === "contar") return one("contar", "Contarlo en voz alta", today === 5 ? "Repite lo que contaste el martes, sin mirar" : "Tres veces, sobre el tema de tu módulo", `#/habla/${focus.id}`, HABLA_KEY);
+    const told = today === 5 ? lastTime(5, (k) => k === HABLA_KEY) : undefined;
+    if (use === "contar") return one("contar", "Contarlo en voz alta", told ? `Repite lo que contaste el ${WEEKDAYS[weekday(told)].toLowerCase()}, sin mirar` : "Tres veces, sobre el tema de tu módulo", `#/habla/${focus.id}`, HABLA_KEY);
     if (use === "ia") return one("ia", "Hablar con la IA", "Un juego de rol sobre tu módulo", `#/conversar/${focus.id}`, CHAT_KEY);
     if (use === "pareja") return one("pareja", "Con tu pareja", "En italiano, con guion y reloj", `#/pareja/${focus.id}`, PARTNER_KEY);
-    const again = use === "reescribir";
+    const again = use === "reescribir" && !!lastTime(13, (k) => k === WRITE_KEY || k.endsWith(`:${salidaKey("escritura")}`));
     const step = plan.place?.view.steps.find((s) => s.id === "salida");
     const inModule = !again && focus.id === currentId && step?.open && !step.done && !progress?.done[salidaKey("escritura")];
     const key = inModule ? `${moduleProgressId(focus)}:${salidaKey("escritura")}` : WRITE_KEY;
-    return one(use, again ? "Escribirlo otra vez" : "Escribir", again ? "El texto de la semana pasada, sin mirarlo" : "Un mensaje tuyo sobre el módulo", inModule && !done.has(WRITE_KEY) ? `#/modulo/${focus.id}/salida` : `#/escribir/${focus.id}`, done.has(WRITE_KEY) ? WRITE_KEY : key);
+    return one(use, again ? "Escribirlo otra vez" : "Escribir", again ? "Lo último que escribiste, sin mirarlo" : "Un mensaje tuyo sobre el módulo", inModule && !done.has(WRITE_KEY) ? `#/modulo/${focus.id}/salida` : `#/escribir/${focus.id}`, done.has(WRITE_KEY) ? WRITE_KEY : key);
   };
   const exam: WeekRow[] = plan.milestone && !plan.milestone.passed && !plan.unit && !plan.module
     ? [{ id: "examen", label: `Examen de nivel ${plan.milestone.level}`, ...examRest(pack, plan.milestone.level, byId.get(`hito:${plan.milestone.level}`)?.pendingExam), href: `#/hito/${plan.milestone.level}`, done: false }] : [];
@@ -246,21 +251,22 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   const note = catchingUp(days, day.date) && missed >= PAUSE_AFTER ? `Pasaron ${missed} días. Hasta que termines el repaso no entran palabras nuevas. Nada se acumula.` : undefined;
 
   const start = !anyLesson && !plan.milestone;   // aún no terminas ninguna lección: todavía no hay de qué hablar ni qué rehacer
+  const placed = start && units.some((u) => u.mastery === "ubicacion");   // recién ubicado: la prueba y la Ruta dicen «empiezas en…», y Hoy también
   const shape = start ? WEEK_SHAPE[0] : WEEK_SHAPE[today];
   const rep = review(8);
   const extra = 8 - (rep[0]?.minutes ?? 0);   // lo que el repaso no usa va a la lección
   let rows: WeekRow[];
-  if (minutes === 15) rows = [...(exam.length ? exam : rep.length ? rep : lesson(8)), ...listen("reoir", 7)];
+  if (minutes === 15) rows = [...(exam.length ? exam : rep.length && !placed ? rep : lesson(8)), ...listen("reoir", 7)];
   else {
     const lessonMin = shape.lesson ? shape.lesson + extra : 0;
     // Antes de terminar la primera lección, la lección va primero: abrir la app y encontrar un audio real sin texto como primer paso
     // desanima a quien aún no sabe decir «ciao» (ronda 0 del loop, grave 5). Después el orden es el del plan: oír y luego estudiar.
-    const heard = shape.listen ? listen(...shape.listen) : [], studied = lessonMin ? lesson(lessonMin) : exam;
-    rows = [...(shape.review ? rep : []), ...(start ? [...studied, ...heard] : [...heard, ...studied]), ...shape.use.flatMap(([u, m]) => useRow(u, u === "ia" && minutes === 75 ? m + 15 : m))];
+    const heard = shape.listen ? listen(...shape.listen) : [], lessonRows = lessonMin ? lesson(lessonMin) : exam;
+    rows = [...(placed ? [...lessonRows, ...rep, ...heard] : start ? [...rep, ...lessonRows, ...heard] : [...(shape.review ? rep : []), ...heard, ...lessonRows]), ...shape.use.flatMap(([u, m]) => useRow(u, u === "ia" && minutes === 75 ? m + 15 : m))];
     if (minutes === 75) {
       if (shape === WEEK_SHAPE[6]) rows = [...rep, ...rows, ...(exam.length ? [] : lesson(22 + extra))];
       else if (!start && !shape.use.some(([u]) => u === "ia")) rows.push(...useRow("ia", 15));
-      else if (start) rows = [...rep, ...lesson(37 + extra), ...listen("nuevo", 15)];
+      else if (start) rows = [...(placed ? [...lesson(37 + extra), ...rep] : [...rep, ...lesson(37 + extra)]), ...listen("nuevo", 15)];
       rows.push(...listen("facil", 15));
     }
   }

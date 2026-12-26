@@ -608,7 +608,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
       // «Ho deciso continuare»: estos verbos piden «di» antes de otro verbo.
       if (one && r === "di" && /^(decis|cercat|finit|smess|sperat|dimenticat|decid|cerc|smett|sper|dimentic)/.test(prev ?? "") && /(are|ere|ire|rsi)$/.test(next ?? "")) { out.push({ of: del, text: `Falta la preposición: tras este verbo va «di» antes de otro verbo («di ${next}»).` }); return; }
       if (moved.has(r) && one) return;
-      if (one && PRONOUNS.has(r) && !ARTICLES.has(r) && a.some((x) => x.length > r.length + 2 && x.endsWith(r))) return;   // «portami» ya lleva el «mi»
+      if (one && PRONOUNS.has(r) && !ARTICLES.has(r) && a.some((x) => x.length > r.length + 2 && x.endsWith(r) && !nounOf(x))) return;   // «portami» ya lleva el «mi»; «cugine» no lleva «ne» (docs/loop/ronda-22-profesor.md, I1)
       if (one && /^(?:del|dello|della|dell'|dei|degli|delle)$/.test(r) && (!prev || verbish(prev) || prev === "ci")) return;   // «(dei) gatti», «(della) pizza»: con o sin, vale
       // «L'ho incontrata»: ahí «l'» es el pronombre, no un artículo (docs/loop/ronda-17-profesor.md, I7).
       if (one && r === "l'" && AVERE.test(next ?? "")) { const long = a.some((x) => /^(?:lui|lei|loro|quest[oa]|quell[oa])$/.test(x)); out.push(long ? { of: del, text: `La respuesta de la app lleva también el pronombre «l'».${UNSURE}`, maybe: r } : { of: del, text: `Pronombre: falta «l'» («lo» o «la») delante del verbo: «${show(b.slice(j, j + 3))}».` }); return; }

@@ -30,7 +30,7 @@ export function WeekCard({ week }: { week: Seconds }) {
         {STRANDS.map((s) => {
           const m = (week[s] ?? 0) / 60;
           const met = m >= STRAND_GUIDE_MIN;
-          const missing = Math.max(5, Math.round((STRAND_GUIDE_MIN - m) / 5) * 5);
+          const missing = Math.max(1, Math.round(STRAND_GUIDE_MIN - m));
           return (
             <li key={s} data-strand={s} data-met={met}>
               <span className="t"><b title={STRAND_HELP[s]}>{STRAND_LABEL[s]}</b> <span>{met ? `${mins(week[s] ?? 0)} min ✓` : `${mins(week[s] ?? 0)} de ~${STRAND_GUIDE_MIN} min`}</span></span>

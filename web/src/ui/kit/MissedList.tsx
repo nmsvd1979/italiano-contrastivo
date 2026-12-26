@@ -11,12 +11,12 @@ export function missedLine(item: Item, byId?: ReadonlyMap<string, PackSentence>)
 }
 
 /** Al terminar una tanda: lo que falló, con su forma correcta. Sin fallos no muestra nada. */
-export function MissedList({ items }: { items: MissedLine[] }) {
+export function MissedList({ items, title = "Lo que falló: así se dice" }: { items: MissedLine[]; title?: string }) {
   const list = [...new Map(items.filter((x) => x.it).map((x) => [x.it, x])).values()];   // cada cosa una vez
   if (!list.length) return null;
   return (
-    <section className="learned" aria-label="Lo que falló">
-      <h2>Lo que falló: así se dice</h2>
+    <section className="learned" aria-label={title.split(":")[0]}>
+      <h2>{title}</h2>
       <ul>{list.map((x) => <li key={x.it}><span lang="it">{x.it}</span>{x.es && <small>{x.es}</small>}</li>)}</ul>
     </section>
   );

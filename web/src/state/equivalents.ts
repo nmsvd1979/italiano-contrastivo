@@ -99,6 +99,8 @@ const RULES: Rule[] = [
   { es: /\bnormalmente\b|\bpor lo general\b|\bgeneralmente\b/i, sets: [["di solito", "normalmente", "solitamente", "generalmente"]] },
   { es: /\btodos los días\b|\bcada día\b/iu, sets: [["ogni giorno", "tutti i giorni"]] },
   { es: /\btodas las mañanas\b|\bcada mañana\b/iu, sets: [["ogni mattina", "tutte le mattine"]] },
+  // «Todos los sábados»: «ogni sabato» o «tutti i sabati» (barrido de pruebas de la ronda 22).
+  { es: /\btodos los (?:lunes|martes|miércoles|jueves|viernes|sábados|domingos)\b|\bcada (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\b/iu, sets: [...["lunedì", "martedì", "mercoledì", "giovedì", "venerdì"].map((d) => [`ogni ${d}`, `tutti i ${d}`]), ["ogni sabato", "tutti i sabati"], ["ogni domenica", "tutte le domeniche"]] },
   { es: /./, sets: [["tra", "fra"]] },
   { es: /\bmuch[oa]s?\b/i, sets: [["molto", "tanto"], ["molta", "tanta"], ["molti", "tanti"], ["molte", "tante"]], when: (c) => !/\bmuy\b|\btant[oa]s?\b/i.test(c.es) && !COMPARATIVE.test(c.after) && !/\btant[oaie]\b.*\bquant[oaie]\b/i.test(c.it) },
   { es: /\bahora\b/i, sets: [["adesso", "ora"]], when: (c) => !/\bhoras?\b/i.test(c.es) && !/['’]\s*$/.test(c.before) && !/\bogni\s+$/i.test(c.before) },
@@ -238,6 +240,8 @@ const RULES: Rule[] = [
   { es: /(?<!\p{L})(?:allí|allá|ahí)(?!\p{L})/iu, sets: [["lì", "là"]], when: (c) => !/(?<!\p{L})(?:al di|qui e|qua e)\s+$/iu.test(c.before) },
   { es: /(?<!\p{L})avi[oó]n(?:es)?(?!\p{L})/iu, sets: [["aereo", "aeroplano"], ["aerei", "aeroplani"]] },
   { es: /(?<!\p{L})(?:error(?:es)?|equivocaci(?:ón|ones))(?!\p{L})/iu, sets: [["un errore", "uno sbaglio"], ["l'errore", "lo sbaglio"], ["dell'errore", "dello sbaglio"], ["nessun errore", "nessuno sbaglio"], ["mio errore", "mio sbaglio"], ["tuo errore", "tuo sbaglio"], ["suo errore", "suo sbaglio"], ["questo errore", "questo sbaglio"], ["errori", "sbagli"]] },
+  // «Los encontré», sin decir a quién: pueden ser personas, y entonces «li ho incontrati» vale. Completar ya lo aceptaba (docs/loop/ronda-22-disenador.md, menor 6).
+  { es: /encontr/iu, sets: [["trovati", "incontrati"], ["trovate", "incontrate"], ["trovato", "incontrato"], ["trovata", "incontrata"]], when: (c) => /^(?:non\s+)?(?:l'|(?:li|le)\s+)(?:ho|hai|ha|abbiamo|avete|hanno)\s+$/iu.test(c.before) && /^\W*$/.test(c.after) },
   { es: /enferm/iu, sets: [["malato", "ammalato"], ["malata", "ammalata"], ["malati", "ammalati"]], when: (c) => !/(?<!\p{L})(?:mi|ti|si|ci|vi)\s+(?:sono|sei|è|siamo|siete)\s+$/iu.test(c.before) },
   { es: /rápid|deprisa|de prisa/iu, sets: [["velocemente", "rapidamente"]] },
   { es: /rápid|deprisa|de prisa/iu, sets: [["veloce", "velocemente", "rapidamente"]], when: (c) => /(?:corr|parl|guid|cammin|mang|lavor)\p{L}*\s+(?:(?:molto|più|così|troppo)\s+)?$/iu.test(c.before) },
@@ -289,6 +293,11 @@ export function timeOrder(it: string): string | undefined {
 
 /** «È sempre stato così» y «è stato sempre così»; en preguntas, también «sei mai stato» y «sei stato mai» (docs/loop/ronda-11-principiante.md, I2). */
 export function adverbOrder(it: string): string | undefined {
+  // «Ho finalmente trovato» y «Finalmente ho trovato», que es a lo que lleva el español (barrido de pruebas de la ronda 22).
+  const AUX = "ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete", PART = "\\p{Ll}+[ts][oaie](?!\\p{L}).*";
+  const inside = new RegExp(`^(${AUX}) finalmente (${PART})$`, "iu").exec(it), ahead = new RegExp(`^Finalmente (${AUX}) (${PART})$`, "u").exec(it);
+  if (inside) return `Finalmente ${inside[1].toLowerCase()} ${inside[2]}`;
+  if (ahead) return `${ahead[1][0].toUpperCase()}${ahead[1].slice(1)} finalmente ${ahead[2]}`;
   const aux = "(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)", part = "\\p{Ll}+[ts][oaie]", adv = /\?\s*$/.test(it) || /(?<!\p{L})non(?!\p{L}).*(?<!\p{L})mai(?!\p{L})/iu.test(it) ? "(?:sempre|mai)" : "sempre";
   const a = new RegExp(`(?<!\\p{L})(${aux}) (${adv}) (${part})(?!\\p{L})`, "iu"), b = new RegExp(`(?<!\\p{L})(${aux}) (${part}) (${adv})(?!\\p{L})`, "iu");
   return a.test(it) ? it.replace(a, "$1 $3 $2") : b.test(it) ? it.replace(b, "$1 $3 $2") : undefined;

@@ -76,7 +76,17 @@ export function spanishWays({ a, b, es, say, at, anywhere, has }: WaysCtx): void
   }
   // Faltan «ne» o «ci», que el español no dice: el resto de la frase es igual.
   const missing = (w: string, why: string) => { if (b.includes(w) && !a.includes(w) && without(b, w) === a.join(" ")) { const k = b.indexOf(w), at_ = Math.min(k, a.length - 1); say(w, `Falta «${w}»: ${why}: «${w} ${b[k + 1]}».`, at_, at_, [w]); } };
-  if (/ (?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|un[oa]|(?:molt|tropp|tant|poc)[oa]|(?:molt|tropp|tant)[ie]|poch[ie]) $/.test(mine)) missing("ne", "cuando dices cuántos sin repetir la cosa, «ne» va delante del verbo");
+  // La cantidad puede llevar detrás cada cuánto: «Bevo due al giorno» (docs/loop/ronda-22-profesor.md, I1).
+  const HOW_MANY = / (?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|un[oa]|nessun[oa]|(?:molt|tropp|tant|poc)[oa]|(?:molt|tropp|tant|pochissim|moltissim|tantissim)[ieoa]|poch[ie]) (?:(?:al|alla|all'|a|ogni) (?:giorno|settimana|mese|anno|ora) )?$/;
+  if (HOW_MANY.test(mine)) {
+    missing("ne", "cuando dices cuántos sin repetir la cosa, «ne» va delante del verbo");
+    // «Ho comprato tre»: falta «ne», y con «ne» también cambia el participio. Decir solo «comprate» dejaba otra frase mal (ibíd., I2).
+    const plain = without(b, "ne").split(" "), k = b.indexOf("ne"), p = b[k + 2] ?? "";
+    if (k >= 0 && !a.includes("ne") && plain.length === a.length && /^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(b[k + 1] ?? "") && /[aei]$/.test(p) && plain.every((x, i) => x === a[i] || (x === p && a[i] === `${p.slice(0, -1)}o`)) && a.includes(`${p.slice(0, -1)}o`)) {
+      const at_ = a.indexOf(`${p.slice(0, -1)}o`);
+      say("ne", `Falta «ne»: cuando dices cuántos sin repetir la cosa, «ne» va delante del verbo, y el participio termina como la cosa: «ne ${b[k + 1]} ${p}».`, at_ - 1, at_, ["ne", p]);
+    }
+  }
   if (esHas("allí|ahí|en es[eo]") && !/ (?:lì|là|a|al|alla|in|nel|nella|da) /.test(mine)) missing("ci", "«allí» o «en eso» se dice con «ci» delante del verbo");
   if (/ pens(?:o|i|a|iamo|ate|ano) in /.test(mine) && /(?: ci pens| pens\p{L}* a)/u.test(right)) say("ci", "Preposición: «pensar en» algo es «pensare a», y «pensar en eso», «pensarci»: «ci penso».", a.indexOf("in"), a.indexOf("in"), ["ci", "a"]);
   if (/ anche (?:io )?mi /.test(mine) && / anche a me /.test(right)) say("anche", "Pronombre: «a mí también» es «anche a me». Con «anche» va la forma larga, y no se repite «mi».", a.indexOf("anche"), a.indexOf("mi"), ["a", "me"]);

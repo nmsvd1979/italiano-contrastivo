@@ -61,6 +61,7 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   };
 
   if (result) {
+    const home = (pack.course.modules ?? []).find((m) => !!result.start && m.units.includes(result.start.id));   // Ruta y Hoy nombran el módulo: aquí también (docs/loop/ronda-22-disenador.md, I1)
     return (
       <main>
         <h1>Tu mapa</h1>
@@ -73,7 +74,7 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
         ) : <p>Ninguna lección salió sabida: empiezas desde el principio, que es lo normal.</p>}
         <h2>Por módulo</h2>
         <ul>{result.classes.map((c) => <li key={c.module.id}>{c.module.title}: {c.klass === "sabe" ? "sabes" : c.klass === "a_medias" ? "a medias" : "por estudiar"}</li>)}</ul>
-        {result.start && <p>Empiezas en: <strong>{result.start.level} · {result.start.title}</strong>.</p>}
+        {result.start && <p>Empiezas en: <strong>{home ? `${home.level} · ${home.title}` : `${result.start.level} · ${result.start.title}`}</strong>{home && <>. Su primera lección por estudiar es «{result.start.title}»</>}.</p>}
         <p><small>Esto mide lo que enseña esta app. No es tu nivel CEFR: para eso hay un examen oficial de muestra, fuera de la app.</small></p>
         <div className="actions-bottom"><a className="button primary block" href="#/ruta">Ver mi ruta</a></div>
       </main>

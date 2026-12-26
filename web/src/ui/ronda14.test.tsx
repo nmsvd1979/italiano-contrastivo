@@ -31,7 +31,7 @@ async function answer(u: string, es: string, said: string): Promise<{ state: str
 
 describe("«Traduce»: el error de la lección no cuenta como acierto, y se dice cuál es", () => {
   it.each([
-    ["u54", "El gato bebe leche.", "Il gatto beve la latte.", "va «il», no «la»"],
+    ["u54", "El gato bebe la leche.", "Il gatto beve la latte.", "va «il», no «la»"],
     ["u01", "¿Cómo está tu madre?", "Come sta la tua madre?", "se dice «tua»"],
     ["u01", "¿Dónde está mi libro?", "Dov'è il mi libro?", "«il mio…»"],
     ["u42", "¿Quieres un recibo?", "Vuoi un ricevuta?", "va «una», no «un»"],

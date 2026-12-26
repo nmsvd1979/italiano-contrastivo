@@ -217,3 +217,21 @@ describe("la práctica extra (dictado y voz, más práctica) nunca hace falta pa
   });
 });
 
+describe("solo se pide repetir lo que consta (docs/loop/ronda-22-disenador.md, I1)", () => {
+  const skipped = (id: string): UnitProgress => ({ ...doneUnit(id), done: {}, mastery: "ubicacion" });
+  const row = (p: ReturnType<typeof run>, id: string) => p.rows.find((r) => r.id === id);
+  it("tras la prueba de ubicación el día empieza por la lección, sin «otra vez», y con el módulo que toca", () => {
+    const units = [{ ...emptyProgress(moduleProgressId("m01")), completed: true, completedAt: at(dateAt(5)).toISOString() }, ...mods[0].units.map(skipped)];
+    for (const m of [15, 45, 75] as DayMinutes[]) {
+      const p = run(dateAt(5), m, { units, days: [] });
+      expect(p.rows[0].id).toBe("leccion"); expect(row(p, "contar")).toBeUndefined(); expect(row(p, "reescribir")).toBeUndefined(); expect(p.focus?.id).toBe("m02");
+    }
+  });
+  it("sin registro, el sábado se cuenta y se escribe por primera vez; con registro, se repite y se dice qué día fue", () => {
+    const none = run(dateAt(5), 45);
+    expect(row(none, "contar")!.subtitle).toBe("Tres veces, sobre el tema de tu módulo"); expect(row(none, "reescribir")!.label).toBe("Escribir");
+    const days: DayProgress[] = [{ date: dateAt(2), reviewsDone: 3, capsulesDone: [], stepsDone: ["habla-diaria"] }, { date: dateAt(3), reviewsDone: 3, capsulesDone: [], stepsDone: ["mod:m01:salida:escritura"] }, ...studied(dateAt(4))];
+    const some = run(dateAt(5), 45, { days });
+    expect(row(some, "contar")!.subtitle).toContain("el miércoles"); expect(row(some, "reescribir")!.label).toBe("Escribirlo otra vez");
+  });
+});

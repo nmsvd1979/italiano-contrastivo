@@ -1,4 +1,4 @@
-import { conjugate, inflect, isItalian, nounOf } from "./lexicon";
+import { adjOf, conjugate, inflect, isItalian, nounOf, tagsOf } from "./lexicon";
 import { formsOf, type VerbsDoc } from "./verbs";
 
 /**
@@ -63,7 +63,7 @@ export function spanishImperfect(w: string): { es: string; inf: string } | undef
   return es && Object.hasOwn(VERBS, es) && VERBS[es] !== `${m![1]}re` && VERBS[es].slice(0, 4) !== es.slice(0, 4) ? { es, inf: VERBS[es] } : undefined;
 }
 
-const plural = (it: string): string | undefined => { const n = nounOf(it); return n?.n === "s" ? inflect(it, `${n.g === "m" ? "M" : "F"}p`) : n && !n.n ? it : undefined; };
+const plural = (it: string): string | undefined => { const n = nounOf(it); if (!n && adjOf(it)?.n === "s") return inflect(it, tagsOf(it).find((t) => /^[MFA]/.test(t))!.replace(/s$/, "p")); return n?.n === "s" ? inflect(it, `${n.g === "m" ? "M" : "F"}p`) : n && !n.n ? it : undefined; };
 export type Known = { tongue?: (w: string) => "it" | "es" | undefined; italian?: (w: string) => string | undefined };
 /**
  * Una palabra que no es italiana, si es española: cómo se dice y, si hace falta, por qué. `before` y `after` son las palabras de al lado. Nada si no se
@@ -81,11 +81,12 @@ export function fromSpanish(word: string, { tongue, italian }: Known, at: { befo
   if (Object.hasOwn(ORDERS, w) && !/^(?:lui|lei|che|si)$/.test(before) && !/are$|ere$|ire$/.test(ORDERS[w])) return { good: ORDERS[w] };
   const verb = spanishVerb(w, at.verbs);
   if (verb && !dets.test(before)) return { good: verb.good };
-  const direct = italian?.(w);
-  if (direct) return { good: direct };
+  // «Verdes», «grandes»: el diccionario las da con el mismo «verde» del singular, y hace falta «verdi» (docs/loop/ronda-22-profesor.md, I5).
+  const direct = italian?.(w), alone = /s$/.test(w) ? [w.replace(/s$/, ""), w.replace(/es$/, "")].find((one) => one !== w && one.length > 2 && (one === direct || italian?.(one) === direct)) : undefined;
+  if (direct && !(alone && plural(direct))) return { good: direct };
   // «Perros», «llaves», «luces»: el singular español da la palabra, y el diccionario, su plural.
   for (const one of [w.replace(/s$/, ""), w.replace(/ces$/, "z"), w.replace(/es$/, "")]) {
-    const it = one !== w && one.length > 2 ? italian?.(one) : undefined, many = it && plural(it);
+    const it = one !== w && one.length > 2 ? italian?.(one) ?? (one === direct ? direct : undefined) : undefined, many = it && plural(it);
     if (it) return { good: many ?? it, why: many && many !== it ? `Uno es «${it}»; varios, «${many}».` : undefined };
   }
   // «Perri», «caballi»: la palabra española con el plural italiano.

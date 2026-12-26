@@ -66,7 +66,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
               {others.length > 0 && <details className="how"><summary>Otros niveles ({[...new Set(others.map((g) => g.level))].join(", ")})</summary>{others.map(group)}</details>}
             </>;
           })()}
-          <details className="fine"><summary>Qué cuenta como comprobado</summary><p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba final: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p></details>
+          <details className="fine"><summary>Qué cuenta como comprobado</summary><p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba final: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que hace 6 preguntas por módulo, la mitad de escribir. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p></details>
         </section>
       )}
       {words && words.total > 0 && (

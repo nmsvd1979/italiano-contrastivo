@@ -40,7 +40,7 @@ describe("la prueba", () => {
     ["u72", "Ellos están hablando de música.", "Loro sono parlando di musica.", "se dice «stanno»"], ["u72", "Ellos están hablando de música.", "Sono parlando di musica.", "Loro stanno parlando"],
     ["u43", "No tengo hambre.", "Non sono fame.", "avere"], ["u43", "Tienes miedo a la muerte.", "Sei paura della morte.", "avere"], ["u43", "Tengo tos.", "Sono la tosse.", "avere"], ["u43", "Tengo un dolor en el pecho.", "Tengo un dolore nel petto.", "avere"],
     ["u52", "Yo ceno a las siete y cuarto.", "Io pranzo alle sette e un quarto.", "«pranzo» es «el almuerzo»"], ["u52", "la sartén", "la pentola", "«pentola» es «la olla»"], ["u123", "el tribunal", "il municipio", "«municipio» es"],
-    ["u06", "Miren todos hacia el pizarrón.", "Guardate tutti a la lavagna.", "«alla»"], ["u126", "¡Yo quiero pizza!", "Io voglio di la pizza!", "«della»"],
+    ["u06", "Normalmente voy al parque.", "Di solito vado a il parco.", "«al»"], ["u126", "¡Yo quiero pizza!", "Io voglio di la pizza!", "«della»"],
     ["u15", "No entiendo la noticia.", "Non capo la notizia.", "«capisco»"], ["u98", "Deje de leer.", "Smetti di leggere.", "usted"], ["u98", "Piensen en mí.", "Pensate su di me.", "aquí va «a»"],
   ])("%s: no suma, y dice por qué (%s ← %s)", async (u, es, said, why) => {
     const r = await answer(u, es, said);

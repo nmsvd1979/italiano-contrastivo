@@ -34,7 +34,7 @@ export function TransformScreen({ pack, store, seed: fixed }: { pack: ContentPac
       <main className="center">
         <h1>Tanda terminada</h1>
         <p>Transformaste bien {result.correct} de {result.total} a la primera.</p>
-        <MissedList items={round.filter((_, k) => !result.answers[k]).map((t) => ({ it: t.to.it, es: t.to.es }))} />
+        <MissedList title="Para mirar otra vez: así lo tiene la app" items={round.filter((_, k) => !result.answers[k]).map((t) => ({ it: t.to.it, es: t.to.es }))} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setResult(null); setSeed((n) => n + 1); }}>Otra tanda</button>
           <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Práctica extra</a>

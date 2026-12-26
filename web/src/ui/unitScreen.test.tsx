@@ -50,7 +50,7 @@ describe("ficha de la lección", () => {
   it("una unidad bloqueada lo dice y no ofrece botón ni pasos abiertos", () => {
     const v = first();
     render(<UnitScreen view={{ ...v, state: "locked", next: null }} pack={pack} />);
-    expect(screen.getByRole("status").textContent).toMatch(/se abre cuando completes la anterior/);
+    expect(screen.getByRole("status").textContent).toMatch(/se abre cuando completes la Entrada de su módulo y la lección anterior/);
     expect(screen.queryByRole("link", { name: /^Empezar/ })).toBeNull();
     expect(screen.queryByRole("link", { name: /^Descubre/ })).toBeNull();
   });

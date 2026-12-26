@@ -58,7 +58,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const vague = !ok && !!analysis && causes.length > 0 && !foldAnalysis;
   // «Cosa ne pensi?» por «Qual è la tua opinione?»: es otra frase y puede valer; la app no sabe que sea un error (docs/loop/ronda-19.md).
   /** Todo lo que se dice es que la app no sabe si vale: no se titula «No es así» (docs/loop/ronda-21-principiante.md, I2). */
-  const unknown = !ok && causes.length > 0 && causes.every((c) => /La app no sabe si lo tuyo también vale\.$|^La respuesta de la app lleva/.test(c));
+  const unknown = !ok && !exact /* en un ejercicio de elegir, la opción falsa es falsa (docs/loop/ronda-22-profesor.md, I1) */ && causes.length > 0 && causes.every((c) => /La app no sabe si lo tuyo también vale\.$|^La respuesta de la app lleva/.test(c));
   const long = (t: unknown) => (typeof t === "string" ? t.trim().split(/\s+/).length : 0);
   const otherVersion = !ok && !mine && !partial && !title && (soft || (unknown && Math.abs(long(said) - long(target)) <= 2));   // ni acierto ni error seguro: signo y color neutros (docs/loop/ronda-21-disenador.md, menor 5)
   const otherSentence = unknown || (causes.length === 1 && /^Tu respuesta no se parece/.test(causes[0]));
@@ -106,8 +106,8 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
         )}
         {soft && <p className="why">{taught ? "La forma de la lección la usaste bien. Cambia otra parte: puede ser otra forma de decirlo o un error que la app no reconoce." : "La app no sabe si tu versión es correcta: no es la guardada y no reconoce ningún error. Compárala."}</p>}
         {!ok && why && !causes.length && !soft && <p className="why">{why}</p>}
+        {extra /* antes que la IA: su aviso empujaba «Mi versión también es correcta» fuera de la vista (docs/loop/ronda-22-principiante.md, menor 2) */}
         {analysis && !foldAnalysis && analysis}
-        {extra}
         {!ok && !noRule && rule && !causes.length && !soft && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><p>{rule}</p></section>}
         {askAi && !folded && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
         {folded && (

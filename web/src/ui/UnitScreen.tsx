@@ -24,7 +24,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
       <p><small>{unit.level} · Lección {view.index + 1}</small></p>
       <h1 lang="it">{keepEndings(unit.title)}</h1>
       <p>{keepEndings(unit.goal_es)}</p>
-      {view.state === "locked" && <p role="status">Esta lección se abre cuando completes la anterior.</p>}
+      {view.state === "locked" && <p role="status">Esta lección se abre cuando completes la Entrada de su módulo y la lección anterior, si la hay.</p>}
       <UnitStrip view={view} />
       {cards.length > 0 && (
         <section aria-label="Contraste">
@@ -58,7 +58,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
       {!!progress.done.practica && (
         <p><small>Práctica extra, opcional: {EXTRA_STEPS.map((s, i) => <span key={s}>{i > 0 && " · "}<a href={`#/unidad/${unit.id}/${s}`}>{STEP_LABEL[s]}</a></span>)}</small></p>
       )}
-      {progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
+      {progress.mastery === "ubicacion" ? <p><small>Saltada con la prueba de ubicación. Puedes hacerla igual.</small></p> : progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
       {next && (
         <div className="actions-bottom above-tabs">
           <a className="button primary block" href={`#/unidad/${unit.id}/${next}`}>Empezar · {STEP_LABEL[next]} · {formatDuration(stepSeconds(unit, next, pack, samples))}</a>

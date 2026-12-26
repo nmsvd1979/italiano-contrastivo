@@ -201,12 +201,14 @@ function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
 }
 /** De quién habla un verbo, por su final. Solo reparte las frases de la prueba: no juzga nada. */
 const personish = (w: string): string => (/(?:no|bbero)$/.test(w) ? "loro" : /mo$/.test(w) ? "noi" : /(?:[aei]te|este)$/.test(w) ? "voi" : /(?:i|sti)$/.test(w) && !/rei$/.test(w) ? "tu" : /(?:[aeèà]|bbe)$/.test(w) ? "lui" : "io");
+/** La familia de una forma («ho dormito», «è arrivato», «dormivo», «il mio»): el segundo intento de «trama y fondo» pedía el imperfecto en siete de ocho (docs/loop/ronda-22-profesor.md, I4). */
+const family = (form: string): string => (/^gli(?: h|$)/.test(form) ? "gli" : /^(?:lo|la|li)$|^l'? ?h/.test(form) ? "lo" : /^(?:(?:mi|ti|si|ci|vi|gli|le|lo|la|ne|l')\s*)?(?:ho|hai|ha|abbiamo|avete|hanno)(?: |$)/.test(form) ? "avere" : /^(?:(?:mi|ti|si|ci|vi|gli|le)\s)?(?:sono|sei|è|siamo|siete)(?: |$)/.test(form) ? "essere" : /^(?:il|lo|la|i|gli|le|l') ?\p{L}/u.test(form) ? "art" : /(?:v[oia]|vamo|vate|vano)$|^er[oia]$/.test(form) ? "impf" : "otra");
 /**
  * Las `n` frases más variadas, respetando el orden dado cuando empatan: la segunda versión de la prueba eran ocho «voglio» o ocho «bisogno», y no medía la
  * lección (docs/loop/ronda-18-profesor.md, I3). Cuenta la forma preguntada, luego la persona y la raíz. De `old` (ya vistas) entra la mitad como mucho, si alcanza.
  */
 export function varied(ids: string[], formOf: (id: string) => string, n: number, old: ReadonlySet<string> = new Set()): string[] {
-  const out: string[] = [], seen = new Map<string, number>(), left = [...new Set(ids)], keys = (id: string) => { const f = formOf(id).toLowerCase(), w = f.split(" ").at(-1)!; return [["f:" + f, 4], ["p:" + personish(w), 1], ["r:" + f.slice(0, 2), 1]] as const; };
+  const out: string[] = [], seen = new Map<string, number>(), left = [...new Set(ids)], keys = (id: string) => { const f = formOf(id).toLowerCase(), w = f.split(" ").at(-1)!; return [["f:" + f, 4], ["p:" + personish(w), 1], ["r:" + f.slice(0, 2), 1], ["k:" + family(f), 2]] as const; };
   const fresh = left.filter((id) => !old.has(id)).length, maxOld = Math.max(Math.floor(n / 2), n - fresh);
   while (out.length < n && left.length) {
     const usedOld = out.filter((id) => old.has(id)).length, can = usedOld >= maxOld ? left.filter((id) => !old.has(id)) : left;
