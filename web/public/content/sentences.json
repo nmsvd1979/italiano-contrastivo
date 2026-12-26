@@ -19827,14 +19827,13 @@
     "audio": "4b7bd7232d12",
     "author": "al_ex_an_der",
     "cefr_estimate": "A1",
-    "es": "Tengo ojos azules.",
-    "es_author": "BraveSentry",
-    "es_source_id": "2397006",
+    "es": "Tengo los ojos azules.",
+    "es_author": "IA (Claude)",
     "id": "s_2396988",
     "it": "Ho gli occhi azzurri.",
     "license": "CC BY 2.0 FR",
     "source_id": "2396988",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "6815debc8550",

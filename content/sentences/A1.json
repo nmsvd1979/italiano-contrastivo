@@ -31122,13 +31122,13 @@
     "error_codes": [
       "ERR_ARTICLE_ALLOMORPH"
     ],
-    "es": "Tengo ojos azules.",
-    "es_author": "BraveSentry",
-    "es_source_id": "2397006",
+    "es": "Tengo los ojos azules.",
+    "es_author": "IA (Claude)",
     "id": "s_2396988",
     "it": "Ho gli occhi azzurri.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -31137,7 +31137,7 @@
     "tag_rules": {
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Sirio60",
