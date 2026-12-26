@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (98) — Loop: ronda 21 corregida, ronda 22 en medición (rondas 18 a 21 sin publicar)
+**Hecho:** ronda 21 (2 graves, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-21.md`. La revisión del texto propio muestra cada error resaltado dentro de su frase (`reviewSpots` en `web/src/state/ownNotes.ts`).
+**Contenido:** 62 frases en u79, u83, u85, u88, u97 y u109 (19 de Tatoeba, 43 de la IA marcadas): su tabla enseñaba formas que ningún ejercicio pedía. Las formas están en `pipeline/exercises/promised.py`. A1 pierde «Vedrete che ho ragione» (u18 y u04): usa el futuro, que A1 no enseña.
+**Decisiones:** unos 25 pares de sinónimos valen siempre («solo» y «soltanto», «papà» y «padre»); la lista está en `docs/dudas-italiano.md`. Cuando la app no sabe si una respuesta parecida vale, no la marca con el signo ni el color del error.
+**Comprobado:** web 3.998, raíz 29, Python 1.970, 150.000 frases reales sin avisos injustos nuevos, compilación 16,80 MB (tope 17), pantallas cambiadas a 375 px en claro y oscuro.
+**Pendiente:** ronda 22 y siguientes hasta dos limpias; decidir si la lección 33 se parte en dos; permiso para publicar las rondas 18 a 21; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-26 (97) — Loop: ronda 20 corregida, ronda 21 en medición (rondas 18 a 20 sin publicar)
 **Hecho:** ronda 20 (4 graves, 11 importantes), todos corregidos. Detalle en `docs/loop/ronda-20.md`. Tres barridos: 12.716 pistas del primer intento, todas las ayudas de palabras contra la traducción de su frase (24 corregidas) y las tablas que enseñan dos formas para lo mismo.
 **Contenido:** 87 frases nuevas en 13 lecciones (82 de Tatoeba, 5 de la IA marcadas) para que la primera práctica no repita una sola forma. `course.py` pone un tope: ninguna forma llena la primera sesión si hay frases de las otras.

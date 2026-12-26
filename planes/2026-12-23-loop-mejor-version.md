@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-26 01:56
+Última actualización: 2026-12-26 03:31
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -61,8 +61,9 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 18 | Ronda 18: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 17 | sí | igual que la ronda 1 | hecha | Partida: 57eea294. Medida: 3 graves y 11 importantes, corregidos, ver docs/loop/ronda-18.md. Comprobado: web 3.878, raíz 29, Python 1.962, compilación 16,51 MB, 150.000 frases italianas reales sin avisos falsos nuevos. Sin comprobar: iPhone y audio |
 | 19 | Ronda 19: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 18 | sí | igual que la ronda 1 | hecha | Partida: bb7dbc8b. Medida: 2 graves y 9 importantes, corregidos, y dos barridos de toda la corrección (2.945 respuestas y 3.151 explicaciones), ver docs/loop/ronda-19.md. Comprobado: web 3.947, raíz 29, Python 1.962, 150.000 frases reales sin avisos injustos nuevos salvo uno en una frase en español, compilación 16,56 MB (tope 17). Sin comprobar: iPhone y audio |
 | 20 | Ronda 20: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 19 | sí | igual que la ronda 1 | hecha | Partida: f94e72a6. Medida: 4 graves y 11 importantes, corregidos, y tres barridos (pistas, ayudas y tablas), ver docs/loop/ronda-20.md. Comprobado: web 3.979, raíz 29, Python 1.962, 150.000 frases reales sin avisos injustos nuevos, compilación 16,69 MB. Sin comprobar: iPhone y audio |
-| 21 | Ronda 21: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 20 | sí | igual que la ronda 1 | en curso | |
-| 22 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 21 | no | igual que la ronda 1 | pendiente | |
+| 21 | Ronda 21: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 20 | sí | igual que la ronda 1 | hecha | 2 graves, 8 importantes; no limpia. Todo corregido. Detalle y comprobaciones en `docs/loop/ronda-21.md` |
+| 22 | Ronda 22: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 21 | sí | igual que la ronda 1 | en curso | |
+| 23 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 22 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -92,3 +93,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-25 22:16 · Ronda 18 medida (3 graves, 11 importantes; no limpia) y corregida. Empieza la ronda 19. Rondas limpias seguidas: 0. Lo de esta ronda no está publicado.
 - 2026-12-26 00:09 · Ronda 19 medida (2 graves, 9 importantes; no limpia) y corregida, con dos barridos de toda la corrección. Empieza la ronda 20. Rondas limpias seguidas: 0. Las rondas 18 y 19 no están publicadas.
 - 2026-12-26 01:56 · Ronda 20 medida (4 graves, 11 importantes; no limpia) y corregida. Entran 87 frases para que la primera práctica no repita una sola forma. Empieza la ronda 21. Rondas limpias seguidas: 0. Las rondas 18, 19 y 20 no están publicadas.
+- 2026-12-26 03:31 · Ronda 21 medida (2 graves, 8 importantes; no limpia) y corregida. Entran 62 frases en seis lecciones que enseñaban en su tabla formas que nadie preguntaba. Empieza la ronda 22. Rondas limpias seguidas: 0. Las rondas 18 a 21 no están publicadas; se preguntó al usuario y aún no responde.

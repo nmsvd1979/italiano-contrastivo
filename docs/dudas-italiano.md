@@ -234,3 +234,11 @@ Escrito y juzgado por una IA, sin hablante nativo.
 - **«Già ho finito» y «Già hai mangiato?»** se oyen en el sur o con énfasis. La app da como orden normal «ho già finito».
 - **«Non ancora ho mangiato»** parece un uso regional del centro-sur; la app lo corrige.
 - **«Sai questa canzone?»** (saberla de memoria) es correcto: por eso los ejercicios de «sapere/conoscere» usan personas.
+- **«Sotto alla coperta», «sotto al tavolo»** se aceptan junto a «sotto la coperta», que es lo que se enseña.
+- **«Alla fine del corridoio»** se acepta por «in fondo al corridoio».
+- **«Mio papà» y «il mio papà», «mia mamma» y «la mia mamma»** se aceptan las cuatro. La norma escolar prefiere el artículo con papà y mamma.
+- **«Pure» por «anche», «assieme» por «insieme», «aeroplano» por «aereo», «ammalato» por «malato»** se aceptan como iguales. No se explica la diferencia de uso.
+- **«Terminare» por «finire» y «rapidamente» o «veloce» por «velocemente»** se aceptan; «correre veloce» es corriente, «parlare veloce» es más coloquial.
+- **«È suonato il telefono»** se acepta junto a «ha suonato il telefono», que es lo que enseña la tabla de auxiliares. Treccani da «avere» para el sonido y «essere» cuando se anuncia algo; no menciona el teléfono.
+- **«Prendo mezzo chilo» sin «ne»** podría oírse en una tienda. Los ejercicios de «ne» usan solo números y «molte», donde la falta sí es un error.
+- **Pasado o imperfecto:** «Di solito sono andato a scuola a piedi» y «Non sono uscito perché sono stato stanco» se dan como inadecuadas. El juicio es de dos IA; no se encontró una fuente que trate frases así.
