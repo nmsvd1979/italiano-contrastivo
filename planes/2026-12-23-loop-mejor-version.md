@@ -1,8 +1,8 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-26 07:25
+Última actualización: 2026-12-26 08:22
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
-Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
+Terminado cuando: una pasada única por todas las lecciones de A1 y A2 queda corregida y el cierre (batería completa una vez y revisión de pantallas con un solo navegador) no encuentra nada grave; lo importante que aparezca en el cierre se corrige; los menores van a `docs/loop/menores-pendientes.md`; las tres suites, los tipos y la compilación pasan; CONTINUIDAD.md lo registra. (Regla del usuario desde el 2026-12-26; la anterior era: dos rondas seguidas sin graves ni importantes.)
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
 
 ## Lo que dijo el usuario (2026-12-23)
@@ -64,8 +64,8 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 21 | Ronda 21: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 20 | sí | igual que la ronda 1 | hecha | 2 graves, 8 importantes; no limpia. Todo corregido. Detalle y comprobaciones en `docs/loop/ronda-21.md` |
 | 22 | Ronda 22: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 21 | sí | igual que la ronda 1 | hecha | 0 graves, 8 importantes; no limpia. Todo corregido. Detalle y comprobaciones en `docs/loop/ronda-22.md` |
 | 23 | Ronda 23: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 22 | sí | igual que la ronda 1 | hecha | 1 grave, 9 importantes; no limpia. Todo corregido. Detalle y comprobaciones en `docs/loop/ronda-23.md` |
-| 24 | Ronda 24: medir con lecciones y pantallas sorteadas nuevas y corregir lo que salga | web/src/, content/ | 23 | sí | igual que la ronda 1 | pendiente | Sorteo y encargos listos; detenida al empezar (2026-12-26) por el consumo de memoria. Falta decidir el método |
-| 25 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 24 | no | igual que la ronda 1 | pendiente | |
+| 24 | Pasada única: errores típicos y variantes válidas de todas las lecciones, probadas en los ejercicios reales sin navegador, y lectura del contenido | web/src/, content/ | 23 | escribir respuestas: sí; pruebas: no | los rechazos injustos y los errores aceptados o sin explicar, medidos antes y después con las mismas respuestas | en curso | Partida: 7dedc142 |
+| 25 | Cierre: batería completa una vez y revisión de pantallas con un solo navegador | docs/loop/ | 24 | no | tres suites, tipos, compilación y ninguna falla grave en pantalla | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -98,3 +98,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-26 03:31 · Ronda 21 medida (2 graves, 8 importantes; no limpia) y corregida. Entran 62 frases en seis lecciones que enseñaban en su tabla formas que nadie preguntaba. Empieza la ronda 22. Rondas limpias seguidas: 0. Las rondas 18 a 21 no están publicadas; se preguntó al usuario y aún no responde.
 - 2026-12-26 04:58 · Ronda 22 medida (0 graves, 8 importantes; no limpia) y corregida. Tres IA leyeron las 2.000 preguntas de prueba: 140 consignas más claras, 19 frases fuera y 27 nuevas. Empieza la ronda 23. Rondas limpias seguidas: 0. Las rondas 18 a 22 no están publicadas; el usuario aún no responde.
 - 2026-12-26 07:25 · Ronda 23 medida (1 grave, 9 importantes; no limpia) y corregida. La app deja de responder «no sé si lo tuyo vale» en la mayoría de los huecos mal contestados y cuando falta una palabra. Las lecciones 84 y 95 ahora piden escribir. El usuario avisa de que el loop consume mucha memoria y es poco eficiente: se detiene la ronda 24 y se le propone otro método. Rondas limpias seguidas: 0. Las rondas 18 a 23 no están publicadas; el usuario aún no responde.
+- 2026-12-26 08:22 · El usuario autoriza publicar las rondas 18 a 23 y cambiar el método: se publica 7dedc142, comprobado en vivo y las rondas sorteadas se reemplazan por una pasada única por todas las lecciones y un cierre. En su Mac corre un solo trabajo pesado a la vez.

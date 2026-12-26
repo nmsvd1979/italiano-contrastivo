@@ -16,6 +16,12 @@ El usuario señaló que cada ronda encontraba cosas que se podían haber visto a
 - **El diseñador** ve doce pantallas: seis de las fijas (para comparar) y seis sorteadas.
 - La ronda 8 es la nueva base: es más exigente, así que sus cifras no se comparan con las de las rondas 0 a 7. La gravedad y la condición de cierre no cambian.
 
+## Cambio del 2026-12-26, y por qué
+Las rondas sorteadas miraban 8 lecciones de 127 cada vez y siempre encontraban algo (de 8 a 11 importantes entre las rondas 15 y 23), así que la condición de «dos rondas limpias» podía no cumplirse nunca. Además, tres navegadores a la vez llenaban la memoria del Mac. Con permiso del usuario:
+- Se hace **una pasada única** por todas las lecciones, sin navegador, y se corrige todo junto.
+- El **cierre** es la batería completa una vez y una revisión de pantallas con un solo navegador. Termina si no hay nada grave.
+- La gravedad de un hallazgo se mide igual que antes. Lo que se pierde: las pantallas se miran una vez y no en cada ronda.
+
 ## Recorrido fijo (rondas 0 a 7)
 - **Principiante:** desde cero, «Hoy» → módulo 1 de A1 completo hasta donde llegue en 150 acciones: Entrada, la primera lección entera (todos sus pasos) y el inicio de la segunda.
 - **Profesor:** las mismas cinco lecciones siempre: primera lección del módulo 1, una del módulo 5 (rutina), la del passato prossimo del módulo 11, y dos de A2 (la primera de a2m01 y una de a2m06). Mira explicación, orden, ejercicios y el italiano.
@@ -62,7 +68,7 @@ El usuario señaló que cada ronda encontraba cosas que se podían haber visto a
 - **Importante:** no impide, pero baja con claridad el aprendizaje o las ganas de seguir.
 - **Menor:** detalle.
 
-El loop termina cuando dos rondas seguidas no dejan graves ni importantes.
+Desde el 2026-12-26 el loop termina con la pasada única corregida y un cierre sin graves (ver «Cambio del 2026-12-26»). Antes: dos rondas seguidas sin graves ni importantes.
 
 ## Valores por ronda
 Ver `docs/loop/ronda-NN.md`. La tabla resumen va al final de cada ronda.
