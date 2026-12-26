@@ -104,6 +104,9 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
     // «El olio» → «l'olio» de una vez: antes proponía «il» y solo en la segunda pasada llegaba a «l'» (docs/loop/ronda-16-profesor.md, menor 16).
     const thing = w === "el" ? /^\s+(\p{Ll}+)/u.exec(text.slice(m.index + m[0].length)) : null, thingN = thing && nounOf(thing[1]), right = thingN?.n === "s" ? determiner(DETS.get("il")!, thingN.g, "s", thing![1]) : undefined;
     if (right && right !== "il") { const bad = m[0] + thing![0]; out.push({ start: m.index, bad, good: keepCase(bad, /'$/.test(right) ? right + thing![1] : `${right} ${thing![1]}`), why: `«${m[0]}» es español. Delante de «${thing![1]}» va «${right}».` }); continue; }
+    // «Desayuno pane e burro»: aquí es el verbo. «Se dice «colazione»» llevaba a «Colazione pane e burro», que no es una frase (docs/loop/ronda-20-profesor.md, I4).
+    const eats = w === "desayuno" && /(?:^|[.!?,]\s*|(?<!\p{L})(?:io|e|ma|non|sempre|poi|di solito)\s+)$/iu.test(text.slice(0, m.index)) ? /^\s+(\p{L}+)/u.exec(text.slice(m.index + m[0].length))?.[1].toLowerCase() : undefined;
+    if (eats && !/^(?:è|era|sono)$/.test(eats)) { const food = !/^(?:con|a|al|alle|alla|all|in|nel|sempre|presto|tardi|e|da|ogni)$/.test(eats); out.push({ start: m.index, bad: m[0], good: keepCase(m[0], `faccio colazione${food ? " con" : ""}`), why: "«Desayunar» no tiene verbo propio en italiano: se dice «fare colazione»." }); continue; }
     const sure = good.includes(",") ? whichOf(w, good.split(", "), before, text.slice(m.index + m[0].length)) : undefined;
     if (sure) { out.push({ start: m.index, bad: m[0], good: keepCase(m[0], sure.good), why: `«${m[0]}» es español. ${sure.why}` }); continue; }
     out.push({ start: m.index, bad: m[0], good: keepCase(m[0], good.split(",")[0]), why: `«${m[0]}» es español${good.includes(",") ? `: según el caso, ${good.split(", ").map((x) => `«${x}»`).join(" o ")}` : ""}.` });

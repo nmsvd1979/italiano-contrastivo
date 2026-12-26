@@ -74,6 +74,21 @@ export function lessonTraps(a: readonly string[], b: readonly string[], all: rea
       const part = AUX.test(next) && tagsOf(after).some((t) => t[0] === "P") && !adjOf(after)?.kind ? ` ${after}` : "";
       say("sempre", part ? `Orden de las palabras: «${w}» va entre los dos verbos: «${next} ${w}${part}».` : `Orden de las palabras: «${w}» va detrás del verbo: «${next} ${w}».`, i, i, [w]);
     }
+    // «Non sei un bambino più», «ho finito il lavoro già», «non ancora ho mangiato», «mai sei stato»: están las palabras, en otro lugar. Es lo que
+    // enseña la lección, y la app decía que no reconocía ningún error (docs/loop/ronda-20-profesor.md, I2).
+    if (/^(?:più|già|ancora|appena|mai)$/.test(w) && !(w === "appena" && /acab/.test(es)) && !out.some((x) => x.from === i) && a.indexOf(w) === a.lastIndexOf(w) && b.indexOf(w) === b.lastIndexOf(w) && a.includes("non") === b.includes("non")) {
+      const k = b.indexOf(w), verb = b[k - 1] ?? "", part = b[k + 1] ?? "", from = b[k - 2] === "non" ? k - 2 : /^(?:mi|ti|si|ci|vi|l'|lo|la)$/.test(b[k - 2] ?? "") ? (b[k - 3] === "non" ? k - 3 : k - 2) : k - 1;
+      const inside = AUX.test(verb) && !!part && (/^stat[oaie]$/.test(part) || tagsOf(part).some((t) => t[0] === "P")) && a.includes(part);
+      // «Ancora non ho mangiato», «hai cenato già?» y «non voglio giocare più» también se dicen.
+      const alsoFine = (w === "ancora" && a[i + 1] === "non") || (inside && a[i - 1] === part) || isInfinitive(a[i - 1] ?? "");
+      if (k > 0 && !alsoFine && a.includes(verb) && a[i - 1] !== verb && a[i - 1] !== "già") {
+        if (w === "più" && b.includes("non") && isVerb(verb) && !inside && !adjOf(a[i + 1] ?? "") && /(?<!\p{L})(?:ya no|no(?!\p{L}).* más)(?!\p{L})/u.test(es)) say("adverb-order", `Orden de las palabras: «più» va justo detrás del verbo: «${join(...b.slice(from, k + 1))}».`, i, i, [w]);
+        else if (inside) say("adverb-order", `Orden de las palabras: lo normal es poner «${w}» entre los dos verbos: «${join(...b.slice(from, k + 2))}».`, i, i, [w]);
+      }
+    }
+    // «Todavía no» con «già», y «ed» o «ad» delante de consonante.
+    if (w === "già" && a.includes("non") && b.includes("ancora") && b.includes("non") && !anyHas("già") && /(?:todavía|aún) no(?!\p{L})|(?<!\p{L})no .*(?:todavía|aún)/u.test(es)) say("adverb-order", "Significado: «todavía no» es «non… ancora». «Già» es «ya».", i, i, ["ancora"]);
+    if (/^[ea]d$/.test(w) && next && !/^[aeiouhàèéìòù]/.test(next) && has(w[0], next)) say("ed", `Ortografía: «${w}» solo se usa delante de vocal («${w === "ed" ? "ed ecco" : "ad Anna"}»). Aquí va «${w[0]}»: «${w[0]} ${next}».`, i, i, [w[0]]);
     // «Appena ho fatto», «mi appena sono alzato»: «acabo de» va entre los dos verbos. Al comienzo quiere decir «en cuanto».
     if (w === "appena" && /acab/.test(es)) { const k = b.indexOf("appena"), aux = b[k - 1] ?? "", part = b[k + 1] ?? ""; if (k > 0 && AUX.test(aux) && a[i - 1] !== aux && a.includes(aux)) say("sempre", `Orden de las palabras: «appena» va entre los dos verbos: «${b.slice(Math.max(0, k - (/^(?:mi|ti|si|ci|vi)$/.test(b[k - 2] ?? "") ? 2 : 1)), k + 1).join(" ")} ${part}». Al comienzo quiere decir «en cuanto».`, i, i, ["appena"]); }
     // «Ancora ho pranzato» por «todavía no»

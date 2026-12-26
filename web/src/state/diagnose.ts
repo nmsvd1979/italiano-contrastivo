@@ -100,6 +100,10 @@ const auxOf = (participle: string, doc: VerbsDoc): string | undefined => {
   return hits.size === 1 ? [...hits][0] : undefined;
 };
 
+const undouble = (w: string): string => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
+/** Participios irregulares de verbos que no están en la tabla. La terminación sola no basta: «cravatta», «gatto» y «piatto» no son verbos (docs/loop/ronda-20.md, G1). */
+const IRREGULAR = /^(?:a(?:mm|cc)ess|(?:per|pro|com|s|ri|tras|di)mess|(?:s|ri)?copert|apert|offert|soffert|mort|(?:con)?vint|dipint|(?:di|co)strutt|(?:cor|di)?rett|elett|lett|(?:de|i)?scritt|fatt|soddisfatt|dett|cott|rott|interrott|(?:pro|tra)dott|nat|(?:di|de|esclu|inclu|conclu|deci|ucci|divi|delu|offe|dife|spe|acce|sorpre|appre|compre|pre|sce|re|chiu|confu|diffu)s|(?:ri|s)?mos|pers|cors|pars|(?:na|ri)scost|rimast|(?:pro|com|dis|op|sup|ris|es)post|(?:rag)?giunt|piant|spent|scelt|tolt|(?:rac)?colt|risolt|rivolt|corrett|strett|pres|vist|chiest|successo?|discuss|mess|scoss|moss|viss|asciutt|cint|tint|spint|fint)[oaie]$/;
+
 /** Terminación española en el participio («dormido» por «dormito») o participio regular inventado («chieduto»). No dice la respuesta: sirve de pista. */
 export function participleNote(w: string, r: string, verbs?: VerbsDoc): string | undefined {
   const m = r.match(/^(.+)(at|it|ut)([oaie])$/), d = m && w.match(/^(.+)(ad|id|ud)([oaie])$/);
@@ -108,8 +112,9 @@ export function participleNote(w: string, r: string, verbs?: VerbsDoc): string |
   const v = /[oaie]$/.test(r) ? verbs?.verbs.find((x) => x.participio && x.participio.slice(0, -1) === r.slice(0, -1) && x.participio.length === r.length) : undefined;
   if (/ut[oaie]$/.test(r) && /(?:id|it)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3).replace(/i$/, ""))
     return v?.inf.endsWith("ire") || /venut/.test(r) ? `Participio: «${v?.inf ?? "venire"}» no sigue la regla de los verbos en «-ire», tiene una forma propia que hay que aprender.` : "Participio: muchos verbos en «-ere», como este, lo forman con «-uto», no con «-ido» ni «-ito».";
+  if (undouble(w) === undouble(r)) return undefined;   // «sodisfato»: solo falta una consonante
   if (/(?:at|it|ut|ad|id|ud)[oaie]$/.test(w) && !/(?:at|it|ut)[oaie]$/.test(r) && w.slice(0, 3) === (v?.inf ?? r).slice(0, 3)) {
-    if (v || /(?:ert|[aeiou]s|ss|tt|[lr]t|[aeiou]nt|st)[oaie]$/.test(r) && !/(?:mento|[ae]nt[ei])$/.test(r)) return v ? `Participio: «${v.inf}» no sigue la regla, tiene una forma propia que hay que aprender.` : "Participio: este verbo no sigue la regla, tiene una forma propia que hay que aprender.";
+    if (v || IRREGULAR.test(r)) return v ? `Participio: «${v.inf}» no sigue la regla, tiene una forma propia que hay que aprender.` : "Participio: este verbo no sigue la regla, tiene una forma propia que hay que aprender.";
   }
   return undefined;
 }
@@ -213,7 +218,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (POSSESSIVE.test(w) && POSSESSIVE.test(r) && w.slice(0, 2) === r.slice(0, 2) && next && at.sameNext !== false && !POSSESSIVE.test(next)) return `Concordancia: «${r}» concuerda con «${next}»: «${r} ${next}», no «${w}».`;
   if (/^tutt[oaie]$/.test(w) && /^tutt[oaie]$/.test(r) && next && DEFINITE.has(next)) return `Concordancia: «${r} ${next}…», no «${w}». «Tutto» cambia con la palabra a la que acompaña.`;
   const MUCH = /^(?:molt|tropp|tant|poc|poch)[oaie]$/;
-  if (MUCH.test(w) && MUCH.test(r) && w.slice(0, 3) === r.slice(0, 3) && next && at.sameNext !== false) return r.endsWith("o") && ((prev && (ESSERE.has(prev) || ADVERB.has(prev) || PERSON_WORD.test(prev))) || ADVERB.has(next) || INVARIABLE.has(next) || (!!adjOf(next)?.kind && !nounOf(next)) || (!!prev && !!nounOf(prev) && !!adjOf(next)))
+  if (MUCH.test(w) && !/^poc[ei]$/.test(w) && MUCH.test(r) && w.slice(0, 3) === r.slice(0, 3) && next && at.sameNext !== false) return r.endsWith("o") && ((prev && (ESSERE.has(prev) || ADVERB.has(prev) || PERSON_WORD.test(prev))) || ADVERB.has(next) || INVARIABLE.has(next) || (!!adjOf(next)?.kind && !nounOf(next)) || (!!prev && !!nounOf(prev) && !!adjOf(next)))
     ? `Concordancia: «${r}» no cambia delante de un adjetivo o de un adverbio («${r} ${next}»). Solo cambia delante de un sustantivo.` : `Concordancia: delante de un sustantivo «${r}» cambia con él: «${r} ${next}», no «${w}».`;
   if (w === "si" && r === "vi") return "Pronombre: «si» es de ellos (loro) o de usted; con «voi» va «vi».";
   if (w === "no" && r === "non") return isVerb(next) || idx?.has(next ?? "") || /^(?:mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/.test(next ?? "") || /[aei]re$/.test(next ?? "") ? "Negación: delante del verbo va «non», no «no». «No» solo se usa suelto, para responder." : "Negación: para negar algo dentro de la frase va «non». «No» solo se usa suelto, para responder.";
@@ -292,6 +297,9 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   // «Questo medicamento» por «questa medicina»: cambió la palabra, y con la tuya la terminación está bien (docs/loop/ronda-12-profesor.md, I6).
   if (/^(?:quest|quell|nostr|vostr|mi|tu|su)[oaie]$/.test(w) && base(w) === base(r) && at.sameNext === false && !at.kinNext) return `La respuesta de la app lleva «${r}» porque usa otra palabra.`;
   // «Parighi», «fachile», «ghiardino»: la «h» cambia el sonido. Decía «Terminación» y dejaba darla por buena (docs/loop/ronda-15-profesor.md, I2).
+  // «Il mio borso»: lo que falla es el género, que la tarjeta advierte; no es una errata (docs/loop/ronda-20-principiante.md, menor 3).
+  const kind = nounOf(r);
+  if (kind?.n === "s" && r.length > 3 && w.slice(0, -1) === r.slice(0, -1) && ((w.endsWith("o") && r.endsWith("a") && kind.g === "f") || (w.endsWith("a") && r.endsWith("o") && kind.g === "m")) && !isItalian(w)) return `Género: en italiano es ${kind.g === "f" ? "femenino" : "masculino"} y termina en «-${r.at(-1)}»: «${r}», no «${w}».`;
   const h = hNote(w, r);
   if (h) return `Ortografía: ${h}`;
   const stem = r.length - 1;
@@ -510,6 +518,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
     // Muy distinta: solo se dice lo que se sabe seguro (el trato del comienzo o una palabra española).
     const sure = [registerNote(a[0], b[0], right), ...a.filter((w) => ctx.tongue?.(w) === "es").slice(0, 1).map((w) => `Palabra del español: «${w}» no es italiano.`)].filter((x): x is string => !!x);
     out.push(...sure.map((text) => ({ text })));
+    if (ctx.heard) return out.length ? out : [{ text: "No se parece a lo que se oye. Compara las dos frases y vuelve a escuchar." }];
     return out.length ? out : [{ text: "Tu respuesta no se parece a la que tiene la app, así que no puede decirte si también vale. Compárala con la suya." }];
   }
   const question = /\?/.test(right), idx = ctx.verbs && verbIndex(ctx.verbs);

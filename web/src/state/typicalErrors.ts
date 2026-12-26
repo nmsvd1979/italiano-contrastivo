@@ -27,7 +27,7 @@ export type Typical = { kind: string; text: string; of: string[]; want: string[]
 
 /** Clase de error → lecciones que enseñan justo eso: ahí no suma como acierto. */
 const TAUGHT: Record<string, RegExp> = {
-  sempre: /AVVERBI/, anche: /CONNETTIVI|PRONOME_TONICO/, "più-meglio": /COMPARATIV/, "quello-che": /RELATIVO/, stuck: /CLITICO_POSIZIONE|CLITIC/, "in-fondo": /SPAZIO_PREP/, hour: /DATE_ORARI|ORA_ES/, "non-bisogna": /BISOGNA/, andarsene: /CLITIC_CI|SE_SI|COLLOCATION/,
+  sempre: /AVVERBI/, "adverb-order": /AVVERBI/, anche: /CONNETTIVI|PRONOME_TONICO/, "più-meglio": /COMPARATIV/, "quello-che": /RELATIVO/, stuck: /CLITICO_POSIZIONE|CLITIC/, "in-fondo": /SPAZIO_PREP/, hour: /DATE_ORARI|ORA_ES/, "non-bisogna": /BISOGNA/, andarsene: /CLITIC_CI|SE_SI|COLLOCATION/,
   "neg-imp": /IMPERATIVO_NEG/, "hay-que": /BISOGNA/, "tener-que": /MODAL|DOVERE/, "di-sobra": /BISOGNA|MODAL|DOVERE/, "agr-essere": /PARTICIPLE_AGREEMENT$|REFLEXIVE_AUX|AUX_ESSERE/,
   "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/, siate: /IMPERATIVO/, di: /IMPERATIVO_FORMA/, "modal-inf": /MODAL|DOVERE/, "quant-gen": /VOC_QUANTITA/, "lei-clitic": /IMPERATIVO_LEI/, "extra-refl": /AUX_ESSERE|PARTICIPLE_AGREEMENT/, dolore: /VOC_SALUTE|VOC_CORPO/, "l-influenza": /VOC_SALUTE/, "imperf-io": /IMPERFETTO/, "non-ancora": /AVVERBI/, doccia: /IGIENE|COLLOCATION/, ordinal: /VOC_TEMPO$|DATE_ORARI|VOC_NUMERI/, arrivo: /VOC/, "hay-avere": /CE_AGREEMENT|CE_IMPERFETTO/, piace: /PIACERE/,
   doble: /PIACERE|TONICO/, "in-dove": /VOC_INTERROG|RELATIVO/, "volare": /MODAL/, tense: /PP_VS_IMPERFETTO|DOVERE_PASSATO/, tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE|VOC_EMOZIONI/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "clitic-order": /CLITIC|PRONOM|RIFLESSIVO/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE|VOC_CASA$/, accordo: /VOC_ACCORDO|OPINIONE/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/, gerund: /STARE_GERUNDIO/, mente: /AVVERBI_MENTE/, "voi-te": /IMPERATIVO_(?:VOI|FORMA)/, "non-lo": /IMPERATIVO_(?:NEG|PRONOMI)/, "imp-pron": /IMPERATIVO_PRONOMI/, ne: /CLITIC_NE/, nos: /PIACERE|CLITIC/, vorrei: /CONDIZIONALE/, usted: /IMPERATIVO_LEI/,
@@ -442,7 +442,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       if (/^(?:alle|dalle)$/.test(r) && /^(?:alla|alli|al|dalla|dal|dalli)$/.test(w) && NUMBER.has(next) && next !== "una") { say("allomorph", `Preposición y artículo: con las horas va «${r}», en plural: «${r} ${next}».`, i, i, [r]); continue; }
       if (stem && /^(?:prim|second|terz|quart|quint|sest|settim|ottav|decim)[oa]$/.test(r) && nounOf(next)) { say("agr", `Concordancia: «${r}» va con «${next}», que es ${KIND(nounOf(next)!.g, "s")}: no «${w}».`, i, i, [r]); continue; }
       if (/^cost(?:e|en|an|as)$/.test(w) && /^costa(?:no)?$/.test(r)) { say("agr", `Conjugación de «costare»: con una cosa va «costa»; con varias, «costano». «${w}» no es ninguna de las dos.`, i, i, [r]); continue; }
-      if (stem && det && plain(w) !== plain(r) && nounOf(r) && adjOf(r)?.kind !== "A" && !(isVerbForm(r) && /^(?:lo|la|le|li|gli)$/.test(prev)) && (nounOf(r)!.n ?? det.n) === det.n) { say("agr", `Concordancia: con «${DETS.has(prev) ? prev : a[i - 2]}» va «${r}», no «${w}».`, i, i, [r]); continue; }
+      if (stem && det && plain(w) !== plain(r) && nounOf(r) && adjOf(r)?.kind !== "A" && !(isVerbForm(r) && /^(?:lo|la|le|li|gli)$/.test(prev)) && (nounOf(r)!.n ?? det.n) === det.n && !(w === "pesco" || (nounOf(w)?.g === det.g && (nounOf(w)?.n ?? det.n) === det.n))) { say("agr", `Concordancia: con «${DETS.has(prev) ? prev : a[i - 2]}» va «${r}», no «${w}».`, i, i, [r]); continue; }
     }
     // «Ha avuto un incidente», «una volta aveva un ponte qui»: el calco de «haber» (docs/loop/ronda-11-profesor.md, I4).
     const there = / (c'(?:è|era|erano)|ci sono|ci sarà|ci saranno)(?: (stat[oaie]))? /.exec([right, ...texts].find((t) => / (?:c'|ci s)/.test(t)) ?? ""), past = AVERE.test(w) && /^avut[oaie]$/.test(a[i + 1] ?? "");
@@ -662,7 +662,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   calque(/ così che /, / (?:quindi|perciò|allora|così) /, "conto", "«Así que», para sacar una conclusión, es «quindi» o «perciò».", ["quindi", "perciò"]);
   calque(/ che (?:sì|no) /, / di (?:sì|no) /, "conto", / (?:d[ií]\p{L}*|dic\p{L}*) (?:ella |él )?que (?:sí|no)(?!\p{L})/iu.test(` ${es ?? ""}`) ? "«Decir que sí» y «decir que no» son «dire di sì» y «dire di no», con «di»." : "«Creo que sí» y «espero que no» son «credo di sì» y «spero di no»: con «di», no con «che».", ["di"]);
   calque(/ lasc(?:io|i|ia|iamo|iate|iano|iare|iato|iando|erò|erà) di /, / sm(?:ett|ess)/, "conto", "«Dejar de» hacer algo es «smettere di». «Lasciare» es dejar una cosa o a una persona.", b.filter((x) => /^sm(?:ett|ess)/.test(x)));
-  calque(/ fini(?:sco|to|sce|amo|scono) di /, / appena (?!finit)/, "conto", "«Acabo de…» es «ho appena…» o «sono appena…» más el participio. «Finire di» es terminar una tarea.", ["appena", "ho", "sono"]);
+  calque(/ (?:fini(?:sco|to|sce|amo|scono)|ven(?:go|iamo|gono)|vien[ei]) di (?=\p{L}+re )/u, / appena (?!finit)/, "conto", "«Acabo de…» es «ho appena…» o «sono appena…» más el participio. «Finire di» es terminar una tarea, y «venire di» no se dice.", ["appena", "ho", "sono"]);
   calque(/ lo sento /, / (?:dispiace|spiacente|scusi|scusa) /, "conto", "«Lo siento», para disculparse, es «mi dispiace». «Lo sento» es «lo oigo».", ["mi", "dispiace", "spiacente"]);
   calque(/ mi dispiaccio /, / (?:dispiace|dispiaciut[oa]) /, "conto", "«Lo siento» es «mi dispiace», siempre en esa forma.", ["dispiace", "dispiaciuto", "dispiaciuta"]);
   calque(/ a piede /, / a piedi /, "conto", "«A pie» va en plural: «a piedi».", ["piedi"]);
@@ -755,7 +755,10 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const near = b.filter((x) => !a.includes(x) && likeness(w, x) >= 0.7).sort((x, y) => likeness(w, y) - likeness(w, x))[0], source = spanishSource(w, es, ctx.tongue);
     const r = near ?? (at(i) && !a.includes(at(i)) && !DETS.has(at(i)) && at(i).length > 2 && (a[i - 1] === b[pair[i] - 1] || a[i + 1] === b[pair[i] + 1]) ? at(i) : undefined);
     const inPlace = !!near && (a.length === 1 || a[i - 1] === b[b.indexOf(near) - 1] || a[i + 1] === b[b.indexOf(near) + 1]) && !(b[b.indexOf(near) - 1] === "in" && a[i - 1] !== "in");
-    if (source && r && plain(source) === r && w !== r) say("spelling", `Ortografía: «${w}» no existe en italiano. Se escribe «${r}».`, i, i, [r]);
+    // «Il mio borso»: lo que falla es el género, que la tarjeta advierte; no es una errata (docs/loop/ronda-20-principiante.md, menor 3).
+    const flip = r && r.length > 3 && w.slice(0, -1) === r.slice(0, -1) && nounOf(r)?.n === "s" && ((w.endsWith("o") && r.endsWith("a") && nounOf(r)!.g === "f") || (w.endsWith("a") && r.endsWith("o") && nounOf(r)!.g === "m")) ? r : undefined;
+    if (flip) say("spelling", `Género: en italiano es ${nounOf(flip)!.g === "f" ? "femenino" : "masculino"} y termina en «-${flip.at(-1)}»: «${flip}», no «${w}».`, i, i, [flip]);
+    else if (source && r && plain(source) === r && w !== r) say("spelling", `Ortografía: «${w}» no existe en italiano. Se escribe «${r}».`, i, i, [r]);
     else if (/^refrigerator[ei]$/.test(w) && r) say("spanish", `«${w}» es el nombre técnico del aparato. El de la cocina se llama «${r}».`, i, i, [r]);
     else if (source && !(near && likeness(w, near) > likeness(w, plain(source)))) say("spanish", `Palabra del español: «${w}» no existe en italiano${plain(source) === plain(w) ? "" : `; sale de «${source}»`}.${r ? ` Aquí va «${r}».` : ""}`, i, i, r ? [r] : []);
     else if (/^(?:bevere|bevendo)$/.test(w) && b.includes("bere")) say("spelling", "El infinitivo de «bevo» es «bere», no «bevere».", i, i, ["bere"]);
@@ -769,7 +772,9 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const r = at(i), good = r && !a.includes(r) && r.length > 2 && !DETS.has(r) && (a[i - 1] === b[pair[i] - 1] || a[i + 1] === b[pair[i] + 1]) ? r : "";
     say("spanish", `Palabra del español: «${w}» no se dice así en italiano.${good ? ` Aquí va «${good}».` : ""}`, i, i, [good]);
   }
-  return out;
+  // «Lei piace il gelato»: es un solo error, y se anunciaban tres (docs/loop/ronda-20-profesor.md, menor 6).
+  const same = [/^Pronombre: quien siente/, /^Falta la «a»/, /^Falta la preposición «a»/], first = same.find((r) => out.some((x) => r.test(x.text)));
+  return out.some((x) => x.kind === "piace") && first ? out.filter((x) => first.test(x.text) || !same.some((r) => r.test(x.text))) : out;
 
   /** Con quién concuerda lo que sigue a «essere»: el pronombre o el sustantivo que abre la oración. Nada si hay dos cosas unidas o algo dudoso. */
   function subjectBefore(ws: readonly string[], end: number): { word: string; g?: Gender; n?: Num; sure: boolean } | undefined {

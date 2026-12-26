@@ -37,6 +37,8 @@ type Rule = {
 };
 
 const ARTICLE_BEFORE = /(?:^|[\s'(«"])(?:il|lo|la|i|gli|le|un|uno|una|del|dello|della|dei|degli|delle|al|allo|alla|ai|agli|alle|nel|nello|nella|nei|negli|nelle|sul|sullo|sulla|sui|sugli|sulle|dal|dallo|dalla|dai|dagli|dalle|quel|quello|quella|quei|quegli|quelle|molti|molte|pochi|poche|tanti|tante|miei|tuoi|suoi)\s+$/iu;
+/** Artículos y contracciones que solo van delante de consonante. */
+const BEFORE_CONSONANT = /(?:^|[\s(«"'’])(?:il|i|del|dei|al|ai|dal|dai|nel|nei|sul|sui|quel|quei)\s+$/iu;
 const startsClause = (before: string) => /(?:^|[.,;:!?«"]\s*)$/.test(before);
 /** Tras «molto» va un comparativo o un adverbio: «molto meglio» es «mucho mejor», pero «tanto meglio» es «mejor así». */
 const COMPARATIVE = /^\s+(?:di\s+)?(?:più|meno|meglio|peggio|maggior|minor|miglior|peggior|spesso|presto|prima|dopo)/iu;
@@ -141,8 +143,14 @@ const RULES: Rule[] = [
   { es: /\bocupad[oa]s?\b/i, sets: [["occupato", "impegnato"], ["occupata", "impegnata"], ["occupati", "impegnati"], ["occupate", "impegnate"]], when: (c) => /(?<!\p{L})(?:sono|sei|è|siamo|siete|ero|eri|era|eravamo|erano|sembra|sarò|sarà|stat[oaie])\s+(?:(?:molto|troppo|così|tanto|sempre|già|ancora|un po')\s+)?$/iu.test(c.before) && !/\b(?:línea|baño|asiento|puesto|teléfono|mesa)\b/i.test(c.es) },
   { es: /\bprofesoras?\b/i, sets: [["professoressa", "prof"]] },
   { es: /\bprofesor(?:es)?\b/i, sets: [["professore", "prof"]] },
-  { es: /\bempleados\b/i, sets: [["dipendenti", "impiegati"]] },
-  { es: /\bempleado\b/i, sets: [["dipendente", "impiegato"]], when: (c) => !/^\s+(?:di|del|bancario)/i.test(c.after) && !/['’]\s*$/.test(c.before) },
+  // El artículo cambia con la palabra: aceptaba «il impiegato» y «i impiegati» (docs/loop/ronda-20-profesor.md, G1).
+  { es: /\bempleados\b/i, sets: [["dipendenti", "impiegati"]], when: (c) => !BEFORE_CONSONANT.test(c.before) },
+  { es: /\bempleados\b/i, sets: [["i dipendenti", "gli impiegati"], ["dei dipendenti", "degli impiegati"], ["ai dipendenti", "agli impiegati"]] },
+  { es: /\bempleado\b/i, sets: [["dipendente", "impiegato"]], when: (c) => !/^\s+(?:di|del|bancario)/i.test(c.after) && !/['’]\s*$/.test(c.before) && !BEFORE_CONSONANT.test(c.before) },
+  { es: /\bempleado\b/i, sets: [["il dipendente", "l'impiegato"], ["del dipendente", "dell'impiegato"], ["al dipendente", "all'impiegato"]], when: (c) => !/^\s+(?:di|del|bancario)/i.test(c.after) },
+  // La tabla de la lección da «ma, però» para «pero, sin embargo», y las rechazaba (docs/loop/ronda-20-profesor.md, I5).
+  { es: /\bsin embargo\b/i, sets: [["però", "ma", "tuttavia"]], when: (c) => startsClause(c.before) },
+  { es: /(?<!(?:aquel|desde|hasta) )\bentonces\b/i, sets: [["allora", "dunque", "quindi"]], when: (c) => startsClause(c.before) },
   { es: /\bfrente a\b|\ben frente\b|\bdelante de\b/i, sets: [["davanti", "di fronte"]], when: (c) => /^\s+(?:a|al|allo|alla|all|ai|agli|alle)(?!\p{L})/iu.test(c.after) && !/\b(?:file|passat[oaie])\s+$/i.test(c.before) },
   { es: /\bal lado\b|\ba mi lado\b|\bjunto a\b/i, sets: [["accanto", "di fianco", "vicino"]], when: (c) => /^\s+(?:a|ad|al|allo|alla|all|ai|agli|alle)(?!\p{L})/iu.test(c.after) },
   { es: /\ben mi opinión(?!\p{L})/iu, sets: [["secondo me", "per me", "a mio parere", "a mio avviso"]] },
@@ -250,9 +258,40 @@ export function timeOrder(it: string): string | undefined {
 
 /** «È sempre stato così» y «è stato sempre così»; en preguntas, también «sei mai stato» y «sei stato mai» (docs/loop/ronda-11-principiante.md, I2). */
 export function adverbOrder(it: string): string | undefined {
-  const aux = "(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)", part = "\\p{Ll}+[ts][oaie]", adv = /\?\s*$/.test(it) ? "(?:sempre|mai)" : "sempre";
+  const aux = "(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)", part = "\\p{Ll}+[ts][oaie]", adv = /\?\s*$/.test(it) || /(?<!\p{L})non(?!\p{L}).*(?<!\p{L})mai(?!\p{L})/iu.test(it) ? "(?:sempre|mai)" : "sempre";
   const a = new RegExp(`(?<!\\p{L})(${aux}) (${adv}) (${part})(?!\\p{L})`, "iu"), b = new RegExp(`(?<!\\p{L})(${aux}) (${part}) (${adv})(?!\\p{L})`, "iu");
   return a.test(it) ? it.replace(a, "$1 $3 $2") : b.test(it) ? it.replace(b, "$1 $3 $2") : undefined;
+}
+
+/** «Non ho ancora mangiato», «ancora non ho mangiato» y «non ho mangiato ancora» son corrientes. */
+export function notYet(it: string): string[] {
+  const m = /(?<!\p{L})(non) ((?:(?:mi|ti|si|ci|vi|l'|lo|la) ?)?(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)) ancora (?!\p{L}+mente)(\p{Ll}+[ts][oaie])(?!\p{L})/iu.exec(it);
+  if (!m) return [];
+  const put = (x: string) => it.slice(0, m.index) + x + it.slice(m.index + m[0].length);
+  return [put(`${/^N/.test(m[1]) ? "Ancora" : "ancora"} non ${m[2]} ${m[3]}`), put(`${m[1]} ${m[2]} ${m[3]} ancora`)];
+}
+
+/**
+ * «Poca gente vive…» y «Poche persone vivono…»: «gente» es singular y su verbo también. Se rechazaba y se corregía el verbo, que estaba bien
+ * (docs/loop/ronda-20-profesor.md, G2).
+ */
+/** Verbos frecuentes que el diccionario compacto no conjuga. */
+const ONE_OF: Record<string, string> = { vivono: "vive", hanno: "ha", vanno: "va", fanno: "fa", sanno: "sa", stanno: "sta", vogliono: "vuole", possono: "può", devono: "deve", dicono: "dice", credono: "crede", vengono: "viene", leggono: "legge", vedono: "vede" };
+const CROWD: Record<string, string> = { molte: "molta", tante: "tanta", poche: "poca", troppe: "troppa" };
+export function crowd(it: string, es: string): string[] {
+  if (!/(?<!\p{L})gente(?!\p{L})/iu.test(es)) return [];
+  const same = (from: string, to: string) => (/^\p{Lu}/u.test(from) ? to[0].toUpperCase() + to.slice(1) : to);
+  const there = /(?<!\p{L})(ci sono|c'erano|ci saranno) (molte|tante|poche|troppe) persone(?!\p{L})/iu.exec(it);
+  if (there) return [it.replace(there[0], `${same(there[1], ({ "ci sono": "c'è", "c'erano": "c'era", "ci saranno": "ci sarà" } as Record<string, string>)[there[1].toLowerCase()])} ${CROWD[there[2].toLowerCase()]} gente`)];
+  const start = /^(Molte|Tante|Poche|Troppe|Le) persone (non )?(\p{L}+)(?!\p{L})/u.exec(it);
+  if (start) {
+    // Lo que concuerda detrás («sono gentili», «sono morte») también cambiaría: ahí no se arma nada.
+    const w = start[3].toLowerCase(), rest = it.slice(start[0].length).match(/\p{L}+/gu) ?? [], hit = verbForms(w).find((v) => v.person === 5), verb = ONE_OF[w] ?? (hit && conjugate(w, `${hit.tense}2`));
+    return !verb || rest.slice(0, 3).some((x) => adjOf(x.toLowerCase())?.n === "p") ? [] : [it.replace(start[0], `${start[1] === "Le" ? "La" : same(start[1], CROWD[start[1].toLowerCase()])} gente ${start[2] ?? ""}${verb}`)];
+  }
+  // Como complemento y al final: «odio le persone». No con «mi piacciono le persone», donde manda el verbo.
+  const thing = /(\p{L}+) (le|molte|tante|poche|troppe) persone(?=[.!?,;]|$)/iu.exec(it);
+  return thing && !/(?:ono|ano|nno)$/i.test(thing[1]) ? [it.replace(thing[0], `${thing[1]} ${thing[2] === "le" ? "la" : CROWD[thing[2].toLowerCase()]} gente`)] : [];
 }
 
 /** «Se vuoi parlare, parla» y «Parla se vuoi parlare»; «In macelleria compro la carne» y «Compro la carne in macelleria» (docs/loop/ronda-16-profesor.md, menor 1). */
@@ -383,6 +422,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   out.push(...clauseOrder(it), ...equalTo(it, es));
   const adverb = adverbOrder(it);
   if (adverb) out.push(adverb);
+  out.push(...notYet(it), ...crowd(it, es));
   const present = presentOf(it, es);
   if (present) out.push(present);
   out.push(...quandoTense(it, es));
