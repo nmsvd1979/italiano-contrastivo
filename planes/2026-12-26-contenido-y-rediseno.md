@@ -55,3 +55,4 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 - 2026-12-26 17:35 · Recorrido de A2 y su examen completos. Tareas 1 y 5 hechas. De la 14 falta la medición contestando ejercicios.
 - 2026-12-26 18:14 · Tarea 14 hecha. Todo listo en local; espera permiso para publicar.
 - 2026-12-26 18:36 · El usuario autoriza publicar. En línea 4b0234a2: contenido idéntico al compilado, 5 pantallas sin errores. Falta el iPhone.
+- 2026-12-26 20:55 · El usuario pidió sesiones que se distingan y tiempos que cuadren: hecho y probado en local (entrada 104 de `CONTINUIDAD.md`); falta su visto bueno para publicar.

@@ -4,6 +4,14 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-26 (104) — Sesiones que se distinguen y tiempos que cuadran (sin publicar)
+**Pedido:** que se note cuál sesión es cuál y que los tiempos coincidan o se explique por qué no.
+**Causa:** las etapas del módulo tenían una duración fija (6 min de textos hubiera 2 o 7), y el plan no llenaba el hueco. Con 45 min elegidos, el plan iba de 26 a 90.
+**Hecho:** `moduleTime.ts` calcula los minutos según el contenido; el plan abre lo siguiente si queda hueco, el día del examen no suma lo que no cabe y una frase explica toda diferencia de más de 3 min. Seis tipos de sesión con color e icono propios (`kinds.ts`, `Sessions.tsx`), barra de reparto del tiempo y minutos en pasos, lecciones, textos y prácticas habladas. Guía en `DESIGN.md`.
+**Comprobado:** simulación de 1.806 planes (un tercio de los módulos): con 45 min suman de 33 a 48 (domingo, 30) y no queda diferencia sin explicar. Web 4.175 pasan, raíz 29, Python 2.006; tipos y compilación. Capturas a 390 px claro y 320 px oscuro. Alumno simulado: módulos 1 y 2, 0 fallos.
+**Sin comprobar:** iPhone. Los ritmos (lectura, juegos de rol, escritura) son criterio propio, no medidos; solo los de los ejercicios se ajustan al uso.
+**Siguiente paso:** que el usuario vea las capturas y autorice publicar.
+
 ## 2026-12-26 (103) — Rediseño «La calle al atardecer»: app rediseñada entera (publicado)
 **Diseño:** aprobado por el usuario sobre maqueta; guía en `DESIGN.md`. Cada módulo es una casa y cada lección, una ventana que se enciende al terminarla.
 **Hecho:** barra Camino, Practicar y Progreso. El inicio une el dibujo, el plan de hoy, lo que sigue en el módulo y la meta de 5 días por semana, que no castiga. «Todo el camino» es la calle completa. Pantallas nuevas de módulo, ejercicio, error y cierre de lección. Las direcciones internas y las reglas de avance no cambiaron.

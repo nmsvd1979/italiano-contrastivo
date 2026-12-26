@@ -5,7 +5,7 @@ Aprobado por el usuario el 2026-12-26 sobre maqueta (`docs/maquetas/2026-12-26-r
 ## Idea
 El camino es una calle italiana. **Cada módulo es una casa, cada lección una ventana y cada otra etapa un arco de la planta baja.** Al terminar algo se enciende su luz. La luz nunca se apaga: no hay rachas que se pierdan, puntos ni vidas.
 
-El dibujo es lo único llamativo de cada pantalla. Todo lo demás es texto tranquilo sobre fondo liso, separado por líneas finas y no por tarjetas.
+El dibujo es lo único llamativo de cada pantalla. Todo lo demás es texto tranquilo sobre fondo liso, separado por líneas finas. La excepción son las sesiones (abajo): cada una es un bloque de color, porque el usuario pidió el 2026-12-26 que se distinguieran bien.
 
 ## Color: cada uno significa una sola cosa
 | Uso | Claro | Oscuro | Token |
@@ -17,6 +17,15 @@ El dibujo es lo único llamativo de cada pantalla. Todo lo demás es texto tranq
 | Error | #9c4e2a | #e5a27c | `--bad` |
 
 En oscuro la luz es también el color del botón, porque el azul no se lee sobre la noche. Los muros usan tonos apagados propios de `Street.tsx`. Texto y fondo cumplen 4,5:1; lo comprueba `web/src/ui/kit/tokens.test.ts`.
+
+## Tipos de sesión
+Seis, con el mismo nombre, color e icono en Camino, en el módulo y en Practicar (`web/src/state/kinds.ts`, `web/src/ui/kit/Sessions.tsx`): **Repasar** (ciruela), **Entender** (azul), **Estudiar** (violeta), **Producir** (oliva), **Soltura** (verde agua) y **Prueba** (tinta). El color va en la ventana con arco, el nombre y un fondo suave; nunca solo, siempre con icono y texto. Al terminar, la ventana se enciende: la luz sigue significando solo «hecho», por eso ningún tipo es amarillo.
+
+## Tiempo
+- Primero se elige cuánto tiempo hay; debajo, el total, una barra repartida por sesión y los bloques con sus minutos.
+- Los minutos salen del contenido (`web/src/state/moduleTime.ts`), no de una cifra fija. Son estimados y la app lo dice.
+- Si las sesiones no suman lo elegido (más de 3 min de diferencia), una frase explica por qué.
+- Solo es enlace lo que ya se puede abrir.
 
 ## Letra
 Elegida por el usuario el 2026-12-26 entre tres opciones sobre la app real.
