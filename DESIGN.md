@@ -19,8 +19,12 @@ El dibujo es lo único llamativo de cada pantalla. Todo lo demás es texto tranq
 En oscuro la luz es también el color del botón, porque el azul no se lee sobre la noche. Los muros usan tonos apagados propios de `Street.tsx`. Texto y fondo cumplen 4,5:1; lo comprueba `web/src/ui/kit/tokens.test.ts`.
 
 ## Letra
-- **Archivo**: títulos. **Atkinson Hyperlegible Next**: español e interfaz. **Literata**: todo el italiano, siempre más grande que su traducción.
-- Título 27 px, italiano de lectura 21 px, cuerpo 17 px, texto auxiliar 15 px, mínimo 13 px.
+Elegida por el usuario el 2026-12-26 entre tres opciones sobre la app real.
+- **Newsreader**: títulos y todo el italiano. **Schibsted Grotesk**: español e interfaz. No hay una tercera.
+- Como los títulos en español comparten letra con el italiano, las frases italianas se reconocen por su fondo claro, su resaltado o su traducción debajo.
+- La frase en español que hay que traducir va en Schibsted Grotesk, para que no parezca italiano.
+- Título 31–32 px, italiano de lectura 21 px o más, cuerpo 17 px, texto auxiliar 16 px, etiquetas 14 px, mínimo 13 px.
+- Pesos: 550 en títulos, 400–450 en texto y 650 solo para lo que toca ahora.
 
 ## Piezas (`web/src/ui/kit/`)
 - `Street.tsx`: `StreetScene` (portada, módulo y, como banda, la Entrada), `StreetRow` (tres casas en «Todo el camino»), `WindowScene` (cierre de una lección) y `HouseIcon` (sello).
