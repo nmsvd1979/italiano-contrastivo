@@ -33,9 +33,9 @@
     "Forse è tardi."
    ],
    [
-    "a lo mejor, ojalá",
+    "a lo mejor; sola: ¡ojalá!",
     "magari",
-    "Magari domani."
+    "Vieni in Italia? Magari!"
    ],
    [
     "lamentablemente",
@@ -149,6 +149,11 @@
     "¿hay varias cosas?",
     "ci sono…?",
     "Ci sono camere libere?"
+   ],
+   [
+    "alguien está, no está",
+    "c'è, non c'è",
+    "C'è Paolo?"
    ]
   ],
   "trap": {
@@ -208,6 +213,11 @@
     "hotel, restaurante",
     "l'albergo, il ristorante",
     "L'albergo è caro."
+   ],
+   [
+    "a, en (sin artículo)",
+    "a scuola, a teatro; in ospedale, in banca",
+    "Sono in ospedale."
    ]
   ],
   "trap": {
@@ -254,9 +264,14 @@
     "Vado in Toscana."
    ],
    [
-    "un país en plural",
+    "los Estados Unidos",
     "negli",
     "Vado negli Stati Uniti."
+   ],
+   [
+    "los Países Bajos",
+    "nei",
+    "Vado nei Paesi Bassi."
    ],
    [
     "a casa de alguien",
@@ -1090,9 +1105,9 @@
     "C'è uno sconto?"
    ],
    [
-    "caja, recibo",
-    "la cassa, la ricevuta",
-    "Dov'è la cassa?"
+    "caja, boleta de compra, recibo",
+    "la cassa, lo scontrino, la ricevuta",
+    "Ecco lo scontrino."
    ],
    [
     "hacer la compra",
@@ -1139,7 +1154,7 @@
     "C'è troppa gente."
    ],
    [
-    "tanto, tanta, tantos, tantas",
+    "tanto, tanta… (y también mucho, mucha…)",
     "tanto, tanta, tanti, tante",
     "Ho tanti amici."
    ],
@@ -1218,9 +1233,9 @@
     "Bevo dell'acqua."
    ],
    [
-    "con cantidad exacta",
+    "con cantidad exacta o con «non»",
     "no se pone",
-    "Compro tre mele."
+    "Compro tre mele. Non bevo vino."
    ]
   ],
   "trap": {
@@ -1695,8 +1710,8 @@
     "Il sentiero è lungo."
    ],
    [
-    "tierra, suelo",
-    "la terra",
+    "tierra; en el suelo",
+    "la terra; per terra",
     "Il libro è per terra."
    ],
    [
@@ -1808,14 +1823,14 @@
     "Anna è andata a casa."
    ],
    [
-    "ir (varios)",
-    "siamo andati",
+    "ir (varios / solo mujeres)",
+    "siamo andati / siamo andate",
     "Siamo andati al cinema."
    ],
    [
-    "ir (solo mujeres)",
-    "siamo andate",
-    "Siamo andate al mare."
+    "estar: estuve",
+    "sono stato, sono stata",
+    "Sono stata a Verona. (lo practicas en A2)"
    ],
    [
     "venir, salir",

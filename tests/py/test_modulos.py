@@ -51,7 +51,7 @@ def test_el_curso_real_reparte_todas_las_unidades_de_a1_en_12_modulos_sin_perder
     in_modules = [u for m in mods for u in m["units"]]
     assert len(mods) == 12 and sorted(in_modules) == sorted(a1) and a1   # sin un número fijo de unidades (plan de mejoras 0.2)
     for m in mods:
-        assert 2 <= len(m["units"]) <= 8, m["id"]          # una situación con pocas cápsulas: ni migas ni bloques enormes
+        assert 2 <= len(m["units"]) <= 9, m["id"]          # una situación con pocas cápsulas: ni migas ni bloques enormes (m06 llega a 9 desde que los irregulares van en lecciones más cortas)
         assert 3 <= len(m["can_do_es"]) <= 5, m["id"]
 
 

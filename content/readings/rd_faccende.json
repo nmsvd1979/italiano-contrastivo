@@ -26,7 +26,7 @@
     {
       "id": "rd_faccende_02",
       "it": "Io pulisco la mia stanza, faccio il mio letto e passo l'aspirapolvere.",
-      "es": "Yo limpio mi pieza, hago mi cama y paso la aspiradora.",
+      "es": "Yo limpio mi habitación, hago mi cama y paso la aspiradora.",
       "speaker": "Giuditta"
     },
     {
@@ -50,7 +50,7 @@
     {
       "id": "rd_faccende_06",
       "it": "Io lavoro tutto il giorno e ho una signora che viene a fare le pulizie.",
-      "es": "Yo trabajo todo el día y tengo una señora que viene a hacer el aseo.",
+      "es": "Yo trabajo todo el día y tengo una señora que viene a hacer la limpieza.",
       "speaker": "Tommaso"
     },
     {
@@ -114,7 +114,7 @@
       "evidence": 3
     },
     {
-      "prompt_es": "¿Quién hace el aseo en casa de Tommaso?",
+      "prompt_es": "¿Quién hace la limpieza en casa de Tommaso?",
       "options": [
         "Él mismo",
         "Una señora que viene a limpiar",

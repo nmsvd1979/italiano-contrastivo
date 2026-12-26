@@ -1,5 +1,5 @@
-"""u111 (2026-12-20): las oraciones ya validadas de ERR_PRESENT_IRREGULAR cuyo verbo pasó a ERR_PRESENT_IRREGULAR_2 (dare, dire,
-sapere, uscire, bere) cambian de código. No se toca el italiano ni la revisión: solo la etiqueta del tema.
+"""Las oraciones ya validadas cuyo verbo cambió de lección cambian de código: el 2026-12-20, de ERR_PRESENT_IRREGULAR a _2 (dare, dire, sapere,
+uscire, bere); el 2026-12-26, uscire y bere de _2 a _3. No se toca el italiano ni la revisión: solo la etiqueta del tema.
 Uso: python scripts/retag_irregulares.py  (idempotente)."""
 import json
 import sys
@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 from pipeline.db import store  # noqa: E402
 from pipeline.exercises.calques import find_calque  # noqa: E402
 
-OLD, NEW = "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2"
+OLD, NEW = "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3"
 auth = store.connect(ROOT / "data" / "work" / "authoring.db")
 from pipeline.promote import ensure_catalog  # noqa: E402
 ensure_catalog(auth)

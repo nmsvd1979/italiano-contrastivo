@@ -1,0 +1,72 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 6: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "nuevas": [],
+ "de_tatoeba": [
+  {
+   "id": "s_1692629",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "nivel": "A2",
+   "it": "Tom è alto e forte.",
+   "es": "Tom es alto y fuerte."
+  },
+  {
+   "id": "s_729894",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "nivel": "A2",
+   "it": "La mia casa è vecchia e brutta.",
+   "es": "Mi casa es vieja y fea."
+  },
+  {
+   "id": "s_11890000",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "nivel": "A2",
+   "it": "Vorremmo andare in montagna.",
+   "es": "Querríamos ir a la montaña."
+  },
+  {
+   "id": "s_3374810",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "nivel": "A2",
+   "it": "Vorremmo dei conti separati.",
+   "es": "Querríamos cuentas separadas."
+  },
+  {
+   "id": "s_4939114",
+   "codigo": "ERR_SE_SI",
+   "nivel": "A2",
+   "it": "Come si chiama tua moglie?",
+   "es": "¿Cómo se llama tu esposa?"
+  },
+  {
+   "id": "s_617179",
+   "codigo": "ERR_SE_SI",
+   "nivel": "A2",
+   "it": "In questo ristorante si mangia bene.",
+   "es": "En este restaurante se come bien."
+  },
+  {
+   "id": "s_2582130",
+   "codigo": "ERR_SE_SI",
+   "nivel": "A2",
+   "it": "Come si scrive?",
+   "es": "¿Cómo se escribe?"
+  },
+  {
+   "id": "s_1247330",
+   "codigo": "ERR_MANCARE",
+   "nivel": "A2",
+   "it": "Ci mancate molto.",
+   "es": "Los extrañamos mucho a ustedes."
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_9115360",
+   "nota": "La prueba pedía dos veces «Mi álbum está aquí.»; queda s_5692302. La lección conserva 58 frases."
+  },
+  {
+   "id": "s_1811431",
+   "nota": "Pide «smetta» (usted) tres lecciones antes de enseñarlo; su gemela de tú, s_1811430 «Smetti di leggere.», ya está en la prueba. La lección conserva 50 frases."
+  }
+ ]
+}

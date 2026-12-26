@@ -8,30 +8,69 @@
     "id": "cap_err_c_g_palatal",
     "retrieval": [
       {
-        "id": "it_choice_s_2762874_ERR_C_G_PALATAL",
+        "id": "it_choice_s_3556079_ERR_C_G_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "È una chiesa."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "È una ciesa."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3556079",
+        "target_error_codes": [
+          "ERR_C_G_PALATAL"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "chiave"
+        ],
+        "hint_es": "Tengo la llave.",
+        "id": "it_cloze_s_4308799_ERR_C_G_PALATAL",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4308799",
+        "target_error_codes": [
+          "ERR_C_G_PALATAL"
+        ],
+        "text": "Ho la ___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_13267842_ERR_C_G_PALATAL",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
-            "text": "L'uomo ha rayione."
+            "text": "Io abito a Parighi."
           },
           {
             "correct": true,
-            "text": "L'uomo ha ragione."
+            "text": "Io abito a Parigi."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
-            "text": "L'uomo ha raghione."
+            "text": "Io abito a Pariyi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2762874",
+        "sentence_id": "s_13267842",
         "target_error_codes": [
           "ERR_C_G_PALATAL"
         ],
@@ -41,106 +80,60 @@
         "answers": [
           "ragione"
         ],
-        "hint_es": "Puede que tengas razón.",
-        "id": "it_cloze_s_390103_ERR_C_G_PALATAL",
+        "hint_es": "El hombre tiene razón.",
+        "id": "it_cloze_s_2762874_ERR_C_G_PALATAL",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2762874",
+        "target_error_codes": [
+          "ERR_C_G_PALATAL"
+        ],
+        "text": "L'uomo ha ___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_390103_ERR_C_G_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "Forse hai raghione."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "Forse hai rayione."
+          },
+          {
+            "correct": true,
+            "text": "Forse hai ragione."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_390103",
         "target_error_codes": [
           "ERR_C_G_PALATAL"
         ],
-        "text": "Forse hai ___.",
-        "type": "cloze"
-      },
-      {
-        "id": "it_choice_s_1082492_ERR_C_G_PALATAL",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_C_G_PALATAL",
-            "text": "Domani vado a Pariyi."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_C_G_PALATAL",
-            "text": "Domani vado a Parighi."
-          },
-          {
-            "correct": true,
-            "text": "Domani vado a Parigi."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1082492",
-        "target_error_codes": [
-          "ERR_C_G_PALATAL"
-        ],
         "type": "choice_l1_distractor"
       },
       {
         "answers": [
-          "Parigi"
+          "ragione"
         ],
-        "hint_es": "Voy a París mañana.",
-        "id": "it_cloze_s_13267986_ERR_C_G_PALATAL",
+        "hint_es": "La mujer tiene razón.",
+        "id": "it_cloze_s_13300838_ERR_C_G_PALATAL",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_13267986",
+        "sentence_id": "s_13300838",
         "target_error_codes": [
           "ERR_C_G_PALATAL"
         ],
-        "text": "Vado a ___ domani.",
-        "type": "cloze"
-      },
-      {
-        "id": "it_choice_s_382866_ERR_C_G_PALATAL",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_C_G_PALATAL",
-            "text": "Roma è una chittà antica."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_C_G_PALATAL",
-            "text": "Roma è una tchittà antica."
-          },
-          {
-            "correct": true,
-            "text": "Roma è una città antica."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_382866",
-        "target_error_codes": [
-          "ERR_C_G_PALATAL"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Dodici",
-          "Il dodici"
-        ],
-        "hint_es": "Doce es un número par.",
-        "id": "it_cloze_s_544917_ERR_C_G_PALATAL",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_544917",
-        "target_error_codes": [
-          "ERR_C_G_PALATAL"
-        ],
-        "text": "___ è un numero pari.",
+        "text": "La donna ha ___.",
         "type": "cloze"
       }
     ],
@@ -150,14 +143,14 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io abito a Parigi.",
-        "Io vivo a Parigi."
+        "Ora è giugno.",
+        "Adesso è giugno."
       ],
-      "id": "it_translate_s_13267842_ERR_C_G_PALATAL",
+      "id": "it_translate_s_11323797_ERR_C_G_PALATAL",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_13267842",
-      "source_es": "Yo vivo en París.",
+      "sentence_id": "s_11323797",
+      "source_es": "Ahora es junio.",
       "target_error_codes": [
         "ERR_C_G_PALATAL"
       ],
@@ -173,120 +166,108 @@
     "id": "cap_err_gli_palatal",
     "retrieval": [
       {
-        "id": "it_choice_s_1114710_ERR_GLI_PALATAL",
+        "id": "it_choice_s_1114707_ERR_GLI_PALATAL",
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_GLI_PALATAL",
-            "text": "È suo fiyo."
-          },
-          {
             "correct": true,
-            "text": "È suo figlio."
+            "text": "È tuo figlio."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
-            "text": "È suo fillio."
+            "text": "È tuo fiyo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GLI_PALATAL",
+            "text": "È tuo fillio."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1114707",
+        "target_error_codes": [
+          "ERR_GLI_PALATAL"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "figlio"
+        ],
+        "hint_es": "Es su hijo.",
+        "id": "it_cloze_s_1114710_ERR_GLI_PALATAL",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1114710",
         "target_error_codes": [
           "ERR_GLI_PALATAL"
         ],
+        "text": "È suo ___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_2238067_ERR_GLI_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "È mia moglie."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GLI_PALATAL",
+            "text": "È mia molie."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2238067",
+        "target_error_codes": [
+          "ERR_GLI_PALATAL"
+        ],
         "type": "choice_l1_distractor"
       },
       {
         "answers": [
           "figlio"
         ],
-        "hint_es": "Es mi hijo.",
-        "id": "it_cloze_s_1974641_ERR_GLI_PALATAL",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1974641",
-        "target_error_codes": [
-          "ERR_GLI_PALATAL"
-        ],
-        "text": "È mio ___.",
-        "type": "cloze"
-      },
-      {
-        "id": "it_choice_s_2870293_ERR_GLI_PALATAL",
-        "listen": true,
-        "options": [
-          {
-            "correct": true,
-            "text": "Ha un figlio."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_GLI_PALATAL",
-            "text": "Ha un fillio."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_GLI_PALATAL",
-            "text": "Ha un fiyo."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "hint_es": "Tiene un hijo.",
+        "id": "it_cloze_s_2870293_ERR_GLI_PALATAL",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2870293",
         "target_error_codes": [
           "ERR_GLI_PALATAL"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "figlio"
-        ],
-        "hint_es": "Tengo un hijo.",
-        "id": "it_cloze_s_3574257_ERR_GLI_PALATAL",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3574257",
-        "target_error_codes": [
-          "ERR_GLI_PALATAL"
-        ],
-        "text": "Ho un ___.",
+        "text": "Ha un ___.",
         "type": "cloze"
       },
       {
-        "id": "it_choice_s_1633132_ERR_GLI_PALATAL",
+        "id": "it_choice_s_5680251_ERR_GLI_PALATAL",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
-            "text": "È il miliore!"
+            "text": "È sua molie?"
           },
           {
             "correct": true,
-            "text": "È il migliore!"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_GLI_PALATAL",
-            "text": "È il milliore!"
+            "text": "È sua moglie?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1633132",
+        "sentence_id": "s_5680251",
         "target_error_codes": [
           "ERR_GLI_PALATAL"
         ],
@@ -296,15 +277,15 @@
         "answers": [
           "migliore"
         ],
-        "hint_es": "¡Es la mejor!",
-        "id": "it_cloze_s_1633134_ERR_GLI_PALATAL",
+        "hint_es": "¡Es el mejor!",
+        "id": "it_cloze_s_1633132_ERR_GLI_PALATAL",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1633134",
+        "sentence_id": "s_1633132",
         "target_error_codes": [
           "ERR_GLI_PALATAL"
         ],
-        "text": "È la ___!",
+        "text": "È il ___!",
         "type": "cloze"
       }
     ],
@@ -314,13 +295,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È tuo figlio."
+        "Amo l'aglio."
       ],
-      "id": "it_translate_s_1114707_ERR_GLI_PALATAL",
+      "id": "it_translate_s_2792283_ERR_GLI_PALATAL",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_1114707",
-      "source_es": "Es tu hijo.",
+      "sentence_id": "s_2792283",
+      "source_es": "Me encanta el ajo.",
       "target_error_codes": [
         "ERR_GLI_PALATAL"
       ],
@@ -336,143 +317,144 @@
     "id": "cap_err_sc_palatal",
     "retrieval": [
       {
-        "id": "it_choice_s_3622809_ERR_SC_PALATAL",
+        "id": "it_choice_s_3622808_ERR_SC_PALATAL",
         "listen": true,
         "options": [
-          {
-            "correct": true,
-            "text": "Scenda da lì."
-          },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_SC_PALATAL",
-            "text": "Schenda da lì."
+            "text": "Schendi da lì."
+          },
+          {
+            "correct": true,
+            "text": "Scendi da lì."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3622808",
+        "target_error_codes": [
+          "ERR_SC_PALATAL"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Scenda",
+          "Scenda giù",
+          "Venga giù"
+        ],
+        "hint_es": "Baje de ahí. · scendere: bajar (usted; io scendo)",
+        "id": "it_cloze_s_3622809_ERR_SC_PALATAL",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3622809",
         "target_error_codes": [
           "ERR_SC_PALATAL"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "id": "it_choice_s_1805304_ERR_SC_PALATAL",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "È uno scerzo?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "È uno squerzo?"
-          },
-          {
-            "correct": true,
-            "text": "È uno scherzo?"
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1805304",
-        "target_error_codes": [
-          "ERR_SC_PALATAL"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "conosci"
-        ],
-        "hint_es": "Tú la conoces.",
-        "id": "it_cloze_s_2521268_ERR_SC_PALATAL",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2521268",
-        "target_error_codes": [
-          "ERR_SC_PALATAL"
-        ],
-        "text": "Tu la ___.",
-        "type": "cloze"
-      },
-      {
-        "id": "it_choice_s_9059195_ERR_SC_PALATAL",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "È una moscea?"
-          },
-          {
-            "correct": true,
-            "text": "È una moschea?"
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_9059195",
-        "target_error_codes": [
-          "ERR_SC_PALATAL"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "id": "it_choice_s_3536692_ERR_SC_PALATAL",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "La capishe ora."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "La capische ora."
-          },
-          {
-            "correct": true,
-            "text": "La capisce ora."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3536692",
-        "target_error_codes": [
-          "ERR_SC_PALATAL"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Scendete",
-          "Scendete giù"
-        ],
-        "hint_es": "Bajen de ahí. · scendere: bajar (ustedes = voi; io scendo, tu scendi)",
-        "id": "it_cloze_s_3622810_ERR_SC_PALATAL",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3622810",
-        "target_error_codes": [
-          "ERR_SC_PALATAL"
-        ],
         "text": "___ da lì.",
         "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_13297701_ERR_SC_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Io amo sciare."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "Io amo shiare."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "Io amo schiare."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_13297701",
+        "target_error_codes": [
+          "ERR_SC_PALATAL"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "id": "it_choice_s_5884991_ERR_SC_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "Schegli l'arma."
+          },
+          {
+            "correct": true,
+            "text": "Scegli l'arma."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5884991",
+        "target_error_codes": [
+          "ERR_SC_PALATAL"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "scimmie"
+        ],
+        "hint_es": "Me encantan los monos.",
+        "id": "it_cloze_s_13297627_ERR_SC_PALATAL",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_13297627",
+        "target_error_codes": [
+          "ERR_SC_PALATAL"
+        ],
+        "text": "Amo le ___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_3290768_ERR_SC_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Ha una piscina."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "Ha una pishina."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "Ha una pischina."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3290768",
+        "target_error_codes": [
+          "ERR_SC_PALATAL"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -481,16 +463,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Scendi da lì.",
-        "Scendi giù da lì.",
-        "Scendi di lì.",
-        "Scendi da là."
+        "È un pesce."
       ],
-      "id": "it_translate_s_3622808_ERR_SC_PALATAL",
+      "id": "it_translate_s_2816007_ERR_SC_PALATAL",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_3622808",
-      "source_es": "Baja de ahí.",
+      "sentence_id": "s_2816007",
+      "source_es": "Es un pez.",
       "target_error_codes": [
         "ERR_SC_PALATAL"
       ],
@@ -501,7 +480,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "El posesivo español 'mi' se escribe mio en italiano cuando es masculino singular."
+      "text_es": "«Mi», «tu», «su» se dicen mio, tuo, suo y cambian según la cosa, no según el dueño: il mio libro, la mia casa, i miei libri, le mie amiche. «Il mi libro» no existe en italiano."
     },
     "id": "cap_err_possessive_spelling",
     "retrieval": [
@@ -850,61 +829,37 @@
       },
       {
         "answers": [
-          "È",
-          "Lei è",
-          "Lui è"
+          "Stanno"
         ],
-        "hint_es": "Está de acuerdo.",
-        "id": "it_cloze_s_3192672_ERR_ESSERE_STARE",
+        "hint_es": "Están bien.",
+        "id": "it_cloze_s_2191600_ERR_ESSERE_STARE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3192672",
+        "sentence_id": "s_2191600",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
-        "text": "___ d'accordo.",
+        "text": "___ bene.",
         "type": "cloze"
       },
       {
-        "answer": [
-          "chi",
-          "è",
-          "triste"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_11839895_ERR_ESSERE_STARE",
-        "prompt_es": "Ordena las palabras: «¿Quién está triste?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_11839895",
-        "target_error_codes": [
-          "ERR_ESSERE_STARE"
-        ],
-        "tokens": [
-          "è",
-          "triste",
-          "chi"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_2009114_ERR_ESSERE_STARE",
+        "id": "it_choice_s_11839895_ERR_ESSERE_STARE",
         "options": [
-          {
-            "correct": true,
-            "text": "Tom è triste."
-          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_ESSERE_STARE",
-            "text": "Tom sta triste."
+            "text": "Chi sta triste?"
+          },
+          {
+            "correct": true,
+            "text": "Chi è triste?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2009114",
+        "sentence_id": "s_11839895",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
@@ -914,38 +869,61 @@
         "answers": [
           "è"
         ],
-        "hint_es": "Tom está cansado.",
-        "id": "it_cloze_s_2190938_ERR_ESSERE_STARE",
+        "hint_es": "Tom está triste.",
+        "id": "it_cloze_s_2009114_ERR_ESSERE_STARE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2009114",
+        "target_error_codes": [
+          "ERR_ESSERE_STARE"
+        ],
+        "text": "Tom ___ triste.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Tom",
+          "è",
+          "stanco"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2190938_ERR_ESSERE_STARE",
+        "prompt_es": "Ordena las palabras: «Tom está cansado.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2190938",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
-        "text": "Tom ___ stanco.",
-        "type": "cloze"
+        "tokens": [
+          "stanco",
+          "è",
+          "Tom"
+        ],
+        "type": "reorder"
       },
       {
-        "answer": [
-          "tu",
-          "sei",
-          "triste"
+        "id": "it_choice_s_2524448_ERR_ESSERE_STARE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Lui è ubriaco."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_ESSERE_STARE",
+            "text": "Lui sta ubriaco."
+          }
         ],
-        "end": ".",
-        "id": "it_reorder_s_2515071_ERR_ESSERE_STARE",
-        "prompt_es": "Ordena las palabras: «Estás triste.»",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2515071",
+        "sentence_id": "s_2524448",
         "target_error_codes": [
           "ERR_ESSERE_STARE"
         ],
-        "tokens": [
-          "sei",
-          "tu",
-          "triste"
-        ],
-        "type": "reorder"
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -1697,72 +1675,86 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2865496_ERR_PRESENT_ERE_IRE",
+        "id": "it_choice_s_723305_ERR_PRESENT_ERE_IRE",
         "options": [
           {
             "correct": true,
-            "text": "Tu vendi scarpe."
+            "text": "Io credo in Dio."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ERE_IRE",
-            "text": "Tu vendete scarpe."
+            "text": "Io credi in Dio."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ERE_IRE",
-            "text": "Tu vendes scarpe."
+            "text": "Io crediamo in Dio."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2865496",
-        "target_error_codes": [
-          "ERR_PRESENT_ERE_IRE"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "credo"
-        ],
-        "hint_es": "Creo en Dios.",
-        "id": "it_cloze_s_723305_ERR_PRESENT_ERE_IRE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_723305",
         "target_error_codes": [
           "ERR_PRESENT_ERE_IRE"
         ],
-        "text": "Io ___ in Dio.",
-        "type": "cloze"
+        "type": "choice_l1_distractor"
       },
       {
         "answer": [
           "lui",
           "vive",
           "a",
-          "Osaka"
+          "Tokyo"
         ],
         "end": ".",
-        "id": "it_reorder_s_2019943_ERR_PRESENT_ERE_IRE",
-        "prompt_es": "Ordena las palabras: «Él vive en Osaka.»",
+        "id": "it_reorder_s_2019957_ERR_PRESENT_ERE_IRE",
+        "prompt_es": "Ordena las palabras: «Él vive en Tokio.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2019943",
+        "sentence_id": "s_2019957",
         "target_error_codes": [
           "ERR_PRESENT_ERE_IRE"
         ],
         "tokens": [
-          "vive",
           "lui",
           "a",
-          "Osaka"
+          "vive",
+          "Tokyo"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2022741_ERR_PRESENT_ERE_IRE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_ERE_IRE",
+            "text": "Tu vedete qualcosa?"
+          },
+          {
+            "correct": true,
+            "text": "Tu vedi qualcosa?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_ERE_IRE",
+            "text": "Tu vedes qualcosa?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2022741",
+        "target_error_codes": [
+          "ERR_PRESENT_ERE_IRE"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -1985,38 +1977,41 @@
       },
       {
         "answers": [
-          "vado"
+          "state",
+          "vi sentite"
         ],
-        "hint_es": "Voy con Tom.",
-        "id": "it_cloze_s_2020813_ERR_PRESENT_IRREGULAR",
+        "hint_es": "Ustedes están bien.",
+        "id": "it_cloze_s_5285160_ERR_PRESENT_IRREGULAR",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5285160",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR"
+        ],
+        "text": "Voi ___ bene.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "io",
+          "vado",
+          "con",
+          "Tom"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2020813_ERR_PRESENT_IRREGULAR",
+        "prompt_es": "Ordena las palabras: «Voy con Tom.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2020813",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
-        "text": "Io ___ con Tom.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "noi",
-          "stiamo",
-          "bene"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_3353575_ERR_PRESENT_IRREGULAR",
-        "prompt_es": "Ordena las palabras: «Nosotros estamos bien.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3353575",
-        "target_error_codes": [
-          "ERR_PRESENT_IRREGULAR"
-        ],
         "tokens": [
-          "stiamo",
-          "bene",
-          "noi"
+          "vado",
+          "io",
+          "Tom",
+          "con"
         ],
         "type": "reorder"
       },
@@ -2122,7 +2117,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Dare, dire, sapere, uscire y bere también son irregulares: do, dai, dà; dico, dici, dice; so, sai, sa; esco, esci, esce; bevo, bevi, beve. Uscire cambia la raíz (esco, pero usciamo) y bere usa la raíz antigua bev-. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar)."
+      "text_es": "Dare, dire y sapere también son irregulares: do, dai, dà, diamo, date, danno; dico, dici, dice, diciamo, dite, dicono; so, sai, sa, sappiamo, sapete, sanno. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar)."
     },
     "id": "cap_err_present_irregular_2",
     "retrieval": [
@@ -2171,36 +2166,26 @@
         "type": "cloze"
       },
       {
-        "alt_answers": [
-          [
-            "io",
-            "oggi",
-            "esco"
-          ],
-          [
-            "oggi",
-            "io",
-            "esco"
-          ]
-        ],
         "answer": [
-          "io",
-          "esco",
-          "oggi"
+          "tu",
+          "dici",
+          "di",
+          "no"
         ],
-        "end": ".",
-        "id": "it_reorder_s_5867461_ERR_PRESENT_IRREGULAR_2",
-        "prompt_es": "Ordena las palabras: «Hoy salgo.»",
+        "end": "?",
+        "id": "it_reorder_a_49c19772_ERR_PRESENT_IRREGULAR_2",
+        "prompt_es": "Ordena las palabras: «¿Tú dices que no?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5867461",
+        "sentence_id": "a_49c19772",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR_2"
         ],
         "tokens": [
-          "esco",
-          "oggi",
-          "io"
+          "dici",
+          "tu",
+          "di",
+          "no"
         ],
         "type": "reorder"
       },
@@ -2235,38 +2220,38 @@
       },
       {
         "answers": [
-          "bevo"
+          "so"
         ],
-        "hint_es": "Yo bebo alcohol.",
-        "id": "it_cloze_s_2283870_ERR_PRESENT_IRREGULAR_2",
+        "hint_es": "Sé cantar.",
+        "id": "it_cloze_s_2551053_ERR_PRESENT_IRREGULAR_2",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2283870",
+        "sentence_id": "s_2551053",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR_2"
         ],
-        "text": "Io ___ alcol.",
+        "text": "Io ___ cantare.",
         "type": "cloze"
       },
       {
         "answer": [
           "tu",
-          "bevi",
-          "birra"
+          "sai",
+          "sciare"
         ],
         "end": "?",
-        "id": "it_reorder_s_2534768_ERR_PRESENT_IRREGULAR_2",
-        "prompt_es": "Ordena las palabras: «¿Bebes cerveza?»",
+        "id": "it_reorder_s_2748481_ERR_PRESENT_IRREGULAR_2",
+        "prompt_es": "Ordena las palabras: «¿Sabes esquiar?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2534768",
+        "sentence_id": "s_2748481",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR_2"
         ],
         "tokens": [
-          "birra",
+          "sai",
           "tu",
-          "bevi"
+          "sciare"
         ],
         "type": "reorder"
       }
@@ -2286,6 +2271,176 @@
       "source_es": "Tú sabes cómo es.",
       "target_error_codes": [
         "ERR_PRESENT_IRREGULAR_2"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A1",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "Uscire (salir) y bere (beber) también son irregulares. Uscire empieza por esc- (esco, esci, esce, escono), salvo con nosotros y ustedes: usciamo, uscite. Bere usa bev- en todas: bevo, bevi, beve, beviamo, bevete, bevono."
+    },
+    "id": "cap_err_present_irregular_3",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2283870_ERR_PRESENT_IRREGULAR_3",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_3",
+            "text": "Io bevi alcol."
+          },
+          {
+            "correct": true,
+            "text": "Io bevo alcol."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_3",
+            "text": "Io beviamo alcol."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2283870",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_3"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "bevi"
+        ],
+        "hint_es": "¿Bebes cerveza?",
+        "id": "it_cloze_s_2534768_ERR_PRESENT_IRREGULAR_3",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2534768",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_3"
+        ],
+        "text": "Tu ___ birra?",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "beve",
+            "birra",
+            "lei"
+          ]
+        ],
+        "answer": [
+          "lei",
+          "beve",
+          "birra"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_2534770_ERR_PRESENT_IRREGULAR_3",
+        "prompt_es": "Ordena las palabras: «¿Ella bebe cerveza?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2534770",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_3"
+        ],
+        "tokens": [
+          "beve",
+          "lei",
+          "birra"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2768817_ERR_PRESENT_IRREGULAR_3",
+        "options": [
+          {
+            "correct": true,
+            "text": "Lui beve molto."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_3",
+            "text": "Lui beviamo molto."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_3",
+            "text": "Lui bevono molto."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2768817",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_3"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "beve",
+          "beve il",
+          "beve del"
+        ],
+        "hint_es": "¿Ella bebe café?",
+        "id": "it_cloze_s_3782350_ERR_PRESENT_IRREGULAR_3",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3782350",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_3"
+        ],
+        "text": "Lei ___ caffè?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "lui",
+          "beve",
+          "troppo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_1129774_ERR_PRESENT_IRREGULAR_3",
+        "prompt_es": "Ordena las palabras: «Él bebe demasiado.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1129774",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_3"
+        ],
+        "tokens": [
+          "troppo",
+          "beve",
+          "lui"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_PRESENT_IRREGULAR_3"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Io esco oggi.",
+        "Io oggi esco."
+      ],
+      "id": "it_translate_s_5867461_ERR_PRESENT_IRREGULAR_3",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_5867461",
+      "source_es": "Hoy salgo.",
+      "target_error_codes": [
+        "ERR_PRESENT_IRREGULAR_3"
       ],
       "type": "translate_es_it"
     }
@@ -2684,29 +2839,29 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2507180_ERR_ARTICLE_ALLOMORPH",
+        "id": "it_choice_s_13297390_ERR_ARTICLE_ALLOMORPH",
         "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Amo le arancas."
+          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_ARTICLE_ALLOMORPH",
-            "text": "Lo cane è tuo."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Il cane es tuo."
+            "text": "Amo las arance."
           },
           {
             "correct": true,
-            "text": "Il cane è tuo."
+            "text": "Amo le arance."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2507180",
+        "sentence_id": "s_13297390",
         "target_error_codes": [
           "ERR_ARTICLE_ALLOMORPH"
         ],
@@ -2716,43 +2871,38 @@
         "answers": [
           "Il"
         ],
-        "hint_es": "La flor es azul.",
-        "id": "it_cloze_s_10060197_ERR_ARTICLE_ALLOMORPH",
+        "hint_es": "El perro es tuyo.",
+        "id": "it_cloze_s_2507180_ERR_ARTICLE_ALLOMORPH",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2507180",
+        "target_error_codes": [
+          "ERR_ARTICLE_ALLOMORPH"
+        ],
+        "text": "___ cane è tuo.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "il",
+          "fiore",
+          "è",
+          "blu"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_10060197_ERR_ARTICLE_ALLOMORPH",
+        "prompt_es": "Ordena las palabras: «La flor es azul.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_10060197",
         "target_error_codes": [
           "ERR_ARTICLE_ALLOMORPH"
         ],
-        "text": "___ fiore è blu.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "è",
-            "mio",
-            "l'errore"
-          ]
-        ],
-        "answer": [
-          "l'errore",
-          "è",
-          "mio"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_3347247_ERR_ARTICLE_ALLOMORPH",
-        "prompt_es": "Ordena las palabras: «El error es mío.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3347247",
-        "target_error_codes": [
-          "ERR_ARTICLE_ALLOMORPH"
-        ],
         "tokens": [
-          "mio",
-          "è",
-          "l'errore"
+          "blu",
+          "il",
+          "fiore",
+          "è"
         ],
         "type": "reorder"
       }
@@ -3509,17 +3659,17 @@
       },
       {
         "answers": [
-          "mi"
+          "Mi"
         ],
-        "hint_es": "Yo me llamo Luis.",
-        "id": "it_cloze_s_1551030_ERR_CHIAMARSI",
+        "hint_es": "Me llamo Andrea.",
+        "id": "it_cloze_s_342133_ERR_CHIAMARSI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1551030",
+        "sentence_id": "s_342133",
         "target_error_codes": [
           "ERR_CHIAMARSI"
         ],
-        "text": "Io ___ chiamo Luis.",
+        "text": "___ chiamo Andrea.",
         "type": "cloze"
       },
       {
@@ -3527,49 +3677,49 @@
           "io",
           "mi",
           "chiamo",
-          "Sara"
+          "Luis"
         ],
         "end": ".",
-        "id": "it_reorder_s_2579471_ERR_CHIAMARSI",
-        "prompt_es": "Ordena las palabras: «Yo me llamo Sara.»",
+        "id": "it_reorder_s_1551030_ERR_CHIAMARSI",
+        "prompt_es": "Ordena las palabras: «Yo me llamo Luis.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2579471",
+        "sentence_id": "s_1551030",
         "target_error_codes": [
           "ERR_CHIAMARSI"
         ],
         "tokens": [
-          "io",
-          "Sara",
+          "Luis",
+          "chiamo",
           "mi",
-          "chiamo"
+          "io"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2695312_ERR_CHIAMARSI",
+        "id": "it_choice_s_2579471_ERR_CHIAMARSI",
         "options": [
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CHIAMARSI",
-            "text": "Io me chiamo John."
+            "text": "Io me chiamo Sara."
+          },
+          {
+            "correct": true,
+            "text": "Io mi chiamo Sara."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Yo mi chiamo John."
-          },
-          {
-            "correct": true,
-            "text": "Io mi chiamo John."
+            "text": "Yo mi chiamo Sara."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2695312",
+        "sentence_id": "s_2579471",
         "target_error_codes": [
           "ERR_CHIAMARSI"
         ],
@@ -3577,40 +3727,48 @@
       },
       {
         "answers": [
-          "ti"
+          "mi"
         ],
-        "hint_es": "¿Tú cómo te llamas?",
-        "id": "it_cloze_s_2795458_ERR_CHIAMARSI",
+        "hint_es": "Yo me llamo John.",
+        "id": "it_cloze_s_2695312_ERR_CHIAMARSI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2695312",
+        "target_error_codes": [
+          "ERR_CHIAMARSI"
+        ],
+        "text": "Io ___ chiamo John.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "come",
+            "ti",
+            "chiami",
+            "tu"
+          ]
+        ],
+        "answer": [
+          "tu",
+          "come",
+          "ti",
+          "chiami"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_2795458_ERR_CHIAMARSI",
+        "prompt_es": "Ordena las palabras: «¿Tú cómo te llamas?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2795458",
         "target_error_codes": [
           "ERR_CHIAMARSI"
         ],
-        "text": "Tu come ___ chiami?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "io",
-          "mi",
-          "chiamo",
-          "Sascha"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2695310_ERR_CHIAMARSI",
-        "prompt_es": "Ordena las palabras: «Yo me llamo Sascha.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2695310",
-        "target_error_codes": [
-          "ERR_CHIAMARSI"
-        ],
         "tokens": [
-          "io",
-          "chiamo",
-          "Sascha",
-          "mi"
+          "chiami",
+          "come",
+          "ti",
+          "tu"
         ],
         "type": "reorder"
       }
@@ -3638,10 +3796,49 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "En italiano las consonantes dobles se pronuncian más largas y cambian el significado: fato (destino) / fatto (hecho), sete (sed) / sette (siete), pala (pala) / palla (pelota), caro (querido) / carro (carro), pena / penna. Hay que mantener el cierre de la t, p, c, l, n, m, r, b, d y g más tiempo (casi el doble). En la app esta unidad practica las que la voz sintética pronuncia bien; no incluye la «ss» ni la «zz»."
+      "text_es": "En italiano las consonantes dobles se pronuncian más largas y cambian el significado: fato (destino) / fatto (hecho), sete (sed) / sette (siete), pala (pala) / palla (pelota), caro (caro, querido) / carro (carreta, no auto), pena / penna. Hay que mantener el cierre de la t, p, c, l, n, m, r, b, d y g más tiempo (casi el doble). En la app esta unidad practica las que la voz sintética pronuncia bien; no incluye la «ss» ni la «zz»."
     },
     "id": "cap_err_consonante_doppia",
     "retrieval": [
+      {
+        "id": "it_choice_s_1008736_ERR_CONSONANTE_DOPPIA",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Hai una penna?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "omission",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "Hai una pena?"
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1008736",
+        "target_error_codes": [
+          "ERR_CONSONANTE_DOPPIA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "sete"
+        ],
+        "hint_es": "Tengo mucha sed.",
+        "id": "it_cloze_s_375680_ERR_CONSONANTE_DOPPIA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_375680",
+        "target_error_codes": [
+          "ERR_CONSONANTE_DOPPIA"
+        ],
+        "text": "Ho molta ___.",
+        "type": "cloze"
+      },
       {
         "id": "it_choice_a_f5e1d397_ERR_CONSONANTE_DOPPIA",
         "listen": true,
@@ -3653,14 +3850,14 @@
             "text": "Stannote fa freddo."
           },
           {
+            "correct": true,
+            "text": "Stanotte fa freddo."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
             "text": "Stanote fa freddo."
-          },
-          {
-            "correct": true,
-            "text": "Stanotte fa freddo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -3688,24 +3885,24 @@
         "type": "cloze"
       },
       {
-        "id": "it_choice_s_1221313_ERR_CONSONANTE_DOPPIA",
+        "id": "it_choice_s_643156_ERR_CONSONANTE_DOPPIA",
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Questo cappelo è mio."
+            "correct": true,
+            "text": "Lei ha sette figli."
           },
           {
-            "correct": true,
-            "text": "Questo cappello è mio."
+            "correct": false,
+            "distractor_kind": "omission",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "Lei ha sete figli."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1221313",
+        "sentence_id": "s_643156",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
@@ -3726,66 +3923,6 @@
         ],
         "text": "___ il mio errore.",
         "type": "cloze"
-      },
-      {
-        "id": "it_choice_s_3796401_ERR_CONSONANTE_DOPPIA",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Qual è il tuo sopranome?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Qual è il tuo sopranomme?"
-          },
-          {
-            "correct": true,
-            "text": "Qual è il tuo soprannome?"
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3796401",
-        "target_error_codes": [
-          "ERR_CONSONANTE_DOPPIA"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "id": "it_choice_s_5133701_ERR_CONSONANTE_DOPPIA",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "È orgoglioso e arogante."
-          },
-          {
-            "correct": true,
-            "text": "È orgoglioso e arrogante."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "È orgoglioso e aroggante."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5133701",
-        "target_error_codes": [
-          "ERR_CONSONANTE_DOPPIA"
-        ],
-        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -3794,14 +3931,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ho molta sete.",
-        "Ho tanta sete."
+        "Dov'è la pala?"
       ],
-      "id": "it_translate_s_375680_ERR_CONSONANTE_DOPPIA",
+      "id": "it_translate_a_67bcf75a_ERR_CONSONANTE_DOPPIA",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_375680",
-      "source_es": "Tengo mucha sed.",
+      "sentence_id": "a_67bcf75a",
+      "source_es": "¿Dónde está la pala?",
       "target_error_codes": [
         "ERR_CONSONANTE_DOPPIA"
       ],
@@ -3817,163 +3953,148 @@
     "id": "cap_err_genere_es",
     "retrieval": [
       {
-        "id": "it_choice_s_3681983_ERR_GENERE_ES",
+        "id": "it_choice_s_12764432_ERR_GENERE_ES",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Yo odio il latte."
-          },
-          {
             "correct": true,
-            "text": "Io odio il latte."
+            "text": "Tom ama i fiori."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_GENERE_ES",
-            "text": "Io odio la latte."
+            "text": "Tom ama le fiori."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el género.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_12764432",
+        "target_error_codes": [
+          "ERR_GENERE_ES"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "il"
+        ],
+        "hint_es": "Odio la leche.",
+        "id": "it_cloze_s_3681983_ERR_GENERE_ES",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3681983",
         "target_error_codes": [
           "ERR_GENERE_ES"
         ],
+        "text": "Io odio ___ latte.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "fammi",
+          "un",
+          "sorriso"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_9680556_ERR_GENERE_ES",
+        "prompt_es": "Ordena las palabras: «Regálame una sonrisa.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_9680556",
+        "target_error_codes": [
+          "ERR_GENERE_ES"
+        ],
+        "tokens": [
+          "un",
+          "fammi",
+          "sorriso"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_5330299_ERR_GENERE_ES",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_GENERE_ES",
+            "text": "La sangue è rosso."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Il sangue es rosso."
+          },
+          {
+            "correct": true,
+            "text": "Il sangue è rosso."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el género.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5330299",
+        "target_error_codes": [
+          "ERR_GENERE_ES"
+        ],
         "type": "choice_l1_distractor"
       },
       {
         "answers": [
           "una"
         ],
-        "hint_es": "Este es un mapa.",
-        "id": "it_cloze_s_1256343_ERR_GENERE_ES",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1256343",
-        "target_error_codes": [
-          "ERR_GENERE_ES"
-        ],
-        "text": "Questa è ___ mappa.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "questa",
-          "è",
-          "una",
-          "penna"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_737650_ERR_GENERE_ES",
-        "prompt_es": "Ordena las palabras: «Esto es un bolígrafo.»",
+        "hint_es": "Esto es un bolígrafo.",
+        "id": "it_cloze_s_737650_ERR_GENERE_ES",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_737650",
         "target_error_codes": [
           "ERR_GENERE_ES"
         ],
-        "tokens": [
-          "è",
-          "penna",
-          "questa",
-          "una"
-        ],
-        "type": "reorder"
+        "text": "Questa è ___ penna.",
+        "type": "cloze"
       },
       {
-        "id": "it_choice_s_4581472_ERR_GENERE_ES",
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_GENERE_ES",
-            "text": "A me piace la latte."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRONOME_TONICO",
-            "text": "A io piace il latte."
-          },
-          {
-            "correct": true,
-            "text": "A me piace il latte."
-          }
+        "alt_answers": [
+          [
+            "a",
+            "me",
+            "il",
+            "latte",
+            "piace"
+          ],
+          [
+            "il",
+            "latte",
+            "a",
+            "me",
+            "piace"
+          ]
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el género.",
+        "answer": [
+          "a",
+          "me",
+          "piace",
+          "il",
+          "latte"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_4581472_ERR_GENERE_ES",
+        "prompt_es": "Ordena las palabras: «Me gusta la leche.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4581472",
         "target_error_codes": [
           "ERR_GENERE_ES"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "I"
-        ],
-        "hint_es": "Las flores son amarillas.",
-        "id": "it_cloze_s_801713_ERR_GENERE_ES",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_801713",
-        "target_error_codes": [
-          "ERR_GENERE_ES"
-        ],
-        "text": "___ fiori sono gialli.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "il",
-            "latte",
-            "piace",
-            "a",
-            "Mary"
-          ],
-          [
-            "a",
-            "Mary",
-            "il",
-            "latte",
-            "piace"
-          ],
-          [
-            "il",
-            "latte",
-            "a",
-            "Mary",
-            "piace"
-          ]
-        ],
-        "answer": [
-          "a",
-          "Mary",
-          "piace",
-          "il",
-          "latte"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_10149650_ERR_GENERE_ES",
-        "prompt_es": "Ordena las palabras: «A Mary le gusta la leche.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_10149650",
-        "target_error_codes": [
-          "ERR_GENERE_ES"
-        ],
         "tokens": [
-          "Mary",
-          "a",
+          "piace",
           "latte",
           "il",
-          "piace"
+          "me",
+          "a"
         ],
         "type": "reorder"
       }
@@ -3984,14 +4105,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tom ama i fiori.",
-        "Tom adora i fiori."
+        "Dov'è la borsa?"
       ],
-      "id": "it_translate_s_12764432_ERR_GENERE_ES",
+      "id": "it_translate_s_2003259_ERR_GENERE_ES",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_12764432",
-      "source_es": "A Tom le encantan las flores.",
+      "sentence_id": "s_2003259",
+      "source_es": "¿Dónde está el bolso?",
       "target_error_codes": [
         "ERR_GENERE_ES"
       ],
@@ -4209,44 +4329,62 @@
       },
       {
         "answers": [
-          "Bevi",
-          "Beviti"
+          "Vai",
+          "Va'"
         ],
-        "hint_es": "Bebe tu té.",
-        "id": "it_cloze_s_13287192_ERR_IMPERATIVO_FORMA",
+        "hint_es": "Ve a clase.",
+        "id": "it_cloze_s_2552683_ERR_IMPERATIVO_FORMA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2552683",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_FORMA"
+        ],
+        "text": "___ in classe.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "bevi",
+          "il",
+          "tuo",
+          "tè"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_13287192_ERR_IMPERATIVO_FORMA",
+        "prompt_es": "Ordena las palabras: «Bebe tu té.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_13287192",
         "target_error_codes": [
           "ERR_IMPERATIVO_FORMA"
         ],
-        "text": "___ il tuo tè.",
-        "type": "cloze"
+        "tokens": [
+          "il",
+          "tuo",
+          "bevi",
+          "tè"
+        ],
+        "type": "reorder"
       },
       {
-        "id": "it_choice_s_11710396_ERR_IMPERATIVO_FORMA",
+        "id": "it_choice_s_756462_ERR_IMPERATIVO_FORMA",
         "options": [
           {
             "correct": false,
-            "distractor_kind": "l1_calque",
+            "distractor_kind": "different_word",
             "error_code": "ERR_IMPERATIVO_FORMA",
-            "text": "Beve il tuo vino."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Bevi el tuo vino."
+            "text": "Sei tranquillo."
           },
           {
             "correct": true,
-            "text": "Bevi il tuo vino."
+            "text": "Stai tranquillo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a un amigo (tu).",
+        "prompt_es": "¿Cuál dice esto en italiano? Es una orden a un amigo (tu).",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_11710396",
+        "sentence_id": "s_756462",
         "target_error_codes": [
           "ERR_IMPERATIVO_FORMA"
         ],
@@ -4254,65 +4392,43 @@
       },
       {
         "answers": [
-          "Apri"
+          "Bevi",
+          "Beviti"
         ],
-        "hint_es": "Abre tu mente.",
-        "id": "it_cloze_s_11460842_ERR_IMPERATIVO_FORMA",
+        "hint_es": "Bebe tu vino.",
+        "id": "it_cloze_s_11710396_ERR_IMPERATIVO_FORMA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_11710396",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_FORMA"
+        ],
+        "text": "___ il tuo vino.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "apri",
+          "la",
+          "tua",
+          "mente"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_11460842_ERR_IMPERATIVO_FORMA",
+        "prompt_es": "Ordena las palabras: «Abre tu mente.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11460842",
         "target_error_codes": [
           "ERR_IMPERATIVO_FORMA"
         ],
-        "text": "___ la tua mente.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "fai",
-          "i",
-          "tuoi",
-          "compiti"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_1084099_ERR_IMPERATIVO_FORMA",
-        "prompt_es": "Ordena las palabras: «Haz tus tareas.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1084099",
-        "target_error_codes": [
-          "ERR_IMPERATIVO_FORMA"
-        ],
         "tokens": [
-          "compiti",
-          "fai",
-          "tuoi",
-          "i"
+          "tua",
+          "mente",
+          "apri",
+          "la"
         ],
         "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_6007453_ERR_IMPERATIVO_FORMA",
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_IMPERATIVO_FORMA",
-            "text": "Apre la tua valigia."
-          },
-          {
-            "correct": true,
-            "text": "Apri la tua valigia."
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a un amigo (tu).",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_6007453",
-        "target_error_codes": [
-          "ERR_IMPERATIVO_FORMA"
-        ],
-        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -4817,7 +4933,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da «uni libri», que está mal. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo."
+      "text_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da «uni libri», que está mal. Ponerlo no es obligatorio (Ho fratelli también es correcto). Con «non» lo normal es no ponerlo (Non ho fratelli) y con una cantidad exacta no va (tre mele). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo."
     },
     "id": "cap_err_partitivo",
     "retrieval": [
@@ -4982,15 +5098,15 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "morphological",
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_PIACERE_ACCORDO",
-            "text": "A me piacciono questo."
+            "text": "A me mi piace questo."
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRONOME_TONICO",
-            "text": "A io piace questo."
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "A me piace este."
           },
           {
             "correct": true,
@@ -5009,73 +5125,76 @@
       {
         "alt_answers": [
           [
-            "la",
-            "cioccolata",
-            "piace",
-            "anche",
+            "i",
+            "gatti",
+            "piacciono",
             "a",
-            "lei"
+            "Susan"
           ],
           [
-            "piace",
-            "anche",
             "a",
-            "lei",
-            "la",
-            "cioccolata"
+            "Susan",
+            "i",
+            "gatti",
+            "piacciono"
+          ],
+          [
+            "i",
+            "gatti",
+            "a",
+            "Susan",
+            "piacciono"
           ]
         ],
         "answer": [
-          "anche",
           "a",
-          "lei",
-          "piace",
-          "la",
-          "cioccolata"
+          "Susan",
+          "piacciono",
+          "i",
+          "gatti"
         ],
         "end": ".",
-        "id": "it_reorder_s_707337_ERR_PIACERE_ACCORDO",
-        "prompt_es": "Ordena las palabras: «A ella también le gusta el chocolate.»",
+        "id": "it_reorder_s_850891_ERR_PIACERE_ACCORDO",
+        "prompt_es": "Ordena las palabras: «A Susan le gustan los gatos.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_707337",
+        "sentence_id": "s_850891",
         "target_error_codes": [
           "ERR_PIACERE_ACCORDO"
         ],
         "tokens": [
+          "Susan",
+          "piacciono",
+          "i",
           "a",
-          "la",
-          "anche",
-          "lei",
-          "cioccolata",
-          "piace"
+          "gatti"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_1118828_ERR_PIACERE_ACCORDO",
+        "id": "it_choice_s_707337_ERR_PIACERE_ACCORDO",
         "options": [
           {
             "correct": true,
-            "text": "Gli piace il tè."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PIACERE_ACCORDO",
-            "text": "Lui piace il tè."
+            "text": "Anche a lei piace la cioccolata."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Gli piace el tè."
+            "text": "También a lei piace la cioccolata."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PIACERE_ACCORDO",
+            "text": "Anche a lei piacciono la cioccolata."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo piacere.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1118828",
+        "sentence_id": "s_707337",
         "target_error_codes": [
           "ERR_PIACERE_ACCORDO"
         ],
@@ -5083,24 +5202,25 @@
       },
       {
         "answers": [
-          "piace"
+          "Gli",
+          "A lui"
         ],
-        "hint_es": "Me gusta China.",
-        "id": "it_cloze_s_1098229_ERR_PIACERE_ACCORDO",
+        "hint_es": "Le gusta el té. (a él)",
+        "id": "it_cloze_s_1118828_ERR_PIACERE_ACCORDO",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1098229",
+        "sentence_id": "s_1118828",
         "target_error_codes": [
           "ERR_PIACERE_ACCORDO"
         ],
-        "text": "Mi ___ la Cina.",
+        "text": "___ piace il tè.",
         "type": "cloze"
       },
       {
         "alt_answers": [
           [
-            "il",
-            "pane",
+            "la",
+            "Cina",
             "mi",
             "piace"
           ]
@@ -5108,50 +5228,50 @@
         "answer": [
           "mi",
           "piace",
-          "il",
-          "pane"
+          "la",
+          "Cina"
         ],
         "end": ".",
-        "id": "it_reorder_s_3254660_ERR_PIACERE_ACCORDO",
-        "prompt_es": "Ordena las palabras: «Me gusta el pan.»",
+        "id": "it_reorder_s_1098229_ERR_PIACERE_ACCORDO",
+        "prompt_es": "Ordena las palabras: «Me gusta China.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3254660",
+        "sentence_id": "s_1098229",
         "target_error_codes": [
           "ERR_PIACERE_ACCORDO"
         ],
         "tokens": [
           "piace",
-          "il",
-          "pane",
-          "mi"
+          "Cina",
+          "mi",
+          "la"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_373754_ERR_PIACERE_ACCORDO",
+        "id": "it_choice_s_3254660_ERR_PIACERE_ACCORDO",
         "options": [
           {
-            "correct": true,
-            "text": "Mi piace il jazz."
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Mi piace el pane."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PIACERE_ACCORDO",
-            "text": "Mi piacciono il jazz."
+            "text": "Mi piacciono il pane."
           },
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Mi piace el jazz."
+            "correct": true,
+            "text": "Mi piace il pane."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo piacere.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_373754",
+        "sentence_id": "s_3254660",
         "target_error_codes": [
           "ERR_PIACERE_ACCORDO"
         ],
@@ -5926,24 +6046,23 @@
     "id": "cap_err_voc_abiti",
     "retrieval": [
       {
-        "id": "it_choice_s_2286939_ERR_VOC_ABITI",
-        "listen": true,
+        "id": "it_choice_a_dbe2413e_ERR_VOC_ABITI",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ABITI",
-            "text": "Dov'è il mio orologio?"
+            "correct": true,
+            "text": "Dov'è il cappotto?"
           },
           {
-            "correct": true,
-            "text": "Dov'è il mio anello?"
+            "correct": false,
+            "distractor_kind": "hypercorrection",
+            "error_code": "ERR_VOC_ABITI",
+            "text": "Dov'è lo cappotto?"
           }
         ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2286939",
+        "sentence_id": "a_dbe2413e",
         "target_error_codes": [
           "ERR_VOC_ABITI"
         ],
@@ -5951,17 +6070,94 @@
       },
       {
         "answers": [
-          "cappello"
+          "vestito"
         ],
-        "hint_es": "Este sombrero es mío.",
-        "id": "it_cloze_s_1221313_ERR_VOC_ABITI",
+        "hint_es": "El vestido es verde.",
+        "id": "it_cloze_s_801727_ERR_VOC_ABITI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_801727",
+        "target_error_codes": [
+          "ERR_VOC_ABITI"
+        ],
+        "text": "Il ___ è verde.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "il",
+            "mio",
+            "anello",
+            "dov'è"
+          ]
+        ],
+        "answer": [
+          "dov'è",
+          "il",
+          "mio",
+          "anello"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_2286939_ERR_VOC_ABITI",
+        "prompt_es": "Ordena las palabras: «¿Dónde está mi anillo?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2286939",
+        "target_error_codes": [
+          "ERR_VOC_ABITI"
+        ],
+        "tokens": [
+          "mio",
+          "anello",
+          "il",
+          "dov'è"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_1221313_ERR_VOC_ABITI",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Questo cappello è mio."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_ABITI",
+            "text": "Questo guanto è mio."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_ABITI",
+            "text": "Questo cappelo è mio."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1221313",
         "target_error_codes": [
           "ERR_VOC_ABITI"
         ],
-        "text": "Questo ___ è mio.",
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "gonna"
+        ],
+        "hint_es": "Tu falda es bonita.",
+        "id": "it_cloze_s_2808114_ERR_VOC_ABITI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2808114",
+        "target_error_codes": [
+          "ERR_VOC_ABITI"
+        ],
+        "text": "È carina la tua ___.",
         "type": "cloze"
       },
       {
@@ -5969,107 +6165,30 @@
           [
             "la",
             "tua",
-            "gonna",
-            "è",
-            "carina"
+            "cravatta",
+            "dov'è"
           ]
         ],
         "answer": [
-          "è",
-          "carina",
+          "dov'è",
           "la",
           "tua",
-          "gonna"
+          "cravatta"
         ],
-        "end": ".",
-        "id": "it_reorder_s_2808114_ERR_VOC_ABITI",
-        "prompt_es": "Ordena las palabras: «Tu falda es bonita.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2808114",
-        "target_error_codes": [
-          "ERR_VOC_ABITI"
-        ],
-        "tokens": [
-          "carina",
-          "è",
-          "la",
-          "gonna",
-          "tua"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_4504229_ERR_VOC_ABITI",
-        "listen": true,
-        "options": [
-          {
-            "correct": true,
-            "text": "Dov'è la tua cravatta?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_VOC_ABITI",
-            "text": "Dov'è la tua cravata?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ABITI",
-            "text": "Dov'è la tua sciarpa?"
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "end": "?",
+        "id": "it_reorder_s_4504229_ERR_VOC_ABITI",
+        "prompt_es": "Ordena las palabras: «¿Dónde está tu corbata?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4504229",
         "target_error_codes": [
           "ERR_VOC_ABITI"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "cravatta"
-        ],
-        "hint_es": "¿Dónde está su corbata?",
-        "id": "it_cloze_s_4504233_ERR_VOC_ABITI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4504233",
-        "target_error_codes": [
-          "ERR_VOC_ABITI"
-        ],
-        "text": "Dov'è la sua ___?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "è",
-            "rotto",
-            "quest'orologio"
-          ]
-        ],
-        "answer": [
-          "quest'orologio",
-          "è",
-          "rotto"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_1254484_ERR_VOC_ABITI",
-        "prompt_es": "Ordena las palabras: «Este reloj está roto.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1254484",
-        "target_error_codes": [
-          "ERR_VOC_ABITI"
-        ],
         "tokens": [
-          "è",
-          "quest'orologio",
-          "rotto"
+          "dov'è",
+          "tua",
+          "cravatta",
+          "la"
         ],
         "type": "reorder"
       }
@@ -6080,14 +6199,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Il vestito è verde.",
-        "L'abito è verde."
+        "Dov'è lo stivale?"
       ],
-      "id": "it_translate_s_801727_ERR_VOC_ABITI",
+      "id": "it_translate_a_e41e5cdc_ERR_VOC_ABITI",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_801727",
-      "source_es": "El vestido es verde.",
+      "sentence_id": "a_e41e5cdc",
+      "source_es": "¿Dónde está la bota?",
       "target_error_codes": [
         "ERR_VOC_ABITI"
       ],
@@ -6392,58 +6510,44 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answer": [
-          "è",
-          "un",
-          "ragazzo",
-          "alto"
+        "answers": [
+          "largo",
+          "ampio"
         ],
-        "end": ".",
-        "id": "it_reorder_s_714435_ERR_VOC_AGGETTIVI",
-        "prompt_es": "Ordena las palabras: «Él es un chico alto.»",
+        "hint_es": "El río es ancho.",
+        "id": "it_cloze_s_967824_ERR_VOC_AGGETTIVI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_714435",
+        "sentence_id": "s_967824",
+        "target_error_codes": [
+          "ERR_VOC_AGGETTIVI"
+        ],
+        "text": "Il fiume è ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "casa",
+          "tua",
+          "è",
+          "grande"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2137752_ERR_VOC_AGGETTIVI",
+        "prompt_es": "Ordena las palabras: «Tu casa es grande.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2137752",
         "target_error_codes": [
           "ERR_VOC_AGGETTIVI"
         ],
         "tokens": [
-          "alto",
-          "ragazzo",
-          "un",
-          "è"
+          "è",
+          "casa",
+          "grande",
+          "tua"
         ],
         "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_1345585_ERR_VOC_AGGETTIVI",
-        "listen": true,
-        "options": [
-          {
-            "correct": true,
-            "text": "È una storia lunga."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_AGGETTIVI",
-            "text": "È una storia nuova."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_AGGETTIVI",
-            "text": "È una storia grassa."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1345585",
-        "target_error_codes": [
-          "ERR_VOC_AGGETTIVI"
-        ],
-        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -6506,76 +6610,68 @@
       },
       {
         "answers": [
+          "La tigre"
+        ],
+        "hint_es": "El tigre duerme.",
+        "id": "it_cloze_a_811e8a62_ERR_VOC_ANIMALI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_811e8a62",
+        "target_error_codes": [
+          "ERR_VOC_ANIMALI"
+        ],
+        "text": "___ dorme.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "questo",
+          "è",
+          "un",
           "cane"
         ],
-        "hint_es": "Esto es un perro.",
-        "id": "it_cloze_s_1061083_ERR_VOC_ANIMALI",
+        "end": ".",
+        "id": "it_reorder_s_1061083_ERR_VOC_ANIMALI",
+        "prompt_es": "Ordena las palabras: «Esto es un perro.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1061083",
         "target_error_codes": [
           "ERR_VOC_ANIMALI"
         ],
-        "text": "Questo è un ___.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "quello",
-            "è",
-            "un",
-            "lupo"
-          ]
-        ],
-        "answer": [
-          "è",
-          "un",
-          "lupo",
-          "quello"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_7794216_ERR_VOC_ANIMALI",
-        "prompt_es": "Ordena las palabras: «¿Ese es un lobo?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_7794216",
-        "target_error_codes": [
-          "ERR_VOC_ANIMALI"
-        ],
         "tokens": [
-          "lupo",
-          "quello",
+          "è",
+          "questo",
           "un",
-          "è"
+          "cane"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_12709348_ERR_VOC_ANIMALI",
+        "id": "it_choice_s_7794216_ERR_VOC_ANIMALI",
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_ANIMALI",
+            "text": "È un gatto quello?"
+          },
+          {
             "correct": true,
-            "text": "I cani sono leali."
+            "text": "È un lupo quello?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ANIMALI",
-            "text": "I cavalli sono leali."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ANIMALI",
-            "text": "I gatti sono leali."
+            "text": "È un serpente quello?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_12709348",
+        "sentence_id": "s_7794216",
         "target_error_codes": [
           "ERR_VOC_ANIMALI"
         ],
@@ -6583,17 +6679,17 @@
       },
       {
         "answers": [
-          "gatto"
+          "cani"
         ],
-        "hint_es": "Esto es un gato.",
-        "id": "it_cloze_s_3259078_ERR_VOC_ANIMALI",
+        "hint_es": "Los perros son leales.",
+        "id": "it_cloze_s_12709348_ERR_VOC_ANIMALI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3259078",
+        "sentence_id": "s_12709348",
         "target_error_codes": [
           "ERR_VOC_ANIMALI"
         ],
-        "text": "Questo è un ___.",
+        "text": "I ___ sono leali.",
         "type": "cloze"
       },
       {
@@ -7538,7 +7634,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Città, strada, piazza, chiesa, stazione, mare, fiume… Muchas palabras en -e son masculinas o femeninas sin que se note: il ponte, il mare, il fiume, pero la stazione. Las que terminan en -à, como la città, son femeninas."
+      "text_es": "Città, strada, piazza, chiesa, stazione, mare, fiume… Muchas palabras en -e son masculinas o femeninas sin que se note: il ponte, il mare, il fiume, pero la stazione. Casi todas las que terminan en -à, como la città, son femeninas (pero il papà)."
     },
     "id": "cap_err_voc_citta",
     "retrieval": [
@@ -7721,23 +7817,23 @@
     "id": "cap_err_voc_clima",
     "retrieval": [
       {
-        "id": "it_choice_s_3218919_ERR_VOC_CLIMA",
+        "id": "it_choice_s_379779_ERR_VOC_CLIMA",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Ha nebbia."
+            "correct": true,
+            "text": "Ho freddo."
           },
           {
-            "correct": true,
-            "text": "C'è nebbia."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Fa freddo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3218919",
+        "sentence_id": "s_379779",
         "target_error_codes": [
           "ERR_VOC_CLIMA"
         ],
@@ -7745,131 +7841,107 @@
       },
       {
         "answers": [
-          "piove",
-          "sta piovendo"
+          "C'è vento"
         ],
-        "hint_es": "Afuera llueve.",
-        "id": "it_cloze_s_493642_ERR_VOC_CLIMA",
+        "hint_es": "Hay viento.",
+        "id": "it_cloze_s_724396_ERR_VOC_CLIMA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_724396",
+        "target_error_codes": [
+          "ERR_VOC_CLIMA"
+        ],
+        "text": "___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_493642_ERR_VOC_CLIMA",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Fuori llueve."
+          },
+          {
+            "correct": true,
+            "text": "Fuori piove."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_493642",
         "target_error_codes": [
           "ERR_VOC_CLIMA"
         ],
-        "text": "Fuori ___.",
-        "type": "cloze"
+        "type": "choice_l1_distractor"
       },
       {
-        "answer": [
-          "fa",
-          "un",
-          "po'",
-          "freddo"
+        "answers": [
+          "freddo",
+          "di freddo"
         ],
-        "end": ".",
-        "id": "it_reorder_s_1246550_ERR_VOC_CLIMA",
-        "prompt_es": "Ordena las palabras: «Hace un poco de frío.»",
+        "hint_es": "Hace un poco de frío.",
+        "id": "it_cloze_s_1246550_ERR_VOC_CLIMA",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1246550",
         "target_error_codes": [
           "ERR_VOC_CLIMA"
         ],
-        "tokens": [
-          "fa",
-          "freddo",
-          "un",
-          "po'"
-        ],
-        "type": "reorder"
+        "text": "Fa un po' ___.",
+        "type": "cloze"
       },
       {
-        "id": "it_choice_s_1559380_ERR_VOC_CLIMA",
-        "listen": true,
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Il sole è grigio."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Il chielo è grigio."
-          },
-          {
-            "correct": true,
-            "text": "Il cielo è grigio."
-          }
+        "answer": [
+          "il",
+          "cielo",
+          "è",
+          "grigio"
         ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "end": ".",
+        "id": "it_reorder_s_1559380_ERR_VOC_CLIMA",
+        "prompt_es": "Ordena las palabras: «El cielo está gris.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1559380",
         "target_error_codes": [
           "ERR_VOC_CLIMA"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "alt_answers": [
-          [
-            "oggi",
-            "fa",
-            "molto",
-            "caldo"
-          ]
-        ],
-        "answer": [
-          "fa",
-          "molto",
-          "caldo",
-          "oggi"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2696820_ERR_VOC_CLIMA",
-        "prompt_es": "Ordena las palabras: «Hace mucho calor hoy.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2696820",
-        "target_error_codes": [
-          "ERR_VOC_CLIMA"
-        ],
         "tokens": [
-          "molto",
-          "oggi",
-          "caldo",
-          "fa"
+          "è",
+          "il",
+          "cielo",
+          "grigio"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_759913_ERR_VOC_CLIMA",
+        "id": "it_choice_s_2384302_ERR_VOC_CLIMA",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CLIMA",
-            "text": "Il temporale è piacevole."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Il sole è piacevole."
+            "text": "Il ghiaccio è azzurro."
           },
           {
             "correct": true,
-            "text": "Il clima è piacevole."
+            "text": "Il cielo è azzurro."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Il chielo è azzurro."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_759913",
+        "sentence_id": "s_2384302",
         "target_error_codes": [
           "ERR_VOC_CLIMA"
         ],
@@ -7882,13 +7954,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "C'è vento."
+        "Ho caldo."
       ],
-      "id": "it_translate_s_724396_ERR_VOC_CLIMA",
+      "id": "it_translate_s_1946458_ERR_VOC_CLIMA",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_724396",
-      "source_es": "Hay viento.",
+      "sentence_id": "s_1946458",
+      "source_es": "Tengo calor.",
       "target_error_codes": [
         "ERR_VOC_CLIMA"
       ],
@@ -8192,30 +8264,30 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_4125029_ERR_VOC_COMUNICAZIONE",
+        "id": "it_choice_s_6095304_ERR_VOC_COMUNICAZIONE",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COMUNICAZIONE",
-            "text": "Lascia un canale."
-          },
-          {
-            "correct": true,
-            "text": "Lascia un messaggio."
+            "text": "Questa è una chiamata?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COMUNICAZIONE",
-            "text": "Lascia un videogioco."
+            "text": "Questa è una tastiera?"
+          },
+          {
+            "correct": true,
+            "text": "Questa è una radio?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4125029",
+        "sentence_id": "s_6095304",
         "target_error_codes": [
           "ERR_VOC_COMUNICAZIONE"
         ],
@@ -8504,30 +8576,30 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_13185468_ERR_VOC_CORPO",
+        "id": "it_choice_s_749858_ERR_VOC_CORPO",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CORPO",
-            "text": "Ha il viso appuntito."
+            "text": "Lei ha il braccio lungo."
+          },
+          {
+            "correct": true,
+            "text": "Lei ha il naso lungo."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CORPO",
-            "text": "Ha il piede appuntito."
-          },
-          {
-            "correct": true,
-            "text": "Ha il naso appuntito."
+            "text": "Lei ha il cuore lungo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_13185468",
+        "sentence_id": "s_749858",
         "target_error_codes": [
           "ERR_VOC_CORPO"
         ],
@@ -8640,67 +8712,59 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
+        "alt_answers": [
+          [
+            "il",
+            "forno",
+            "dov'è"
+          ]
+        ],
+        "answer": [
+          "dov'è",
+          "il",
           "forno"
         ],
-        "hint_es": "¿Dónde está el horno?",
-        "id": "it_cloze_s_2893529_ERR_VOC_CUCINA",
+        "end": "?",
+        "id": "it_reorder_s_2893529_ERR_VOC_CUCINA",
+        "prompt_es": "Ordena las palabras: «¿Dónde está el horno?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2893529",
         "target_error_codes": [
           "ERR_VOC_CUCINA"
         ],
-        "text": "Dov'è il ___?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "finisci",
-          "il",
-          "cibo"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_12784340_ERR_VOC_CUCINA",
-        "prompt_es": "Ordena las palabras: «Termina la comida.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_12784340",
-        "target_error_codes": [
-          "ERR_VOC_CUCINA"
-        ],
         "tokens": [
-          "il",
-          "finisci",
-          "cibo"
+          "dov'è",
+          "forno",
+          "il"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2126412_ERR_VOC_CUCINA",
+        "id": "it_choice_s_12784340_ERR_VOC_CUCINA",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CUCINA",
-            "text": "È ora di fornello."
+            "text": "Finisci il sapore."
+          },
+          {
+            "correct": true,
+            "text": "Finisci il cibo."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CUCINA",
-            "text": "È ora di cucchiaino."
-          },
-          {
-            "correct": true,
-            "text": "È ora di pranzo."
+            "text": "Finisci il fornello."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2126412",
+        "sentence_id": "s_12784340",
         "target_error_codes": [
           "ERR_VOC_CUCINA"
         ],
@@ -8708,50 +8772,70 @@
       },
       {
         "answers": [
+          "pranzo"
+        ],
+        "hint_es": "Es la hora del almuerzo.",
+        "id": "it_cloze_s_2126412_ERR_VOC_CUCINA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2126412",
+        "target_error_codes": [
+          "ERR_VOC_CUCINA"
+        ],
+        "text": "È ora di ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "abbiamo",
+          "il",
           "cibo"
         ],
-        "hint_es": "Tenemos la comida.",
-        "id": "it_cloze_s_6551084_ERR_VOC_CUCINA",
+        "end": ".",
+        "id": "it_reorder_s_6551084_ERR_VOC_CUCINA",
+        "prompt_es": "Ordena las palabras: «Tenemos la comida.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_6551084",
         "target_error_codes": [
           "ERR_VOC_CUCINA"
         ],
-        "text": "Abbiamo il ___.",
-        "type": "cloze"
+        "tokens": [
+          "cibo",
+          "il",
+          "abbiamo"
+        ],
+        "type": "reorder"
       },
       {
-        "alt_answers": [
-          [
-            "è",
-            "pronta",
-            "la",
-            "cena"
-          ]
+        "id": "it_choice_s_1966417_ERR_VOC_CUCINA",
+        "listen": true,
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CUCINA",
+            "text": "La lavastoviglie è pronta!"
+          },
+          {
+            "correct": true,
+            "text": "La cena è pronta!"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CUCINA",
+            "text": "La tovaglia è pronta!"
+          }
         ],
-        "answer": [
-          "la",
-          "cena",
-          "è",
-          "pronta"
-        ],
-        "end": "!",
-        "id": "it_reorder_s_1966417_ERR_VOC_CUCINA",
-        "prompt_es": "Ordena las palabras: «¡La cena está lista!»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1966417",
         "target_error_codes": [
           "ERR_VOC_CUCINA"
         ],
-        "tokens": [
-          "la",
-          "cena",
-          "pronta",
-          "è"
-        ],
-        "type": "reorder"
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -10734,7 +10818,7 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NUMERI",
-            "text": "Lui ha due anni."
+            "text": "Lui ha diciassette anni."
           },
           {
             "correct": true,
@@ -10744,7 +10828,7 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NUMERI",
-            "text": "Lui ha quattordici anni."
+            "text": "Lui ha sedici anni."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11853,7 +11937,7 @@
       "requires_server": false,
       "review_status": "validated",
       "sentence_id": "s_13383681",
-      "source_es": "¿Dónde está el borrador?",
+      "source_es": "¿Dónde está la goma de borrar?",
       "target_error_codes": [
         "ERR_VOC_SCUOLA"
       ],
@@ -12031,7 +12115,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Giorno, settimana, mese, anno; lunedì, martedì…; estate, inverno. Los días de la semana (salvo domenica) son masculinos y no llevan mayúscula: il lunedì, di sabato."
+      "text_es": "Giorno, settimana, mese, anno; lunedì, martedì…; estate, inverno. Los días de la semana son masculinos, salvo «la domenica», y ninguno lleva mayúscula: il lunedì, di sabato."
     },
     "id": "cap_err_voc_tempo",
     "retrieval": [
@@ -12707,7 +12791,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono)."
+      "text_es": "No copies las tildes del español. En italiano el acento se escribe solo en la última vocal (parlerò, città) y nunca dentro de la palabra: perdere, telefono (no *pérdere, *teléfono). Perché lleva é; è, caffè, tè y cioè llevan è."
     },
     "id": "cap_err_accent_transfer",
     "retrieval": [
@@ -12874,23 +12958,95 @@
     "id": "cap_err_aux_essere",
     "retrieval": [
       {
-        "id": "it_choice_s_1671814_ERR_AUX_ESSERE",
+        "id": "it_choice_s_7014971_ERR_AUX_ESSERE",
         "options": [
-          {
-            "correct": true,
-            "text": "Come sei entrato?"
-          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PARTICIPIO_ES",
+            "text": "Ho nuotado ieri."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "hypercorrection",
             "error_code": "ERR_AUX_ESSERE",
-            "text": "Come hai entrato?"
+            "text": "Sono nuotato ieri."
+          },
+          {
+            "correct": true,
+            "text": "Ho nuotato ieri."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
+        "sentence_id": "s_7014971",
+        "target_error_codes": [
+          "ERR_AUX_ESSERE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "sei"
+        ],
+        "hint_es": "¿Cómo entraste?",
+        "id": "it_cloze_s_1671814_ERR_AUX_ESSERE",
+        "requires_server": false,
+        "review_status": "validated",
         "sentence_id": "s_1671814",
+        "target_error_codes": [
+          "ERR_AUX_ESSERE"
+        ],
+        "text": "Come ___ entrato?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Tom",
+          "ha",
+          "camminato"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_3808980_ERR_AUX_ESSERE",
+        "prompt_es": "Ordena las palabras: «Tom caminó.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3808980",
+        "target_error_codes": [
+          "ERR_AUX_ESSERE"
+        ],
+        "tokens": [
+          "camminato",
+          "ha",
+          "Tom"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_5508529_ERR_AUX_ESSERE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "hypercorrection",
+            "error_code": "ERR_AUX_ESSERE",
+            "text": "Come sei dormito?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PARTICIPIO_ES",
+            "text": "Come hai dormido?"
+          },
+          {
+            "correct": true,
+            "text": "Come hai dormito?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5508529",
         "target_error_codes": [
           "ERR_AUX_ESSERE"
         ],
@@ -12928,80 +13084,10 @@
           "ERR_AUX_ESSERE"
         ],
         "tokens": [
-          "a",
           "nato",
           "sono",
-          "Kyoto"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_4406037_ERR_AUX_ESSERE",
-        "options": [
-          {
-            "correct": true,
-            "text": "Con chi sei venuto?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_AUX_ESSERE",
-            "text": "Con chi hai venuto?"
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4406037",
-        "target_error_codes": [
-          "ERR_AUX_ESSERE"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Sei"
-        ],
-        "hint_es": "¿Viniste a la ciudad?",
-        "id": "it_cloze_s_1152783_ERR_AUX_ESSERE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1152783",
-        "target_error_codes": [
-          "ERR_AUX_ESSERE"
-        ],
-        "text": "___ venuto in città?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "in",
-            "treno",
-            "sei",
-            "venuto"
-          ]
-        ],
-        "answer": [
-          "sei",
-          "venuto",
-          "in",
-          "treno"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_3780837_ERR_AUX_ESSERE",
-        "prompt_es": "Ordena las palabras: «¿Viniste en tren?»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3780837",
-        "target_error_codes": [
-          "ERR_AUX_ESSERE"
-        ],
-        "tokens": [
-          "venuto",
-          "treno",
-          "sei",
-          "in"
+          "Kyoto",
+          "a"
         ],
         "type": "reorder"
       }
@@ -13152,71 +13238,44 @@
         "type": "choice_l1_distractor"
       },
       {
-        "alt_answers": [
-          [
-            "probabilmente",
-            "lui",
-            "si",
-            "sbaglia"
-          ],
-          [
-            "lui",
-            "si",
-            "sbaglia",
-            "probabilmente"
-          ]
+        "answers": [
+          "facilmente",
+          "con facilità"
         ],
-        "answer": [
-          "lui",
-          "probabilmente",
-          "si",
-          "sbaglia"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_4724068_ERR_AVVERBI_MENTE",
-        "prompt_es": "Ordena las palabras: «Probablemente él se equivoca.»",
+        "hint_es": "Tom se cansa fácilmente.",
+        "id": "it_cloze_s_3509684_ERR_AVVERBI_MENTE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4724068",
+        "sentence_id": "s_3509684",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "text": "Tom si stanca ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "normalmente",
+          "non",
+          "metto",
+          "gonne"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_5769058_ERR_AVVERBI_MENTE",
+        "prompt_es": "Ordena las palabras: «Normalmente no llevo falda.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5769058",
         "target_error_codes": [
           "ERR_AVVERBI_MENTE"
         ],
         "tokens": [
-          "lui",
-          "si",
-          "sbaglia",
-          "probabilmente"
+          "metto",
+          "normalmente",
+          "gonne",
+          "non"
         ],
         "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_384860_ERR_AVVERBI_MENTE",
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Questo no è totalmente falso."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_AVVERBI_MENTE",
-            "text": "Questo non è totalemente falso."
-          },
-          {
-            "correct": true,
-            "text": "Questo non è totalmente falso."
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se forma el adverbio.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_384860",
-        "target_error_codes": [
-          "ERR_AVVERBI_MENTE"
-        ],
-        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -13601,7 +13660,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone."
+      "text_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone. Para algo que pasó y terminó («hubo») se usa c'è stato / c'è stata y, si son varias cosas, ci sono stati / ci sono state: c'è stata una festa, ci sono stati due incidenti."
     },
     "id": "cap_err_ce_imperfetto",
     "retrieval": [
@@ -13773,96 +13832,83 @@
     "id": "cap_err_clitico_posizione",
     "retrieval": [
       {
-        "id": "it_choice_s_5213768_ERR_CLITICO_POSIZIONE",
+        "id": "it_choice_s_4049878_ERR_CLITICO_POSIZIONE",
         "options": [
           {
             "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_CLITICO_POSIZIONE",
-            "text": "Io potrei provare a lo fare."
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
-            "error_code": "ERR_FUTURO_RADICE",
-            "text": "Io poterei provare a farlo."
+            "error_code": "ERR_CLITICO_POSIZIONE",
+            "text": "Tom vuole farela."
           },
           {
             "correct": true,
-            "text": "Io potrei provare a farlo."
+            "text": "Tom vuole farla."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5213768",
-        "target_error_codes": [
-          "ERR_CLITICO_POSIZIONE"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "farla"
-        ],
-        "hint_es": "Tom quiere hacerla.",
-        "id": "it_cloze_s_4049878_ERR_CLITICO_POSIZIONE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4049878",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
-        "text": "Tom vuole ___.",
-        "type": "cloze"
+        "type": "choice_l1_distractor"
       },
       {
-        "alt_answers": [
-          [
-            "può",
-            "aiutarci",
-            "Tom"
-          ]
-        ],
-        "answer": [
-          "Tom",
-          "può",
+        "answers": [
           "aiutarci"
         ],
-        "end": "?",
-        "id": "it_reorder_s_1999878_ERR_CLITICO_POSIZIONE",
-        "prompt_es": "Ordena las palabras: «¿Tom puede ayudarnos?»",
+        "hint_es": "¿Tom puede ayudarnos?",
+        "id": "it_cloze_s_1999878_ERR_CLITICO_POSIZIONE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1999878",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
+        "text": "Tom può ___?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "puoi",
+          "dirlo",
+          "ancora"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_1343700_ERR_CLITICO_POSIZIONE",
+        "prompt_es": "Ordena las palabras: «¿Puedes repetirlo?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1343700",
+        "target_error_codes": [
+          "ERR_CLITICO_POSIZIONE"
+        ],
         "tokens": [
-          "aiutarci",
-          "Tom",
-          "può"
+          "dirlo",
+          "ancora",
+          "puoi"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_1343700_ERR_CLITICO_POSIZIONE",
+        "id": "it_choice_s_2196565_ERR_CLITICO_POSIZIONE",
         "options": [
+          {
+            "correct": true,
+            "text": "Chiunque può farlo."
+          },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CLITICO_POSIZIONE",
-            "text": "Puoi direlo ancora?"
-          },
-          {
-            "correct": true,
-            "text": "Puoi dirlo ancora?"
+            "text": "Chiunque può farelo."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1343700",
+        "sentence_id": "s_2196565",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
@@ -13870,38 +13916,40 @@
       },
       {
         "answers": [
-          "farlo"
+          "averlo"
         ],
-        "hint_es": "Cualquiera puede hacerlo.",
-        "id": "it_cloze_s_2196565_ERR_CLITICO_POSIZIONE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2196565",
-        "target_error_codes": [
-          "ERR_CLITICO_POSIZIONE"
-        ],
-        "text": "Chiunque può ___.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "puoi",
-          "averlo",
-          "gratis"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_662739_ERR_CLITICO_POSIZIONE",
-        "prompt_es": "Ordena las palabras: «Puedes tenerlo gratis.»",
+        "hint_es": "Puedes tenerlo gratis.",
+        "id": "it_cloze_s_662739_ERR_CLITICO_POSIZIONE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_662739",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
+        "text": "Puoi ___ gratis.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "posso",
+          "farlo",
+          "da",
+          "solo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_8394690_ERR_CLITICO_POSIZIONE",
+        "prompt_es": "Ordena las palabras: «Puedo hacerlo solo.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_8394690",
+        "target_error_codes": [
+          "ERR_CLITICO_POSIZIONE"
+        ],
         "tokens": [
-          "gratis",
-          "averlo",
-          "puoi"
+          "farlo",
+          "solo",
+          "da",
+          "posso"
         ],
         "type": "reorder"
       }
@@ -13930,7 +13978,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Los pronombres de objeto directo (lo, la, li, le) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani."
+      "text_es": "El verbo decide. Con vedere, aiutare, chiamare y ringraziare van lo, la, li, le; con dire, telefonare y rispondere van gli y le. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella». Con usted, sea hombre o mujer, es La con los primeros y Le con los segundos: Signor Rossi, La ringrazio; Signor Rossi, Le telefono domani."
     },
     "id": "cap_err_clitic_direct_indirect",
     "retrieval": [
@@ -14290,7 +14338,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia."
+      "text_es": "Migliore y peggiore dicen cómo es alguien o algo: la mia migliore amica. Meglio y peggio dicen cómo se hace algo: parla meglio (no *parla migliore ni *più bene). Para decir que algo conviene se usa è meglio: è meglio aspettare (es mejor esperar). Para decir «muy», quita la última vocal y pon -issimo, -issima, -issimi, -issime, con dos eses: bello → bellissimo, grande → grandissima. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia."
     },
     "id": "cap_err_comparativo_irreg",
     "retrieval": [
@@ -14394,15 +14442,15 @@
         "answers": [
           "meglio"
         ],
-        "hint_es": "Está mejor afeitado.",
-        "id": "it_cloze_s_1189446_ERR_COMPARATIVO_IRREG",
+        "hint_es": "¿Estás mejor ahora?",
+        "id": "it_cloze_s_4641411_ERR_COMPARATIVO_IRREG",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1189446",
+        "sentence_id": "s_4641411",
         "target_error_codes": [
           "ERR_COMPARATIVO_IRREG"
         ],
-        "text": "Sta ___ sbarbato.",
+        "text": "Stai ___ adesso?",
         "type": "cloze"
       },
       {
@@ -14519,29 +14567,23 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_1740531_ERR_CONDIZIONALE_PERSONA",
+        "id": "it_choice_s_10161746_ERR_CONDIZIONALE_PERSONA",
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONDIZIONALE_PERSONA",
-            "text": "Io potrebbe avere torto."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Yo potrei avere torto."
+            "text": "Doveresti darlo a Tom."
           },
           {
             "correct": true,
-            "text": "Io potrei avere torto."
+            "text": "Dovresti darlo a Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1740531",
+        "sentence_id": "s_10161746",
         "target_error_codes": [
           "ERR_CONDIZIONALE_PERSONA"
         ],
@@ -14549,40 +14591,38 @@
       },
       {
         "answers": [
-          "Dovremmo"
+          "potrei"
         ],
-        "hint_es": "Deberíamos ser amigos.",
-        "id": "it_cloze_s_4188634_ERR_CONDIZIONALE_PERSONA",
+        "hint_es": "Yo podría estar equivocado.",
+        "id": "it_cloze_s_1740531_ERR_CONDIZIONALE_PERSONA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1740531",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "text": "Io ___ avere torto.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "dovremmo",
+          "essere",
+          "amici"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_4188634_ERR_CONDIZIONALE_PERSONA",
+        "prompt_es": "Ordena las palabras: «Deberíamos ser amigos.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4188634",
         "target_error_codes": [
           "ERR_CONDIZIONALE_PERSONA"
         ],
-        "text": "___ essere amici.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "io",
-          "potrei",
-          "dirgli",
-          "tutto"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_4428393_ERR_CONDIZIONALE_PERSONA",
-        "prompt_es": "Ordena las palabras: «Yo podría contarle todo.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4428393",
-        "target_error_codes": [
-          "ERR_CONDIZIONALE_PERSONA"
-        ],
         "tokens": [
-          "dirgli",
-          "tutto",
-          "potrei",
-          "io"
+          "amici",
+          "essere",
+          "dovremmo"
         ],
         "type": "reorder"
       }
@@ -14610,7 +14650,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo."
+      "text_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare o ho dovuto andare (una mujer: sono dovuta andare). «Sono dovuto» solo vale si el verbo que sigue lleva essere (andare, uscire, tornare); con los demás, siempre ho dovuto: ho dovuto studiare. Tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo."
     },
     "id": "cap_err_dovere_passato",
     "retrieval": [
@@ -14914,7 +14954,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares salen del presente: vada, venga, faccia, dica, esca. El pronombre va antes: mi dica, si accomodi. Usar la forma de tu (prendi, vai, scusa) con alguien a quien tratas de usted es un error."
+      "text_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares cambian la -o de io por -a: vado → vada, vengo → venga, faccio → faccia, dico → dica, esco → esca. Van aparte stia (stare), dia (dare), sia (essere) y abbia (avere). Para negar basta poner non delante: non aspetti. El pronombre va antes: mi dica, si accomodi, non si preoccupi."
     },
     "id": "cap_err_imperativo_lei",
     "retrieval": [
@@ -15389,7 +15429,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio."
+      "text_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), nessuno studente, nessuno zio, nessuna casa, nessun'amica."
     },
     "id": "cap_err_indefiniti",
     "retrieval": [
@@ -15454,29 +15494,23 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2439882_ERR_INDEFINITI",
+        "id": "it_choice_s_740336_ERR_INDEFINITI",
         "options": [
-          {
-            "correct": true,
-            "text": "Io ho qualche idea."
-          },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_INDEFINITI",
-            "text": "Io ho qualche idee."
+            "text": "Hai qualche libri."
           },
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Yo ho qualche idea."
+            "correct": true,
+            "text": "Hai qualche libro."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el indefinido.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2439882",
+        "sentence_id": "s_740336",
         "target_error_codes": [
           "ERR_INDEFINITI"
         ],
@@ -15484,46 +15518,44 @@
       },
       {
         "answer": [
-          "ha",
-          "qualcosa",
-          "di",
-          "caldo"
+          "ho",
+          "qualche",
+          "problema"
         ],
-        "end": "?",
-        "id": "it_reorder_s_2468900_ERR_INDEFINITI",
-        "prompt_es": "Ordena las palabras: «¿Tiene algo caliente?»",
+        "end": ".",
+        "id": "it_reorder_s_6980583_ERR_INDEFINITI",
+        "prompt_es": "Ordena las palabras: «Tengo algún problema.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2468900",
+        "sentence_id": "s_6980583",
         "target_error_codes": [
           "ERR_INDEFINITI"
         ],
         "tokens": [
-          "di",
-          "caldo",
-          "ha",
-          "qualcosa"
+          "problema",
+          "qualche",
+          "ho"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2468899_ERR_INDEFINITI",
+        "id": "it_choice_s_2468900_ERR_INDEFINITI",
         "options": [
           {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_INDEFINITI",
-            "text": "Hai qualcosa caldo?"
+            "text": "Ha qualcosa caldo?"
           },
           {
             "correct": true,
-            "text": "Hai qualcosa di caldo?"
+            "text": "Ha qualcosa di caldo?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el indefinido.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2468899",
+        "sentence_id": "s_2468900",
         "target_error_codes": [
           "ERR_INDEFINITI"
         ],
@@ -15555,7 +15587,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì."
+      "text_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Si quien opina y quien hace la acción son la misma persona, va di + el verbo sin conjugar: credo di avere ragione (creo que tengo razón). «Creo que sí» y «creo que no» son penso di sì y penso di no."
     },
     "id": "cap_err_opinione",
     "retrieval": [
@@ -15860,34 +15892,34 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato)."
+      "text_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato). Algunos usan los dos: con una cosa detrás, avere (ho finito il lavoro, ho cambiato casa); si no, essere (il film è finito, il tempo è cambiato)."
     },
     "id": "cap_err_pp_ausiliare",
     "retrieval": [
       {
-        "id": "it_choice_s_8980603_ERR_PP_AUSILIARE",
+        "id": "it_choice_a_c8456ace_ERR_PP_AUSILIARE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Tom è rimasto en Australia."
+            "error_code": "ERR_PP_AUSILIARE",
+            "text": "Mi sono rimasto a casa tutto il giorno."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PP_AUSILIARE",
-            "text": "Tom si è rimasto in Australia."
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Sono rimasto a casa tutto el giorno."
           },
           {
             "correct": true,
-            "text": "Tom è rimasto in Australia."
+            "text": "Sono rimasto a casa tutto il giorno."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_8980603",
+        "sentence_id": "a_c8456ace",
         "target_error_codes": [
           "ERR_PP_AUSILIARE"
         ],
@@ -15958,39 +15990,38 @@
       },
       {
         "answers": [
-          "ha telefonato",
-          "ha chiamato"
+          "Sei stato"
         ],
-        "hint_es": "¿Quién llamó por teléfono?",
-        "id": "it_cloze_s_1086387_ERR_PP_AUSILIARE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1086387",
-        "target_error_codes": [
-          "ERR_PP_AUSILIARE"
-        ],
-        "text": "Chi ___?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "sei",
-          "stato",
-          "pessimo"
-        ],
-        "end": "!",
-        "id": "it_reorder_s_3033587_ERR_PP_AUSILIARE",
-        "prompt_es": "Ordena las palabras: «¡Estuviste pésimo!»",
+        "hint_es": "¡Estuviste pésimo!",
+        "id": "it_cloze_s_3033587_ERR_PP_AUSILIARE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3033587",
         "target_error_codes": [
           "ERR_PP_AUSILIARE"
         ],
+        "text": "___ pessimo!",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "ho",
+          "dormito",
+          "troppo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_335155_ERR_PP_AUSILIARE",
+        "prompt_es": "Ordena las palabras: «Dormí demasiado.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_335155",
+        "target_error_codes": [
+          "ERR_PP_AUSILIARE"
+        ],
         "tokens": [
-          "pessimo",
-          "sei",
-          "stato"
+          "dormito",
+          "ho",
+          "troppo"
         ],
         "type": "reorder"
       }
@@ -16018,7 +16049,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias."
+      "text_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Otros se parecen al español: fatto (hecho), visto, detto (dicho), scritto (escrito), aperto (abierto); perdere hace perso. Apréndelos con el verbo."
     },
     "id": "cap_err_pp_participi_irreg",
     "retrieval": [
@@ -16053,63 +16084,70 @@
       },
       {
         "answers": [
-          "chiesto"
-        ],
-        "hint_es": "Le he pedido que venga. (pedir que… = chiedere di + infinitivo)",
-        "id": "it_cloze_s_6141496_ERR_PP_PARTICIPI_IRREG",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_6141496",
-        "target_error_codes": [
-          "ERR_PP_PARTICIPI_IRREG"
-        ],
-        "text": "Le ho ___ di venire.",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "Tom",
-          "è",
           "rimasto",
-          "in",
-          "Australia"
+          "restato"
         ],
-        "end": ".",
-        "id": "it_reorder_s_8980603_ERR_PP_PARTICIPI_IRREG",
-        "prompt_es": "Ordena las palabras: «Tom se ha quedado en Australia.»",
+        "hint_es": "Tom se ha quedado en Australia.",
+        "id": "it_cloze_s_8980603_ERR_PP_PARTICIPI_IRREG",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_8980603",
         "target_error_codes": [
           "ERR_PP_PARTICIPI_IRREG"
         ],
+        "text": "Tom è ___ in Australia.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "ha",
+          "chiesto",
+          "un",
+          "bicchiere",
+          "d'acqua"
+        ],
+        "end": ".",
+        "id": "it_reorder_a_af70e905_ERR_PP_PARTICIPI_IRREG",
+        "prompt_es": "Ordena las palabras: «Pidió un vaso de agua.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_af70e905",
+        "target_error_codes": [
+          "ERR_PP_PARTICIPI_IRREG"
+        ],
         "tokens": [
-          "in",
-          "Australia",
-          "Tom",
-          "è",
-          "rimasto"
+          "bicchiere",
+          "chiesto",
+          "un",
+          "d'acqua",
+          "ha"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_a_af70e905_ERR_PP_PARTICIPI_IRREG",
+        "id": "it_choice_s_5339590_ERR_PP_PARTICIPI_IRREG",
         "options": [
-          {
-            "correct": true,
-            "text": "Ha chiesto un bicchiere d'acqua."
-          },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PP_PARTICIPI_IRREG",
-            "text": "Ha chieduto un bicchiere d'acqua."
+            "text": "Tom ha chieduto un po' di denaro."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tom ha chiesto un po' de denaro."
+          },
+          {
+            "correct": true,
+            "text": "Tom ha chiesto un po' di denaro."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_af70e905",
+        "sentence_id": "s_5339590",
         "target_error_codes": [
           "ERR_PP_PARTICIPI_IRREG"
         ],
@@ -16117,66 +16155,45 @@
       },
       {
         "answers": [
-          "chiesto"
-        ],
-        "hint_es": "Tom pidió algo de dinero.",
-        "id": "it_cloze_s_5339590_ERR_PP_PARTICIPI_IRREG",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5339590",
-        "target_error_codes": [
-          "ERR_PP_PARTICIPI_IRREG"
-        ],
-        "text": "Tom ha ___ un po' di denaro.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "sono",
-            "rimasto",
-            "tutto",
-            "il",
-            "giorno",
-            "a",
-            "casa"
-          ],
-          [
-            "tutto",
-            "il",
-            "giorno",
-            "sono",
-            "rimasto",
-            "a",
-            "casa"
-          ]
-        ],
-        "answer": [
-          "sono",
           "rimasto",
-          "a",
-          "casa",
-          "tutto",
-          "il",
-          "giorno"
+          "rimasta",
+          "stato",
+          "stata"
         ],
-        "end": ".",
-        "id": "it_reorder_a_c8456ace_ERR_PP_PARTICIPI_IRREG",
-        "prompt_es": "Ordena las palabras: «Me quedé en casa todo el día.»",
+        "hint_es": "Me quedé en casa todo el día.",
+        "id": "it_cloze_a_c8456ace_ERR_PP_PARTICIPI_IRREG",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_c8456ace",
         "target_error_codes": [
           "ERR_PP_PARTICIPI_IRREG"
         ],
+        "text": "Sono ___ a casa tutto il giorno.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "gli",
+          "ho",
+          "chiesto",
+          "di",
+          "venire"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_6141494_ERR_PP_PARTICIPI_IRREG",
+        "prompt_es": "Ordena las palabras: «Le he pedido que venga. (a él; pedir que… = chiedere di + infinitivo)»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_6141494",
+        "target_error_codes": [
+          "ERR_PP_PARTICIPI_IRREG"
+        ],
         "tokens": [
-          "rimasto",
-          "a",
-          "il",
-          "casa",
-          "tutto",
-          "giorno",
-          "sono"
+          "gli",
+          "venire",
+          "di",
+          "chiesto",
+          "ho"
         ],
         "type": "reorder"
       }
@@ -16502,7 +16519,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa."
+      "text_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); con una acción, dopo aver + participio (dopo aver mangiato) o, con los verbos que llevan essere, dopo essere + participio (dopo essere uscito / uscita)."
     },
     "id": "cap_err_prima_di",
     "retrieval": [
@@ -16611,20 +16628,20 @@
       },
       {
         "answers": [
-          "dopo i pasti",
+          "dopo il pasto",
+          "dopo il pranzo",
           "dopo mangiato",
-          "dopo aver mangiato",
-          "dopo ogni pasto"
+          "dopo pranzo"
         ],
-        "hint_es": "Lávate los dientes después de las comidas.",
-        "id": "it_cloze_s_3757872_ERR_PRIMA_DI",
+        "hint_es": "El café viene después de la comida.",
+        "id": "it_cloze_s_664306_ERR_PRIMA_DI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3757872",
+        "sentence_id": "s_664306",
         "target_error_codes": [
           "ERR_PRIMA_DI"
         ],
-        "text": "Lavati i denti ___.",
+        "text": "Il caffè viene ___.",
         "type": "cloze"
       },
       {
@@ -16633,7 +16650,7 @@
             "dopo",
             "il",
             "pasto",
-            "viene",
+            "arriva",
             "il",
             "caffè"
           ]
@@ -16641,27 +16658,27 @@
         "answer": [
           "il",
           "caffè",
-          "viene",
+          "arriva",
           "dopo",
           "il",
           "pasto"
         ],
         "end": ".",
-        "id": "it_reorder_s_664306_ERR_PRIMA_DI",
-        "prompt_es": "Ordena las palabras: «El café viene después de la comida.»",
+        "id": "it_reorder_s_664308_ERR_PRIMA_DI",
+        "prompt_es": "Ordena las palabras: «El café llega después de la comida.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_664306",
+        "sentence_id": "s_664308",
         "target_error_codes": [
           "ERR_PRIMA_DI"
         ],
         "tokens": [
-          "dopo",
-          "pasto",
-          "viene",
-          "caffè",
           "il",
-          "il"
+          "il",
+          "caffè",
+          "arriva",
+          "dopo",
+          "pasto"
         ],
         "type": "reorder"
       }
@@ -16812,7 +16829,8 @@
       },
       {
         "answers": [
-          "vedrò"
+          "vedrò",
+          "vedo"
         ],
         "hint_es": "Cuando vea a Marta, le daré tu regalo.",
         "id": "it_cloze_a_da8d63dc_ERR_QUANDO_FUTURO",
@@ -16986,38 +17004,39 @@
       {
         "answers": [
           "Mi sono",
-          "Io mi sono"
+          "Ho",
+          "Io ho"
         ],
-        "hint_es": "Me desperté.",
-        "id": "it_cloze_s_5345809_ERR_REFLEXIVE_AUX",
+        "hint_es": "Me equivoqué.",
+        "id": "it_cloze_s_475662_ERR_REFLEXIVE_AUX",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5345809",
+        "sentence_id": "s_475662",
         "target_error_codes": [
           "ERR_REFLEXIVE_AUX"
         ],
-        "text": "___ svegliato.",
+        "text": "___ sbagliato.",
         "type": "cloze"
       },
       {
         "answer": [
-          "mi",
-          "sono",
-          "svegliata"
+          "vi",
+          "siete",
+          "divertiti"
         ],
-        "end": ".",
-        "id": "it_reorder_s_5345812_ERR_REFLEXIVE_AUX",
-        "prompt_es": "Ordena las palabras: «Me desperté.»",
+        "end": "?",
+        "id": "it_reorder_s_2004952_ERR_REFLEXIVE_AUX",
+        "prompt_es": "Ordena las palabras: «¿Lo pasaron bien?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5345812",
+        "sentence_id": "s_2004952",
         "target_error_codes": [
           "ERR_REFLEXIVE_AUX"
         ],
         "tokens": [
-          "sono",
-          "svegliata",
-          "mi"
+          "siete",
+          "divertiti",
+          "vi"
         ],
         "type": "reorder"
       }
@@ -17237,23 +17256,23 @@
     "id": "cap_err_se_si",
     "retrieval": [
       {
-        "id": "it_choice_s_2524456_ERR_SE_SI",
+        "id": "it_choice_s_2582130_ERR_SE_SI",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_SE_SI",
-            "text": "Si hai fame, allora mangia."
+            "correct": true,
+            "text": "Come si scrive?"
           },
           {
-            "correct": true,
-            "text": "Se hai fame, allora mangia."
+            "correct": false,
+            "distractor_kind": "hypercorrection",
+            "error_code": "ERR_SE_SI",
+            "text": "Come se scrive?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el «si» del español.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en si va «se» o «si».",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2524456",
+        "sentence_id": "s_2582130",
         "target_error_codes": [
           "ERR_SE_SI"
         ],
@@ -17263,73 +17282,73 @@
         "answers": [
           "Se"
         ],
-        "hint_es": "Si me necesitas, llama.",
-        "id": "it_cloze_s_11721518_ERR_SE_SI",
+        "hint_es": "Si tienes hambre, entonces come.",
+        "id": "it_cloze_s_2524456_ERR_SE_SI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2524456",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "text": "___ hai fame, allora mangia.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "chiama",
+            "se",
+            "hai",
+            "bisogno",
+            "di",
+            "me,"
+          ]
+        ],
+        "answer": [
+          "se",
+          "hai",
+          "bisogno",
+          "di",
+          "me,",
+          "chiama"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_11721518_ERR_SE_SI",
+        "prompt_es": "Ordena las palabras: «Si me necesitas, llama.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11721518",
         "target_error_codes": [
           "ERR_SE_SI"
         ],
-        "text": "___ hai bisogno di me, chiama.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "dammi",
-            "una",
-            "mano",
-            "se",
-            "sei",
-            "libera,"
-          ]
-        ],
-        "answer": [
-          "se",
-          "sei",
-          "libera,",
-          "dammi",
-          "una",
-          "mano"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2757921_ERR_SE_SI",
-        "prompt_es": "Ordena las palabras: «Si estás libre, échame una mano.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2757921",
-        "target_error_codes": [
-          "ERR_SE_SI"
-        ],
         "tokens": [
-          "mano",
-          "libera,",
-          "sei",
+          "bisogno",
+          "hai",
+          "chiama",
           "se",
-          "una",
-          "dammi"
+          "me,",
+          "di"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_2524458_ERR_SE_SI",
+        "id": "it_choice_s_2757921_ERR_SE_SI",
         "options": [
           {
             "correct": true,
-            "text": "Se avete fame, allora mangiate."
+            "text": "Se sei libera, dammi una mano."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SE_SI",
-            "text": "Si avete fame, allora mangiate."
+            "text": "Si sei libera, dammi una mano."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el «si» del español.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en si va «se» o «si».",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2524458",
+        "sentence_id": "s_2757921",
         "target_error_codes": [
           "ERR_SE_SI"
         ],
@@ -17415,7 +17434,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case."
+      "text_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case. En los carteles: vietato (prohibido), permesso (permitido), obbligatorio (obligatorio) y non + verbo, non toccare (no tocar)."
     },
     "id": "cap_err_si_impersonale",
     "retrieval": [
@@ -17444,6 +17463,82 @@
       },
       {
         "answers": [
+          "permesso"
+        ],
+        "hint_es": "Está permitido fumar.",
+        "id": "it_cloze_s_794993_ERR_SI_IMPERSONALE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_794993",
+        "target_error_codes": [
+          "ERR_SI_IMPERSONALE"
+        ],
+        "text": "È ___ fumare.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_a_eb89daaf_ERR_SI_IMPERSONALE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SI_IMPERSONALE",
+            "text": "Biglietto obligatorio."
+          },
+          {
+            "correct": true,
+            "text": "Biglietto obbligatorio."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_eb89daaf",
+        "target_error_codes": [
+          "ERR_SI_IMPERSONALE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Non entrare"
+        ],
+        "hint_es": "No entrar. (cartel)",
+        "id": "it_cloze_s_350301_ERR_SI_IMPERSONALE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_350301",
+        "target_error_codes": [
+          "ERR_SI_IMPERSONALE"
+        ],
+        "text": "___.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_3173124_ERR_SI_IMPERSONALE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SI_IMPERSONALE",
+            "text": "Come se dice?"
+          },
+          {
+            "correct": true,
+            "text": "Come si dice?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3173124",
+        "target_error_codes": [
+          "ERR_SI_IMPERSONALE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
           "Si"
         ],
         "hint_es": "Se habla griego.",
@@ -17456,120 +17551,6 @@
         ],
         "text": "___ parla greco.",
         "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "si",
-            "vive",
-            "una",
-            "sola",
-            "volta"
-          ]
-        ],
-        "answer": [
-          "si",
-          "vive",
-          "una",
-          "volta",
-          "sola"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2732199_ERR_SI_IMPERSONALE",
-        "prompt_es": "Ordena las palabras: «Se vive una sola vez.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2732199",
-        "target_error_codes": [
-          "ERR_SI_IMPERSONALE"
-        ],
-        "tokens": [
-          "sola",
-          "volta",
-          "si",
-          "vive",
-          "una"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_1490035_ERR_SI_IMPERSONALE",
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_SI_IMPERSONALE",
-            "text": "Lì se mangia molto bene."
-          },
-          {
-            "correct": true,
-            "text": "Lì si mangia molto bene."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Lì si mangia molto bien."
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1490035",
-        "target_error_codes": [
-          "ERR_SI_IMPERSONALE"
-        ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "si"
-        ],
-        "hint_es": "¿Dónde se usa el francés?",
-        "id": "it_cloze_s_5725017_ERR_SI_IMPERSONALE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5725017",
-        "target_error_codes": [
-          "ERR_SI_IMPERSONALE"
-        ],
-        "text": "Dove ___ usa il francese?",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "si",
-            "parla",
-            "arabo",
-            "in",
-            "Egitto"
-          ]
-        ],
-        "answer": [
-          "in",
-          "Egitto",
-          "si",
-          "parla",
-          "arabo"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_11896096_ERR_SI_IMPERSONALE",
-        "prompt_es": "Ordena las palabras: «En Egipto se habla árabe.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_11896096",
-        "target_error_codes": [
-          "ERR_SI_IMPERSONALE"
-        ],
-        "tokens": [
-          "parla",
-          "si",
-          "in",
-          "Egitto",
-          "arabo"
-        ],
-        "type": "reorder"
       }
     ],
     "review_status": "validated",
@@ -18284,7 +18265,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio."
+      "text_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Ojo: en Italia la planta baja es il piano terra y no se cuenta; il primo piano es el que en Chile se llama segundo piso. Con los años, nel: nel 2020 (no *in 2020); «desde 2010» es dal 2010. El año se lee como un número, en una sola palabra: 1995 = millenovecentonovantacinque, 2003 = duemilatré, 2020 = duemilaventi. Con el día del mes, il y el número, sin «de»: il 3 maggio; pero il primo, l'otto y l'undici maggio."
     },
     "id": "cap_err_date_orari",
     "retrieval": [
@@ -18319,66 +18300,69 @@
       },
       {
         "answers": [
-          "il cinque ottobre"
+          "l'otto ottobre"
         ],
-        "hint_es": "El curso de alemán empieza el cinco de octubre.",
-        "id": "it_cloze_s_508080_ERR_DATE_ORARI",
+        "hint_es": "El curso empieza el ocho de octubre.",
+        "id": "it_cloze_a_a229bc2f_ERR_DATE_ORARI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_a229bc2f",
+        "target_error_codes": [
+          "ERR_DATE_ORARI"
+        ],
+        "text": "Il corso inizia ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "il",
+          "corso",
+          "di",
+          "tedesco",
+          "inizia",
+          "il",
+          "cinque",
+          "ottobre"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_508080_ERR_DATE_ORARI",
+        "prompt_es": "Ordena las palabras: «El curso de alemán empieza el cinco de octubre.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_508080",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
-        "text": "Il corso di tedesco inizia ___.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "alle",
-            "dieci",
-            "parto"
-          ]
-        ],
-        "answer": [
-          "parto",
-          "alle",
-          "dieci"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_1708391_ERR_DATE_ORARI",
-        "prompt_es": "Ordena las palabras: «Salgo a las diez.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1708391",
-        "target_error_codes": [
-          "ERR_DATE_ORARI"
-        ],
         "tokens": [
-          "alle",
-          "parto",
-          "dieci"
+          "corso",
+          "di",
+          "tedesco",
+          "ottobre",
+          "inizia",
+          "cinque",
+          "il",
+          "il"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_1708386_ERR_DATE_ORARI",
+        "id": "it_choice_s_1708391_ERR_DATE_ORARI",
         "options": [
-          {
-            "correct": true,
-            "text": "Parto alle quattro."
-          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_DATE_ORARI",
-            "text": "Parto a le quattro."
+            "text": "Parto a le dieci."
+          },
+          {
+            "correct": true,
+            "text": "Parto alle dieci."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1708386",
+        "sentence_id": "s_1708391",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
@@ -18386,65 +18370,40 @@
       },
       {
         "answers": [
-          "alle cinque"
+          "alle quattro"
         ],
-        "hint_es": "Estaré allí a las cinco.",
-        "id": "it_cloze_s_612198_ERR_DATE_ORARI",
+        "hint_es": "Salgo a las cuatro.",
+        "id": "it_cloze_s_1708386_ERR_DATE_ORARI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_612198",
+        "sentence_id": "s_1708386",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
-        "text": "Sarò lì ___.",
+        "text": "Parto ___.",
         "type": "cloze"
       },
       {
-        "alt_answers": [
-          [
-            "alle",
-            "sei",
-            "parte",
-            "il",
-            "treno"
-          ],
-          [
-            "parte",
-            "alle",
-            "sei",
-            "il",
-            "treno"
-          ],
-          [
-            "alle",
-            "sei",
-            "il",
-            "treno",
-            "parte"
-          ]
-        ],
         "answer": [
-          "il",
-          "treno",
-          "parte",
-          "alle",
-          "sei"
+          "lavoro",
+          "qui",
+          "dal",
+          "2015"
         ],
         "end": ".",
-        "id": "it_reorder_s_1708390_ERR_DATE_ORARI",
-        "prompt_es": "Ordena las palabras: «El tren sale a las seis.»",
+        "id": "it_reorder_a_3dadc0e5_ERR_DATE_ORARI",
+        "prompt_es": "Ordena las palabras: «Trabajo aquí desde 2015.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1708390",
+        "sentence_id": "a_3dadc0e5",
         "target_error_codes": [
           "ERR_DATE_ORARI"
         ],
         "tokens": [
-          "parte",
-          "alle",
-          "il",
-          "treno",
-          "sei"
+          "qui",
+          "dal",
+          "2015",
+          "lavoro"
         ],
         "type": "reorder"
       }
@@ -18743,15 +18702,15 @@
         "answers": [
           "alla"
         ],
-        "hint_es": "Tom está interesado en las matemáticas.",
-        "id": "it_cloze_s_1109938_ERR_PREP_FIXED_GOV",
+        "hint_es": "Está muy interesado en la biología.",
+        "id": "it_cloze_s_3363201_ERR_PREP_FIXED_GOV",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1109938",
+        "sentence_id": "s_3363201",
         "target_error_codes": [
           "ERR_PREP_FIXED_GOV"
         ],
-        "text": "Tom è interessato ___ matematica.",
+        "text": "È molto interessato ___ biologia.",
         "type": "cloze"
       },
       {
@@ -18777,29 +18736,23 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_11737454_ERR_PREP_FIXED_GOV",
+        "id": "it_choice_s_11737423_ERR_PREP_FIXED_GOV",
         "options": [
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PREP_FIXED_GOV",
-            "text": "Pensi in me."
+            "text": "Pensa in lei."
           },
           {
             "correct": true,
-            "text": "Pensi a me."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRONOME_TONICO",
-            "text": "Pensi a io."
+            "text": "Pensa a lei."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_11737454",
+        "sentence_id": "s_11737423",
         "target_error_codes": [
           "ERR_PREP_FIXED_GOV"
         ],
@@ -19205,7 +19158,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño)."
+      "text_es": "Mancare es «faltar»: mi manchi es, palabra por palabra, «me faltas», o sea, te extraño. El verbo va con lo que falta: mi manca la mia casa (una cosa), mi mancano i miei amici (varias)."
     },
     "id": "cap_err_mancare",
     "retrieval": [
@@ -20547,7 +20500,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta»."
+      "text_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; la scoperta es «el descubrimiento»."
     },
     "id": "cap_err_voc_scienza",
     "retrieval": [
@@ -20711,7 +20664,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (la licencia de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas."
+      "text_es": "Dos palabras engañan: patente es la licencia de conducir y domanda es la solicitud (también «pregunta»). Bancomat es el cajero automático y también la tarjeta de débito: pagare con il bancomat. En el banco, versare es depositar dinero y prelevare, retirarlo. Comune es el ayuntamiento; tassa es el impuesto, y tasse, los impuestos."
     },
     "id": "cap_err_voc_uffici",
     "retrieval": [
@@ -20723,13 +20676,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Hai la firma?"
+            "text": "Hai la fila?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Hai la multa?"
+            "text": "Hai la firma?"
           },
           {
             "correct": true,
@@ -20800,7 +20753,7 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Firmi il certificato."
+            "text": "Firmi il permesso."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -20874,7 +20827,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio (paso; dare un passaggio = llevar a alguien en auto), atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida (guía), gita (excursión corta), turisti, voli, ostello (albergue), guasto (avería), coincidenza (conexión), prenotare (reservar). Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje."
+      "text_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, gita (excursión corta), turisti, voli, ostello (albergue), guasto (avería), coincidenza (conexión), prenotare (reservar). Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje."
     },
     "id": "cap_err_voc_viaggio",
     "retrieval": [
@@ -21041,7 +20994,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina."
+      "text_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es el traje de baño y también la costumbre de un pueblo (la de una persona es abitudine), tenda es la tienda de campaña o la cortina."
     },
     "id": "cap_err_voc_falsi_casa",
     "retrieval": [
@@ -21744,7 +21697,7 @@
     "cefr": "B1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda."
+      "text_es": "Con ho, hai, ha…, si antes va lo, la, li o le, el final del verbo cambia igual que esa palabra: l'ho visto (a él), l'ho vista (a ella), li ho visti (a ellos), le ho viste (a ellas). En español no cambia nunca: lo he visto, las he visto."
     },
     "id": "cap_err_participle_agreement_clitic",
     "retrieval": [
@@ -21900,7 +21853,7 @@
     "cefr": "B2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele)."
+      "text_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el final del verbo cambia según la cosa contada: ne ho comprate tre (mele). Con tutto y tutti no se usa ne, sino lo, la, li, le: I libri? Li ho letti tutti."
     },
     "id": "cap_err_clitic_ne",
     "retrieval": [

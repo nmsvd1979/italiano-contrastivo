@@ -18,13 +18,23 @@
     "Hai scelto il vino?"
    ],
    [
-    "cerrado",
-    "chiudere → chiuso",
-    "Ho chiuso la finestra."
+    "hecho, visto",
+    "fare → fatto, vedere → visto",
+    "Ho fatto colazione."
    ],
    [
-    "decidido, gastado",
-    "decidere → deciso, spendere → speso",
+    "dicho, escrito",
+    "dire → detto, scrivere → scritto",
+    "Ho scritto a Marco."
+   ],
+   [
+    "perdido, abierto",
+    "perdere → perso, aprire → aperto",
+    "Ho perso le chiavi."
+   ],
+   [
+    "cerrado, decidido, gastado",
+    "chiudere → chiuso, decidere → deciso, spendere → speso",
     "Ho speso dieci euro."
    ],
    [
@@ -72,9 +82,9 @@
     "Sono rimasta a casa."
    ],
    [
-    "me gustó, costó",
-    "mi è piaciuto, è costato",
-    "Il film mi è piaciuto."
+    "me gustó (cambia según la cosa), costó",
+    "mi è piaciuto il film, mi è piaciuta la pizza; è costato",
+    "La pizza mi è piaciuta."
    ],
    [
     "me volví, logré",
@@ -430,9 +440,9 @@
     "Studio italiano da due anni."
    ],
    [
-    "durante dos años (ya terminó)",
+    "por dos años: ya terminó, o es un plan",
     "per due anni",
-    "Ho studiato per due anni."
+    "Ho studiato per due anni. Parto per due mesi."
    ],
    [
     "dentro de dos días",
@@ -654,6 +664,11 @@
     "después de comer (al hablar)",
     "dopo mangiato",
     "Dopo mangiato, un caffè!"
+   ],
+   [
+    "después de salir (verbos con «essere»)",
+    "dopo essere uscito / uscita",
+    "Dopo essere uscita, ho chiamato Anna."
    ]
   ],
   "trap": {
@@ -883,7 +898,7 @@
   }
  },
  "u85": {
-  "lead": "El verbo decide: «vedere» y «aiutare» piden «lo, la, li, le»; «telefonare», «dire» y «piacere» piden «gli, le».",
+  "lead": "«Vedere, aiutare, chiamare, ringraziare» piden «lo, la, li, le»; «telefonare, dire, rispondere, piacere» piden «gli, le».",
   "head": [
    "Español",
    "Italiano",
@@ -919,6 +934,11 @@
     "le digo (a usted, hombre o mujer)",
     "Le + dire, telefonare, piacere",
     "Le piace Roma, signore?"
+   ],
+   [
+    "le agradezco, lo ayudo (a usted, hombre o mujer)",
+    "La + ringraziare, aiutare, chiamare",
+    "La ringrazio, signore."
    ],
    [
     "les digo (a ellos o a ellas)",
@@ -1215,6 +1235,11 @@
     "Oggi sto meglio."
    ],
    [
+    "es mejor (conviene)",
+    "è meglio",
+    "È meglio aspettare."
+   ],
+   [
     "peor (persona o cosa)",
     "peggiore",
     "È il giorno peggiore."
@@ -1225,8 +1250,8 @@
     "Lui canta peggio di me."
    ],
    [
-    "buenísimo, bellísimo",
-    "-issimo, con dos eses",
+    "buenísimo, buenísima, buenísimos…",
+    "sin la vocal final + -issimo, -issima, -issimi, -issime",
     "La torta è buonissima."
    ],
    [
@@ -1392,7 +1417,7 @@
     "Ho le chiavi in tasca."
    ],
    [
-    "costumbre, traje de baño",
+    "traje de baño (también costumbre de un pueblo)",
     "il costume",
     "Metto il costume al mare."
    ],
@@ -1451,8 +1476,8 @@
     "accanto al bar, accanto alla banca"
    ],
    [
-    "debajo de (sin «a» ni «di»)",
-    "sotto",
+    "debajo de (ante un nombre, sin «a» ni «di»)",
+    "sotto (pero: sotto di me, sotto di lui)",
     "Il gatto è sotto il tavolo."
    ]
   ],
@@ -1480,24 +1505,29 @@
     "La banca apre alle otto."
    ],
    [
-    "de nueve a cinco",
-    "dalle nove alle cinque",
+    "de nueve a cinco; hasta las seis",
+    "dalle nove alle cinque; fino alle sei",
     "Lavoro dalle nove alle cinque."
    ],
    [
-    "hasta las seis",
-    "fino alle sei",
-    "Studio fino alle sei."
+    "en 2020",
+    "nel 2020 (se lee «duemilaventi»)",
+    "Sono arrivato nel 2020."
    ],
    [
-    "en 2020",
-    "nel 2020",
-    "Sono arrivato nel 2020."
+    "desde 2010",
+    "dal 2010",
+    "Abito qui dal 2010."
    ],
    [
     "el 3 de mayo (sin «de»)",
     "il 3 maggio",
     "Parto il 3 maggio."
+   ],
+   [
+    "el 8, el 11 de mayo",
+    "l'otto, l'undici maggio",
+    "Parto l'otto maggio."
    ],
    [
     "el 1 de mayo",
@@ -1510,13 +1540,8 @@
     "Abito al terzo piano."
    ],
    [
-    "quinto a séptimo",
-    "quinto, sesto, settimo",
-    "La camera è al settimo piano."
-   ],
-   [
-    "octavo a décimo (all' ante vocal)",
-    "all'ottavo, al nono, al decimo",
+    "quinto a décimo (all' ante vocal)",
+    "al quinto, sesto, settimo, all'ottavo, al nono, al decimo",
     "L'ufficio è all'ottavo piano."
    ]
   ],
@@ -1611,6 +1636,11 @@
     "cajero, cheque, pago",
     "il bancomat, l'assegno, il pagamento",
     "Dov'è il bancomat?"
+   ],
+   [
+    "depositar dinero, enviar",
+    "versare, spedire",
+    "Vorrei versare cento euro."
    ],
    [
     "multa, impuesto",
@@ -1708,57 +1738,52 @@
   }
  },
  "u97": {
-  "lead": "«Hablaré» y «hablaría» tienen el mismo comienzo: «parler-». Cambia el final: -ò para lo que harás, -ei para lo que harías.",
+  "lead": "En futuro todos los verbos terminan igual: -ò, -ai, -à, -emo, -ete, -anno. Lo que cambia es el comienzo: «andare» hace «andrò».",
   "head": [
    "Verbo",
-   "Futuro (yo)",
+   "Futuro",
    "Condicional (yo)"
   ],
   "rows": [
    [
     "hablar (parlare: la a pasa a e)",
-    "parlerò",
+    "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno",
     "parlerei"
    ],
    [
     "ser, estar (essere)",
-    "sarò",
+    "sarò, sarai, sarà, saremo, sarete, saranno",
     "sarei"
    ],
    [
     "ir (andare)",
-    "andrò",
+    "andrò, andrai…",
     "andrei"
    ],
    [
     "tener, haber (avere)",
-    "avrò",
+    "avrò, avrai…",
     "avrei"
    ],
    [
     "poder, deber (potere, dovere)",
-    "potrò, dovrò",
+    "potrò, dovrò…",
     "potrei, dovrei"
    ],
    [
     "saber, ver (sapere, vedere)",
-    "saprò, vedrò",
+    "saprò, vedrò…",
     "saprei, vedrei"
    ],
    [
     "venir, querer (venire, volere)",
-    "verrò, vorrò",
+    "verrò, vorrò…",
     "verrei, vorrei"
    ],
    [
     "hacer, dar, quedarse (fare, dare, stare)",
-    "farò, darò, starò",
+    "farò, darò, starò…",
     "farei, darei, starei"
-   ],
-   [
-    "él o ella: será, sería",
-    "sarà, andrà, potrà",
-    "sarebbe, andrebbe, potrebbe"
    ]
   ],
   "trap": {
@@ -2483,6 +2508,10 @@
    [
     "me extrañas",
     "Ti manco."
+   ],
+   [
+    "los extraño (a ustedes)",
+    "Mi mancate."
    ],
    [
     "extraño a mi familia (una)",

@@ -131,7 +131,7 @@ export function milestoneWriteItems(pack: ContentPack, level = "A1", used: Set<s
   const out: Item[] = [];
   for (const u of spreadUnits(units, size.write, 0.5)) {
     const s = [...rotate((u.parts.reserva ?? []).filter(mine), turn), ...rotate(u.parts.prueba.filter(mine), turn)].map((id) => sentences.get(id)).find((x): x is PackSentence => !!x && !used.has(x.id) && x.it.split(/\s+/).length <= size.writeWords);
-    if (s) { out.push(writeItemOf(s, u.codes[0])); used.add(s.id); }
+    if (s) { out.push(writeItemOf(s, u.codes[0], undefined, pack.testTargets?.[`${u.codes[0]}|${s.id}`])); used.add(s.id); }
   }
   return out;
 }

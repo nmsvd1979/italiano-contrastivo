@@ -109,7 +109,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
         </p>
         {gap && result === null && <p className="es-line"><small>{gap}</small></p>}
       </div>
-      {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
+      {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} code={item.target_error_codes?.[0]} />}
       {retried && result === null && (
         <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {first?.hint} Prueba otra vez.</p>
       )}

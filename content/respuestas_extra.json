@@ -461,10 +461,11 @@
   "it_cloze_s_4217501_ERR_VOC_VIAGGIO"
  ],
  "_pistas": {
+  "it_cloze_a_b67cb84e_ERR_QUANDO_FUTURO": "en futuro",
   "it_cloze_s_1505705_ERR_PARTITIVO": "lenzuola: femenino en plural",
-  "it_cloze_s_350854_ERR_C_G_PALATAL": "giocare: jugar (io gioco, tu giochi)",
+  "it_cloze_s_350854_ERR_C_G_PALATAL": "giocare: jugar (io gioco, tu giochi; con él termina en -a)",
   "it_cloze_s_3622810_ERR_SC_PALATAL": "scendere: bajar (ustedes = voi; io scendo, tu scendi)",
-  "it_cloze_s_5884991_ERR_SC_PALATAL": "scegliere: elegir (voi scegliete)",
+  "it_cloze_s_5884991_ERR_SC_PALATAL": "scegliere: elegir (orden a un amigo; io scelgo, voi scegliete)",
   "it_cloze_s_2810522_ERR_SC_PALATAL": "crescere: crecer, subir",
   "it_cloze_s_1017019_ERR_GN_Z_SPELLING": "insegnare: enseñar",
   "it_cloze_s_3622808_ERR_SC_PALATAL": "scendere: bajar (io scendo)",
@@ -497,9 +498,6 @@
  ],
  "it_cloze_s_1540001_ERR_CLITIC_CI": [
   "tempo si impiega"
- ],
- "it_cloze_s_3590212_ERR_IMPERATIVO_PRONOMI": [
-  "Dimmi che cosa"
  ],
  "it_cloze_a_53e3fb59_ERR_CLITIC_CI": [
   "ci impiegate",
@@ -647,9 +645,6 @@
  ],
  "it_cloze_s_950172_ERR_AUX_ESSERE": [
   "Tu sei"
- ],
- "it_cloze_s_1552076_ERR_COLLOCATION_CALQUE": [
-  "Presta"
  ],
  "it_cloze_s_1272886_ERR_ACCENT_TRANSFER": [
   "molto bello"
@@ -893,5 +888,20 @@
  ],
  "it_cloze_s_5946834_ERR_SAPERE_CONOSCERE": [
   "Sapete"
+ ],
+ "it_cloze_s_3741674_ERR_VOC_IMPIEGO": [
+  "impiegato"
+ ],
+ "it_cloze_a_2ec2ad3b_ERR_QUANDO_FUTURO": [
+  "sai"
+ ],
+ "it_cloze_a_da8d63dc_ERR_QUANDO_FUTURO": [
+  "vedo"
+ ],
+ "it_cloze_a_44e4ed59_ERR_QUANDO_FUTURO": [
+  "può"
+ ],
+ "it_cloze_a_dcabe5e2_ERR_QUANDO_FUTURO": [
+  "vedete"
  ]
 }

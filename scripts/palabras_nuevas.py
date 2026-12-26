@@ -35,7 +35,7 @@ VERBS_TAUGHT_AT = "u15"
 RESERVE_SIZE, RESERVE_MAX_WORDS = 5, 9   # iguales a web/src/content/load.ts
 # Lecciones que evalúan la FORMA del verbo: del verbo que nadie enseñó se da el infinitivo («chiedere = pedir»), que no es la respuesta. En las que
 # evalúan qué verbo va (sapere o conoscere, avere o tenere) no, porque ahí sí lo sería (docs/loop/ronda-09-principiante.md, importante 2).
-FORM_CODES = {"ERR_PRESENT_ERE_IRE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_RIFLESSIVO_PRONOME", "ERR_STARE_GERUNDIO", "ERR_PARTICIPIO_ES", "ERR_AUX_ESSERE", "ERR_PP_PARTICIPI_IRREG",
+FORM_CODES = {"ERR_PRESENT_ERE_IRE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3", "ERR_RIFLESSIVO_PRONOME", "ERR_STARE_GERUNDIO", "ERR_PARTICIPIO_ES", "ERR_AUX_ESSERE", "ERR_PP_PARTICIPI_IRREG",
               "ERR_REFLEXIVE_AUX", "ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_VOI", "ERR_IMPERATIVO_LEI", "ERR_IMPERFETTO_FORMA", "ERR_FUTURO_RADICE", "ERR_CONDIZIONALE_PERSONA", "ERR_QUANDO_FUTURO"}
 LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 GLOSSES_FILE = ROOT / "content" / "glosas_ayuda.json"

@@ -127,11 +127,11 @@
       "evidence": 2
     },
     {
-      "prompt_es": "¿De qué es famosa Florencia según Artemisia?",
+      "prompt_es": "¿Por qué es famosa Florencia según Artemisia?",
       "options": [
-        "De su playa",
-        "De sus montañas",
-        "De sus artesanos"
+        "Por su playa",
+        "Por sus montañas",
+        "Por sus artesanos"
       ],
       "answer": 2,
       "evidence": 8

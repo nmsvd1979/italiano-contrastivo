@@ -1412,6 +1412,27 @@
    "wrong": "dopo de il lavoro",
    "kind": "l1_calque",
    "audit2": "ok"
+  },
+  {
+   "it": "È partita cinque minuti dopo essere arrivata.",
+   "correct": "dopo essere arrivata",
+   "wrong": "dopo aver arrivata",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho mangiato dopo essere tornato a casa.",
+   "correct": "dopo essere tornato",
+   "wrong": "dopo aver tornato",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dopo essere arrivato, ho chiamato Anna.",
+   "correct": "Dopo essere arrivato",
+   "wrong": "Dopo aver arrivato",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_DATE_ORARI": [
@@ -1827,6 +1848,48 @@
    "wrong": "a le nove",
    "kind": "l1_calque",
    "audit2": "ok"
+  },
+  {
+   "it": "Sono nato nel duemilatré.",
+   "correct": "duemilatré",
+   "wrong": "due mila tre",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Siamo arrivati nel duemilaventi.",
+   "correct": "duemilaventi",
+   "wrong": "due mila venti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il corso inizia l'otto ottobre.",
+   "correct": "l'otto ottobre",
+   "wrong": "il otto ottobre",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il mio compleanno è l'undici marzo.",
+   "correct": "l'undici marzo",
+   "wrong": "il undici marzo",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Lavoro qui dal 2015.",
+   "correct": "dal",
+   "wrong": "da",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Studio italiano dal 2020.",
+   "correct": "dal",
+   "wrong": "da",
+   "kind": "morphological",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_SI_IMPERSONALE": [
@@ -1969,6 +2032,62 @@
    "wrong": "se",
    "kind": "l1_calque",
    "audit2": "ok"
+  },
+  {
+   "it": "Casco obbligatorio.",
+   "correct": "obbligatorio",
+   "wrong": "obligatorio",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Biglietto obbligatorio.",
+   "correct": "obbligatorio",
+   "wrong": "obligatorio",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non toccare.",
+   "correct": "Non toccare",
+   "wrong": "No toccare",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non entrare.",
+   "correct": "Non entrare",
+   "wrong": "No entrare",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È permesso fumare.",
+   "correct": "permesso",
+   "wrong": "permitido",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non è permesso parcheggiare qua.",
+   "correct": "permesso",
+   "wrong": "permitido",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non correre in corridoio.",
+   "correct": "Non correre",
+   "wrong": "No correre",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non parcheggiare qui.",
+   "correct": "Non parcheggiare",
+   "wrong": "No parcheggiare",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_IMPERATIVO_LEI": [
@@ -2808,6 +2927,541 @@
    "wrong": "Penso",
    "kind": "l1_calque",
    "audit2": "ok"
+  }
+ ],
+ "ERR_CONDIZIONALE_PERSONA": [
+  {
+   "it": "Dovresti darlo a Tom.",
+   "correct": "Dovresti",
+   "wrong": "Doveresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Tu dovresti smettere di fumare.",
+   "correct": "dovresti",
+   "wrong": "doveresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dovresti chiedergli un consiglio.",
+   "correct": "Dovresti",
+   "wrong": "Doveresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Potresti non mentire per un mese?",
+   "correct": "Potresti",
+   "wrong": "Poteresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dovresti prendere delle precauzioni.",
+   "correct": "Dovresti",
+   "wrong": "Doveresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Potresti farmi un favore?",
+   "correct": "Potresti",
+   "wrong": "Poteresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_CLITIC_DIRECT_INDIRECT": [
+  {
+   "it": "Signor Rossi, La ringrazio.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Signore, La ringrazio molto.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_COMPARATIVO_IRREG": [
+  {
+   "it": "È meglio andare a piedi.",
+   "correct": "meglio",
+   "wrong": "migliore",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È meglio non parlare così tanto.",
+   "correct": "meglio",
+   "wrong": "migliore",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È meglio tornare in macchina.",
+   "correct": "meglio",
+   "wrong": "migliore",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_INDEFINITI": [
+  {
+   "it": "Non conosco nessuno studente qui.",
+   "correct": "nessuno",
+   "wrong": "nessun",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non ho nessuno zio.",
+   "correct": "nessuno",
+   "wrong": "nessun",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non ho nessun'idea.",
+   "correct": "nessun'idea",
+   "wrong": "nessun idea",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non ho nessun'amica qui.",
+   "correct": "nessun'amica",
+   "wrong": "nessun amica",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non vedo nessuna differenza.",
+   "correct": "nessuna",
+   "wrong": "nessun",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non c'è nessuna soluzione.",
+   "correct": "nessuna",
+   "wrong": "nessun",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_AUX_ESSERE": [
+  {
+   "it": "Ho nuotato ieri.",
+   "correct": "Ho",
+   "wrong": "Sono",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Hai nuotato molto?",
+   "correct": "Hai",
+   "wrong": "Sei",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho camminato fino alla stazione.",
+   "correct": "Ho",
+   "wrong": "Sono",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Tom ha camminato.",
+   "correct": "ha",
+   "wrong": "è",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Come hai dormito?",
+   "correct": "hai",
+   "wrong": "sei",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho viaggiato in treno.",
+   "correct": "Ho",
+   "wrong": "Sono",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ieri ho camminato molto.",
+   "correct": "ho",
+   "wrong": "sono",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_PP_PARTICIPI_IRREG": [
+  {
+   "it": "Cosa hai fatto ieri?",
+   "correct": "fatto",
+   "wrong": "faciuto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Hai fatto i compiti?",
+   "correct": "fatto",
+   "wrong": "faciuto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho visto un amico.",
+   "correct": "visto",
+   "wrong": "vedito",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho già visto il film.",
+   "correct": "visto",
+   "wrong": "vedito",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho detto la verità.",
+   "correct": "detto",
+   "wrong": "diciuto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho scritto una lettera.",
+   "correct": "scritto",
+   "wrong": "scrivuto",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho perso il treno.",
+   "correct": "perso",
+   "wrong": "perdito",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho perso le mie chiavi.",
+   "correct": "perso",
+   "wrong": "perdito",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho aperto la porta.",
+   "correct": "aperto",
+   "wrong": "aprito",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_AVVERBI_MENTE": [
+  {
+   "it": "Mangia lentamente.",
+   "correct": "lentamente",
+   "wrong": "lentomente",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Tom parla lentamente.",
+   "correct": "lentamente",
+   "wrong": "lentomente",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Parla chiaramente.",
+   "correct": "chiaramente",
+   "wrong": "claramente",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Corro velocemente.",
+   "correct": "velocemente",
+   "wrong": "velozmente",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Impara velocemente.",
+   "correct": "velocemente",
+   "wrong": "velozmente",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Era felicemente sposato.",
+   "correct": "felicemente",
+   "wrong": "felizmente",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_TEMPO_FA_DA": [
+  {
+   "it": "Ho fatto il lavoro in tre giorni.",
+   "correct": "in tre giorni",
+   "wrong": "fra tre giorni",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ha fatto il lavoro in due giorni.",
+   "correct": "in due giorni",
+   "wrong": "fra due giorni",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho letto il libro in due giorni.",
+   "correct": "in due giorni",
+   "wrong": "fra due giorni",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_COMUNICAZIONE": [
+  {
+   "it": "Il tuo schermo è rotto.",
+   "correct": "schermo",
+   "wrong": "numero",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il mio schermo è nuovo.",
+   "correct": "schermo",
+   "wrong": "sito",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_ACCENT_TRANSFER": [
+  {
+   "it": "Tom è alto e forte.",
+   "correct": "è",
+   "wrong": "e",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "La mia casa è vecchia e brutta.",
+   "correct": "è",
+   "wrong": "e",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorremmo andare in montagna.",
+   "correct": "Vorremmo",
+   "wrong": "Vorremo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorremmo dei conti separati.",
+   "correct": "Vorremmo",
+   "wrong": "Vorremo",
+   "kind": "tense_mismatch",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_SE_SI": [
+  {
+   "it": "Come si chiama tua moglie?",
+   "correct": "si",
+   "wrong": "se",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "In questo ristorante si mangia bene.",
+   "correct": "si",
+   "wrong": "se",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Come si scrive?",
+   "correct": "si",
+   "wrong": "se",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_MANCARE": [
+  {
+   "it": "Ci mancate molto.",
+   "correct": "Ci mancate",
+   "wrong": "Vi manchiamo",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_SC_PALATAL": [
+  {
+   "it": "Le pesche sono buone.",
+   "correct": "pesche",
+   "wrong": "pesce",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Compro le pesche.",
+   "correct": "pesche",
+   "wrong": "pesce",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Voglio del pesce.",
+   "correct": "pesce",
+   "wrong": "pesche",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È un pesce.",
+   "correct": "pesce",
+   "wrong": "pesche",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_NAZIONALITA": [
+  {
+   "it": "Mi chiamo Luis: elle, u, i, esse.",
+   "correct": "elle, u, i, esse",
+   "wrong": "ele, u, i, ese",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Cile si scrive ci, i, elle, e.",
+   "correct": "elle",
+   "wrong": "ele",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "La lettera h si chiama acca.",
+   "correct": "acca",
+   "wrong": "hache",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_ARTICLE_ALLOMORPH": [
+  {
+   "it": "Le amiche di Ana sono qui.",
+   "correct": "Le",
+   "wrong": "Las",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "L'amica di Ana è italiana.",
+   "correct": "L'",
+   "wrong": "La ",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Amo le arance.",
+   "correct": "le",
+   "wrong": "las",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_C_G_PALATAL": [
+  {
+   "it": "Vuoi del ghiaccio?",
+   "correct": "ghiaccio",
+   "wrong": "guiaccio",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dov'è il ghiaccio?",
+   "correct": "ghiaccio",
+   "wrong": "guiaccio",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_GLI_PALATAL": [
+  {
+   "it": "Amo l'aglio.",
+   "correct": "aglio",
+   "wrong": "allio",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_ESSERE_STARE": [
+  {
+   "it": "Noi stiamo meglio.",
+   "correct": "stiamo",
+   "wrong": "siamo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Voi non state bene.",
+   "correct": "state",
+   "wrong": "siete",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "I bambini stanno bene.",
+   "correct": "stanno",
+   "wrong": "sono",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Loro non stanno bene.",
+   "correct": "stanno",
+   "wrong": "sono",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_AGGETTIVI": [
+  {
+   "it": "Il fiume è largo.",
+   "correct": "largo",
+   "wrong": "lungo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il buco è largo.",
+   "correct": "largo",
+   "wrong": "lungo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ]
 }

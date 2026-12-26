@@ -9,7 +9,7 @@
     "url": "https://openbooks.library.umass.edu/tutt-a-tavola-vol-1/chapter/capitolo-4/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se tomó solo la descripción del árbol genealógico del capítulo 4; se quitaron las glosas en inglés y los ejercicios. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
+  "adaptation": "Se tomó solo la descripción del árbol genealógico del capítulo 4; se quitaron las glosas en inglés y los ejercicios. Se corrigieron erratas o formas poco naturales del original (2026-12-22) y se cambiaron dos frases con parentescos equivocados (2026-12-26).",
   "translation": "IA (Claude), sin revisar por un hablante nativo",
   "sentences": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "id": "rd_medici_04",
-      "it": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Piero il Gottoso.",
-      "es": "Los tíos de Giovanni el Popular son Carlo, Giovanni y Piero el Gotoso."
+      "it": "Gli zii di Lorenzo il Magnifico sono Carlo e Giovanni.",
+      "es": "Los tíos de Lorenzo el Magnífico son Carlo y Giovanni."
     },
     {
       "id": "rd_medici_05",
@@ -64,8 +64,8 @@
     },
     {
       "id": "rd_medici_10",
-      "it": "La madre di Lucrezia è Clarissa.",
-      "es": "La madre de Lucrezia es Clarissa."
+      "it": "Una figlia di Lorenzo e Clarice si chiama Lucrezia, come la nonna.",
+      "es": "Una hija de Lorenzo y Clarice se llama Lucrezia, como su abuela."
     },
     {
       "id": "rd_medici_11",

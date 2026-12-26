@@ -341,6 +341,12 @@
   "authored": true,
   "review": "needs_review"
  },
+ "iq_ht_passato_5": {
+  "it": "Sono andato/a al mare con mia sorella.",
+  "es": "Fui a la playa con mi hermana.",
+  "authored": true,
+  "review": "needs_review"
+ },
  "iq_m12_1": {
   "it": "Il mio numero di telefono è nove, quattro, due, sette, cinque, uno, otto, zero.",
   "es": "Mi número de teléfono es nueve, cuatro, dos, siete, cinco, uno, ocho, cero.",

@@ -1,6 +1,7 @@
 import { detectErrors, fitArticle, genderOf } from "../writing/detect";
 import { isDeterminer } from "./diagnose";
 import { distance, wordsOf } from "./equivalents";
+import { LETTERS } from "./letters";
 import { nounOf } from "./lexicon";
 import { ownPatterns } from "./ownPatterns";
 import type { VerbsDoc } from "./verbs";
@@ -70,11 +71,6 @@ export function wideSlip(causes: readonly string[], codes: readonly string[] = [
     || (codes.some((x) => x.startsWith("ERR_VOC_")) && /^(?:Concordancia: «|Artículo: delante)/.test(c) && quoted(c).some((w) => words.has(w) && !!nounOf(w))));
 }
 
-/** Las letras que enseña cada lección de ortografía. */
-const LETTERS: [code: string, letters: RegExp][] = [
-  ["ERR_GN_Z_SPELLING", /gn|z+/g], ["ERR_C_G_PALATAL", /[cg]h?(?=[eiè])/g], ["ERR_SC_PALATAL", /sch?(?=[eiè])/g], ["ERR_GLI_PALATAL", /gli/g],
-  ["ERR_CONSONANTE_DOPPIA", /([bcdfglmnpqrstvz])\1/g], ["ERR_ACCENT_TRANSFER", /([bcdfglmnpqrstvz])\1|[àèéìòù]$/g],
-];
 /**
  * «Spacio» en la lección de la z, «fredo» en la de las dobles, «lecioni» en un dictado: la palabra pedida puede estar bien, pero lo mal escrito es lo que
  * se enseña, esté en la palabra que esté. Se aprobaba «Acentos y dobles» fallando dobles (docs/loop/ronda-18-profesor.md, I1 e I2). Devuelve [escrita, buena].

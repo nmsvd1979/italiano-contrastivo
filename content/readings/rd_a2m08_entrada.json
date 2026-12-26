@@ -40,7 +40,7 @@
     {
       "id": "rd_a2m08_entrada_04",
       "it": "Passa domani sera. Non dare troppa acqua!",
-      "es": "Pasa mañana en la tarde. ¡No les eches demasiada agua!",
+      "es": "Pasa mañana en la noche. ¡No les eches demasiada agua!",
       "speaker": "Giulia"
     },
     {
@@ -112,7 +112,7 @@
     {
       "prompt_es": "¿Cuándo debe pasar Marco?",
       "options": [
-        "Mañana en la tarde",
+        "Mañana en la noche",
         "Hoy en la mañana",
         "El lunes"
       ],

@@ -15,7 +15,7 @@
  "sentences": [],
  "questions": [
   {
-   "prompt_es": "¿Cuánto cuesta un litro de latte?",
+   "prompt_es": "¿Qué precio tiene el litro de leche antes del descuento?",
    "options": [
     "1,10 €",
     "1,99 €",
@@ -51,7 +51,7 @@
    "answer": 0
   },
   {
-   "prompt_es": "¿Qué descuento tiene el latte?",
+   "prompt_es": "¿Qué descuento tiene la leche?",
    "options": [
     "10 %",
     "20 %",

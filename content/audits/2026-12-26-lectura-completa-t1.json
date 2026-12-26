@@ -1,0 +1,343 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 1: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "Le pesche sono buone.",
+   "es": "Los duraznos están buenos."
+  },
+  {
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "Compro le pesche.",
+   "es": "Compro los duraznos."
+  },
+  {
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "Lo schermo è grande.",
+   "es": "La pantalla es grande."
+  },
+  {
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Il sorriso di Ana è bello.",
+   "es": "La sonrisa de Ana es linda."
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "nivel": "A1",
+   "it": "I miei gatti si chiamano Leo e Luna.",
+   "es": "Mis gatos se llaman Leo y Luna."
+  },
+  {
+   "codigo": "ERR_CHIAMARSI",
+   "nivel": "A1",
+   "it": "Come si chiamano i tuoi amici?",
+   "es": "¿Cómo se llaman tus amigos?"
+  },
+  {
+   "codigo": "ERR_VOC_NAZIONALITA",
+   "nivel": "A1",
+   "it": "Mi chiamo Luis: elle, u, i, esse.",
+   "es": "Me llamo Luis: ele, u, i, ese."
+  },
+  {
+   "codigo": "ERR_VOC_NAZIONALITA",
+   "nivel": "A1",
+   "it": "Cile si scrive ci, i, elle, e.",
+   "es": "«Cile» se escribe ce, i, ele, e."
+  },
+  {
+   "codigo": "ERR_VOC_NAZIONALITA",
+   "nivel": "A1",
+   "it": "La lettera h si chiama acca.",
+   "es": "La letra h se llama hache."
+  },
+  {
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "nivel": "A1",
+   "it": "Lo psicologo è italiano.",
+   "es": "El psicólogo es italiano."
+  },
+  {
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "nivel": "A1",
+   "it": "Dov'è lo psicologo?",
+   "es": "¿Dónde está el psicólogo?"
+  },
+  {
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "nivel": "A1",
+   "it": "Lo gnomo è piccolo.",
+   "es": "El gnomo es pequeño."
+  },
+  {
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "nivel": "A1",
+   "it": "Le amiche di Ana sono qui.",
+   "es": "Las amigas de Ana están aquí."
+  },
+  {
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "nivel": "A1",
+   "it": "L'amica di Ana è italiana.",
+   "es": "La amiga de Ana es italiana."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "id": "s_4308799",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Ho la chiave.",
+   "es": "Tengo la llave."
+  },
+  {
+   "id": "s_3556079",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "È una chiesa.",
+   "es": "Es una iglesia."
+  },
+  {
+   "id": "s_2436781",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Questi sono spaghetti.",
+   "es": "Estos son espaguetis."
+  },
+  {
+   "id": "s_379731",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Vuoi del ghiaccio?",
+   "es": "¿Quieres hielo?"
+  },
+  {
+   "id": "s_3144944",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Dov'è il ghiaccio?",
+   "es": "¿Dónde está el hielo?"
+  },
+  {
+   "id": "s_5229936",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "È un gelato.",
+   "es": "Es un helado."
+  },
+  {
+   "id": "s_1299244",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Andiamo al cinema?",
+   "es": "¿Vamos al cine?"
+  },
+  {
+   "id": "s_11323797",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Ora è giugno.",
+   "es": "Ahora es junio."
+  },
+  {
+   "id": "s_5493101",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1",
+   "it": "Dov'è la cucina?",
+   "es": "¿Dónde está la cocina?"
+  },
+  {
+   "id": "s_3528583",
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "Mi fa male la schiena.",
+   "es": "Me duele la espalda."
+  },
+  {
+   "id": "s_965284",
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "Voglio del pesce.",
+   "es": "Quiero pescado."
+  },
+  {
+   "id": "s_2816007",
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "È un pesce.",
+   "es": "Es un pez."
+  },
+  {
+   "id": "s_13297627",
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "Amo le scimmie.",
+   "es": "Me encantan los monos."
+  },
+  {
+   "id": "s_6321700",
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "La scienza è divertente.",
+   "es": "La ciencia es divertida."
+  },
+  {
+   "id": "s_817763",
+   "codigo": "ERR_SC_PALATAL",
+   "nivel": "A1",
+   "it": "C'è uno sciopero.",
+   "es": "Hay una huelga."
+  },
+  {
+   "id": "s_11524215",
+   "codigo": "ERR_GLI_PALATAL",
+   "nivel": "A1",
+   "it": "Il coniglio è marrone.",
+   "es": "El conejo es marrón."
+  },
+  {
+   "id": "s_898688",
+   "codigo": "ERR_GLI_PALATAL",
+   "nivel": "A1",
+   "it": "Vengo a luglio.",
+   "es": "Vengo en julio."
+  },
+  {
+   "id": "s_3224712",
+   "codigo": "ERR_GLI_PALATAL",
+   "nivel": "A1",
+   "it": "La tovaglia è nell'armadio.",
+   "es": "El mantel está en el armario."
+  },
+  {
+   "id": "s_1016563",
+   "codigo": "ERR_GLI_PALATAL",
+   "nivel": "A1",
+   "it": "Dammi un foglio di carta.",
+   "es": "Dame una hoja de papel."
+  },
+  {
+   "id": "s_2792283",
+   "codigo": "ERR_GLI_PALATAL",
+   "nivel": "A1",
+   "it": "Amo l'aglio.",
+   "es": "Me encanta el ajo."
+  },
+  {
+   "id": "s_1599169",
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Puoi passarmi il sale?",
+   "es": "¿Puedes pasarme la sal?"
+  },
+  {
+   "id": "s_3317612",
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Il miele mi piace.",
+   "es": "Me gusta la miel."
+  },
+  {
+   "id": "s_9680556",
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Fammi un sorriso.",
+   "es": "Regálame una sonrisa."
+  },
+  {
+   "id": "s_13338929",
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Vuoi una borsa?",
+   "es": "¿Quieres un bolso?"
+  },
+  {
+   "id": "s_2003259",
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Dov'è la borsa?",
+   "es": "¿Dónde está el bolso?"
+  },
+  {
+   "id": "s_5330299",
+   "codigo": "ERR_GENERE_ES",
+   "nivel": "A1",
+   "it": "Il sangue è rosso.",
+   "es": "La sangre es roja."
+  },
+  {
+   "id": "s_2400902",
+   "codigo": "ERR_ESSERE_STARE",
+   "nivel": "A1",
+   "it": "Noi stiamo meglio.",
+   "es": "Nosotros estamos mejor."
+  },
+  {
+   "id": "s_3075600",
+   "codigo": "ERR_ESSERE_STARE",
+   "nivel": "A1",
+   "it": "Voi non state bene.",
+   "es": "Ustedes no están bien."
+  },
+  {
+   "id": "s_2191600",
+   "codigo": "ERR_ESSERE_STARE",
+   "nivel": "A1",
+   "it": "Stanno bene.",
+   "es": "Están bien."
+  },
+  {
+   "id": "s_13297390",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "nivel": "A1",
+   "it": "Amo le arance.",
+   "es": "Me encantan las naranjas."
+  },
+  {
+   "id": "s_381383",
+   "codigo": "ERR_VOC_NUMERI",
+   "nivel": "A1",
+   "it": "Questa casa ha sei stanze.",
+   "es": "Esta casa tiene seis habitaciones."
+  },
+  {
+   "id": "s_399841",
+   "codigo": "ERR_VOC_NUMERI",
+   "nivel": "A1",
+   "it": "Ha un cane e sei gatti.",
+   "es": "Tiene un perro y seis gatos."
+  },
+  {
+   "id": "s_2797860",
+   "codigo": "ERR_VOC_NUMERI",
+   "nivel": "A1",
+   "it": "Zero è un numero speciale.",
+   "es": "El cero es un número especial."
+  },
+  {
+   "id": "s_967824",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "nivel": "A1",
+   "it": "Il fiume è largo.",
+   "es": "El río es ancho."
+  },
+  {
+   "id": "s_2002702",
+   "codigo": "ERR_VOC_AGGETTIVI",
+   "nivel": "A1",
+   "it": "Il buco è largo.",
+   "es": "El agujero es ancho."
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_624822",
+   "it": "Ho il mal di schiena.",
+   "nota": "Los dos revisores dudaron: lo habitual es «Ho mal di schiena», sin artículo; no conviene enseñarla."
+  }
+ ]
+}

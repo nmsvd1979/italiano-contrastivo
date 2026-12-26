@@ -19,7 +19,7 @@ export type PhraseStep =
  * módulo de A2 practicaba «Mi chiamo Chiara…» y dejaba fuera «Secondo me…» y «mi fa male la gola» (docs/loop/ronda-14-principiante.md, menor 1).
  */
 const KEY_LINES: Record<string, readonly number[]> = {
-  m04: [1, 2, 8, 9, 10, 11, 14, 15], m06: [0, 1, 2, 3, 4], m07: [0, 2, 3, 4, 6, 7, 10, 11], m09: [3, 8], m11: [0, 1, 7, 12, 16, 17],
+  m02: [2, 3, 4, 5, 7], m04: [1, 2, 8, 9, 10, 11, 14, 15], m06: [0, 1, 2, 3, 4], m07: [0, 2, 3, 4, 6, 7, 10, 11], m09: [3, 8], m11: [0, 1, 7, 12, 16, 17],
   a2m01: [0, 3, 5, 6, 7, 9, 13], a2m02: [0, 2, 3, 7, 9, 11, 12], a2m03: [0, 1, 3, 6, 8, 9, 10, 14], a2m04: [4, 7, 18, 19, 21, 23, 24, 25], a2m05: [0, 1, 2, 3, 5, 7, 9, 11],
   a2m07: [0, 2, 3, 5, 6, 8, 9, 11], a2m08: [0, 1, 2, 4, 5, 8, 12, 13], a2m09: [0, 1, 2, 3, 6, 7, 8, 13], a2m10: [1, 2, 5, 6, 8, 9, 10, 13],
 };
@@ -61,7 +61,7 @@ const USES: [string, RegExp][] = [
   ["despedida", /(?<!\p{L})(arrivederci|a (?:presto|dopo|domani|più tardi|stasera|sabato|lunedì)|ci vediamo|buona (?:giornata|serata|notte)|ciao)(?!\p{L})/iu],
   ["gracias", /(?<!\p{L})(grazie|prego|figurati)(?!\p{L})/iu],
   ["cómo estás", /(?<!\p{L})(bene|benissimo|male|così così)(?!\p{L})/iu],
-  ["aceptar", /^(sì|certo|certamente|va bene|ok|d'accordo|volentieri|perfetto|ottimo|benissimo|bene|ecco|subito|perché no|buona idea)(?!\p{L})/iu],
+  ["aceptar", /^(sì|certo|certamente|va bene|ok|d'accordo|volentieri|perfetto|ottimo|benissimo|bene|ecco|subito|perché no|buona idea|se vuole|possiamo)(?!\p{L})/iu],
   ["no", /^(no|purtroppo|mi dispiace|non)(?!\p{L})/iu],
   ["pedir", /(?<!\p{L})(per favore|vorrei|per me)(?!\p{L})/iu],
   ["pregunta", /\?/],
@@ -92,7 +92,8 @@ export function dialogueSteps(reading: Reading | undefined): PhraseStep[] {
     const sameQuestion = (j: number) => j > 0 && /\?/.test(before.it) && /\?/.test(s[j - 1].it) && !asked.has("sí o no") && [...asks(s[j - 1].it)].some((k) => asked.has(k));
     const far = s.filter((x, j) => Math.abs(j - i) >= 3 && words(x.it) <= 9 && !nearSame(x.it, right.it) && !nearSame(x.it, before.it) && !sameQuestion(j) && ![...usesOf(x.it)].some((u) => uses.has(u))).map((x) => x.it);
     if (new Set(far).size < 2) continue;
-    out.push({ kind: "dialogue", context: s.slice(Math.max(0, i - 2), i).map((x) => ({ speaker: x.speaker, it: x.it })), speaker: right.speaker, right: { it: right.it, es: right.es }, options: options(right.it, far, i) });
+    out.push({ kind: "dialogue", context: s.slice(Math.max(0, i - 2), i).filter((x) => x.speaker === before.speaker || x.speaker === right.speaker).map((x) => ({ speaker: x.speaker, it: x.it })), speaker: right.speaker, right: { it: right.it, es: right.es }, options: options(right.it, far, i) });
+    // El contexto solo lleva a quienes hablan en este turno: una línea de otra escena confundía (lectura completa, 2026-12-26).
     i++;   // no se pregunta por dos turnos seguidos
   }
   return out;

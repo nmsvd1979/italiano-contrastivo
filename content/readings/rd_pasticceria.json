@@ -9,12 +9,12 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/2-1-lettura/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se tomaron solo las líneas de la escena en la pastelería; se resumió el orden de la escena. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se tomaron solo las líneas de la escena en la pastelería; se resumió el orden de la escena. Se corrigieron erratas o formas poco naturales del original (2026-12-22). Se dijo desde el comienzo quiénes son los señores y se dejó un café por persona (2026-12-26).",
   "sentences": [
     {
       "id": "rd_pasticceria_00",
-      "it": "I signori attraversano la strada e entrano nella pasticceria «Dolci di Firenze».",
-      "es": "Los señores cruzan la calle y entran en la pastelería «Dolci di Firenze»."
+      "it": "Il signor Mattarella e la signora Winfrey attraversano la strada e entrano nella pasticceria «Dolci di Firenze».",
+      "es": "El señor Mattarella y la señora Winfrey cruzan la calle y entran en la pastelería «Dolci di Firenze»."
     },
     {
       "id": "rd_pasticceria_01",
@@ -48,8 +48,8 @@
     },
     {
       "id": "rd_pasticceria_07",
-      "it": "Il signor Mattarella e la signora Winfrey ordinano un caffè, due cappuccini e delle paste.",
-      "es": "El señor Mattarella y la señora Winfrey piden un café, dos capuchinos y unos pasteles."
+      "it": "Il signor Mattarella e la signora Winfrey ordinano un caffè, un cappuccino e delle paste.",
+      "es": "El señor Mattarella y la señora Winfrey piden un café, un capuchino y unos pasteles."
     }
   ],
   "questions": [
@@ -86,7 +86,7 @@
     {
       "prompt_es": "¿Qué piden?",
       "options": [
-        "Un café, dos capuchinos y pasteles",
+        "Un café, un capuchino y pasteles",
         "Solo agua",
         "Una pizza"
       ],

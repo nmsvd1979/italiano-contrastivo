@@ -104,7 +104,7 @@ _SAME = {w: group[0] for group in (
     ("empresa", "empresa pequeña", "firma"), ("empleado", "dependiente"), ("mucho", "mucha", "muchos", "muchas", "tanto", "tanta", "tantos", "tantas", "muy"),
     ("poco", "poca", "pocos", "pocas"), ("demasiado", "demasiada", "demasiados", "demasiadas")) for w in group}
 # Palabras con más de un sentido: el que tiene en la frase se reconoce por su español. «È molto dolce» es «muy», no «mucho».
-_IN_SENTENCE = (("molto", r"\bmuy\b", "muy"), ("tanto", r"\bmuy\b", "muy"), ("tanto", r"\btan\b", "tan"), ("troppo", r"\bdemasiado\b", "demasiado"),
+_IN_SENTENCE = (("orario", r"\ba tiempo\b|\bpuntual\b", "a tiempo («in orario»)"), ("molto", r"\bmuy\b", "muy"), ("tanto", r"\bmuy\b", "muy"), ("tanto", r"\btan\b", "tan"), ("troppo", r"\bdemasiado\b", "demasiado"),
                 ("tanti", r"\bmuchos\b", "muchos (tantos)"), ("tante", r"\bmuchas\b", "muchas (tantas)"), ("tanta", r"\bmucha\b", "mucha (tanta)"),
                 ("tanto", r"\bmucho\b", "mucho (tanto)"), ("da", r"\bdesde\b|\bhace\b", "desde"), ("da", r"\bde\b", "de, desde (un lugar)"), ("medicina", r"\bmedicina\b", "la medicina"))
 

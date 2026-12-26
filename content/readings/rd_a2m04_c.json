@@ -32,7 +32,7 @@
     },
     {
       "id": "rd_a2m04_c_03",
-      "it": "Sì, alle nove va benissimo. Aspettiamo. Siamo a nome Rossi.",
+      "it": "Sì, alle nove va benissimo. Aspettiamo. A nome Rossi.",
       "es": "Sí, a las nueve está muy bien. Esperamos. A nombre de Rossi.",
       "speaker": "Cliente"
     },
@@ -56,14 +56,14 @@
     },
     {
       "id": "rd_a2m04_c_07",
-      "it": "Allora la prendo. E da bere, un'acqua naturale.",
-      "es": "Entonces la pido. Y de beber, un agua sin gas.",
+      "it": "La prendo. Per mia moglie, pasta al pomodoro. E un'acqua naturale.",
+      "es": "La pido. Para mi esposa, pasta al tomate. Y un agua sin gas.",
       "speaker": "Cliente"
     },
     {
       "id": "rd_a2m04_c_08",
-      "it": "Benissimo. Un'acqua e una carbonara.",
-      "es": "Muy bien. Un agua y una carbonara.",
+      "it": "Benissimo. Un'acqua, una carbonara e una pasta al pomodoro.",
+      "es": "Muy bien. Un agua, una carbonara y una pasta al tomate.",
       "speaker": "Cameriere"
     }
   ],
@@ -99,7 +99,7 @@
       "evidence": 5
     },
     {
-      "prompt_es": "¿Qué plato pide el cliente?",
+      "prompt_es": "¿Qué plato pide el cliente para él?",
       "options": [
         "Pizza",
         "Carbonara",

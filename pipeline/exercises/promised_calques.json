@@ -2155,9 +2155,51 @@
    "wrong": "a la sinistra",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Giri a destra, signora.",
+   "correct": "Giri",
+   "wrong": "Gira",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Signore, giri a sinistra.",
+   "correct": "giri",
+   "wrong": "gira",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vada dritto, signora.",
+   "correct": "Vada",
+   "wrong": "Vai",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Signore, vada dritto fino alla piazza.",
+   "correct": "vada",
+   "wrong": "vai",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_CUCINA": [
+  {
+   "it": "Io ceno a casa.",
+   "correct": "ceno",
+   "wrong": "cena",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Io pranzo all'una e mezza.",
+   "correct": "Io pranzo",
+   "wrong": "Io pranza",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
   {
    "it": "Io ceno alle sette e un quarto.",
    "correct": "ceno",
@@ -2188,6 +2230,70 @@
   }
  ],
  "ERR_CONSONANTE_DOPPIA": [
+  {
+   "it": "Dammi la palla!",
+   "correct": "palla",
+   "wrong": "pala",
+   "kind": "omission",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "Il gatto gioca con la palla.",
+   "correct": "palla",
+   "wrong": "pala",
+   "kind": "omission",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "Dov'è la pala?",
+   "correct": "pala",
+   "wrong": "palla",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "Hai una penna?",
+   "correct": "penna",
+   "wrong": "pena",
+   "kind": "omission",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "La penna è sul tavolo.",
+   "correct": "penna",
+   "wrong": "pena",
+   "kind": "omission",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "Non vale la pena.",
+   "correct": "pena",
+   "wrong": "penna",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "Non ho sete.",
+   "correct": "sete",
+   "wrong": "sette",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia",
+   "listen": true
+  },
+  {
+   "it": "C'è un capello nella mia zuppa.",
+   "correct": "capello",
+   "wrong": "cappello",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia",
+   "listen": true
+  },
   {
    "it": "Lei ha sette figli.",
    "correct": "sette",
@@ -2238,6 +2344,27 @@
   }
  ],
  "ERR_VOC_VORREI": [
+  {
+   "it": "Vorrei una birra.",
+   "correct": "Vorrei",
+   "wrong": "Voglio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorrei una mela.",
+   "correct": "Vorrei",
+   "wrong": "Voglio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vorrei un'insalata.",
+   "correct": "Vorrei",
+   "wrong": "Voglio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
   {
    "it": "Vorremmo il conto, per favore.",
    "correct": "Vorremmo",
@@ -2782,6 +2909,22 @@
    "audit2": "cambiada-tras-auditoria"
   }
  ],
+ "ERR_PRESENT_ERE_IRE": [
+  {
+   "it": "A che ora finisci?",
+   "correct": "finisci",
+   "wrong": "fini",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Preferisco il caffè.",
+   "correct": "Preferisco",
+   "wrong": "Prefero",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
  "ERR_PRESENT_IRREGULAR_2": [
   {
    "it": "Loro non danno nulla.",
@@ -2894,6 +3037,20 @@
   }
  ],
  "ERR_PIACERE_ACCORDO": [
+  {
+   "it": "A me piace questo.",
+   "correct": "me piace",
+   "wrong": "me mi piace",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "A me piacciono gli uomini muscolosi.",
+   "correct": "me piacciono",
+   "wrong": "me mi piacciono",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
   {
    "it": "Gli piace il tè.",
    "correct": "Gli",
@@ -3641,7 +3798,171 @@
    "audit2": "otra-ia"
   }
  ],
+ "ERR_VOC_ABITI": [
+  {
+   "it": "Lo stivale è rotto.",
+   "correct": "Lo",
+   "wrong": "Il",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dov'è lo stivale?",
+   "correct": "lo",
+   "wrong": "il",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dove sono gli stivali?",
+   "correct": "gli",
+   "wrong": "i",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Porti gli occhiali?",
+   "correct": "gli",
+   "wrong": "i",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il cappotto è nero.",
+   "correct": "Il",
+   "wrong": "Lo",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dov'è il cappotto?",
+   "correct": "il",
+   "wrong": "lo",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_CORPO": [
+  {
+   "it": "Mi fanno ancora male le gambe.",
+   "correct": "fanno",
+   "wrong": "fa",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi fanno male i piedi.",
+   "correct": "fanno",
+   "wrong": "fa",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi fanno male gli occhi.",
+   "correct": "fanno",
+   "wrong": "fa",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Mi fa male la spalla destra.",
+   "correct": "fa",
+   "wrong": "fanno",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Quel dente mi fa male.",
+   "correct": "fa",
+   "wrong": "fanno",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_ANIMALI": [
+  {
+   "it": "La tigre dorme.",
+   "correct": "La tigre",
+   "wrong": "Il tigre",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non è una tigre.",
+   "correct": "una tigre",
+   "wrong": "un tigre",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Gli piacciono le tigri.",
+   "correct": "le tigri",
+   "wrong": "i tigri",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_NATURA": [
+  {
+   "it": "La valle è molto bella.",
+   "correct": "La valle",
+   "wrong": "Il valle",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "C'è un lago nella valle.",
+   "correct": "nella valle",
+   "wrong": "nel valle",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vivono in una valle verde.",
+   "correct": "una valle",
+   "wrong": "un valle",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_VOC_FRUTTA": [
+  {
+   "it": "Il miele mi piace.",
+   "correct": "Il",
+   "wrong": "La",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Le api producono il miele.",
+   "correct": "il",
+   "wrong": "la",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Usa il miele invece dello zucchero.",
+   "correct": "il",
+   "wrong": "la",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Devo aggiungere il sale?",
+   "correct": "il",
+   "wrong": "la",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
  "ERR_VOC_DENARO": [
+  {
+   "it": "Il libro costa sei euro.",
+   "correct": "euro",
+   "wrong": "euros",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
   {
    "it": "Gli occhiali da sole costano venti euro.",
    "correct": "euro",
@@ -3777,6 +4098,27 @@
   }
  ],
  "ERR_VOC_CLIMA": [
+  {
+   "it": "Ho molto caldo.",
+   "correct": "Ho",
+   "wrong": "Fa",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho freddo.",
+   "correct": "Ho",
+   "wrong": "Fa",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho caldo.",
+   "correct": "Ho",
+   "wrong": "Fa",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
   {
    "it": "Piove da ieri.",
    "correct": "Piove",
@@ -4079,6 +4421,27 @@
   }
  ],
  "ERR_VOC_QUANTITA": [
+  {
+   "it": "Fa abbastanza freddo.",
+   "correct": "abbastanza",
+   "wrong": "bastante",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Abbiamo abbastanza acqua.",
+   "correct": "abbastanza",
+   "wrong": "bastante",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "La casa è abbastanza grande.",
+   "correct": "abbastanza",
+   "wrong": "bastante",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
   {
    "it": "Beve troppa birra.",
    "correct": "troppa",

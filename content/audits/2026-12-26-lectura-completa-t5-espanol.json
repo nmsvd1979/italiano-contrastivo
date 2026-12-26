@@ -1,0 +1,17 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 5: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "veredictos": [
+  {
+   "id": "s_3236254",
+   "it": "Ho qualche libro francese.",
+   "es": "Tengo algunos libros franceses.",
+   "nota": "t5_A#10"
+  },
+  {
+   "id": "s_950274",
+   "it": "Attraverso la città scorre un largo fiume.",
+   "es": "Por la ciudad corre un río ancho.",
+   "nota": "t5_A#14"
+  }
+ ]
+}

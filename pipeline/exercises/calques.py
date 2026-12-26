@@ -606,7 +606,7 @@ _GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_SUBORDINATA_ES": _subordinata,
     **{c: _vocab_for(c) for c in _vocab_codes()},
     **{c: _phonetic_for(c) for c in ("ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_GN_Z_SPELLING", "ERR_CONSONANTE_DOPPIA")},
-    **{c: _present_for(c) for c in ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL")},
+    **{c: _present_for(c) for c in ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3", "ERR_PRESENT_MODAL")},
 }
 # ── A2: generadores de calques_a2.py (importado aquí al final porque ese módulo usa Calque y helpers de este) ──────────────────
 from pipeline.exercises import calques_a2 as _a2  # noqa: E402

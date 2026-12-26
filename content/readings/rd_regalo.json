@@ -78,14 +78,14 @@
       "evidence": 2
     },
     {
-      "prompt_es": "¿Para quién es el regalo?",
+      "prompt_es": "¿Cuándo van al cine?",
       "options": [
-        "Para ti",
-        "Para mí",
-        "Para ellos"
+        "Esta noche",
+        "Mañana",
+        "El sábado"
       ],
       "answer": 0,
-      "evidence": 4
+      "evidence": 0
     }
   ]
 }

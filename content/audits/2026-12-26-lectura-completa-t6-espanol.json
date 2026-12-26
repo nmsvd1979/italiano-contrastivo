@@ -1,0 +1,17 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 6: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "veredictos": [
+  {
+   "id": "s_388784",
+   "it": "Non bisogna preparare un piatto diverso per ogni persona.",
+   "es": "No se debe preparar un plato diferente para cada persona.",
+   "nota": "t6_A#2, t6_B#4"
+  },
+  {
+   "id": "s_3812030",
+   "it": "Sono così nervosa.",
+   "es": "Estoy tan nerviosa.",
+   "nota": "t6_A#6, t6_B#14"
+  }
+ ]
+}

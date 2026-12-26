@@ -115,12 +115,23 @@ def _no_accents(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(c) != "Mn")
 
 
+@cache
+def _places() -> dict[str, int]:
+    """Código → lugar de su lección en la ruta."""
+    c = json.loads((Path(__file__).resolve().parents[2] / "schemas/data/course.json").read_text(encoding="utf8"))
+    code = {u["id"]: u["codes"][0] for u in c["units"] if u.get("codes")}
+    return {code[i]: k for k, i in enumerate(i for m in c["modules"] for i in m["units"]) if i in code}
+
+
 def cross_wrong(it: str, calque: Calque) -> dict | None:
     """Tercera opción para los códigos sin segunda variante propia: la misma frase con OTRO error real del hispanohablante, en otro tramo.
     Con dos opciones se acierta el 50 % por azar. Devuelve la opción entera (con su código) o None si la frase no admite ninguno."""
     from pipeline.exercises.calques import find_calque
     for code in CROSS_SAFE:
         if code == calque.code:
+            continue
+        # «Poterei» en una lección anterior a la del futuro: había que adivinar una forma que nadie enseñó (lectura completa, 2026-12-26).
+        if code == "ERR_FUTURO_RADICE" and _places().get(calque.code, 999) < _places()[code]:
             continue
         other = find_calque(code, it)
         # «Perché è stanco?» / «Perchè è stanco?» con «Fíjate en el verbo»: solo cambia la tilde, y la consigna mandaba a mirar a otro lado.

@@ -64,20 +64,20 @@
   },
   {
    "id": "ls_a1hito_02_08",
-   "it": "Va bene. Volete anche un dolce?",
-   "es": "Muy bien. ¿Quieren también un postre?",
+   "it": "Tutto bene? Volete anche un dolce?",
+   "es": "¿Todo bien? ¿Quieren también un postre?",
    "speaker": "Cameriere"
   },
   {
    "id": "ls_a1hito_02_09",
-   "it": "No, grazie. Solo un caffè alla fine.",
-   "es": "No, gracias. Solo un café al final.",
+   "it": "No, grazie. Solo un caffè.",
+   "es": "No, gracias. Solo un café.",
    "speaker": "Anna"
   },
   {
    "id": "ls_a1hito_02_10",
-   "it": "Anche per me un caffè. Poi il conto, per favore.",
-   "es": "Para mí también un café. Después la cuenta, por favor.",
+   "it": "Anche per me un caffè. E il conto, per favore.",
+   "es": "Para mí también un café. Y la cuenta, por favor.",
    "speaker": "Marco"
   },
   {
@@ -141,7 +141,7 @@
    "evidence": 10
   },
   {
-   "prompt_es": "¿Cuánto cuesta la cuenta?",
+   "prompt_es": "¿De cuánto es la cuenta?",
    "options": [
     "Veintidós euros",
     "Veintiocho euros",

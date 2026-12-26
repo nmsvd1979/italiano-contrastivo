@@ -1,0 +1,226 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 3: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "Dov'è la pala?",
+   "es": "¿Dónde está la pala?"
+  },
+  {
+   "codigo": "ERR_VOC_ABITI",
+   "nivel": "A1",
+   "it": "Lo stivale è rotto.",
+   "es": "La bota está rota."
+  },
+  {
+   "codigo": "ERR_VOC_ABITI",
+   "nivel": "A1",
+   "it": "Dov'è lo stivale?",
+   "es": "¿Dónde está la bota?"
+  },
+  {
+   "codigo": "ERR_VOC_ABITI",
+   "nivel": "A1",
+   "it": "Dove sono gli stivali?",
+   "es": "¿Dónde están las botas?"
+  },
+  {
+   "codigo": "ERR_VOC_ABITI",
+   "nivel": "A1",
+   "it": "Il cappotto è nero.",
+   "es": "El abrigo es negro."
+  },
+  {
+   "codigo": "ERR_VOC_ABITI",
+   "nivel": "A1",
+   "it": "Dov'è il cappotto?",
+   "es": "¿Dónde está el abrigo?"
+  },
+  {
+   "codigo": "ERR_VOC_ANIMALI",
+   "nivel": "A1",
+   "it": "La tigre dorme.",
+   "es": "El tigre duerme."
+  },
+  {
+   "codigo": "ERR_VOC_NATURA",
+   "nivel": "A1",
+   "it": "La valle è molto bella.",
+   "es": "El valle es muy hermoso."
+  },
+  {
+   "codigo": "ERR_VOC_NATURA",
+   "nivel": "A1",
+   "it": "C'è un lago nella valle.",
+   "es": "Hay un lago en el valle."
+  },
+  {
+   "codigo": "ERR_VOC_NATURA",
+   "nivel": "A1",
+   "it": "Vivono in una valle verde.",
+   "es": "Viven en un valle verde."
+  },
+  {
+   "codigo": "ERR_VOC_NATURA",
+   "nivel": "A1",
+   "it": "Il campo di calcio è grande.",
+   "es": "La cancha de fútbol es grande."
+  },
+  {
+   "codigo": "ERR_VOC_DENARO",
+   "nivel": "A1",
+   "it": "Il libro costa sei euro.",
+   "es": "El libro cuesta seis euros."
+  },
+  {
+   "codigo": "ERR_VOC_QUANTITA",
+   "nivel": "A1",
+   "it": "La casa è abbastanza grande.",
+   "es": "La casa es bastante grande."
+  },
+  {
+   "codigo": "ERR_VOC_CUCINA",
+   "nivel": "A1",
+   "it": "Io ceno a casa.",
+   "es": "Yo ceno en casa."
+  },
+  {
+   "codigo": "ERR_VOC_CUCINA",
+   "nivel": "A1",
+   "it": "Io pranzo all'una e mezza.",
+   "es": "Yo almuerzo a la una y media."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "id": "s_1636953",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "Dammi la palla!",
+   "es": "¡Dame la pelota!"
+  },
+  {
+   "id": "s_1666947",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "Il gatto gioca con la palla.",
+   "es": "El gato juega con la pelota."
+  },
+  {
+   "id": "s_1008736",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "Hai una penna?",
+   "es": "¿Tienes un bolígrafo?"
+  },
+  {
+   "id": "s_715348",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "La penna è sul tavolo.",
+   "es": "El bolígrafo está sobre la mesa."
+  },
+  {
+   "id": "s_1008719",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "Non vale la pena.",
+   "es": "No vale la pena."
+  },
+  {
+   "id": "s_1871602",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "Non ho sete.",
+   "es": "No tengo sed."
+  },
+  {
+   "id": "s_2480120",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nivel": "A1",
+   "it": "C'è un capello nella mia zuppa.",
+   "es": "Hay un pelo en mi sopa."
+  },
+  {
+   "id": "s_1922010",
+   "codigo": "ERR_VOC_ABITI",
+   "nivel": "A1",
+   "it": "Porti gli occhiali?",
+   "es": "¿Usas lentes?"
+  },
+  {
+   "id": "s_2576235",
+   "codigo": "ERR_VOC_CORPO",
+   "nivel": "A1",
+   "it": "Mi fanno male i piedi.",
+   "es": "Me duelen los pies."
+  },
+  {
+   "id": "s_1740700",
+   "codigo": "ERR_VOC_CORPO",
+   "nivel": "A1",
+   "it": "Mi fanno male gli occhi.",
+   "es": "Me duelen los ojos."
+  },
+  {
+   "id": "s_3264179",
+   "codigo": "ERR_VOC_ANIMALI",
+   "nivel": "A1",
+   "it": "Non è una tigre.",
+   "es": "No es un tigre."
+  },
+  {
+   "id": "s_777324",
+   "codigo": "ERR_VOC_ANIMALI",
+   "nivel": "A1",
+   "it": "Gli piacciono le tigri.",
+   "es": "A él le gustan los tigres."
+  },
+  {
+   "id": "s_379781",
+   "codigo": "ERR_VOC_QUANTITA",
+   "nivel": "A1",
+   "it": "Fa abbastanza freddo.",
+   "es": "Hace bastante frío."
+  },
+  {
+   "id": "s_379667",
+   "codigo": "ERR_VOC_QUANTITA",
+   "nivel": "A1",
+   "it": "Abbiamo abbastanza acqua.",
+   "es": "Tenemos suficiente agua."
+  },
+  {
+   "id": "s_1216804",
+   "codigo": "ERR_VOC_CLIMA",
+   "nivel": "A1",
+   "it": "Ho molto caldo.",
+   "es": "Tengo mucho calor."
+  },
+  {
+   "id": "s_379779",
+   "codigo": "ERR_VOC_CLIMA",
+   "nivel": "A1",
+   "it": "Ho freddo.",
+   "es": "Tengo frío."
+  },
+  {
+   "id": "s_1946458",
+   "codigo": "ERR_VOC_CLIMA",
+   "nivel": "A1",
+   "it": "Ho caldo.",
+   "es": "Tengo calor."
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_520926",
+   "nota": "«Baseball» es una palabra inglesa: no practica la doble italiana. La lección conserva más de 60 frases."
+  },
+  {
+   "id": "s_2995432",
+   "nota": "«Dammi il conto» al camarero suena brusco. Quedan «Può portarmi il conto, per piacere?» y «Vorrei pagare il conto, per favore.» para la misma palabra."
+  }
+ ]
+}

@@ -1553,9 +1553,6 @@
   "s_3860722": {
    "tossire": "toser"
   },
-  "s_1811431": {
-   "smettere": "dejar (de hacer algo)"
-  },
   "s_1003028": {
    "imparando": "aprendiendo"
   },
@@ -1579,7 +1576,8 @@
    "da lontano": "de lejos"
   },
   "s_511140": {
-   "aiutarti": "ayudarte"
+   "aiutarti": "ayudarte",
+   "ho voglia di": "tengo ganas de"
   },
   "s_5520809": {
    "nulla": "nada"
@@ -1791,7 +1789,8 @@
    "legge": "ley"
   },
   "s_3326122": {
-   "legge": "ley"
+   "legge": "ley",
+   "conoscete": "conocen (ustedes)"
   },
   "s_1271068": {
    "ora": "ahora"
@@ -1845,7 +1844,8 @@
    "pure": "nomás, adelante (con una orden)"
   },
   "s_3220250": {
-   "proprio": "propio"
+   "proprio": "propio",
+   "bisogna": "hay que"
   },
   "s_900768": {
    "proprio": "propio"
@@ -2035,7 +2035,8 @@
    "da": "desde"
   },
   "s_1851498": {
-   "ottavo piano": "octavo piso"
+   "ottavo piano": null,
+   "all'ottavo piano": "en el octavo piso"
   },
   "s_2706126": {
    "quante e-mail": "cuántos correos",
@@ -2138,7 +2139,8 @@
   },
   "s_6986778": {
    "volete": "quieren (ustedes)",
-   "nei paesi bassi": "a los Países Bajos"
+   "nei paesi bassi": null,
+   "nei Paesi Bassi": "a los Países Bajos"
   },
   "s_4574": {
    "tutte le strade portano": "todos los caminos llevan"
@@ -2341,7 +2343,8 @@
    "dalle": "dale (a ella)"
   },
   "s_2458148": {
-   "in servizio": "de servicio"
+   "in servizio": "de servicio",
+   "fumare": "fumar"
   },
   "s_859423": {
    "ad alta voce": "en voz alta"
@@ -2668,6 +2671,256 @@
   },
   "s_10653833": {
    "fungo": "hongo (uno solo)"
+  },
+  "s_1083201": {
+   "in vacanza": "de vacaciones (siempre en singular)"
+  },
+  "s_1752992": {
+   "cosa intendo": "lo que quiero decir"
+  },
+  "s_2302281": {
+   "a che ora": "a qué hora"
+  },
+  "s_3768550": {
+   "potete": "pueden (ustedes)",
+   "fino alle": "hasta las"
+  },
+  "s_10150117": {
+   "dalle": "desde las"
+  },
+  "s_5985015": {
+   "devo": "debo"
+  },
+  "s_2224612": {
+   "bevendo": "bebiendo"
+  },
+  "s_1828200": {
+   "mi lavo": "me lavo"
+  },
+  "s_4611040": {
+   "da": "de, desde"
+  },
+  "s_2969467": {
+   "tra": "dentro de"
+  },
+  "s_3473741": {
+   "tra": "dentro de"
+  },
+  "s_2512106": {
+   "riposarvi": "descansar (de riposarsi)"
+  },
+  "s_1124292": {
+   "c'è": "está"
+  },
+  "s_3010935": {
+   "c'è": "está"
+  },
+  "a_a4a2832f": {
+   "fino alla": "hasta la"
+  },
+  "s_1642445": {
+   "vorrei": "quisiera"
+  },
+  "s_3363404": {
+   "protettivo": "protector"
+  },
+  "s_1701522": {
+   "gioielli": "joyas (masculino: il gioiello, i gioielli)"
+  },
+  "s_373873": {
+   "ammetto": "admito"
+  },
+  "s_758824": {
+   "costruttiva": "constructiva"
+  },
+  "s_3796401": {
+   "soprannome": "sobrenombre"
+  },
+  "s_963675": {
+   "giocattolo": "juguete"
+  },
+  "s_5190524": {
+   "affittiamo": "alquilamos"
+  },
+  "s_391177": {
+   "scimmie": "monos, simios"
+  },
+  "s_418421": {
+   "colombe": "palomas",
+   "carini": "bonitos"
+  },
+  "s_1475704": {
+   "coltivano": "cultivan"
+  },
+  "s_3248954": {
+   "credi in": "cree en, confía en",
+   "te stessa": "ti misma"
+  },
+  "s_706228": {
+   "mescola": "mezcla, revuelve"
+  },
+  "s_950274": {
+   "attraverso": "por, a través de",
+   "scorre": "corre"
+  },
+  "s_10696762": {
+   "preparate": "preparen (ustedes)"
+  },
+  "s_5059808": {
+   "compila": "rellena"
+  },
+  "a_da4e2dd8": {
+   "casco": "casco"
+  },
+  "s_13302376": {
+   "giocherete": "jugarán (ustedes)"
+  },
+  "s_6206871": {
+   "lo metterete in imbarazzo": "lo van a avergonzar (lo van a poner en una situación incómoda)"
+  },
+  "s_13189181": {
+   "mi vergogno": "me da vergüenza",
+   "ho agito": "actué"
+  },
+  "s_397465": {
+   "panda": null
+  },
+  "s_1546023": {
+   "disco": null
+  },
+  "a_896046ac": {
+   "archeologo": "arqueólogo"
+  },
+  "s_1574233": {
+   "l'ho conosciuta": "la conocí"
+  },
+  "s_13308934": {
+   "fabbrica": "fábrica"
+  },
+  "s_11759900": {
+   "rapporto": "informe"
+  },
+  "s_908408": {
+   "pulire (como finire)": "limpiar"
+  },
+  "s_11790269": {
+   "notare": "notar"
+  },
+  "s_2336382": {
+   "interrompere": "interrumpir"
+  },
+  "s_4621": {
+   "partire": "irse, salir"
+  },
+  "s_7014971": {
+   "nuotare": "nadar"
+  },
+  "s_7016986": {
+   "nuotare": "nadar"
+  },
+  "s_778305": {
+   "fino alla": "hasta la"
+  },
+  "a_e034292c": {
+   "in palestra": "al gimnasio"
+  },
+  "s_6536916": {
+   "occupata": "ocupada"
+  },
+  "s_10252087": {
+   "ancora": "todavía",
+   "occupata": "ocupada"
+  },
+  "s_2435898": {
+   "impara": "aprende"
+  },
+  "s_3477260": {
+   "sposato": "casado"
+  },
+  "s_3374810": {
+   "conti separati": "cuentas separadas"
+  },
+  "s_3630534": {
+   "giovane": "joven",
+   "non": "no"
+  },
+  "s_714573": {
+   "preferisco": "prefiero",
+   "alla": "a la"
+  },
+  "s_11728461": {
+   "cucina": "cocina"
+  },
+  "s_384874": {
+   "nel giardino": "en el jardín",
+   "molti": "muchos"
+  },
+  "s_8037532": {
+   "più": "más"
+  },
+  "s_1086273": {
+   "due": "dos"
+  },
+  "s_1128428": {
+   "sogni": "sueños"
+  },
+  "s_379738": {
+   "mucca": "vaca (una sola)"
+  },
+  "s_1073634": {
+   "film": "película"
+  },
+  "s_2553668": {
+   "piatto": "plato (uno solo)"
+  },
+  "s_7025476": {
+   "regola": "regla (una sola)"
+  },
+  "s_4514284": {
+   "regola": "regla (una sola)",
+   "seguo": "sigo"
+  },
+  "s_1188209": {
+   "capisci": "entiendes"
+  },
+  "s_4358583": {
+   "capisci": "entiendes"
+  },
+  "s_2521268": {
+   "conosci": "conoces"
+  },
+  "s_1011119": {
+   "conosce": "conoce"
+  },
+  "s_399972": {
+   "vero": "¿verdad?, ¿no?"
+  },
+  "s_4463618": {
+   "uomini": "hombres (uno solo: uomo)"
+  },
+  "a_db7713a0": {
+   "vi": "se (vi chiamate = ustedes se llaman)"
+  },
+  "s_14002417": {
+   "guardare": "mirar, ver"
+  },
+  "s_3237328": {
+   "si adatta": "se adapta"
+  },
+  "s_3128415": {
+   "maglione": "suéter"
+  },
+  "s_1333588": {
+   "pagliacci": "payasos"
+  },
+  "s_12939128": {
+   "dvd": null
+  },
+  "s_12939129": {
+   "dvd": null
+  },
+  "s_5767932": {
+   "chilometri": "kilómetros"
   }
  },
  "_expresiones": {
@@ -2977,6 +3230,9 @@
   }
  ],
  "compleanno": "cumpleaños",
+ "psicologo": "psicólogo",
+ "buco": "agujero",
+ "presentare": "presentar, entregar",
  "leggilo": "léelo",
  "luce": "luz"
 }

@@ -570,6 +570,10 @@
 "g": "nota, apunte",
 "k": "opaca"
 },
+"apra": {
+"g": "abra (usted)",
+"k": "opaca"
+},
 "apre": {
 "g": "abre",
 "k": "transparente"
@@ -953,6 +957,10 @@
 "g": "barba",
 "k": "transparente"
 },
+"barbara": {
+"g": "nombre propio",
+"k": "transparente"
+},
 "bargello": {
 "g": "nombre propio",
 "k": "transparente"
@@ -1194,6 +1202,10 @@
 "g": "azul",
 "k": "opaca"
 },
+"bocca": {
+"g": "boca",
+"k": "transparente"
+},
 "bolletta": {
 "g": "cuenta (de luz, gas)",
 "k": "opaca"
@@ -1204,10 +1216,6 @@
 },
 "bologna": {
 "g": "Bolonia",
-"k": "transparente"
-},
-"borrador": {
-"g": "borrador (palabra española)",
 "k": "transparente"
 },
 "borsa": {
@@ -2720,6 +2728,11 @@
 "g": "dices",
 "k": "transparente"
 },
+"diciamo": {
+"g": "decimos",
+"k": "regular",
+"r": "otro"
+},
 "diciotto": {
 "g": "dieciocho",
 "k": "regular",
@@ -3938,6 +3951,10 @@
 "gola": {
 "g": "garganta",
 "k": "opaca"
+},
+"goma": {
+"g": "goma (palabra española)",
+"k": "transparente"
 },
 "gomma": {
 "g": "goma (de borrar)",
@@ -7205,6 +7222,10 @@
 "g": "cuarenta y cinco",
 "k": "transparente"
 },
+"quarantaquattro": {
+"g": "cuarenta y cuatro",
+"k": "transparente"
+},
 "quarantatré": {
 "g": "cuarenta y tres",
 "k": "transparente"
@@ -7798,6 +7819,11 @@
 "g": "san",
 "k": "transparente"
 },
+"sanno": {
+"g": "saben",
+"k": "regular",
+"r": "otro"
+},
 "santa": {
 "g": "santa",
 "k": "transparente"
@@ -8020,6 +8046,11 @@
 "segreteria": {
 "g": "secretaría",
 "k": "transparente"
+},
+"segreto": {
+"g": "secreto",
+"k": "regular",
+"r": "otro"
 },
 "seguire": {
 "g": "seguir",
@@ -8954,6 +8985,10 @@
 "k": "regular",
 "r": "ie-e"
 },
+"tenere": {
+"g": "tener, guardar",
+"k": "transparente"
+},
 "tenerla": {
 "g": "tenerla",
 "k": "transparente"
@@ -9475,6 +9510,10 @@
 "vai": {
 "g": "vas / ve",
 "k": "opaca"
+},
+"vale": {
+"g": "vale",
+"k": "transparente"
 },
 "valentina": {
 "g": "Valentina",

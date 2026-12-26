@@ -269,3 +269,11 @@ Unas 2.000 respuestas nuevas aceptadas, propuestas por una IA y leídas por otra
 - **«Vorresti…?» y «potrei…?» por «¿quieres…?» y «¿puedo…?»:** ya no se llaman error de tiempo; la nota dice que son más corteses.
 - **«Sono di colore marrone»:** se acepta.
 - **Sin resolver:** «Non riesco a vivere senza te» (la norma pide «senza di te»); «Gli manca talento per essere attore», sin artículo; «vado al teatro» por «voy al teatro».
+
+## Lectura completa del 2026-12-26
+Dos lectores IA por tramo leyeron todo el texto de A1 y A2; otros dos leyeron lo corregido. Ningún hablante nativo lo vio. Donde no se pusieron de acuerdo:
+- **«L'orologio è sbagliato»** por «el reloj está mal»: se entiende, pero para un reloj que da mal la hora es más común «l'orologio è avanti / indietro». Se deja, sin usarla de modelo.
+- **«Ho il mal di schiena»** (frase real de Tatoeba): lo habitual es sin artículo. Retirada del curso.
+- **«Scia»** (estela): la i se pronuncia, como en «sciare». La lección lo anota como excepción.
+- **«A me mi piace»:** antes se prohibía. Es común al hablar y se evita al escribir; la app ahora dice eso.
+- **«Sono le quattro e cinquanta»** y «le cinque meno dieci»: se dan las dos por buenas.

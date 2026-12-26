@@ -68,8 +68,8 @@
     },
     {
       "id": "ls_a2m05_largo_09",
-      "it": "Davvero? Io preferivo la nera. È più scura.",
-      "es": "¿De verdad? Yo prefería la negra. Es más oscura.",
+      "it": "Davvero? Però la nera costa meno.",
+      "es": "¿De verdad? Pero la negra cuesta menos.",
       "speaker": "Valentina"
     },
     {
@@ -170,44 +170,44 @@
     },
     {
       "id": "ls_a2m05_largo_26",
-      "it": "Allora ha fatto bene a non comprarlo!",
-      "es": "¡Entonces hizo bien en no comprarlo!",
+      "it": "E l'ha comprato?",
+      "es": "¿Y lo compró?",
       "speaker": "Matteo"
     },
     {
       "id": "ls_a2m05_largo_27",
-      "it": "Forse sì. Non l'ho comprato, perché avevo poco denaro.",
-      "es": "Quizás sí. No lo compré, porque tenía poco dinero.",
+      "it": "No, non l'ho comprato, perché avevo poco denaro.",
+      "es": "No, no lo compré, porque tenía poco dinero.",
       "speaker": "Valentina"
     },
     {
       "id": "ls_a2m05_largo_28",
-      "it": "Capisco. Oggi c'è uno sconto del dieci per cento.",
-      "es": "Entiendo. Hoy hay un descuento del diez por ciento.",
+      "it": "Capisco. Vuole vedere anche questa borsa?",
+      "es": "Entiendo. ¿Quiere ver también este bolso?",
       "speaker": "Matteo"
     },
     {
       "id": "ls_a2m05_largo_29",
-      "it": "Ottimo! È il negozio più conveniente della zona.",
-      "es": "¡Genial! Es la tienda más barata de la zona.",
+      "it": "Perché no? Questo è il negozio più conveniente della zona.",
+      "es": "¿Por qué no? Esta es la tienda más barata de la zona.",
       "speaker": "Valentina"
     },
     {
       "id": "ls_a2m05_largo_30",
-      "it": "Grazie! Ecco lo scontrino. Vuole anche questa borsa?",
-      "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere también este bolso?",
+      "it": "Grazie! È una borsa molto comoda.",
+      "es": "¡Gracias! Es un bolso muy cómodo.",
       "speaker": "Matteo"
     },
     {
       "id": "ls_a2m05_largo_31",
-      "it": "Sì, grazie. Quanto costa la borsa?",
-      "es": "Sí, gracias. ¿Cuánto cuesta el bolso?",
+      "it": "È bella. Quanto costa?",
+      "es": "Es bonito. ¿Cuánto cuesta?",
       "speaker": "Valentina"
     },
     {
       "id": "ls_a2m05_largo_32",
       "it": "Dieci euro. È molto più economica della giacca.",
-      "es": "Diez euros. Es mucho más barata que la chaqueta.",
+      "es": "Diez euros. Es mucho más barato que la chaqueta.",
       "speaker": "Matteo"
     },
     {
@@ -221,9 +221,9 @@
     {
       "prompt_es": "¿Qué busca Valentina en la tienda?",
       "options": [
-        "Un abrigo ligero para el verano en la playa",
+        "Un abrigo para el verano",
         "Una chaqueta para el invierno",
-        "Una bufanda de lana para la playa"
+        "Una bufanda para el invierno"
       ],
       "answer": 1,
       "evidence": 1
@@ -232,8 +232,8 @@
       "prompt_es": "¿Cuánto cuesta la chaqueta negra?",
       "options": [
         "Cincuenta euros",
-        "Sesenta euros, como la chaqueta azul",
-        "Diez euros, el precio de un bolso"
+        "Sesenta euros",
+        "Diez euros"
       ],
       "answer": 0,
       "evidence": 4

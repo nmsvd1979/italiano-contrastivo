@@ -60,9 +60,23 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Dare, dire, sapere, uscire y bere también son irregulares: do, dai, dà; dico, dici, dice; so, sai, sa; esco, esci, esce; bevo, bevi, beve. Uscire cambia la raíz (esco, pero usciamo) y bere usa la raíz antigua bev-. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar).",
+    "explanation_es": "Dare, dire y sapere también son irregulares: do, dai, dà, diamo, date, danno; dico, dici, dice, diciamo, dite, dicono; so, sai, sa, sappiamo, sapete, sanno. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar).",
     "example_wrong": "io sapo",
     "example_right": "io so",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo, comparación con manuales A1 (docs/comparacion-cursos-a1-a2.md): Nuovo Espresso 1 y Dieci A1 enseñan estos verbos en A1.",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_PRESENT_IRREGULAR_3",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A1",
+    "explanation_es": "Uscire (salir) y bere (beber) también son irregulares. Uscire empieza por esc- (esco, esci, esce, escono), salvo con nosotros y ustedes: usciamo, uscite. Bere usa bev- en todas: bevo, bevi, beve, beviamo, bevete, bevono.",
+    "example_wrong": "noi esciamo",
+    "example_right": "noi usciamo",
     "detectors": [
       "autocheck"
     ],
@@ -130,7 +144,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Città, strada, piazza, chiesa, stazione, mare, fiume… Muchas palabras en -e son masculinas o femeninas sin que se note: il ponte, il mare, il fiume, pero la stazione. Las que terminan en -à, como la città, son femeninas.",
+    "explanation_es": "Città, strada, piazza, chiesa, stazione, mare, fiume… Muchas palabras en -e son masculinas o femeninas sin que se note: il ponte, il mare, il fiume, pero la stazione. Casi todas las que terminan en -à, como la città, son femeninas (pero il papà).",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -144,7 +158,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Giorno, settimana, mese, anno; lunedì, martedì…; estate, inverno. Los días de la semana (salvo domenica) son masculinos y no llevan mayúscula: il lunedì, di sabato.",
+    "explanation_es": "Giorno, settimana, mese, anno; lunedì, martedì…; estate, inverno. Los días de la semana son masculinos, salvo «la domenica», y ninguno lleva mayúscula: il lunedì, di sabato.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -690,7 +704,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "En italiano las consonantes dobles se pronuncian más largas y cambian el significado: fato (destino) / fatto (hecho), sete (sed) / sette (siete), pala (pala) / palla (pelota), caro (querido) / carro (carro), pena / penna. Hay que mantener el cierre de la t, p, c, l, n, m, r, b, d y g más tiempo (casi el doble). En la app esta unidad practica las que la voz sintética pronuncia bien; no incluye la «ss» ni la «zz».",
+    "explanation_es": "En italiano las consonantes dobles se pronuncian más largas y cambian el significado: fato (destino) / fatto (hecho), sete (sed) / sette (siete), pala (pala) / palla (pelota), caro (caro, querido) / carro (carreta, no auto), pena / penna. Hay que mantener el cierre de la t, p, c, l, n, m, r, b, d y g más tiempo (casi el doble). En la app esta unidad practica las que la voz sintética pronuncia bien; no incluye la «ss» ni la «zz».",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -816,7 +830,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da «uni libri», que está mal. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo.",
+    "explanation_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da «uni libri», que está mal. Ponerlo no es obligatorio (Ho fratelli también es correcto). Con «non» lo normal es no ponerlo (Non ho fratelli) y con una cantidad exacta no va (tre mele). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo.",
     "example_wrong": "Ho visto uni ragazzi.",
     "example_right": "Ho visto dei ragazzi.",
     "detectors": [
@@ -900,7 +914,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.",
+    "explanation_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Otros se parecen al español: fatto (hecho), visto, detto (dicho), scritto (escrito), aperto (abierto); perdere hace perso. Apréndelos con el verbo.",
     "example_wrong": "Ho prenduto il treno.",
     "example_right": "Ho preso il treno.",
     "detectors": [
@@ -914,7 +928,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).",
+    "explanation_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato). Algunos usan los dos: con una cosa detrás, avere (ho finito il lavoro, ho cambiato casa); si no, essere (il film è finito, il tempo è cambiato).",
     "example_wrong": "Ho stato a Roma.",
     "example_right": "Sono stato a Roma.",
     "detectors": [
@@ -942,7 +956,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone.",
+    "explanation_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone. Para algo que pasó y terminó («hubo») se usa c'è stato / c'è stata y, si son varias cosas, ci sono stati / ci sono state: c'è stata una festa, ci sono stati due incidenti.",
     "example_wrong": "C'era molte persone.",
     "example_right": "C'erano molte persone.",
     "detectors": [
@@ -984,7 +998,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia.",
+    "explanation_es": "Migliore y peggiore dicen cómo es alguien o algo: la mia migliore amica. Meglio y peggio dicen cómo se hace algo: parla meglio (no *parla migliore ni *più bene). Para decir que algo conviene se usa è meglio: è meglio aspettare (es mejor esperar). Para decir «muy», quita la última vocal y pon -issimo, -issima, -issimi, -issime, con dos eses: bello → bellissimo, grande → grandissima. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia.",
     "example_wrong": "Parla migliore di me.",
     "example_right": "Parla meglio di me.",
     "detectors": [
@@ -998,7 +1012,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio.",
+    "explanation_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), nessuno studente, nessuno zio, nessuna casa, nessun'amica.",
     "example_wrong": "Ho qualche libri.",
     "example_right": "Ho qualche libro.",
     "detectors": [
@@ -1054,7 +1068,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares salen del presente: vada, venga, faccia, dica, esca. El pronombre va antes: mi dica, si accomodi. Usar la forma de tu (prendi, vai, scusa) con alguien a quien tratas de usted es un error.",
+    "explanation_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares cambian la -o de io por -a: vado → vada, vengo → venga, faccio → faccia, dico → dica, esco → esca. Van aparte stia (stare), dia (dare), sia (essere) y abbia (avere). Para negar basta poner non delante: non aspetti. El pronombre va antes: mi dica, si accomodi, non si preoccupi.",
     "example_wrong": "Scusa, signore, dov'è la posta?",
     "example_right": "Scusi, signore, dov'è la posta?",
     "detectors": [
@@ -1068,7 +1082,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.",
+    "explanation_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Si quien opina y quien hace la acción son la misma persona, va di + el verbo sin conjugar: credo di avere ragione (creo que tengo razón). «Creo que sí» y «creo que no» son penso di sì y penso di no.",
     "example_wrong": "Secondo io è giusto.",
     "example_right": "Secondo me è giusto.",
     "detectors": [
@@ -1124,7 +1138,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo.",
+    "explanation_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare o ho dovuto andare (una mujer: sono dovuta andare). «Sono dovuto» solo vale si el verbo que sigue lleva essere (andare, uscire, tornare); con los demás, siempre ho dovuto: ho dovuto studiare. Tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo.",
     "example_wrong": "Ho avuto che correre per prendere il treno.",
     "example_right": "Ho dovuto correre per prendere il treno.",
     "detectors": [
@@ -1208,7 +1222,7 @@
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes, lo normal es el número sin «de»: il 3 maggio (también existe «il 3 di maggio», menos frecuente); el primero es il primo maggio.",
+    "explanation_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Ojo: en Italia la planta baja es il piano terra y no se cuenta; il primo piano es el que en Chile se llama segundo piso. Con los años, nel: nel 2020 (no *in 2020); «desde 2010» es dal 2010. El año se lee como un número, en una sola palabra: 1995 = millenovecentonovantacinque, 2003 = duemilatré, 2020 = duemilaventi. Con el día del mes, il y el número, sin «de»: il 3 maggio; pero il primo, l'otto y l'undici maggio.",
     "example_wrong": "Abito nel terzo piano.",
     "example_right": "Abito al terzo piano.",
     "detectors": [
@@ -1222,7 +1236,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.",
+    "explanation_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case. En los carteles: vietato (prohibido), permesso (permitido), obbligatorio (obligatorio) y non + verbo, non toccare (no tocar).",
     "example_wrong": "Qui se parla italiano.",
     "example_right": "Qui si parla italiano.",
     "detectors": [
@@ -1264,7 +1278,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.",
+    "explanation_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); con una acción, dopo aver + participio (dopo aver mangiato) o, con los verbos que llevan essere, dopo essere + participio (dopo essere uscito / uscita).",
     "example_wrong": "Mangio prima uscire.",
     "example_right": "Mangio prima di uscire.",
     "detectors": [
@@ -1292,7 +1306,7 @@
     "category": "L1_FALSE_FRIEND",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.",
+    "explanation_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es el traje de baño y también la costumbre de un pueblo (la de una persona es abitudine), tenda es la tienda de campaña o la cortina.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1320,7 +1334,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (la licencia de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.",
+    "explanation_es": "Dos palabras engañan: patente es la licencia de conducir y domanda es la solicitud (también «pregunta»). Bancomat es el cajero automático y también la tarjeta de débito: pagare con il bancomat. En el banco, versare es depositar dinero y prelevare, retirarlo. Comune es el ayuntamiento; tassa es el impuesto, y tasse, los impuestos.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1348,7 +1362,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio (paso; dare un passaggio = llevar a alguien en auto), atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida (guía), gita (excursión corta), turisti, voli, ostello (albergue), guasto (avería), coincidenza (conexión), prenotare (reservar). Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.",
+    "explanation_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, gita (excursión corta), turisti, voli, ostello (albergue), guasto (avería), coincidenza (conexión), prenotare (reservar). Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1418,7 +1432,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta».",
+    "explanation_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; la scoperta es «el descubrimiento».",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [

@@ -6,6 +6,16 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Loro escono alle sette.",
+    "wrong": "Loro escono a le sette."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Come si chiamano i tuoi amici?",
+    "wrong": "Come si chiamano tuoi amici?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Vado al lavoro in treno.",
     "wrong": "Vado a il lavoro in treno."
   },
@@ -15,9 +25,64 @@
     "wrong": "Pranzo a l'una."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Ho viaggiato in treno.",
+    "wrong": "Sono viaggiato in treno."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "I miei gatti si chiamano Leo e Luna.",
+    "wrong": "Miei gatti si chiamano Leo e Luna."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Io pranzo all'una e mezza.",
+    "wrong": "Io pranzo a l'una e mezza."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio schermo è nuovo.",
+    "wrong": "Mio schermo è nuovo."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il tuo schermo è rotto.",
+    "wrong": "Tuo schermo è rotto."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Lei esce alle otto.",
+    "wrong": "Lei esce a le otto."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "C'è un lago nella valle.",
+    "wrong": "Ci sono un lago nella valle."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "C'è un lago nella valle.",
+    "wrong": "C'è un lago in la valle."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Noi diamo il pane al cane.",
+    "wrong": "Noi diamo il pane a il cane."
+  },
+  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Ho fame, quindi mangio.",
     "wrong": "Tengo fame, quindi mangio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Signore, vada dritto fino alla piazza.",
+    "wrong": "Signore, vada dritto fino a la piazza."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Voi date l'acqua al gatto?",
+    "wrong": "Voi date l'acqua a il gatto?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -26,8 +91,28 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Loro danno il latte al gatto.",
+    "wrong": "Loro danno il latte a il gatto."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Noi usciamo alle nove.",
+    "wrong": "Noi usciamo a le nove."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La pasticceria apre alle otto.",
     "wrong": "La pasticceria apre a le otto."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Ieri ho camminato molto.",
+    "wrong": "Ieri sono camminato molto."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Tu dai l'acqua al cane?",
+    "wrong": "Tu dai l'acqua a il cane?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -605,6 +690,11 @@
     "wrong": "Sua personalità è affascinante."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Andiamo al cinema?",
+    "wrong": "Andiamo a il cinema?"
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un parrucchiere nell'hotel?",
     "wrong": "Ci sono un parrucchiere nell'hotel?"
@@ -1091,6 +1181,11 @@
   },
   {
     "code": "ERR_TENERE_AVERE",
+    "correct": "Non ho sete.",
+    "wrong": "Non tengo sete."
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
     "correct": "È ovvio che ha ragione.",
     "wrong": "È ovvio che tiene ragione."
   },
@@ -1103,6 +1198,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Io voglio andare sulla luna.",
     "wrong": "Io voglio andare su la luna."
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Ho caldo.",
+    "wrong": "Tengo caldo."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -1298,6 +1398,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Io voglio vivere nel paese.",
     "wrong": "Io voglio vivere in il paese."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "C'è un capello nella mia zuppa.",
+    "wrong": "Ci sono un capello nella mia zuppa."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "C'è un capello nella mia zuppa.",
+    "wrong": "C'è un capello in la mia zuppa."
   },
   {
     "code": "ERR_COMPARATIVE_DI",
@@ -1686,6 +1796,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La tovaglia è nell'armadio.",
+    "wrong": "La tovaglia è in l'armadio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Lavora nel laboratorio.",
     "wrong": "Lavora in il laboratorio."
   },
@@ -1763,11 +1878,6 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Questa città è negli Stati Uniti.",
     "wrong": "Questa città è in gli Stati Uniti."
-  },
-  {
-    "code": "ERR_AUX_ESSERE",
-    "correct": "Siamo partiti in treno.",
-    "wrong": "Abbiamo partiti in treno."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2070,6 +2180,16 @@
     "wrong": "Tieni fame ora?"
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Vuoi del ghiaccio?",
+    "wrong": "Vuoi di il ghiaccio?"
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Ho freddo.",
+    "wrong": "Tengo freddo."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è una mela sul tavolo.",
     "wrong": "Ci sono una mela sul tavolo."
@@ -2078,6 +2198,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "C'è una mela sul tavolo.",
     "wrong": "C'è una mela su il tavolo."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Tom ha camminato.",
+    "wrong": "Tom è camminato."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2525,6 +2650,11 @@
     "wrong": "Ci sono un grande supermercato."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Come hai dormito?",
+    "wrong": "Come sei dormito?"
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un grosso buco.",
     "wrong": "Ci sono un grosso buco."
@@ -2920,6 +3050,16 @@
     "wrong": "Il tuo orologio è su il tavolo."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Ho nuotato ieri.",
+    "wrong": "Sono nuotato ieri."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Hai nuotato molto?",
+    "wrong": "Sei nuotato molto?"
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Lei sta mangiando degli spaghetti.",
     "wrong": "Lei sta mangiando di gli spaghetti."
@@ -2973,6 +3113,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Preferisco la storia alla geografia.",
     "wrong": "Preferisco la storia a la geografia."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La penna è sul tavolo.",
+    "wrong": "La penna è su il tavolo."
   },
   {
     "code": "ERR_TENERE_AVERE",
@@ -3075,6 +3220,16 @@
     "wrong": "Dov'è mio orologio?"
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Ho camminato fino alla stazione.",
+    "wrong": "Sono camminato fino alla stazione."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho camminato fino alla stazione.",
+    "wrong": "Ho camminato fino a la stazione."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "I polpi vivono nel mare.",
     "wrong": "I polpi vivono in il mare."
@@ -3168,6 +3323,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Poca gente parla la mia lingua.",
     "wrong": "Poca gente parla mia lingua."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "C'è uno sciopero.",
+    "wrong": "Ci sono uno sciopero."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3305,11 +3465,6 @@
     "wrong": "Pulisci tua stanza."
   },
   {
-    "code": "ERR_POSSESSIVE_ARTICLE",
-    "correct": "Il mio album è qua.",
-    "wrong": "Mio album è qua."
-  },
-  {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Sono più alto di te.",
     "wrong": "Sono più alto che te."
@@ -3363,6 +3518,11 @@
     "code": "ERR_CE_AGREEMENT",
     "correct": "Non c'è zucchero qui.",
     "wrong": "Non ha zucchero qui."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Voglio del pesce.",
+    "wrong": "Voglio di il pesce."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3446,6 +3606,16 @@
   },
   {
     "code": "ERR_PERSONAL_A",
+    "correct": "Dopo essere arrivato, ho chiamato Anna.",
+    "wrong": "Dopo essere arrivato, ho chiamato a Anna."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio compleanno è l'undici marzo.",
+    "wrong": "Mio compleanno è l'undici marzo."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
     "correct": "Allora conosci Silvia?",
     "wrong": "Allora conosci a Silvia?"
   },
@@ -3468,6 +3638,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Domani chiamo Francesca.",
     "wrong": "Domani chiamo a Francesca."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Loro andranno al cinema.",
+    "wrong": "Loro andranno a il cinema."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3495,9 +3670,19 @@
     "wrong": "Ci metto mezz'ora per andare a il lavoro."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio costume è blu.",
+    "wrong": "Mio costume è blu."
+  },
+  {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Non sono veloce come Marco.",
     "wrong": "Non sono veloce che Marco."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Voi verrete alla festa?",
+    "wrong": "Voi verrete a la festa?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3530,6 +3715,11 @@
     "wrong": "Marta non si rende conto di il problema."
   },
   {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Noi saremo a Roma lunedì.",
+    "wrong": "Noi saremo in Roma lunedì."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ho messo le chiavi sul tavolo.",
     "wrong": "Ho messo le chiavi su il tavolo."
@@ -3550,6 +3740,11 @@
     "wrong": "Quando sarò a Italia, parlerò solo italiano."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sono nato nel duemilatré.",
+    "wrong": "Sono nato in il duemilatré."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un guasto al treno.",
     "wrong": "Ci sono un guasto al treno."
@@ -3560,6 +3755,11 @@
     "wrong": "C'è un guasto a il treno."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Voi andrete al mare?",
+    "wrong": "Voi andrete a il mare?"
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Ho conosciuto Piero a una festa.",
     "wrong": "Ho conosciuto a Piero a una festa."
@@ -3568,6 +3768,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Domani bisognerà alzarsi alle sei.",
     "wrong": "Domani bisognerà alzarsi a le sei."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Lavoro qui dal 2015.",
+    "wrong": "Lavoro qui da il 2015."
   },
   {
     "code": "ERR_CE_AGREEMENT",
@@ -3583,6 +3788,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Hai delle domande? No, non ne ho nessuna.",
     "wrong": "Hai di le domande? No, non ne ho nessuna."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Tu verrai alla festa?",
+    "wrong": "Tu verrai a la festa?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3735,6 +3945,11 @@
     "wrong": "Adesso aspetto Sara davanti a la stazione."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "I miei amici arriveranno domani.",
+    "wrong": "Miei amici arriveranno domani."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il bar è di fronte al cinema.",
     "wrong": "Il bar è di fronte a il cinema."
@@ -3835,6 +4050,26 @@
     "wrong": "La banca è accanto a l'ospedale."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Siamo arrivati nel duemilaventi.",
+    "wrong": "Abbiamo arrivati nel duemilaventi."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Siamo arrivati nel duemilaventi.",
+    "wrong": "Siamo arrivati in il duemilaventi."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Studio italiano dal 2020.",
+    "wrong": "Studio italiano da il 2020."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Dov'è il mio costume?",
+    "wrong": "Dov'è mio costume?"
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ti rendi conto del problema?",
     "wrong": "Ti rendi conto di il problema?"
@@ -3853,6 +4088,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Quando vedrai la mia città, ti piacerà.",
     "wrong": "Quando vedrai mia città, ti piacerà."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Il comune apre alle nove.",
+    "wrong": "Il comune apre a le nove."
   },
   {
     "code": "ERR_CE_AGREEMENT",
@@ -3943,6 +4183,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il supermercato è di fronte alla scuola.",
     "wrong": "Il supermercato è di fronte a la scuola."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La tenda della camera è blu.",
+    "wrong": "La tenda di la camera è blu."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -4123,6 +4368,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Ho cercato di conoscere la mia anima.",
     "wrong": "Ho cercato di conoscere mia anima."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "È partita cinque minuti dopo essere arrivata.",
+    "wrong": "Ha partita cinque minuti dopo essere arrivata."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5780,6 +6030,11 @@
     "wrong": "Lei conosce a Tom di persona?"
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ho perso le mie chiavi.",
+    "wrong": "Ho perso mie chiavi."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Vorrei viaggiare intorno al mondo.",
     "wrong": "Vorrei viaggiare intorno a il mondo."
@@ -6555,11 +6810,6 @@
     "wrong": "Io sono abituato a il dolore adesso."
   },
   {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "C'erano molte auto nella strada.",
-    "wrong": "C'erano molte auto in la strada."
-  },
-  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è una scuola vicino a casa mia.",
     "wrong": "Ci sono una scuola vicino a casa mia."
@@ -6885,11 +7135,6 @@
     "wrong": "Il suono è meno veloce che la luce."
   },
   {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Doveva lavorare anche alla domenica.",
-    "wrong": "Doveva lavorare anche a la domenica."
-  },
-  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "In agosto vado in Giappone con la mia ragazza.",
     "wrong": "In agosto vado in Giappone con mia ragazza."
@@ -7153,6 +7398,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ho il peggior lavoro del mondo.",
     "wrong": "Ho il peggior lavoro di il mondo."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "La mia casa è vecchia e brutta.",
+    "wrong": "Mia casa è vecchia e brutta."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

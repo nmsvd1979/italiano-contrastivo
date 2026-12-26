@@ -1,0 +1,119 @@
+{
+  "id": "rd_regalo_sara",
+  "title": "Un regalo per Sara",
+  "level": "A1",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Diálogo escrito por la IA para la lección de dare, dire y sapere: junta sus formas en una situación (un regalo sorpresa).",
+  "sentences": [
+    {
+      "id": "rd_regalo_sara_00",
+      "it": "Luca, sai che domani è il compleanno di Sara?",
+      "es": "Luca, ¿sabes que mañana es el cumpleaños de Sara?",
+      "speaker": "Marta"
+    },
+    {
+      "id": "rd_regalo_sara_01",
+      "it": "Davvero? E cosa le diamo?",
+      "es": "¿En serio? ¿Y qué le damos?",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_regalo_sara_02",
+      "it": "Non so. Lei dice sempre che ha troppi libri.",
+      "es": "No sé. Ella siempre dice que tiene demasiados libros.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "rd_regalo_sara_03",
+      "it": "Allora diamo a Sara una borsa. Sai dove abita?",
+      "es": "Entonces le damos un bolso a Sara. ¿Sabes dónde vive?",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_regalo_sara_04",
+      "it": "No, ma Anna e Paolo sanno l'indirizzo.",
+      "es": "No, pero Anna y Paolo saben la dirección.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "rd_regalo_sara_05",
+      "it": "Bene. Io do i soldi e tu compri la borsa.",
+      "es": "Bien. Yo doy el dinero y tú compras el bolso.",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_regalo_sara_06",
+      "it": "Va bene. E a Sara cosa diciamo?",
+      "es": "Está bien. ¿Y a Sara qué le decimos?",
+      "speaker": "Marta"
+    },
+    {
+      "id": "rd_regalo_sara_07",
+      "it": "Niente! È una sorpresa. Io non dico niente.",
+      "es": "¡Nada! Es una sorpresa. Yo no digo nada.",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_regalo_sara_08",
+      "it": "Ma tu non sai tenere un segreto!",
+      "es": "¡Pero tú no sabes guardar un secreto!",
+      "speaker": "Marta"
+    },
+    {
+      "id": "rd_regalo_sara_09",
+      "it": "Questa volta sì!",
+      "es": "¡Esta vez sí!",
+      "speaker": "Luca"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuándo es el cumpleaños de Sara?",
+      "options": [
+        "Hoy",
+        "Mañana",
+        "El sábado"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿Por qué no le regalan un libro?",
+      "options": [
+        "Porque tiene demasiados",
+        "Porque no le gusta leer",
+        "Porque es caro"
+      ],
+      "answer": 0,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Quiénes saben dónde vive Sara?",
+      "options": [
+        "Marta y Luca",
+        "Anna y Paolo",
+        "Nadie"
+      ],
+      "answer": 1,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Quién compra el bolso?",
+      "options": [
+        "Luca",
+        "Marta",
+        "Anna"
+      ],
+      "answer": 1,
+      "evidence": 5
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

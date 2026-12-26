@@ -1,6 +1,6 @@
 {
   "id": "rd_a2m05_a",
-  "title": "Quale scegli, questa o quella?",
+  "title": "Quale scegli, questo o quello?",
   "level": "A2",
   "kind": "dialogo",
   "authored": true,
@@ -15,8 +15,8 @@
   "sentences": [
     {
       "id": "rd_a2m05_a_00",
-      "it": "Quale scegli, questo o quello?",
-      "es": "¿Cuál eliges, esta o aquella?",
+      "it": "Quale zaino scegli, questo o quello?",
+      "es": "¿Qué mochila eliges, esta o aquella?",
       "speaker": "Laura"
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "id": "rd_a2m05_a_06",
-      "it": "Questo ha qualche tasca in più.",
-      "es": "Esta tiene algún bolsillo más.",
+      "it": "Quello ha anche qualche tasca in più.",
+      "es": "Aquella tiene además algunos bolsillos más.",
       "speaker": "Laura"
     },
     {
@@ -76,7 +76,7 @@
   ],
   "questions": [
     {
-      "prompt_es": "¿Cuál de las dos es más cómoda?",
+      "prompt_es": "¿Qué mochila es más cómoda?",
       "options": [
         "Esta",
         "Aquella",
@@ -86,7 +86,7 @@
       "evidence": 1
     },
     {
-      "prompt_es": "¿Cuánto cuesta la primera opción?",
+      "prompt_es": "¿Cuánto cuesta la mochila más bonita?",
       "options": [
         "Cuarenta euros",
         "Treinta euros",

@@ -616,6 +616,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/380817"
  },
  {
+  "form": "Dammi la palla!",
+  "file": "1001475.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "5689166",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/5689166"
+ },
+ {
   "form": "Di chi è questa bicicletta?",
   "file": "1004738.mp3",
   "speaker": "NM1",
@@ -670,6 +678,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "373931",
   "attribution_url": "https://tatoeba.org/en/sentences/show/373931"
+ },
+ {
+  "form": "Dov'è il presidente?",
+  "file": "1010014.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "378110",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/378110"
  },
  {
   "form": "Dov'è il problema?",
@@ -1264,6 +1280,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/378160"
  },
  {
+  "form": "Ho freddo.",
+  "file": "993421.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "379779",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/379779"
+ },
+ {
   "form": "Ho incontrato Tom al club.",
   "file": "1004793.mp3",
   "speaker": "NM1",
@@ -1542,14 +1566,6 @@
   "license": "CC BY 4.0",
   "tatoeba": "585930",
   "attribution_url": "https://tatoeba.org/en/sentences/show/585930"
- },
- {
-  "form": "Il caffè mi mantiene sveglia.",
-  "file": "1006429.mp3",
-  "speaker": "NM1",
-  "license": "CC BY 4.0",
-  "tatoeba": "475622",
-  "attribution_url": "https://tatoeba.org/en/sentences/show/475622"
  },
  {
   "form": "Il cane nero correva.",
@@ -2182,6 +2198,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "987797",
   "attribution_url": "https://tatoeba.org/en/sentences/show/987797"
+ },
+ {
+  "form": "Mi manchi.",
+  "file": "993378.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "4378",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/4378"
  },
  {
   "form": "Mi piacciono i capelli corti.",
@@ -2854,6 +2878,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "950242",
   "attribution_url": "https://tatoeba.org/en/sentences/show/950242"
+ },
+ {
+  "form": "Non la conosco.",
+  "file": "1001369.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "637216",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/637216"
  },
  {
   "form": "Non mangio molto.",
@@ -3808,14 +3840,6 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/1005811"
  },
  {
-  "form": "Siamo partiti in treno.",
-  "file": "1003321.mp3",
-  "speaker": "NM1",
-  "license": "CC BY 4.0",
-  "tatoeba": "3353952",
-  "attribution_url": "https://tatoeba.org/en/sentences/show/3353952"
- },
- {
   "form": "Siamo tutti d'accordo con te.",
   "file": "1009982.mp3",
   "speaker": "NM1",
@@ -3830,6 +3854,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "377187",
   "attribution_url": "https://tatoeba.org/en/sentences/show/377187"
+ },
+ {
+  "form": "Siate puntuali.",
+  "file": "993534.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "5446825",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/5446825"
  },
  {
   "form": "So la verità.",
@@ -4510,6 +4542,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "617569",
   "attribution_url": "https://tatoeba.org/en/sentences/show/617569"
+ },
+ {
+  "form": "Venere è un pianeta.",
+  "file": "1004071.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "5616139",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/5616139"
  },
  {
   "form": "Verrò con Tom.",

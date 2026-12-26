@@ -131,9 +131,9 @@
     "gelato, pagina"
    ],
    [
-    "cia, cio, gia, gio",
-    "igual de suave; la i no se pronuncia",
-    "ciao, giorno"
+    "cia, cio, ciu, gia, gio, giu",
+    "igual de suave; la i no se pronuncia, salvo si lleva el acento (farmacia)",
+    "ciao, giorno, giugno"
    ],
    [
     "che, chi",
@@ -252,6 +252,11 @@
     "El idioma",
     "italiano, spagnolo, inglese",
     "Parlo spagnolo."
+   ],
+   [
+    "Para deletrear",
+    "a, bi, ci, di, e, effe, gi, acca, i, elle, emme, enne, o, pi, cu, erre, esse, ti, u, vu, zeta",
+    "Luis: elle, u, i, esse."
    ]
   ],
   "trap": {
@@ -486,8 +491,8 @@
    ],
    [
     "El artículo",
-    "il → i, lo → gli, la → le",
-    "i libri, gli studenti, le case"
+    "il → i; lo, l' → gli; la, l' → le",
+    "i libri, gli amici, le case"
    ]
   ],
   "trap": {
@@ -617,9 +622,9 @@
     "sci, scimmia"
    ],
    [
-    "scia, scio",
-    "«sha», «sho»; la i no se pronuncia (en «sciare», sí)",
-    "fascia, sciopero"
+    "scia, scio, scie",
+    "«sha», «sho», «she»; la i no se pronuncia (en «sciare» y «scia», estela, sí)",
+    "fascia, sciopero, scienza"
    ],
    [
     "sche",
@@ -710,9 +715,9 @@
   ],
   "rows": [
    [
-    "este, esta; estos, estas",
+    "este, esta (ante vocal también quest'); estos, estas",
     "questo, questa; questi, queste",
-    "questo libro, queste case"
+    "questo libro, quest'amico, queste case"
    ],
    [
     "ese, aquel (como il)",
@@ -962,18 +967,18 @@
    ],
    [
     "nuestro, nuestra",
-    "il nostro, la nostra",
-    "la nostra casa"
+    "il nostro, la nostra, i nostri, le nostre",
+    "la nostra casa, i nostri libri"
    ],
    [
     "su (de ustedes), vuestro",
-    "il vostro, la vostra",
-    "il vostro corso"
+    "il vostro, la vostra, i vostri, le vostre",
+    "il vostro corso, le vostre case"
    ],
    [
     "su (de ellos): siempre con artículo",
-    "il loro, la loro",
-    "la loro casa"
+    "il loro, la loro, i loro, le loro",
+    "la loro casa, i loro amici"
    ],
    [
     "Un solo pariente: sin artículo",
@@ -1198,7 +1203,7 @@
    ],
    [
     "Bien o mal",
-    "stare: sto bene, sto male",
+    "stare: sto, stai, sta, stiamo, state, stanno (bene, male)",
     "I miei genitori stanno bene."
    ],
    [
@@ -1552,7 +1557,7 @@
   }
  },
  "u40": {
-  "lead": "«Nunca» va en dos partes: «non» antes del verbo y «mai» después. «Non dormo mai» es «nunca duermo».",
+  "lead": "«Nunca» son dos palabras: «non dormo mai». «Siempre», «ya» y «todavía» van después del verbo: «dormo sempre».",
   "head": [
    "Español",
    "Italiano",
@@ -1718,8 +1723,8 @@
     "leggere → leggendo"
    ],
    [
-    "Especiales: fare, dire",
-    "facendo, dicendo",
+    "Especiales: fare, dire, bere",
+    "facendo, dicendo, bevendo",
     "Che cosa stai facendo?"
    ]
   ],
@@ -1782,8 +1787,8 @@
    "es": "Mañana voy al teatro. ¿Vienes conmigo?"
   }
  },
- "u111": {
-  "lead": "«So» viene de «sapere» (saber): «so nuotare», sé nadar. Sapere y otros cuatro verbos no siguen la regla.",
+ "u129": {
+  "lead": "«So» viene de «sapere» (saber): «so nuotare», sé nadar. Sapere, dare y dire no siguen la regla.",
   "head": [
    "Verbo",
    "yo, tú, él o ella",
@@ -1806,24 +1811,68 @@
     "sappiamo, sapete, sanno"
    ],
    [
-    "salir (uscire)",
-    "esco, esci, esce",
-    "usciamo, uscite, escono"
+    "saber hacer algo",
+    "so, sai, sa… + infinitivo",
+    "So nuotare. (Sé nadar.)"
+   ]
+  ],
+  "trap": {
+   "wrong": "Io sapo cucinare.",
+   "right": "Io so cucinare."
+  },
+  "say": "Cuenta dos cosas que sabes hacer y una que no.",
+  "model": {
+   "it": "So cucinare e so nuotare, ma non so ballare.",
+   "es": "Sé cocinar y sé nadar, pero no sé bailar."
+  }
+ },
+ "u130": {
+  "lead": "«Salgo» es «esco», pero «salimos» es «usciamo»: uscire cambia el comienzo según la persona. Bere usa siempre bev-.",
+  "head": [
+   "Persona",
+   "uscire (salir)",
+   "bere (beber)"
+  ],
+  "rows": [
+   [
+    "yo",
+    "esco",
+    "bevo"
    ],
    [
-    "beber (bere)",
-    "bevo, bevi, beve",
-    "beviamo, bevete, bevono"
+    "tú",
+    "esci",
+    "bevi"
+   ],
+   [
+    "él, ella",
+    "esce",
+    "beve"
+   ],
+   [
+    "nosotros",
+    "usciamo",
+    "beviamo"
+   ],
+   [
+    "ustedes",
+    "uscite",
+    "bevete"
+   ],
+   [
+    "ellos",
+    "escono",
+    "bevono"
    ]
   ],
   "trap": {
    "wrong": "Noi esciamo stasera.",
    "right": "Noi usciamo stasera."
   },
-  "say": "Cuenta algo que sabes hacer y algo que bebes en la mañana.",
+  "say": "Di a qué hora sales de casa y qué bebes en la mañana.",
   "model": {
-   "it": "So cucinare e la mattina bevo il caffè.",
-   "es": "Sé cocinar y en la mañana bebo café."
+   "it": "Esco di casa alle otto e la mattina bevo il caffè.",
+   "es": "Salgo de casa a las ocho y en la mañana bebo café."
   }
  },
  "u17": {
@@ -1892,6 +1941,11 @@
     "jugar al fútbol, al tenis",
     "giocare a calcio, a tennis",
     "Gioco a calcio."
+   ],
+   [
+    "hacer otro deporte",
+    "fare + deporte",
+    "Faccio ciclismo."
    ],
    [
     "tocar la guitarra, el piano",

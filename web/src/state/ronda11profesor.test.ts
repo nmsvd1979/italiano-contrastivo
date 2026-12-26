@@ -43,7 +43,7 @@ describe("el error se nombra por su causa", () => {
 describe("«Ahora tú» ve el error de su lección", () => {
   it.each([
     ["u64", "Mio nono ha un gatto.", "Mio nonno"], ["u64", "Mia mama ha sette gatti.", "Mia mamma"], ["u64", "Mio nonno ha sete gatti.", "sette"], ["u40", "Mai bevo caffè. Bevo sempre tè.", "non bevo mai"], ["u80", "C'era molti alberi e una piazza.", "C'erano"], ["u80", "Nel mio quartiere c'erano molta gente.", "c'era"],
-    ["u80", "Aveva una piazza e aveva due scuole.", "Si querías decir"], ["u82", "Il mio amico è celoso e simpatico.", "geloso"], ["u82", "La mia amica Anna è timido e curiosa.", "timida"], ["u111", "Io bebo caffè la mattina.", "«bebo» es español"], ["u111", "Conosco nuotare.", "sapere"], ["u04", "Ho venti anni e ho sueño.", "ho sonno"], ["u10", "Telefono mia madre e aiuto mio padre.", "Telefono a"],
+    ["u80", "Aveva una piazza e aveva due scuole.", "Si querías decir"], ["u82", "Il mio amico è celoso e simpatico.", "geloso"], ["u82", "La mia amica Anna è timido e curiosa.", "timida"], ["u130", "Io bebo caffè la mattina.", "«bebo» es español"], ["u129", "Conosco nuotare.", "sapere"], ["u04", "Ho venti anni e ho sueño.", "ho sonno"], ["u10", "Telefono mia madre e aiuto mio padre.", "Telefono a"],
   ])("%s: %s", (u, text, note) => expect(own(u, text)).toContain(note));
   it("con «mio nono» no pide el artículo", () => expect(own("u64", "Mio nono ha un gatto.")).not.toContain("Il mio"));
   const appTexts = () =>  [...new Set([...pack.sentences.flatMap((s) => [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), ...pack.readings!.flatMap((r) => r.sentences.map((s) => s.it)), ...Object.values(cards).flatMap((c) => [c.model?.it ?? "", c.trap?.right ?? ""])])].filter(Boolean);

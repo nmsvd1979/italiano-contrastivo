@@ -1,0 +1,35 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 3: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "veredictos": [
+  {
+   "id": "a_2b4b3fab",
+   "it": "In tabaccheria compro i francobolli.",
+   "es": "En la tabaquería compro estampillas.",
+   "nota": "t3_A#22"
+  },
+  {
+   "id": "s_1475704",
+   "it": "I contadini coltivano la terra.",
+   "es": "Los campesinos cultivan la tierra.",
+   "nota": "t3_A#27"
+  },
+  {
+   "id": "s_704153",
+   "it": "Voglio quella borsa.",
+   "es": "Quiero ese bolso.",
+   "nota": "vh#0"
+  },
+  {
+   "id": "s_607359",
+   "it": "Lei è arrivata in macchina.",
+   "es": "Ella llegó en auto.",
+   "nota": "vh#1"
+  },
+  {
+   "id": "s_388769",
+   "it": "È arrabbiata con me.",
+   "es": "Está enojada conmigo.",
+   "nota": "vh#2"
+  }
+ ]
+}

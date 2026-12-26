@@ -1827,6 +1827,9 @@
  "prego": {
   "k": "opaca"
  },
+ "prelevare": {
+  "k": "opaca"
+ },
  "prendiamo": {
   "k": "opaca"
  },
@@ -2090,6 +2093,9 @@
  "segreto": {
   "k": "transparente"
  },
+ "sei": {
+  "k": "transparente"
+ },
  "semaforo": {
   "k": "transparente"
  },
@@ -2217,6 +2223,10 @@
  "specchio": {
   "k": "regular",
   "r": "j-cchi"
+ },
+ "spedire": {
+  "k": "opaca",
+  "n": "spedire = enviar (un paquete, una carta)"
  },
  "speranza": {
   "k": "transparente"
@@ -2533,6 +2543,10 @@
   "k": "regular",
   "r": "dad-ta"
  },
+ "versare": {
+  "k": "opaca",
+  "n": "versare = depositar dinero; también verter un líquido"
+ },
  "vestito": {
   "k": "transparente"
  },
@@ -2583,6 +2597,9 @@
  },
  "zaino": {
   "k": "opaca"
+ },
+ "zero": {
+  "k": "transparente"
  },
  "zia": {
   "k": "regular",

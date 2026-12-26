@@ -60,7 +60,8 @@ export function lessonTraps(a: readonly string[], b: readonly string[], all: rea
     // «Il suo più buono amico»
     if (w === "più" && /^buon[oaie]?$/.test(next) && !has("più", next)) { const good = b.find((x) => /^miglior[ei]?$/.test(x)); if (good) say("più-meglio", `Expresión: «mejor» delante de una persona o una cosa es «${good}», no «più ${next}».`, i, i + 1, [good]); }
     // «La cosa peggio»: con un sustantivo va el adjetivo.
-    if (/^(?:meglio|peggio)$/.test(w) && !all.some((x) => x.includes(w)) && (nounOf(a[i - 1] ?? "") || nounOf(next))) { const good = b.find((x) => x.startsWith(w === "meglio" ? "miglior" : "peggior")); if (good) say("più-meglio", `Expresión: «${w}» va con un verbo («sto ${w}»). Con una persona o una cosa va «${good}».`, i, i, [good]); }
+    if (/^(?:meglio|peggio)$/.test(w) && !all.some((x) => x.includes(w)) && ((nounOf(a[i - 1] ?? "") && !/^(?:io|tu|lui|lei|noi|voi|loro)$/.test(a[i - 2] ?? "")) || nounOf(next))) {   // «lui insegna meglio»: ahí «insegna» es el verbo, no el letrero
+      const good = b.find((x) => x.startsWith(w === "meglio" ? "miglior" : "peggior")); if (good) say("più-meglio", `Expresión: «${w}» va con un verbo («sto ${w}»). Con una persona o una cosa va «${good}».`, i, i, [good]); }
     // «Un amico quello che mi ama»
     if (/^quell[oaie]$/.test(w) && next === "che" && nounOf(a[i - 1] ?? "") && has(a[i - 1], "che")) say("quello-che", `Relativo: con «${a[i - 1]}» delante va solo «che»: «${a[i - 1]} che…». «Quello che» es «lo que», sin nada delante.`, i, i, []);
     // «Cerca di ti calmare»

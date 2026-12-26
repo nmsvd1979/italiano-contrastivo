@@ -47,10 +47,11 @@ IRREGULAR = {
 }
 GROUP_OF_IRREGULAR = {"essere": "ERR_PRESENT_ESSERE_AVERE", "avere": "ERR_PRESENT_ESSERE_AVERE", "volere": "ERR_PRESENT_MODAL",
                       "potere": "ERR_PRESENT_MODAL", "dovere": "ERR_PRESENT_MODAL",
-                      # u111: la segunda tanda de irregulares (u16 se queda con andare, fare, stare y venire)
+                      # La segunda tanda de irregulares (u16 se queda con andare, fare, stare y venire). Era una sola lección, u111, con cinco verbos: se partió en
+                      # u129 (dare, dire, sapere) y u130 (uscire, bere) el 2026-12-26, porque casi no se preguntaban las formas de noi, voi y loro.
                       "dare": "ERR_PRESENT_IRREGULAR_2", "dire": "ERR_PRESENT_IRREGULAR_2", "sapere": "ERR_PRESENT_IRREGULAR_2",
-                      "uscire": "ERR_PRESENT_IRREGULAR_2", "bere": "ERR_PRESENT_IRREGULAR_2"}
-PRESENT_CODES = ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL")
+                      "uscire": "ERR_PRESENT_IRREGULAR_3", "bere": "ERR_PRESENT_IRREGULAR_3"}
+PRESENT_CODES = ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3", "ERR_PRESENT_MODAL")
 
 
 @dataclass(frozen=True)

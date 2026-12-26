@@ -21,7 +21,7 @@ const WHY: Record<string, string> = {
 /** Errores que lo son por su forma: la frase falsa no es italiano, se pueda o no traducir. */
 const FORM_KINDS = new Set(["l1_calque", "omission", "morphological", "hypercorrection"]);
 /** Aquí la frase falsa también es italiano, con otro sentido: «Ti manco tanto» es «me extrañas», «Noi chiamiamo Anna», «Non vorrà molto». Decide el español. */
-const SENSE_CODES = new Set(["ERR_MANCARE", "ERR_CHIAMARSI", "ERR_CLITIC_CI"]);
+const SENSE_CODES = new Set(["ERR_MANCARE", "ERR_CHIAMARSI", "ERR_CLITIC_CI", "ERR_DOVERE_PASSATO"]);
 
 export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correct: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null);

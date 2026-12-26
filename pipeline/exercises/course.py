@@ -34,10 +34,10 @@ A2_B1_MAX_WORDS = 10   # una frase que el estimador marca B1 solo entra a una un
 ALLOW_BY_CODE = {
     "ERR_FUTURO_RADICE": {"condizionale"},
     "ERR_CONDIZIONALE_PERSONA": {"condizionale"},
-    "ERR_VOC_VORREI": {"condizionale"},   # «vorremmo» se enseña ahí como fórmula de cortesía
-    "ERR_IMPERATIVO_LEI": {"imperativo_formale"},
+    "ERR_VOC_VORREI": {"condizionale"}, "ERR_ACCENT_TRANSFER": {"condizionale"},   # «vorremmo» se enseña ahí como fórmula de cortesía
+    "ERR_IMPERATIVO_LEI": {"imperativo_formale"}, "ERR_VOC_DIREZIONI": {"imperativo_formale"},   # «giri», «vada dritto»: así te indican el camino
     "ERR_CLITIC_CI": {"combinati"},
-    "ERR_SI_IMPERSONALE": {"metalinguistica"},   # «Come si dice?» es de lo que la lección enseña
+    "ERR_SI_IMPERSONALE": {"metalinguistica"}, "ERR_SE_SI": {"metalinguistica"},   # «Come si dice?» es de lo que la lección enseña
 }
 
 
@@ -178,7 +178,7 @@ def _by_form(items: list[dict], code: str) -> dict[str, list[dict]]:
     return {name: group for name, _ in PROMISED.get(code, ()) if (group := [s for f, s in found if f == name])}
 
 
-AT_LEAST = {"ERR_COMPARATIVE_DI": {"che": 2}, "ERR_COLLOCATION_CALQUE": {"rendersi conto": 2},
+AT_LEAST = {"ERR_AUX_ESSERE": {"ho camminato": 2}, "ERR_COMPARATIVE_DI": {"che": 2}, "ERR_COLLOCATION_CALQUE": {"rendersi conto": 2},
             # Con una de ocho se aprobaba usando siempre la otra forma (docs/loop/ronda-22-profesor.md, I4).
             "ERR_PP_AUSILIARE": {"con avere": 3}, "ERR_PP_VS_IMPERFETTO": {"pasó": 3}, "ERR_POSSESSIVE_ARTICLE": {"parentesco sin artículo": 2}, "ERR_PRIMA_DI": {"prima di uscire": 3}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
 
@@ -392,7 +392,8 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
 # En los verbos, lo que de verdad sale del español: «Io veniamo» no lo dice nadie que venga del español (docs/loop/ronda-15-profesor.md, menor 2).
 TYPICAL_WRONG = {
     "ERR_PRESENT_IRREGULAR": {"vengo": "viengo", "vado": "ando", "fa": "face", "faccio": "fago", "andiamo": "vamo", "vanno": "vano"},
-    "ERR_PRESENT_IRREGULAR_2": {"so": "sapo", "sa": "sape", "sai": "sapi", "esco": "uscio", "esce": "usce"},
+    "ERR_PRESENT_IRREGULAR_2": {"so": "sapo", "sa": "sape", "sai": "sapi"},
+    "ERR_PRESENT_IRREGULAR_3": {"esco": "uscio", "esce": "usce", "usciamo": "esciamo", "uscite": "escite", "escono": "uscono"},
     "ERR_PRESENT_ESSERE_AVERE": {"è": "es", "ha": "a", "ho": "o"},
 }
 
@@ -444,11 +445,20 @@ def _with_spanish_contrast(ficha: str, code: str, words: list[dict]) -> str:
     return (ficha + "\n\n" if ficha else "") + "Ojo con el español: " + "; ".join(parts) + "."
 
 
+KEEP_PER_FORM = 4   # de cada forma prometida se conservan estas frases aunque la palabra pase el tope o traigan un nombre repetido
+
+
+def _promised_keep(items: list[dict], code: str) -> set[str]:
+    """Con el tope se iban justo las formas escasas («usciamo», «escono») y quedaban doce de «esco» (lectura completa, 2026-12-26)."""
+    return {s["id"] for group in _by_form(items, code).values() for s in group[:KEEP_PER_FORM]}
+
+
+CAP_BY_CODE = {"ERR_PRESENT_IRREGULAR_3": 20}   # solo enseña dos verbos
 MAX_PER_WORD = 12  # una palabra del tema no debe dominar la unidad (u42 tenía 28 de 35 oraciones con «soldi»)
 
 
 # Irregulares del presente: el tope va por verbo (u16 tenía 32 de 72 frases con sapere y 27 con stare, y una sola con fare).
-IRREGULAR_BY_VERB = ("ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2")
+IRREGULAR_BY_VERB = ("ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3")
 
 
 def _verb_of(code: str, it: str) -> str:
@@ -467,10 +477,11 @@ def balance_by_word(usable: list[dict], code: str, cap: int = MAX_PER_WORD, floo
         return usable
     seen: dict[str, int] = {}
     keep, spare = [], []
+    cap, forced = CAP_BY_CODE.get(code, cap), _promised_keep(usable, code)
     for s in usable:
         w = _verb_of(code, s["it"]) if code in IRREGULAR_BY_VERB else ((hit := vocab.find_vocab(code, s["it"])) and hit[2].lower()) or ""
         seen[w] = seen.get(w, 0) + 1
-        (keep if seen[w] <= cap else spare).append(s)
+        (keep if seen[w] <= cap or s["id"] in forced else spare).append(s)
     keep += spare[: max(0, floor - len(keep))]
     keep_ids = {s["id"] for s in keep}
     return [s for s in usable if s["id"] in keep_ids]
@@ -480,10 +491,12 @@ A2_MIN_SENTENCES = 30
 A1_MIN_SENTENCES = 32
 
 
-def _without_repeated_names(level: str, usable: list[dict]) -> list[dict]:
+def _without_repeated_names(level: str, usable: list[dict], code: str = "") -> list[dict]:
     if level != "A2" and level not in A1_LEVELS:
         return usable
-    kept = [s for s in usable if not REPEATED_NAMES.search(s["it"])]
+    plain = [s for s in usable if not REPEATED_NAMES.search(s["it"])]
+    few = {f for f, g in _by_form(usable, code).items() if sum(s in g for s in plain) < 3}   # sin ellas la forma prometida no alcanza para practicarla y preguntarla
+    kept = [s for s in usable if not REPEATED_NAMES.search(s["it"]) or promised_form(code, s["it"]) in few]
     # En A1 la app pide 25 frases de práctica además de las 6 de la prueba: con 30 justas una unidad (u01) se quedaba en 24.
     return kept if len(kept) >= (A2_MIN_SENTENCES if level == "A2" else A1_MIN_SENTENCES) else usable
 
@@ -538,7 +551,7 @@ def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
     for u in raw["units"]:
         # Se evitan los nombres repetidos (Tom, Mary), que llegaban al 9 % de la práctica de A2 y al 4,8 % de la de A1. Solo si la unidad
         # conserva al menos A2_MIN_SENTENCES frases sin ellos; si no, se queda como estaba. A1 se reabrió a propósito el 2026-12-17 (plan de mejoras, 2.12).
-        usable = {c: _without_repeated_names(u["level"], balance_by_word([s for s in usable_sentences(c, sentences) if fit_for_level(s, u["level"], c)], c)) for c in u["codes"]}
+        usable = {c: _without_repeated_names(u["level"], balance_by_word([s for s in usable_sentences(c, sentences) if fit_for_level(s, u["level"], c)], c), c) for c in u["codes"]}
         if u["id"] in early:
             clean = {c: [s for s in v if not _AVERE_PP.search(s["it"])] for c, v in usable.items()}
             usable = {c: clean[c] if len(clean[c]) >= A1_MIN_SENTENCES else usable[c] for c in usable}

@@ -255,7 +255,7 @@
   "id": "s_350606",
   "module": "m04",
   "it": "Le sue scarpe sono marroni.",
-  "es": "Sus zapatos son marrones.",
+  "es": "Sus zapatos, los de ella, son marrones.",
   "tatoeba": "350606"
  },
  {
@@ -668,7 +668,7 @@
   "id": "s_380234",
   "module": "m10",
   "it": "Ho mal di testa.",
-  "es": "Me duele la cabeza.",
+  "es": "Tengo dolor de cabeza.",
   "tatoeba": "380234"
  },
  {
@@ -983,7 +983,7 @@
   "id": "s_2055948",
   "module": "m08",
   "it": "Vi piace l'estate?",
-  "es": "¿Les gusta el verano?",
+  "es": "¿A ustedes les gusta el verano?",
   "tatoeba": "2055948"
  },
  {
@@ -1011,7 +1011,7 @@
   "id": "s_374688",
   "module": "m02",
   "it": "Ha otto anni.",
-  "es": "Él tiene ocho años.",
+  "es": "Tiene ocho años.",
   "tatoeba": "374688"
  },
  {
@@ -1270,7 +1270,7 @@
   "id": "s_704153",
   "module": "m09",
   "it": "Voglio quella borsa.",
-  "es": "Quiero esa bolsa.",
+  "es": "Quiero ese bolso.",
   "tatoeba": "704153"
  },
  {
@@ -2957,14 +2957,14 @@
   "id": "s_1243680",
   "module": "a2m01",
   "it": "È andato al negozio.",
-  "es": "Fue a la tienda.",
+  "es": "Él fue a la tienda.",
   "tatoeba": "1243680"
  },
  {
   "id": "s_388769",
   "module": "a2m02",
   "it": "È arrabbiata con me.",
-  "es": "Está enfadada conmigo.",
+  "es": "Está enojada conmigo.",
   "tatoeba": "388769"
  },
  {
@@ -3209,7 +3209,7 @@
   "id": "s_1003133",
   "module": "a2m05",
   "it": "Ho comprato quell'auto.",
-  "es": "Compré ese coche.",
+  "es": "Compré ese auto.",
   "tatoeba": "1003133"
  },
  {
@@ -3251,7 +3251,7 @@
   "id": "s_381869",
   "module": "a2m01",
   "it": "Abbiamo camminato molto.",
-  "es": "Caminamos mucho.",
+  "es": "Hemos caminado mucho.",
   "tatoeba": "381869"
  },
  {
@@ -3342,7 +3342,7 @@
   "id": "s_378160",
   "module": "a2m01",
   "it": "Ho fatto una passeggiata.",
-  "es": "Di un paseo.",
+  "es": "Yo di un paseo.",
   "tatoeba": "378160"
  },
  {
@@ -3426,7 +3426,7 @@
   "id": "s_607359",
   "module": "a2m09",
   "it": "Lei è arrivata in macchina.",
-  "es": "Ella llegó en coche.",
+  "es": "Ella llegó en auto.",
   "tatoeba": "607359"
  },
  {

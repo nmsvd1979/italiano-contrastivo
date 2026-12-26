@@ -140,14 +140,14 @@
     },
     {
       "id": "ls_a2m10_largo_21",
-      "it": "Bravissima! Un giorno avrai un lavoro che ti piace.",
-      "es": "¡Muy bien! Algún día tendrás un trabajo que te guste.",
+      "it": "Bravissima! E adesso questo lavoro ti piace?",
+      "es": "¡Muy bien! ¿Y ahora te gusta este trabajo?",
       "speaker": "Alessio"
     },
     {
       "id": "ls_a2m10_largo_22",
-      "it": "Speriamo! La salute, secondo me, è importante.",
-      "es": "¡Ojalá! En mi opinión, la salud es importante.",
+      "it": "Sì, molto. Ma la salute, secondo me, è più importante.",
+      "es": "Sí, mucho. Pero la salud, en mi opinión, es más importante.",
       "speaker": "Marta"
     },
     {
@@ -210,8 +210,8 @@
       "prompt_es": "¿Qué le pasa a Marta?",
       "options": [
         "Le duele la cabeza",
-        "Ha dormido ocho horas",
-        "Ha ido al médico ayer"
+        "Durmió ocho horas",
+        "Fue al médico ayer"
       ],
       "answer": 0,
       "evidence": 2

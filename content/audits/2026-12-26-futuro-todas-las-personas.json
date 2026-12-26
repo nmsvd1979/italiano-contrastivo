@@ -1,0 +1,113 @@
+{
+ "_nota": "u97 es la primera lección de futuro y no enseñaba ni preguntaba las terminaciones de voi y loro (lectura completa del 2026-12-26). Frases escritas por la IA; sin revisión de un nativo. `quitar_codigo`: frases en condicional de tú, noi y loro, que se enseña en u115.",
+ "nuevas": [
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Voi andrete al mare?",
+   "es": "¿Ustedes irán a la playa?"
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Voi verrete alla festa?",
+   "es": "¿Ustedes vendrán a la fiesta?"
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Voi avrete tempo domani?",
+   "es": "¿Ustedes tendrán tiempo mañana?"
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Loro andranno al cinema.",
+   "es": "Ellos irán al cine."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "I miei amici arriveranno domani.",
+   "es": "Mis amigos llegarán mañana."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Loro saranno a casa stasera.",
+   "es": "Ellos estarán en casa esta noche."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Tu verrai alla festa?",
+   "es": "¿Tú vendrás a la fiesta?"
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Noi saremo a Roma lunedì.",
+   "es": "Nosotros estaremos en Roma el lunes."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Domani parleremo con Marco.",
+   "es": "Mañana hablaremos con Marco."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Io parlerò con Anna.",
+   "es": "Yo hablaré con Anna."
+  }
+ ],
+ "rechazadas": [],
+ "quitar_codigo": [
+  {
+   "id": "s_10161746",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_3546260",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_6920256",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_5613840",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_14028837",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_538861",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_641692",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_4188634",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  },
+  {
+   "id": "s_8267458",
+   "codigo": "ERR_FUTURO_RADICE",
+   "por": "ERR_CONDIZIONALE_PERSONA"
+  }
+ ]
+}

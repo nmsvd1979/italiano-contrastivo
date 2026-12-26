@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "12215596afdc4b2a4674908ae6620ba61cefbbb37648c2a0696149fa4bba3745"   # 2026-12-26: 75 unidades A1. Ronda 23: 18 respuestas válidas más (el género que la consigna no dice, «è cominciato»), «mi vergogno tanto» y ayudas nuevas Antes: f6da30a7…
+HUELLA_A1 = "d55c1f990ca27c2ecf527fba4fa561b5bd6caf73c811998c4d2e7e11c5cf35ba"   # 2026-12-26: 76 unidades A1. Lectura completa del 2026-12-26: correcciones de los dos revisores de cierre Antes: 7e86022a…
 
 
 def _huella(course: dict) -> tuple[int, str]:
@@ -17,10 +17,10 @@ def _huella(course: dict) -> tuple[int, str]:
 
 def test_el_paquete_publicado_conserva_las_unidades_a1():
     course = json.loads((config.ROOT / "web/public/content/course.json").read_text(encoding="utf8"))
-    assert _huella(course) == (75, HUELLA_A1)
+    assert _huella(course) == (76, HUELLA_A1)
 
 
 def test_reconstruir_el_paquete_no_cambia_las_unidades_a1(tmp_path: Path):
     capsules.build_pack(config.ROOT / "content", tmp_path)
     course = json.loads((tmp_path / "course.json").read_text(encoding="utf8"))
-    assert _huella(course) == (75, HUELLA_A1)
+    assert _huella(course) == (76, HUELLA_A1)

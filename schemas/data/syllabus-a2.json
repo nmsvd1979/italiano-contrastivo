@@ -452,8 +452,7 @@
      "metodo": "generador (tabla cerrada)",
      "calco_es": "*prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto",
      "formas_validas_es": [
-      "veduto y perduto",
-      "fatto, detto, scritto, aperto (irregulares también en español: hecho, dicho, escrito, abierto)"
+      "veduto y perduto (mucho menos usados que visto y perso)"
      ]
     },
     {
@@ -466,7 +465,7 @@
      "calco_es": "*ha piaciuto, *ha costato, *ho stato, *ha rimasto → è piaciuto, è costato, sono stato, è rimasto; y en sentido contrario *sono camminato, *sono viaggiato → ho camminato, ho viaggiato",
      "formas_validas_es": [
       "sono corso a casa / ho corso",
-      "ho / sono salito, ho / sono cambiato, ho / è finito, ha / è piovuto (admiten los dos auxiliares)",
+      "ha piovuto / è piovuto",
       "ho dovuto andare / sono dovuto andare"
      ],
      "nota_es": "Verbos de doble auxiliar fuera del generador: correre, salire, scendere, passare, cambiare, finire, cominciare, crescere, aumentare, vivere, piovere, nevicare. Absorbe ERR_AUX_OVERGENERALIZATION (que no se usa como unidad aparte). Incluye los modales en pasado (ho dovuto / sono dovuto andare: las dos valen) y el imperfetto de los modales (dovevo, potevo, volevo) como contraste (CILS A2 los pide en passato prossimo e imperfetto)."
@@ -587,7 +586,6 @@
      "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
      "calco_es": "*ho avuto che correre → ho dovuto correre; *avevo che studiare → dovevo studiare (calco de «tuve que / tenía que»)",
      "formas_validas_es": [
-      "ho dovuto andare / sono dovuto andare (las dos valen)",
       "ho potuto, potevo; ho voluto, volevo"
      ]
     },
@@ -599,9 +597,7 @@
      "productive": true,
      "metodo": "variante a mano + generador de concordancia",
      "calco_es": "*c'era molte persone, *c'erano una casa → c'erano molte persone, c'era una casa",
-     "formas_validas_es": [
-      "ci sono stati / c'è stato"
-     ],
+     "formas_validas_es": [],
      "nota_es": "Código nuevo: u03 (ERR_CE_AGREEMENT) es del presente y no se toca."
     },
     {
@@ -611,9 +607,10 @@
      "scope": "O",
      "productive": true,
      "metodo": "mixto: generador («N anni fa») + variante a mano",
-     "calco_es": "*fa due anni → due anni fa; *arrivo in due giorni → arrivo fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio",
+     "calco_es": "*fa due anni → due anni fa; *arrivo in due giorni → arrivo fra due giorni; *studio per due anni (si empezó antes y sigue) → studio da due anni; sono due anni che studio",
      "formas_validas_es": [
-      "ho studiato per due anni (pasado cerrado)",
+      "ho studiato per due anni (ya terminó)",
+      "parto per due mesi (es un plan)",
       "la settimana passata"
      ]
     },
@@ -839,10 +836,10 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador restringido + variante a mano (gli/le por contexto)",
-     "calco_es": "*gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos)",
+     "calco_es": "*gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto, gli rispondo",
      "formas_validas_es": [
       "gli ho detto a Marco (coloquial)",
-      "a me mi piace (coloquial: evítalo al escribir)",
+      "a me mi piace (solo al hablar: evítalo al escribir)",
       "Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio)"
      ],
      "existe": "error-codes.json (sin generador)"
@@ -1468,7 +1465,7 @@
      "calco_es": "*C'è che prenotare → Bisogna prenotare; *c'era che → bisognava",
      "formas_validas_es": [
       "Si deve prenotare",
-      "Non c'è che dire (frase hecha)"
+      "Non c'è che dire (frase hecha: «hay que reconocerlo»)"
      ]
     }
    ],

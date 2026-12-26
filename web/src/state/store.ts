@@ -37,6 +37,14 @@ export type CapsuleProgress = {
   answers: Record<string, boolean>;
 };
 
+/** Lecciones que se partieron en dos (nueva → vieja): quien ya completó la vieja tiene hechas las nuevas, también al restaurar una copia antigua. */
+const SPLIT: Record<string, string> = { u129: "u111", u130: "u111" };
+const fromSplit = (id: string, old?: UnitProgress): UnitProgress | undefined => (old?.completed ? { ...old, unitId: id } : undefined);
+export function withSplits(units: UnitProgress[]): UnitProgress[] {
+  const byId = new Map(units.map((u) => [u.unitId, u]));
+  return [...units, ...Object.keys(SPLIT).flatMap((id) => (byId.has(id) ? [] : fromSplit(id, byId.get(SPLIT[id])) ?? []))];
+}
+
 /** Todo el progreso de una vez: lo que guarda y repone la copia de seguridad. */
 /** Un resultado de nivel: el examen oficial que la persona anota (por habilidad) o el resumen del diagnóstico por módulo. */
 export type LevelRecord = { id: string; date: string; kind: "oficial" | "diagnostico"; examen?: string; skills?: Record<string, string>; modules?: { sabe: number; a_medias: number; por_estudiar: number } };
@@ -141,11 +149,11 @@ export async function openStore(name = "italiano-contrastivo"): Promise<Store> {
     async clearAll() {
       for (const name of Object.keys(STORES) as (keyof typeof STORES)[]) await wrap(os(name, "readwrite").clear());
     },
-    getUnit: (id) => wrap<UnitProgress | undefined>(os("units").get(id)),
+    getUnit: async (id) => (await wrap<UnitProgress | undefined>(os("units").get(id))) ?? (SPLIT[id] ? fromSplit(id, await wrap<UnitProgress | undefined>(os("units").get(SPLIT[id]))) : undefined),
     async putUnit(p) {
       await wrap(os("units", "readwrite").put(p));
     },
-    allUnits: () => wrap<UnitProgress[]>(os("units").getAll()),
+    allUnits: async () => withSplits(await wrap<UnitProgress[]>(os("units").getAll())),
     getCapsuleProgress: (id) => wrap<CapsuleProgress | undefined>(os("capsules").get(id)),
     async putCapsuleProgress(p) {
       await wrap(os("capsules", "readwrite").put(p));
@@ -197,9 +205,9 @@ export function memoryStore(): Store {
   return {
     putLevel: async (l) => void levels.set(l.id, l),
     allLevels: async () => [...levels.values()],
-    getUnit: async (id) => units.get(id),
+    getUnit: async (id) => units.get(id) ?? fromSplit(id, units.get(SPLIT[id])),
     putUnit: async (p) => void units.set(p.unitId, p),
-    allUnits: async () => [...units.values()],
+    allUnits: async () => withSplits([...units.values()]),
     getCard: async (id) => cards.get(id),
     putCard: async (c) => void cards.set(c.id, c),
     allCards: async () => [...cards.values()],

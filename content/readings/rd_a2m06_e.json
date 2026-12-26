@@ -51,7 +51,7 @@
     {
       "id": "rd_a2m06_e_06",
       "it": "In tabaccheria, qui davanti. Poi torni da me.",
-      "es": "En el estanco, aquí enfrente. Después vuelva aquí.",
+      "es": "En la tabaquería, aquí enfrente. Después vuelva aquí.",
       "speaker": "Impiegata"
     },
     {
@@ -97,7 +97,7 @@
     {
       "prompt_es": "¿Dónde se compra?",
       "options": [
-        "En el estanco (tabaccheria)",
+        "En la tabaquería (tabaccheria)",
         "En el banco",
         "En la misma ventanilla"
       ],

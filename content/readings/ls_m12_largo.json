@@ -116,8 +116,8 @@
     },
     {
       "id": "ls_m12_largo_17",
-      "it": "Hai il biglietto?",
-      "es": "¿Tienes el boleto?",
+      "it": "Hai stampato il biglietto?",
+      "es": "¿Imprimiste el boleto?",
       "speaker": "Andrea"
     },
     {
@@ -194,8 +194,8 @@
     },
     {
       "id": "ls_m12_largo_30",
-      "it": "Bene! Il dottore è molto bravo. Ti chiamo se ho notizie.",
-      "es": "¡Qué bien! El médico es muy bueno. Te llamo si tengo noticias.",
+      "it": "Bene! Allora ti chiamo se ho notizie dal dottore.",
+      "es": "¡Qué bien! Entonces te llamo si tengo noticias del médico.",
       "speaker": "Federica"
     },
     {

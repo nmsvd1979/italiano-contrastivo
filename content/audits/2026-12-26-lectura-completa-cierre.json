@@ -1,0 +1,11 @@
+{
+ "_nota": "Frases que faltaban para poder practicar y además preguntar cada forma prometida (u108 «stanno bene», u95 carteles con infinitivo). Las `nuevas` las escribió la IA; sin revisión de un nativo.",
+ "nuevas": [
+  {"codigo": "ERR_ESSERE_STARE", "nivel": "A1", "it": "I bambini stanno bene.", "es": "Los niños están bien."},
+  {"codigo": "ERR_ESSERE_STARE", "nivel": "A1", "it": "Loro non stanno bene.", "es": "Ellos no están bien."},
+  {"codigo": "ERR_SI_IMPERSONALE", "nivel": "A2", "it": "Non correre in corridoio.", "es": "No correr en el pasillo. (cartel)"},
+  {"codigo": "ERR_SI_IMPERSONALE", "nivel": "A2", "it": "Non parcheggiare qui.", "es": "No estacionar aquí. (cartel)"}
+ ],
+ "de_tatoeba": [],
+ "rechazadas": []
+}

@@ -69,8 +69,8 @@
     },
     {
       "id": "rd_a2m09_b_09",
-      "it": "Sì, aspetti vicino al binario due.",
-      "es": "Sí, espere cerca del andén dos.",
+      "it": "Sì, aspetti vicino al binario uno.",
+      "es": "Sí, espere cerca del andén uno.",
       "speaker": "Impiegata"
     },
     {
@@ -130,7 +130,7 @@
     {
       "prompt_es": "¿Dónde debe esperar Matteo?",
       "options": [
-        "Cerca del andén dos",
+        "Cerca del andén uno",
         "En el bar",
         "Frente a la boletería"
       ],

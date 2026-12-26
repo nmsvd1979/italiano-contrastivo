@@ -9,7 +9,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/lettura-fare-le-spese/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y el paréntesis con la lista de objetos. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
+  "adaptation": "Se quitaron las glosas en inglés y el paréntesis con la lista de objetos. Se corrigieron erratas o formas poco naturales del original (2026-12-22). Se partió y acortó la segunda frase, muy larga para A1 (2026-12-26).",
   "sentences": [
     {
       "id": "rd_spese_00",
@@ -18,8 +18,8 @@
     },
     {
       "id": "rd_spese_01",
-      "it": "Molti fanno le spese in rete, ma altri preferiscono fare le spese al centro commerciale o al mercato perché preferiscono provare i vestiti o preferiscono pagare in contanti invece che usare la carta di credito o la carta bancomat.",
-      "es": "Muchos compran por internet, pero otros prefieren comprar en el centro comercial o en el mercado porque prefieren probarse la ropa o pagar en efectivo en vez de usar la tarjeta de crédito o la tarjeta de débito."
+      "it": "Molti fanno le spese in rete. Altri preferiscono il centro commerciale o il mercato, perché lì possono provare i vestiti e pagare in contanti.",
+      "es": "Muchos compran por internet. Otros prefieren el centro comercial o el mercado, porque allí pueden probarse la ropa y pagar en efectivo."
     },
     {
       "id": "rd_spese_02",

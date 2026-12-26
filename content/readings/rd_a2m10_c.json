@@ -34,7 +34,7 @@
   {
    "id": "rd_a2m10_c_03",
    "it": "Vuoi una mano? Posso guardare io.",
-   "es": "¿Quieres una mano? Puedo mirar yo.",
+   "es": "¿Te doy una mano? Puedo mirar yo.",
    "speaker": "Elena"
   },
   {
@@ -106,7 +106,7 @@
    "options": [
     "No logra abrir un archivo",
     "No se enciende",
-    "Está muy lento"
+    "Está muy lenta"
    ],
    "answer": 0,
    "evidence": 4

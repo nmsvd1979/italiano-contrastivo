@@ -3,6 +3,7 @@ import { synonymsOf } from "./synonyms";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
+import { maskHelp } from "./help";
 import { adjOf, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
 import { asClose, closeness, equivalents, joinSpelling, NEAR_ENOUGH, samePerson } from "./equivalents";
 
@@ -310,11 +311,12 @@ export function missesRow(answer: string, right: string, rows: readonly (readonl
   return false;
 }
 
-/** La ayuda no puede traer la palabra que se evalúa: «ho bisogno di = necesito» daba copiada la «gn» de la lección (docs/loop/ronda-18-profesor.md, I3). */
-const helpFor = (s: PackSentence, target?: string) => (s.new_words ?? []).filter(([w]) => !target || !` ${clean(w)} `.includes(` ${clean(target)} `));
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
-export const writeItemOf = (s: PackSentence, code?: string, target?: string): WriteItem =>
-  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: fitsHint(s.es, [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(helpFor(s, target).length ? { new_words: helpFor(s, target) } : {}), ...(target ? { target } : {}) }) as WriteItem;
+/** `hide`: la palabra evaluada cuando quien pide el ejercicio la conoce pero no la usa para corregir. */
+export const writeItemOf = (s: PackSentence, code?: string, target?: string, hide = target): WriteItem => {
+  const help = maskHelp(s.new_words, hide ? [hide] : [], code);
+  return { id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: fitsHint(s.es, [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(help.length ? { new_words: help } : {}), ...(target ? { target } : {}) } as WriteItem;
+};
 
 /**
  * «Corrige el error»: se ve la frase con el error típico del hispanohablante y hay que escribirla bien. Es el mismo ejercicio de escribir

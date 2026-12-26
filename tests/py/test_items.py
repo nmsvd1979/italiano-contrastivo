@@ -34,7 +34,7 @@ def test_choice_valida_y_tiene_una_sola_correcta():
     good = [o for o in it["options"] if o["correct"]]
     bad = [o for o in it["options"] if not o["correct"]]
     assert [o["text"] for o in good] == ["Vedrai che ho ragione."]
-    assert sorted((o["text"], o["error_code"], o["distractor_kind"]) for o in bad) == [("Vederai che ho ragione.", "ERR_FUTURO_RADICE", "morphological"), ("Vedrai che tengo ragione.", "ERR_TENERE_AVERE", "l1_calque")]   # la tercera es otro error real de la misma frase
+    assert sorted((o["text"], o["error_code"], o["distractor_kind"]) for o in bad) == [("Vedrai che tengo ragione.", "ERR_TENERE_AVERE", "l1_calque"), ("Vedrai que ho ragione.", "ERR_PAROLA_SPAGNOLA", "l1_calque")]   # sin «Vederai»: el futuro se enseña después de esta lección
     assert it["review_status"] == "validated" and it["requires_server"] is False
 
 

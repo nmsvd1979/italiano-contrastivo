@@ -9,7 +9,7 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/chisei/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omite el resto del capítulo. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omite el resto del capítulo. Se corrigieron erratas o formas poco naturales del original (2026-12-22). Se quitó la última pregunta, que quedaba sin respuesta (2026-12-26).",
   "sentences": [
     {
       "id": "rd_david_00",
@@ -47,8 +47,8 @@
     },
     {
       "id": "rd_david_06",
-      "it": "Interessante! Perché ha fatto quest'opera?",
-      "es": "¡Interesante! ¿Por qué hizo esta obra?",
+      "it": "Interessante!",
+      "es": "¡Interesante!",
       "speaker": "Artemisia"
     }
   ],

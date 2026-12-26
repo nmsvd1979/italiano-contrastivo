@@ -50,8 +50,8 @@
     },
     {
       "id": "ls_m03_06",
-      "it": "Come si dice «borrador» in italiano?",
-      "es": "¿Cómo se dice «borrador» en italiano?",
+      "it": "Come si dice «goma» in italiano?",
+      "es": "¿Cómo se dice «goma» en italiano?",
       "speaker": "Anna"
     },
     {
@@ -89,7 +89,7 @@
       "evidence": 3
     },
     {
-      "prompt_es": "¿Cómo se dice «borrador» en italiano?",
+      "prompt_es": "¿Cómo se dice «goma» en italiano?",
       "options": [
         "Penna",
         "Matita",

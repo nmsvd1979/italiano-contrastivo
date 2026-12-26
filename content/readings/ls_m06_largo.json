@@ -81,7 +81,7 @@
     {
       "id": "ls_m06_largo_11",
       "it": "Perché il venerdì lavoro fino alle otto.",
-      "es": "Porque el viernes trabajo hasta las ocho.",
+      "es": "Porque los viernes trabajo hasta las ocho.",
       "speaker": "Davide"
     },
     {
@@ -93,7 +93,7 @@
     {
       "id": "ls_m06_largo_13",
       "it": "Sì, perfetto! Tu che cosa fai il sabato?",
-      "es": "¡Sí, perfecto! ¿Y tú qué haces el sábado?",
+      "es": "¡Sí, perfecto! ¿Y tú qué haces los sábados?",
       "speaker": "Davide"
     },
     {
@@ -111,13 +111,13 @@
     {
       "id": "ls_m06_largo_16",
       "it": "Puoi prendere una lezione il martedì? Conosco un bravo maestro.",
-      "es": "¿Puedes tomar una clase el martes? Conozco un buen maestro.",
+      "es": "¿Puedes tomar una clase los martes? Conozco a un buen maestro.",
       "speaker": "Chiara"
     },
     {
       "id": "ls_m06_largo_17",
       "it": "Il martedì va bene. Grazie, sei molto gentile.",
-      "es": "El martes está bien. Gracias, eres muy amable.",
+      "es": "Los martes está bien. Gracias, eres muy amable.",
       "speaker": "Davide"
     },
     {
@@ -158,13 +158,13 @@
     },
     {
       "id": "ls_m06_largo_24",
-      "it": "Lunedì sera sono stanca. Preferisco il mercoledì.",
+      "it": "Lunedì sera sono stanca. Preferisco mercoledì.",
       "es": "El lunes por la noche estoy cansada. Prefiero el miércoles.",
       "speaker": "Chiara"
     },
     {
       "id": "ls_m06_largo_25",
-      "it": "Il mercoledì va bene per me. Dove ci vediamo?",
+      "it": "Mercoledì va bene per me. Dove ci vediamo?",
       "es": "El miércoles me va bien. ¿Dónde nos vemos?",
       "speaker": "Davide"
     },
@@ -182,8 +182,8 @@
     },
     {
       "id": "ls_m06_largo_28",
-      "it": "Vorrei un gelato dopo il caffè. Tu vuoi?",
-      "es": "Me gustaría un helado después del café. ¿Tú quieres?",
+      "it": "Vorrei un gelato dopo il caffè. Anche tu?",
+      "es": "Me gustaría un helado después del café. ¿Tú también?",
       "speaker": "Chiara"
     },
     {

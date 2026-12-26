@@ -9,12 +9,12 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/lettura-cercare-casa/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes; en el original la pregunta «C'è l'ascensore?» aparece rotulada como Marta, pero la hace Barbara.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes; en el original la pregunta «C'è l'ascensore?» aparece rotulada como Marta, pero la hace Barbara. En la introducción decía «Marta» y se puso «Barbara», que es quien busca casa en el diálogo (2026-12-26).",
   "sentences": [
     {
       "id": "rd_casa_00",
-      "it": "Marta cerca da tempo un appartamento o un monolocale a Firenze.",
-      "es": "Marta busca desde hace tiempo un apartamento o un estudio en Florencia."
+      "it": "Barbara cerca da tempo un appartamento o un monolocale a Firenze.",
+      "es": "Barbara busca desde hace tiempo un apartamento o un estudio en Florencia."
     },
     {
       "id": "rd_casa_01",
@@ -66,7 +66,7 @@
     {
       "id": "rd_casa_09",
       "it": "In centro, al secondo piano di un palazzo vicino al Duomo.",
-      "es": "En el centro, en el segundo piso de un edificio cerca del Duomo.",
+      "es": "En el centro, en el segundo piso (sin contar la planta baja) de un edificio cerca del Duomo.",
       "speaker": "Marta"
     },
     {
@@ -132,7 +132,7 @@
   ],
   "questions": [
     {
-      "prompt_es": "¿En qué ciudad busca casa Marta?",
+      "prompt_es": "¿En qué ciudad busca casa Barbara?",
       "options": [
         "Florencia",
         "Siena",

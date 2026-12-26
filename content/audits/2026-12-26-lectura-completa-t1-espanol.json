@@ -1,0 +1,17 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 1: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "veredictos": [
+  {
+   "id": "s_13383681",
+   "it": "Dov'è la gomma?",
+   "es": "¿Dónde está la goma de borrar?",
+   "nota": "t1_A#26"
+  },
+  {
+   "id": "s_9680556",
+   "it": "Fammi un sorriso.",
+   "es": "Regálame una sonrisa.",
+   "nota": "revisores de cierre: «hazme una sonrisa» no se dice en español"
+  }
+ ]
+}

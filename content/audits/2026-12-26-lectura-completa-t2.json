@@ -1,0 +1,113 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 2: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_PRESENT_ERE_IRE",
+   "nivel": "A1",
+   "it": "Loro finiscono domani.",
+   "es": "Ellos terminan mañana."
+  },
+  {
+   "codigo": "ERR_PRESENT_ERE_IRE",
+   "nivel": "A1",
+   "it": "Loro preferiscono il tè.",
+   "es": "Ellos prefieren el té."
+  },
+  {
+   "codigo": "ERR_VOC_DIREZIONI",
+   "nivel": "A1",
+   "it": "Giri a destra, signora.",
+   "es": "Gire a la derecha, señora."
+  },
+  {
+   "codigo": "ERR_VOC_DIREZIONI",
+   "nivel": "A1",
+   "it": "Signore, giri a sinistra.",
+   "es": "Señor, gire a la izquierda."
+  },
+  {
+   "codigo": "ERR_VOC_DIREZIONI",
+   "nivel": "A1",
+   "it": "Vada dritto, signora.",
+   "es": "Siga derecho, señora."
+  },
+  {
+   "codigo": "ERR_VOC_DIREZIONI",
+   "nivel": "A1",
+   "it": "Signore, vada dritto fino alla piazza.",
+   "es": "Señor, siga derecho hasta la plaza."
+  },
+  {
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Oggi l'Italia gioca contro la Francia.",
+   "es": "Hoy Italia juega contra Francia."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "id": "s_2302281",
+   "codigo": "ERR_PRESENT_ERE_IRE",
+   "nivel": "A1",
+   "it": "A che ora finisci?",
+   "es": "¿A qué hora terminas?"
+  },
+  {
+   "id": "s_3635561",
+   "codigo": "ERR_PRESENT_ERE_IRE",
+   "nivel": "A1",
+   "it": "Preferisco il caffè.",
+   "es": "Prefiero el café."
+  },
+  {
+   "id": "s_4484221",
+   "codigo": "ERR_PRESENT_ERE_IRE",
+   "nivel": "A1",
+   "it": "Io preferisco i cani.",
+   "es": "Prefiero los perros."
+  },
+  {
+   "id": "s_5606894",
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Sono senza lavoro.",
+   "es": "Estoy sin trabajo."
+  },
+  {
+   "id": "s_11158473",
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Corre senza scarpe.",
+   "es": "Corre sin zapatos."
+  },
+  {
+   "id": "s_4356748",
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Siamo tra amici.",
+   "es": "Estamos entre amigos."
+  },
+  {
+   "id": "s_6057433",
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Camminiamo verso la città.",
+   "es": "Caminamos hacia la ciudad."
+  },
+  {
+   "id": "s_2950605",
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Sto andando verso casa.",
+   "es": "Estoy yendo hacia casa."
+  },
+  {
+   "id": "s_741751",
+   "codigo": "ERR_VOC_PREPOSIZIONI",
+   "nivel": "A1",
+   "it": "Sono contro la guerra.",
+   "es": "Estoy en contra de la guerra."
+  }
+ ],
+ "rechazadas": []
+}

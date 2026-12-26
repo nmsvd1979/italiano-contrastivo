@@ -45,6 +45,7 @@ const NUM_WORDS = "due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodic
 const COPULA = new Set(["è", "era", "sia", "sono", "siano", "fu", "sarà", "sarebbe", "fosse", "essere", "stato", "stata", "siamo", "siete", "sei", "ero", "eri", "eravamo", "erano", "diventa", "diventato", "sembra", "resta", "rimane"]);
 
 const AUX = { ho: "sono", hai: "sei", ha: "è", abbiamo: "siamo", avete: "siete", hanno: "sono" } as const;
+const AVERE_OF: Record<string, string> = { sono: "ho", sei: "hai", "è": "ha", siamo: "abbiamo", siete: "avete" };
 const TENERE = { tengo: "ho", tieni: "hai", tiene: "ha", teniamo: "abbiamo", tenete: "avete", tengono: "hanno" } as const;
 const ART = ["il", "lo", "la", "i", "gli", "le"] as const;
 const CONTRACT: Record<string, Record<string, string>> = {
@@ -105,6 +106,11 @@ export function fitArticle(art: string, w: string): string {
   return many ? (fem ? "le" : IMPURE.test(w) || VOWEL.test(w) ? "gli" : "i") : VOWEL.test(w) ? "l'" : fem ? "la" : IMPURE.test(w) ? "lo" : "il";
 }
 const RULES: Rule[] = [
+  {
+    code: "ERR_AUX_ESSERE",
+    // Moverse sin llegar a un lugar pide avere: «sono viaggiato» → ho viaggiato (el participio queda en -o).
+    run: (t) => all(new RegExp(`${B}(sono|sei|è|siamo|siete)\\s+((?:camminat|viaggiat|nuotat|passeggiat|dormit)[oaie])${E}`, "dgiu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 2)[1], suggestion: `${cap(AVERE_OF[m[1].toLowerCase()], m[1])} ${m[2].slice(0, -1)}o` })),
+  },
   {
     code: "ERR_AUX_ESSERE",
     run: (t) => all(new RegExp(`${B}(ho|hai|ha|abbiamo|avete|hanno)\\s+((?:andat|venut|arrivat|partit|tornat|ritornat|entrat|uscit|rimast|diventat|nat|mort)([oaie]))${E}`, "dgiu"), t).filter((m) => !/^(?:uscit|entrat|partit)e$/i.test(m[2])).map((m) => {

@@ -51,7 +51,7 @@ describe("principiante", () => {
   it("I3: un tiempo que la ruta enseña más adelante trae su ayuda", () => {
     const all = JSON.parse(readFileSync("public/content/new_words.json", "utf8")) as Record<string, [string, string][]>;
     const help = (it: string) => all[pack.sentences.find((s) => s.it === it)!.id].map((x) => x.join(" = ")).join("; ");
-    expect(help("Ho comprato un orologio.")).toContain("ho comprato = he comprado");
+    expect(help("Lui ha comprato molti libri in libreria.")).toContain("ha comprato = ha comprado");
     expect(help("Giocheremo a calcio dopo la scuola.")).toContain("jugaremos");
   });
   it("menores: la pista mira las dos últimas letras y «borso» es un error de género", () => {

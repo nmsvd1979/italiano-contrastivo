@@ -558,7 +558,7 @@
     "translation": "IA (Claude), sin revisar por un hablante nativo",
     "questions": [
       {
-        "prompt_es": "¿Cuánto cuesta un litro de latte?",
+        "prompt_es": "¿Qué precio tiene el litro de leche antes del descuento?",
         "options": [
           "1,10 €",
           "1,99 €",
@@ -594,7 +594,7 @@
         "answer": 0
       },
       {
-        "prompt_es": "¿Qué descuento tiene el latte?",
+        "prompt_es": "¿Qué descuento tiene la leche?",
         "options": [
           "50 %",
           "10 %",
@@ -3936,7 +3936,7 @@
       {
         "prompt_es": "¿Qué hizo mientras esperaba?",
         "options": [
-          "Comió un bocadillo",
+          "Comió un sándwich",
           "Leyó un libro",
           "Durmió en un banco"
         ],
@@ -4142,7 +4142,7 @@
       {
         "id": "lf_libro_palomar_routine_08",
         "it": "Anche a me piace giocare a calcio e andare al mare.",
-        "es": "A mí también me gusta jugar al fútbol y ir al mar.",
+        "es": "A mí también me gusta jugar al fútbol e ir al mar.",
         "speaker": "Scott",
         "audio": "ae7ab5464cc8"
       },
@@ -4360,7 +4360,7 @@
       {
         "id": "lf_libro_palomar_spesa_02",
         "it": "Siamo venuti tutti, i figli e i nipoti, a trascorrere insieme la domenica.",
-        "es": "Llegamos todos, los hijos y los nietos, a pasar juntos el domingo.",
+        "es": "Vinimos todos, los hijos y los nietos, a pasar juntos el domingo.",
         "audio": "23484141289b"
       },
       {
@@ -4510,7 +4510,7 @@
         "options": [
           "Que hace demasiado calor para comer",
           "Que el verano es una época aburrida",
-          "Que el verano es para broncearse y no para estar encerrado"
+          "Que en verano hay que broncearse y no quedarse blanca"
         ],
         "answer": 2,
         "evidence": 16
@@ -4890,7 +4890,7 @@
         "evidence": 10
       },
       {
-        "prompt_es": "¿Cuánto cuesta la cuenta?",
+        "prompt_es": "¿De cuánto es la cuenta?",
         "options": [
           "Treinta euros",
           "Veintidós euros",
@@ -4967,25 +4967,25 @@
       },
       {
         "id": "ls_a1hito_02_08",
-        "it": "Va bene. Volete anche un dolce?",
-        "es": "Muy bien. ¿Quieren también un postre?",
+        "it": "Tutto bene? Volete anche un dolce?",
+        "es": "¿Todo bien? ¿Quieren también un postre?",
         "speaker": "Cameriere",
-        "audio": "87493c9d54bc"
+        "audio": "5fe59b1d47a0"
       },
       {
         "id": "ls_a1hito_02_09",
-        "it": "No, grazie. Solo un caffè alla fine.",
-        "es": "No, gracias. Solo un café al final.",
+        "it": "No, grazie. Solo un caffè.",
+        "es": "No, gracias. Solo un café.",
         "speaker": "Anna",
-        "audio": "9c44510afba8",
+        "audio": "e5f15fcf6b2a",
         "voice": 2
       },
       {
         "id": "ls_a1hito_02_10",
-        "it": "Anche per me un caffè. Poi il conto, per favore.",
-        "es": "Para mí también un café. Después la cuenta, por favor.",
+        "it": "Anche per me un caffè. E il conto, per favore.",
+        "es": "Para mí también un café. Y la cuenta, por favor.",
         "speaker": "Marco",
-        "audio": "26f96861578f",
+        "audio": "4608331afbb7",
         "voice": 2
       },
       {
@@ -5029,7 +5029,7 @@
         "prompt_es": "¿Adónde quiere viajar Marco?",
         "options": [
           "A Florencia",
-          "A Venecia, en barco por los canales",
+          "A Venecia",
           "A Roma"
         ],
         "answer": 0,
@@ -5499,10 +5499,10 @@
       },
       {
         "id": "ls_a2hito_03_03",
-        "it": "Sì, soprattutto la notte. Ieri non ho dormito quasi niente.",
+        "it": "Sì, soprattutto la notte. Ieri non ho dormito quasi per niente.",
         "es": "Sí, sobre todo de noche. Ayer casi no dormí nada.",
         "speaker": "Giulia",
-        "audio": "54cfc552c48c",
+        "audio": "848f4fa604b4",
         "voice": 2
       },
       {
@@ -5522,10 +5522,10 @@
       },
       {
         "id": "ls_a2hito_03_06",
-        "it": "Faccia un respiro profondo. La gola è rossa, ma non è grave.",
-        "es": "Respire hondo. La garganta está roja, pero no es grave.",
+        "it": "Apra la bocca. La gola è rossa, ma non è grave.",
+        "es": "Abra la boca. La garganta está roja, pero no es grave.",
         "speaker": "Dottor Neri",
-        "audio": "15524a0e62ca"
+        "audio": "8d9f92b13ae8"
       },
       {
         "id": "ls_a2hito_03_07",
@@ -5893,17 +5893,17 @@
       },
       {
         "id": "ls_a2m01_10",
-        "it": "No, non l'ho ancora finito. Mi è piaciuto molto, però.",
-        "es": "No, todavía no lo terminé. Pero me gustó mucho.",
+        "it": "No, non l'ho ancora finito. Però mi piace molto.",
+        "es": "No, todavía no lo terminé. Pero me gusta mucho.",
         "speaker": "Marco",
-        "audio": "ac85614cd136"
+        "audio": "0ca6e490818b"
       },
       {
         "id": "ls_a2m01_11",
-        "it": "Anch'io! Ho appena comprato lo stesso libro.",
-        "es": "¡Yo también! Acabo de comprar el mismo libro.",
+        "it": "Davvero? Io ho appena comprato lo stesso libro!",
+        "es": "¿De verdad? ¡Yo acabo de comprar el mismo libro!",
         "speaker": "Giulia",
-        "audio": "141faf6d2443",
+        "audio": "3697ffb99dab",
         "voice": 2
       },
       {
@@ -6099,7 +6099,7 @@
   },
   {
     "id": "ls_a2m03",
-    "title": "Una anécdota por teléfono",
+    "title": "Un aneddoto al telefono",
     "level": "A2",
     "kind": "dialogo",
     "source": {
@@ -6135,7 +6135,7 @@
         "options": [
           "A Anna, en la puerta de la estación.",
           "A un colega, Paolo.",
-          "A un vendedor de periódicos junto a la taquilla."
+          "A un vendedor de periódicos junto a la boletería."
         ],
         "answer": 1,
         "evidence": 8
@@ -6155,7 +6155,7 @@
         "options": [
           "Encontrarse en el bar a las tres.",
           "Llamar a Paolo para pedirle disculpas por el tren.",
-          "Ir a la oficina juntos mañana a primera hora, en el coche de Paolo."
+          "Ir a la oficina juntos mañana a primera hora, en el auto de Paolo."
         ],
         "answer": 0,
         "evidence": 14
@@ -6280,7 +6280,7 @@
   },
   {
     "id": "ls_a2m04",
-    "title": "En el mercado",
+    "title": "Al mercato",
     "level": "A2",
     "kind": "dialogo",
     "source": {
@@ -6363,7 +6363,7 @@
       {
         "id": "ls_a2m04_02",
         "it": "Li ho presi stamattina. Sono ottimi.",
-        "es": "Los traje esta mañana. Son excelentes.",
+        "es": "Los compré esta mañana. Son excelentes.",
         "speaker": "Paolo",
         "audio": "18a92c68365f"
       },
@@ -6469,7 +6469,7 @@
   },
   {
     "id": "ls_a2m05",
-    "title": "En la tienda",
+    "title": "In negozio",
     "level": "A2",
     "kind": "dialogo",
     "source": {
@@ -6665,8 +6665,8 @@
         "prompt_es": "¿Qué busca Valentina en la tienda?",
         "options": [
           "Una chaqueta para el invierno",
-          "Una bufanda de lana para la playa",
-          "Un abrigo ligero para el verano en la playa"
+          "Una bufanda para el invierno",
+          "Un abrigo para el verano"
         ],
         "answer": 0,
         "evidence": 1
@@ -6675,8 +6675,8 @@
         "prompt_es": "¿Cuánto cuesta la chaqueta negra?",
         "options": [
           "Cincuenta euros",
-          "Diez euros, el precio de un bolso",
-          "Sesenta euros, como la chaqueta azul"
+          "Diez euros",
+          "Sesenta euros"
         ],
         "answer": 0,
         "evidence": 4
@@ -6815,10 +6815,10 @@
       },
       {
         "id": "ls_a2m05_largo_09",
-        "it": "Davvero? Io preferivo la nera. È più scura.",
-        "es": "¿De verdad? Yo prefería la negra. Es más oscura.",
+        "it": "Davvero? Però la nera costa meno.",
+        "es": "¿De verdad? Pero la negra cuesta menos.",
         "speaker": "Valentina",
-        "audio": "9afbeefa3062",
+        "audio": "fb2c92a2494d",
         "voice": 2
       },
       {
@@ -6943,53 +6943,53 @@
       },
       {
         "id": "ls_a2m05_largo_26",
-        "it": "Allora ha fatto bene a non comprarlo!",
-        "es": "¡Entonces hizo bien en no comprarlo!",
+        "it": "E l'ha comprato?",
+        "es": "¿Y lo compró?",
         "speaker": "Matteo",
-        "audio": "4f4f5ae83687"
+        "audio": "36109b5d2d2b"
       },
       {
         "id": "ls_a2m05_largo_27",
-        "it": "Forse sì. Non l'ho comprato, perché avevo poco denaro.",
-        "es": "Quizás sí. No lo compré, porque tenía poco dinero.",
+        "it": "No, non l'ho comprato, perché avevo poco denaro.",
+        "es": "No, no lo compré, porque tenía poco dinero.",
         "speaker": "Valentina",
-        "audio": "a2b8b6c4ad8d",
+        "audio": "5e031f53b6fa",
         "voice": 2
       },
       {
         "id": "ls_a2m05_largo_28",
-        "it": "Capisco. Oggi c'è uno sconto del dieci per cento.",
-        "es": "Entiendo. Hoy hay un descuento del diez por ciento.",
+        "it": "Capisco. Vuole vedere anche questa borsa?",
+        "es": "Entiendo. ¿Quiere ver también este bolso?",
         "speaker": "Matteo",
-        "audio": "3e92541f5924"
+        "audio": "98475cf655ae"
       },
       {
         "id": "ls_a2m05_largo_29",
-        "it": "Ottimo! È il negozio più conveniente della zona.",
-        "es": "¡Genial! Es la tienda más barata de la zona.",
+        "it": "Perché no? Questo è il negozio più conveniente della zona.",
+        "es": "¿Por qué no? Esta es la tienda más barata de la zona.",
         "speaker": "Valentina",
-        "audio": "50b046747362",
+        "audio": "5224ded5b5b8",
         "voice": 2
       },
       {
         "id": "ls_a2m05_largo_30",
-        "it": "Grazie! Ecco lo scontrino. Vuole anche questa borsa?",
-        "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere también este bolso?",
+        "it": "Grazie! È una borsa molto comoda.",
+        "es": "¡Gracias! Es un bolso muy cómodo.",
         "speaker": "Matteo",
-        "audio": "5505c902205a"
+        "audio": "dafd080eac72"
       },
       {
         "id": "ls_a2m05_largo_31",
-        "it": "Sì, grazie. Quanto costa la borsa?",
-        "es": "Sí, gracias. ¿Cuánto cuesta el bolso?",
+        "it": "È bella. Quanto costa?",
+        "es": "Es bonito. ¿Cuánto cuesta?",
         "speaker": "Valentina",
-        "audio": "894fdb216a6e",
+        "audio": "a1b502906c21",
         "voice": 2
       },
       {
         "id": "ls_a2m05_largo_32",
         "it": "Dieci euro. È molto più economica della giacca.",
-        "es": "Diez euros. Es mucho más barata que la chaqueta.",
+        "es": "Diez euros. Es mucho más barato que la chaqueta.",
         "speaker": "Matteo",
         "audio": "f75673851daa"
       },
@@ -8501,9 +8501,9 @@
       {
         "prompt_es": "¿Qué le pasa a Marta?",
         "options": [
-          "Ha ido al médico ayer",
+          "Fue al médico ayer",
           "Le duele la cabeza",
-          "Ha dormido ocho horas"
+          "Durmió ocho horas"
         ],
         "answer": 1,
         "evidence": 2
@@ -8742,18 +8742,18 @@
       },
       {
         "id": "ls_a2m10_largo_21",
-        "it": "Bravissima! Un giorno avrai un lavoro che ti piace.",
-        "es": "¡Muy bien! Algún día tendrás un trabajo que te guste.",
+        "it": "Bravissima! E adesso questo lavoro ti piace?",
+        "es": "¡Muy bien! ¿Y ahora te gusta este trabajo?",
         "speaker": "Alessio",
-        "audio": "3e70782fd918",
+        "audio": "6453cd79f6df",
         "voice": 2
       },
       {
         "id": "ls_a2m10_largo_22",
-        "it": "Speriamo! La salute, secondo me, è importante.",
-        "es": "¡Ojalá! En mi opinión, la salud es importante.",
+        "it": "Sì, molto. Ma la salute, secondo me, è più importante.",
+        "es": "Sí, mucho. Pero la salud, en mi opinión, es más importante.",
         "speaker": "Marta",
-        "audio": "d0ed4c06afe4"
+        "audio": "afa4c0d1362d"
       },
       {
         "id": "ls_a2m10_largo_23",
@@ -9141,7 +9141,7 @@
         "evidence": 3
       },
       {
-        "prompt_es": "¿Cómo se dice «borrador» en italiano?",
+        "prompt_es": "¿Cómo se dice «goma» en italiano?",
         "options": [
           "Penna",
           "Gomma",
@@ -9211,10 +9211,10 @@
       },
       {
         "id": "ls_m03_06",
-        "it": "Come si dice «borrador» in italiano?",
-        "es": "¿Cómo se dice «borrador» en italiano?",
+        "it": "Come si dice «goma» in italiano?",
+        "es": "¿Cómo se dice «goma» en italiano?",
         "speaker": "Anna",
-        "audio": "6e04909c4cdb"
+        "audio": "14bd437c8ff3"
       },
       {
         "id": "ls_m03_07",
@@ -9793,7 +9793,7 @@
       {
         "id": "ls_m06_largo_11",
         "it": "Perché il venerdì lavoro fino alle otto.",
-        "es": "Porque el viernes trabajo hasta las ocho.",
+        "es": "Porque los viernes trabajo hasta las ocho.",
         "speaker": "Davide",
         "audio": "6cf30c93af96",
         "voice": 2
@@ -9808,7 +9808,7 @@
       {
         "id": "ls_m06_largo_13",
         "it": "Sì, perfetto! Tu che cosa fai il sabato?",
-        "es": "¡Sí, perfecto! ¿Y tú qué haces el sábado?",
+        "es": "¡Sí, perfecto! ¿Y tú qué haces los sábados?",
         "speaker": "Davide",
         "audio": "92a0f43f984f",
         "voice": 2
@@ -9831,14 +9831,14 @@
       {
         "id": "ls_m06_largo_16",
         "it": "Puoi prendere una lezione il martedì? Conosco un bravo maestro.",
-        "es": "¿Puedes tomar una clase el martes? Conozco un buen maestro.",
+        "es": "¿Puedes tomar una clase los martes? Conozco a un buen maestro.",
         "speaker": "Chiara",
         "audio": "921fe045a296"
       },
       {
         "id": "ls_m06_largo_17",
         "it": "Il martedì va bene. Grazie, sei molto gentile.",
-        "es": "El martes está bien. Gracias, eres muy amable.",
+        "es": "Los martes está bien. Gracias, eres muy amable.",
         "speaker": "Davide",
         "audio": "d295e4d23f3c",
         "voice": 2
@@ -9890,17 +9890,17 @@
       },
       {
         "id": "ls_m06_largo_24",
-        "it": "Lunedì sera sono stanca. Preferisco il mercoledì.",
+        "it": "Lunedì sera sono stanca. Preferisco mercoledì.",
         "es": "El lunes por la noche estoy cansada. Prefiero el miércoles.",
         "speaker": "Chiara",
-        "audio": "ce19faed5100"
+        "audio": "68389a027d1a"
       },
       {
         "id": "ls_m06_largo_25",
-        "it": "Il mercoledì va bene per me. Dove ci vediamo?",
+        "it": "Mercoledì va bene per me. Dove ci vediamo?",
         "es": "El miércoles me va bien. ¿Dónde nos vemos?",
         "speaker": "Davide",
-        "audio": "153b51a4870e",
+        "audio": "493a28773874",
         "voice": 2
       },
       {
@@ -9920,10 +9920,10 @@
       },
       {
         "id": "ls_m06_largo_28",
-        "it": "Vorrei un gelato dopo il caffè. Tu vuoi?",
-        "es": "Me gustaría un helado después del café. ¿Tú quieres?",
+        "it": "Vorrei un gelato dopo il caffè. Anche tu?",
+        "es": "Me gustaría un helado después del café. ¿Tú también?",
         "speaker": "Chiara",
-        "audio": "2d64f138c694"
+        "audio": "d0735a815a69"
       },
       {
         "id": "ls_m06_largo_29",
@@ -10830,10 +10830,10 @@
       },
       {
         "id": "ls_m12_largo_17",
-        "it": "Hai il biglietto?",
-        "es": "¿Tienes el boleto?",
+        "it": "Hai stampato il biglietto?",
+        "es": "¿Imprimiste el boleto?",
         "speaker": "Andrea",
-        "audio": "c3ec0c4f2738",
+        "audio": "68b23c314786",
         "voice": 2
       },
       {
@@ -10928,10 +10928,10 @@
       },
       {
         "id": "ls_m12_largo_30",
-        "it": "Bene! Il dottore è molto bravo. Ti chiamo se ho notizie.",
-        "es": "¡Qué bien! El médico es muy bueno. Te llamo si tengo noticias.",
+        "it": "Bene! Allora ti chiamo se ho notizie dal dottore.",
+        "es": "¡Qué bien! Entonces te llamo si tengo noticias del médico.",
         "speaker": "Federica",
-        "audio": "606bd67a5fa0"
+        "audio": "1af4c8211b23"
       },
       {
         "id": "ls_m12_largo_31",
@@ -11656,8 +11656,8 @@
         "prompt_es": "¿Qué comieron al mediodía?",
         "options": [
           "Un sándwich",
-          "Un helado de chocolate en la playa",
-          "Una pizza en el restaurante del pueblo"
+          "Un helado",
+          "Una pizza"
         ],
         "answer": 0,
         "evidence": 4
@@ -13125,7 +13125,7 @@
         "evidence": 5
       },
       {
-        "prompt_es": "¿Qué plato pide el cliente?",
+        "prompt_es": "¿Qué plato pide el cliente para él?",
         "options": [
           "Pizza",
           "Carbonara",
@@ -13161,10 +13161,10 @@
       },
       {
         "id": "rd_a2m04_c_03",
-        "it": "Sì, alle nove va benissimo. Aspettiamo. Siamo a nome Rossi.",
+        "it": "Sì, alle nove va benissimo. Aspettiamo. A nome Rossi.",
         "es": "Sí, a las nueve está muy bien. Esperamos. A nombre de Rossi.",
         "speaker": "Cliente",
-        "audio": "50851bfcfb21",
+        "audio": "285c8bf039ef",
         "voice": 2
       },
       {
@@ -13191,24 +13191,24 @@
       },
       {
         "id": "rd_a2m04_c_07",
-        "it": "Allora la prendo. E da bere, un'acqua naturale.",
-        "es": "Entonces la pido. Y de beber, un agua sin gas.",
+        "it": "La prendo. Per mia moglie, pasta al pomodoro. E un'acqua naturale.",
+        "es": "La pido. Para mi esposa, pasta al tomate. Y un agua sin gas.",
         "speaker": "Cliente",
-        "audio": "efa2049444a1",
+        "audio": "3d7905d2d91a",
         "voice": 2
       },
       {
         "id": "rd_a2m04_c_08",
-        "it": "Benissimo. Un'acqua e una carbonara.",
-        "es": "Muy bien. Un agua y una carbonara.",
+        "it": "Benissimo. Un'acqua, una carbonara e una pasta al pomodoro.",
+        "es": "Muy bien. Un agua, una carbonara y una pasta al tomate.",
         "speaker": "Cameriere",
-        "audio": "a93f15f8daef"
+        "audio": "7ad78c477f43"
       }
     ]
   },
   {
     "id": "rd_a2m05_a",
-    "title": "Quale scegli, questa o quella?",
+    "title": "Quale scegli, questo o quello?",
     "level": "A2",
     "kind": "dialogo",
     "source": {
@@ -13220,7 +13220,7 @@
     "translation": "IA (Claude), sin revisar por un hablante nativo",
     "questions": [
       {
-        "prompt_es": "¿Cuál de las dos es más cómoda?",
+        "prompt_es": "¿Qué mochila es más cómoda?",
         "options": [
           "Aquella",
           "Ninguna",
@@ -13230,7 +13230,7 @@
         "evidence": 1
       },
       {
-        "prompt_es": "¿Cuánto cuesta la primera opción?",
+        "prompt_es": "¿Cuánto cuesta la mochila más bonita?",
         "options": [
           "Cincuenta euros",
           "Cuarenta euros",
@@ -13264,10 +13264,10 @@
     "sentences": [
       {
         "id": "rd_a2m05_a_00",
-        "it": "Quale scegli, questo o quello?",
-        "es": "¿Cuál eliges, esta o aquella?",
+        "it": "Quale zaino scegli, questo o quello?",
+        "es": "¿Qué mochila eliges, esta o aquella?",
         "speaker": "Laura",
-        "audio": "5a9cfbfa1812"
+        "audio": "4949048c5177"
       },
       {
         "id": "rd_a2m05_a_01",
@@ -13309,10 +13309,10 @@
       },
       {
         "id": "rd_a2m05_a_06",
-        "it": "Questo ha qualche tasca in più.",
-        "es": "Esta tiene algún bolsillo más.",
+        "it": "Quello ha anche qualche tasca in più.",
+        "es": "Aquella tiene además algunos bolsillos más.",
         "speaker": "Laura",
-        "audio": "1ce8bbab6147"
+        "audio": "4bf7556e4219"
       },
       {
         "id": "rd_a2m05_a_07",
@@ -13434,18 +13434,18 @@
       },
       {
         "id": "rd_a2m05_b_05",
-        "it": "Sono carine. Ha un numero più grande?",
-        "es": "Son bonitos. ¿Tiene un número más grande?",
+        "it": "Sono carine. Ha il quarantaquattro?",
+        "es": "Son bonitos. ¿Tiene el cuarenta y cuatro?",
         "speaker": "Paolo",
-        "audio": "f69ef23e115a",
+        "audio": "3df6fb30fba6",
         "voice": 2
       },
       {
         "id": "rd_a2m05_b_06",
-        "it": "Mi dispiace, non ho nessun paio più grande.",
-        "es": "Lo siento, no tengo ningún par más grande.",
+        "it": "Mi dispiace, non ho nessun paio più grande del quarantatré.",
+        "es": "Lo siento, no tengo ningún par más grande que el cuarenta y tres.",
         "speaker": "Elena",
-        "audio": "7af8a9b9d3ff"
+        "audio": "56482ce70c72"
       },
       {
         "id": "rd_a2m05_b_07",
@@ -14196,7 +14196,7 @@
         "options": [
           "En la misma ventanilla",
           "En el banco",
-          "En el estanco (tabaccheria)"
+          "En la tabaquería (tabaccheria)"
         ],
         "answer": 2,
         "evidence": 6
@@ -14262,7 +14262,7 @@
       {
         "id": "rd_a2m06_e_06",
         "it": "In tabaccheria, qui davanti. Poi torni da me.",
-        "es": "En el estanco, aquí enfrente. Después vuelva aquí.",
+        "es": "En la tabaquería, aquí enfrente. Después vuelva aquí.",
         "speaker": "Impiegata",
         "audio": "6ae66875949d"
       },
@@ -14584,10 +14584,10 @@
       },
       {
         "id": "rd_a2m07_a_07",
-        "it": "Va bene. Verrò in bici se c'è il sole.",
-        "es": "Bien. Iré en bici si hay sol.",
+        "it": "Va bene. Se piove, verrò in autobus.",
+        "es": "Bien. Si llueve, iré en autobús.",
         "speaker": "Laura",
-        "audio": "d667d181a5aa",
+        "audio": "a4a85bb3f55d",
         "voice": 2
       },
       {
@@ -14641,7 +14641,7 @@
         "prompt_es": "¿Quiénes más estarán?",
         "options": [
           "Marco y Anna",
-          "Nadie más, solo nosotros dos",
+          "Nadie más, solo ellos dos",
           "Sara y Luca"
         ],
         "answer": 0,
@@ -14869,10 +14869,10 @@
       },
       {
         "id": "rd_a2m07_c_05",
-        "it": "Sì, ma non riesco a parlare in fretta.",
+        "it": "Sì, ma non riesco a parlare velocemente.",
         "es": "Sí, pero no logro hablar rápido.",
         "speaker": "Luca",
-        "audio": "25a2081d42c5",
+        "audio": "b0d0e3eee45a",
         "voice": 2
       },
       {
@@ -15035,7 +15035,7 @@
       {
         "id": "rd_a2m08_a_07",
         "it": "Salga al primo piano e giri a destra.",
-        "es": "Suba al primer piso y doble a la derecha.",
+        "es": "Suba al primer piso (sobre la planta baja) y doble a la derecha.",
         "speaker": "Bibliotecario",
         "audio": "fc19e3d1ae63",
         "voice": 2
@@ -15250,7 +15250,7 @@
         "options": [
           "El lunes",
           "Hoy en la mañana",
-          "Mañana en la tarde"
+          "Mañana en la noche"
         ],
         "answer": 2,
         "evidence": 4
@@ -15321,7 +15321,7 @@
       {
         "id": "rd_a2m08_entrada_04",
         "it": "Passa domani sera. Non dare troppa acqua!",
-        "es": "Pasa mañana en la tarde. ¡No les eches demasiada agua!",
+        "es": "Pasa mañana en la noche. ¡No les eches demasiada agua!",
         "speaker": "Giulia",
         "audio": "6341896326a6"
       },
@@ -15515,10 +15515,10 @@
       },
       {
         "id": "rd_a2m09_a_07",
-        "it": "Domani vado all'aeroporto. Quanto tempo ci vuole?",
-        "es": "Mañana voy al aeropuerto. ¿Cuánto se tarda?",
+        "it": "Venerdì vado all'aeroporto. Quanto tempo ci vuole?",
+        "es": "El viernes voy al aeropuerto. ¿Cuánto se tarda?",
         "speaker": "Laura",
-        "audio": "abc7e0d65831",
+        "audio": "9dbd4a5c6b38",
         "voice": 2
       },
       {
@@ -15602,7 +15602,7 @@
         "prompt_es": "¿Dónde debe esperar Matteo?",
         "options": [
           "En el bar",
-          "Cerca del andén dos",
+          "Cerca del andén uno",
           "Frente a la boletería"
         ],
         "answer": 1,
@@ -15680,10 +15680,10 @@
       },
       {
         "id": "rd_a2m09_b_09",
-        "it": "Sì, aspetti vicino al binario due.",
-        "es": "Sí, espere cerca del andén dos.",
+        "it": "Sì, aspetti vicino al binario uno.",
+        "es": "Sí, espere cerca del andén uno.",
         "speaker": "Impiegata",
-        "audio": "36836803ce95",
+        "audio": "2d679f779f9c",
         "voice": 2
       },
       {
@@ -15794,7 +15794,7 @@
       {
         "id": "rd_a2m09_d_03",
         "it": "Al bar o dal tabaccaio. Costa due euro.",
-        "es": "En el bar o en el estanco. Cuesta dos euros.",
+        "es": "En el bar o en la tabaquería. Cuesta dos euros.",
         "speaker": "Paolo",
         "audio": "fc5e11fc6dd3",
         "voice": 2
@@ -15907,11 +15907,11 @@
         "evidence": 7
       },
       {
-        "prompt_es": "¿Qué debe hacer Marco antes de subir?",
+        "prompt_es": "¿Para qué tren vale el boleto?",
         "options": [
-          "Validar el boleto",
-          "Pagar de nuevo el boleto en la taquilla",
-          "Pedir un taxi en la puerta de la estación"
+          "Solo para ese tren",
+          "Para cualquier tren del día",
+          "Para los trenes regionales"
         ],
         "answer": 0,
         "evidence": 11
@@ -15981,17 +15981,17 @@
       },
       {
         "id": "rd_a2m09_entrada_08",
-        "it": "Devo cambiare? Ci arrivo direttamente?",
-        "es": "¿Tengo que cambiar? ¿Llego directamente?",
+        "it": "Devo cambiare o ci arrivo direttamente?",
+        "es": "¿Tengo que cambiar o llego directamente?",
         "speaker": "Marco",
-        "audio": "48b9ec3deb41"
+        "audio": "4f821db5b128"
       },
       {
         "id": "rd_a2m09_entrada_09",
-        "it": "Sì, ci arriva senza cambiare.",
-        "es": "Sí, llega sin cambiar.",
+        "it": "Ci arriva direttamente, senza cambiare.",
+        "es": "Llega directamente, sin cambiar.",
         "speaker": "Impiegato",
-        "audio": "a7a0ef63fd16",
+        "audio": "a5ecaa4fb9e6",
         "voice": 2
       },
       {
@@ -16003,10 +16003,10 @@
       },
       {
         "id": "rd_a2m09_entrada_11",
-        "it": "Sono trentadue euro. Convalidi il biglietto prima di salire.",
-        "es": "Son treinta y dos euros. Valide el boleto antes de subir.",
+        "it": "Sono trentadue euro. Il biglietto vale solo per questo treno.",
+        "es": "Son treinta y dos euros. El boleto vale solo para este tren.",
         "speaker": "Impiegato",
-        "audio": "c870aff2266f",
+        "audio": "f6000e4d3d4f",
         "voice": 2
       },
       {
@@ -16210,7 +16210,7 @@
         "evidence": 2
       },
       {
-        "prompt_es": "¿Qué medio de transporte prefiere finalmente?",
+        "prompt_es": "¿Qué medio de transporte eligen al final?",
         "options": [
           "La bicicleta",
           "El tren",
@@ -16364,7 +16364,7 @@
         "options": [
           "No logra abrir un archivo",
           "No se enciende",
-          "Está muy lento"
+          "Está muy lenta"
         ],
         "answer": 0,
         "evidence": 4
@@ -16417,7 +16417,7 @@
       {
         "id": "rd_a2m10_c_03",
         "it": "Vuoi una mano? Posso guardare io.",
-        "es": "¿Quieres una mano? Puedo mirar yo.",
+        "es": "¿Te doy una mano? Puedo mirar yo.",
         "speaker": "Elena",
         "audio": "1a63100b8b3d",
         "voice": 2
@@ -17549,7 +17549,7 @@
     "translation": "IA (Claude), sin revisar por un hablante nativo",
     "questions": [
       {
-        "prompt_es": "¿En qué ciudad busca casa Marta?",
+        "prompt_es": "¿En qué ciudad busca casa Barbara?",
         "options": [
           "Siena, en el centro, cerca de la plaza",
           "Florencia",
@@ -17603,9 +17603,9 @@
     "sentences": [
       {
         "id": "rd_casa_00",
-        "it": "Marta cerca da tempo un appartamento o un monolocale a Firenze.",
-        "es": "Marta busca desde hace tiempo un apartamento o un estudio en Florencia.",
-        "audio": "a14e9e3afc6a"
+        "it": "Barbara cerca da tempo un appartamento o un monolocale a Firenze.",
+        "es": "Barbara busca desde hace tiempo un apartamento o un estudio en Florencia.",
+        "audio": "3d7b5588ff8f"
       },
       {
         "id": "rd_casa_01",
@@ -17667,7 +17667,7 @@
       {
         "id": "rd_casa_09",
         "it": "In centro, al secondo piano di un palazzo vicino al Duomo.",
-        "es": "En el centro, en el segundo piso de un edificio cerca del Duomo.",
+        "es": "En el centro, en el segundo piso (sin contar la planta baja) de un edificio cerca del Duomo.",
         "speaker": "Marta",
         "audio": "c6d6bbbbb9d5",
         "voice": 2
@@ -18520,16 +18520,16 @@
       },
       {
         "id": "rd_david_06",
-        "it": "Interessante! Perché ha fatto quest'opera?",
-        "es": "¡Interesante! ¿Por qué hizo esta obra?",
+        "it": "Interessante!",
+        "es": "¡Interesante!",
         "speaker": "Artemisia",
-        "audio": "9de312d16bc8"
+        "audio": "1714bb94a36e"
       }
     ]
   },
   {
     "id": "rd_descriviamo",
-    "title": "Descriviamo tutt*",
+    "title": "Descriviamo tutti",
     "level": "A1",
     "kind": "lectura",
     "source": {
@@ -19215,7 +19215,7 @@
         "evidence": 3
       },
       {
-        "prompt_es": "¿Quién hace el aseo en casa de Tommaso?",
+        "prompt_es": "¿Quién hace la limpieza en casa de Tommaso?",
         "options": [
           "Él mismo",
           "Su madre",
@@ -19265,7 +19265,7 @@
       {
         "id": "rd_faccende_02",
         "it": "Io pulisco la mia stanza, faccio il mio letto e passo l'aspirapolvere.",
-        "es": "Yo limpio mi pieza, hago mi cama y paso la aspiradora.",
+        "es": "Yo limpio mi habitación, hago mi cama y paso la aspiradora.",
         "speaker": "Giuditta",
         "audio": "a7991d9c8190",
         "voice": 2
@@ -19297,7 +19297,7 @@
       {
         "id": "rd_faccende_06",
         "it": "Io lavoro tutto il giorno e ho una signora che viene a fare le pulizie.",
-        "es": "Yo trabajo todo el día y tengo una señora que viene a hacer el aseo.",
+        "es": "Yo trabajo todo el día y tengo una señora que viene a hacer la limpieza.",
         "speaker": "Tommaso",
         "audio": "3215c9ee5608"
       },
@@ -19711,7 +19711,7 @@
       {
         "id": "rd_giornata_03",
         "it": "Alle 12:30 va alla paninoteca in centro per mangiare un panino con gli amici.",
-        "es": "A las 12:30 va a la sandwichería del centro para comer un bocadillo con los amigos.",
+        "es": "A las 12:30 va a la sandwichería del centro para comer un sándwich con los amigos.",
         "audio": "5ba747773fb0"
       },
       {
@@ -19985,7 +19985,7 @@
       {
         "id": "rd_gonna_00",
         "it": "È sera.",
-        "es": "Es de noche.",
+        "es": "Es el final de la tarde.",
         "audio": "ffa149e893ef"
       },
       {
@@ -21025,9 +21025,9 @@
       },
       {
         "id": "rd_medici_04",
-        "it": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Piero il Gottoso.",
-        "es": "Los tíos de Giovanni el Popular son Carlo, Giovanni y Piero el Gotoso.",
-        "audio": "84b17e7db5b5"
+        "it": "Gli zii di Lorenzo il Magnifico sono Carlo e Giovanni.",
+        "es": "Los tíos de Lorenzo el Magnífico son Carlo y Giovanni.",
+        "audio": "cb7dcc82aab9"
       },
       {
         "id": "rd_medici_05",
@@ -21061,9 +21061,9 @@
       },
       {
         "id": "rd_medici_10",
-        "it": "La madre di Lucrezia è Clarissa.",
-        "es": "La madre de Lucrezia es Clarissa.",
-        "audio": "d188a5346cff"
+        "it": "Una figlia di Lorenzo e Clarice si chiama Lucrezia, come la nonna.",
+        "es": "Una hija de Lorenzo y Clarice se llama Lucrezia, como su abuela.",
+        "audio": "8c6faf8ddf54"
       },
       {
         "id": "rd_medici_11",
@@ -21650,7 +21650,7 @@
       {
         "id": "rd_negozio_00",
         "it": "Buongiorno, come posso aiutarla?",
-        "es": "Buenos días, ¿cómo puedo ayudarla?",
+        "es": "Buenos días, ¿en qué puedo ayudarle?",
         "speaker": "Commessa",
         "audio": "3d9c7efe7590"
       },
@@ -21815,7 +21815,7 @@
       {
         "id": "rd_nonstobene_00",
         "it": "Pronto, Luca! Come stai?",
-        "es": "¡Hola, Luca! ¿Cómo estás?",
+        "es": "¡Aló, Luca! ¿Cómo estás?",
         "speaker": "Anna",
         "audio": "20a1ded52058"
       },
@@ -22081,7 +22081,7 @@
         "evidence": 12
       },
       {
-        "prompt_es": "¿De qué es famosa la cocina italiana?",
+        "prompt_es": "¿Qué dice el texto de la cocina italiana?",
         "options": [
           "Es poco popular",
           "Es solo para fiestas",
@@ -22238,7 +22238,7 @@
         "prompt_es": "¿Qué piden?",
         "options": [
           "Una pizza margarita y dos cervezas en la barra",
-          "Un café, dos capuchinos y pasteles",
+          "Un café, un capuchino y pasteles",
           "Solo agua mineral con limón y hielo, sin nada más"
         ],
         "answer": 1,
@@ -22249,9 +22249,9 @@
     "sentences": [
       {
         "id": "rd_pasticceria_00",
-        "it": "I signori attraversano la strada e entrano nella pasticceria «Dolci di Firenze».",
-        "es": "Los señores cruzan la calle y entran en la pastelería «Dolci di Firenze».",
-        "audio": "fb545befa846"
+        "it": "Il signor Mattarella e la signora Winfrey attraversano la strada e entrano nella pasticceria «Dolci di Firenze».",
+        "es": "El señor Mattarella y la señora Winfrey cruzan la calle y entran en la pastelería «Dolci di Firenze».",
+        "audio": "d16a53a1ee0e"
       },
       {
         "id": "rd_pasticceria_01",
@@ -22291,9 +22291,9 @@
       },
       {
         "id": "rd_pasticceria_07",
-        "it": "Il signor Mattarella e la signora Winfrey ordinano un caffè, due cappuccini e delle paste.",
-        "es": "El señor Mattarella y la señora Winfrey piden un café, dos capuchinos y unos pasteles.",
-        "audio": "8e436e5dee20"
+        "it": "Il signor Mattarella e la signora Winfrey ordinano un caffè, un cappuccino e delle paste.",
+        "es": "El señor Mattarella y la señora Winfrey piden un café, un capuchino y unos pasteles.",
+        "audio": "031b4eaf0020"
       }
     ]
   },
@@ -22907,14 +22907,14 @@
         "evidence": 2
       },
       {
-        "prompt_es": "¿Para quién es el regalo?",
+        "prompt_es": "¿Cuándo van al cine?",
         "options": [
-          "Para ti",
-          "Para ellos",
-          "Para mí"
+          "Esta noche",
+          "El sábado",
+          "Mañana"
         ],
         "answer": 0,
-        "evidence": 4
+        "evidence": 0
       }
     ],
     "adapted": true,
@@ -22958,6 +22958,139 @@
         "it": "Cerco proprio te.",
         "es": "Te busco justo a ti.",
         "audio": "5e6b1f001db4"
+      }
+    ]
+  },
+  {
+    "id": "rd_regalo_sara",
+    "title": "Un regalo per Sara",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuándo es el cumpleaños de Sara?",
+        "options": [
+          "Mañana",
+          "Hoy",
+          "El sábado"
+        ],
+        "answer": 0,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Por qué no le regalan un libro?",
+        "options": [
+          "Porque no le gusta leer",
+          "Porque tiene demasiados",
+          "Porque es caro"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Quiénes saben dónde vive Sara?",
+        "options": [
+          "Marta y Luca",
+          "Anna y Paolo",
+          "Nadie"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Quién compra el bolso?",
+        "options": [
+          "Luca",
+          "Anna",
+          "Marta"
+        ],
+        "answer": 2,
+        "evidence": 5
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_regalo_sara_00",
+        "it": "Luca, sai che domani è il compleanno di Sara?",
+        "es": "Luca, ¿sabes que mañana es el cumpleaños de Sara?",
+        "speaker": "Marta",
+        "audio": "04533133ac90"
+      },
+      {
+        "id": "rd_regalo_sara_01",
+        "it": "Davvero? E cosa le diamo?",
+        "es": "¿En serio? ¿Y qué le damos?",
+        "speaker": "Luca",
+        "audio": "a7e988876bd5",
+        "voice": 2
+      },
+      {
+        "id": "rd_regalo_sara_02",
+        "it": "Non so. Lei dice sempre che ha troppi libri.",
+        "es": "No sé. Ella siempre dice que tiene demasiados libros.",
+        "speaker": "Marta",
+        "audio": "1b103257dfee"
+      },
+      {
+        "id": "rd_regalo_sara_03",
+        "it": "Allora diamo a Sara una borsa. Sai dove abita?",
+        "es": "Entonces le damos un bolso a Sara. ¿Sabes dónde vive?",
+        "speaker": "Luca",
+        "audio": "082821ce07cf",
+        "voice": 2
+      },
+      {
+        "id": "rd_regalo_sara_04",
+        "it": "No, ma Anna e Paolo sanno l'indirizzo.",
+        "es": "No, pero Anna y Paolo saben la dirección.",
+        "speaker": "Marta",
+        "audio": "3b5cb736c836"
+      },
+      {
+        "id": "rd_regalo_sara_05",
+        "it": "Bene. Io do i soldi e tu compri la borsa.",
+        "es": "Bien. Yo doy el dinero y tú compras el bolso.",
+        "speaker": "Luca",
+        "audio": "27b23be8465e",
+        "voice": 2
+      },
+      {
+        "id": "rd_regalo_sara_06",
+        "it": "Va bene. E a Sara cosa diciamo?",
+        "es": "Está bien. ¿Y a Sara qué le decimos?",
+        "speaker": "Marta",
+        "audio": "89429cd95f47"
+      },
+      {
+        "id": "rd_regalo_sara_07",
+        "it": "Niente! È una sorpresa. Io non dico niente.",
+        "es": "¡Nada! Es una sorpresa. Yo no digo nada.",
+        "speaker": "Luca",
+        "audio": "ac8492ecb65a",
+        "voice": 2
+      },
+      {
+        "id": "rd_regalo_sara_08",
+        "it": "Ma tu non sai tenere un segreto!",
+        "es": "¡Pero tú no sabes guardar un secreto!",
+        "speaker": "Marta",
+        "audio": "a5d5c919c792"
+      },
+      {
+        "id": "rd_regalo_sara_09",
+        "it": "Questa volta sì!",
+        "es": "¡Esta vez sí!",
+        "speaker": "Luca",
+        "audio": "9c0c5fa6e2ae",
+        "voice": 2
       }
     ]
   },
@@ -23889,7 +24022,7 @@
         "evidence": 2
       },
       {
-        "prompt_es": "¿A qué hora empieza?",
+        "prompt_es": "¿A qué hora va Sara al cine?",
         "options": [
           "A las siete y media",
           "A las nueve",
@@ -24178,9 +24311,9 @@
       },
       {
         "id": "rd_spese_01",
-        "it": "Molti fanno le spese in rete, ma altri preferiscono fare le spese al centro commerciale o al mercato perché preferiscono provare i vestiti o preferiscono pagare in contanti invece che usare la carta di credito o la carta bancomat.",
-        "es": "Muchos compran por internet, pero otros prefieren comprar en el centro comercial o en el mercado porque prefieren probarse la ropa o pagar en efectivo en vez de usar la tarjeta de crédito o la tarjeta de débito.",
-        "audio": "dd09f36dc0ad"
+        "it": "Molti fanno le spese in rete. Altri preferiscono il centro commerciale o il mercato, perché lì possono provare i vestiti e pagare in contanti.",
+        "es": "Muchos compran por internet. Otros prefieren el centro comercial o el mercado, porque allí pueden probarse la ropa y pagar en efectivo.",
+        "audio": "b031302dd69a"
       },
       {
         "id": "rd_spese_02",
@@ -24498,11 +24631,11 @@
         "evidence": 2
       },
       {
-        "prompt_es": "¿De qué es famosa Florencia según Artemisia?",
+        "prompt_es": "¿Por qué es famosa Florencia según Artemisia?",
         "options": [
-          "De su playa de arena blanca, muy famosa",
-          "De sus artesanos",
-          "De sus montañas"
+          "Por su playa de arena blanca",
+          "Por sus artesanos",
+          "Por sus montañas"
         ],
         "answer": 1,
         "evidence": 8
@@ -24948,7 +25081,7 @@
       {
         "id": "rd_tempolibero_14",
         "it": "La birra è buona e fanno anche dei buoni panini.",
-        "es": "La cerveza es buena y también hacen buenos bocadillos.",
+        "es": "La cerveza es buena y también hacen buenos sándwiches.",
         "speaker": "Francesco",
         "audio": "8cd5189b3b4a"
       }
@@ -25304,8 +25437,8 @@
         "prompt_es": "¿Qué hace Valentina por la mañana, antes de las clases?",
         "options": [
           "Toma un café en el bar bajo su casa",
-          "Desayuna en la biblioteca con sus amigas Francesca y Antonella",
-          "Corre en el parque de Parma antes de ir a la universidad"
+          "Desayuna en la biblioteca con sus amigas",
+          "Corre en el parque de la universidad"
         ],
         "answer": 0,
         "evidence": 4
@@ -25730,7 +25863,7 @@
       {
         "id": "rd_viviamo_04",
         "it": "L'appartamento è in un palazzo antico ed è al terzo piano.",
-        "es": "El apartamento está en un edificio antiguo y está en el tercer piso.",
+        "es": "El apartamento está en un edificio antiguo y está en el tercer piso (sin contar la planta baja).",
         "speaker": "Michelangelo",
         "audio": "3ca4932c03f0",
         "voice": 2

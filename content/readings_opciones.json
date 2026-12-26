@@ -153,14 +153,14 @@
    "1": [
     "Durmió en un banco",
     "Leyó un libro",
-    "Comió un bocadillo"
+    "Comió un sándwich"
    ]
   },
   "ls_a2hito_01": {
    "0": [
     "A Roma",
     "A Florencia",
-    "A Venecia, en barco por los canales"
+    "A Venecia"
    ],
    "3": [
     "Treinta euros por noche, con desayuno incluido",
@@ -179,10 +179,10 @@
    "2": [
     "A un colega, Paolo.",
     "A Anna, en la puerta de la estación.",
-    "A un vendedor de periódicos junto a la taquilla."
+    "A un vendedor de periódicos junto a la boletería."
    ],
    "4": [
-    "Ir a la oficina juntos mañana a primera hora, en el coche de Paolo.",
+    "Ir a la oficina juntos mañana a primera hora, en el auto de Paolo.",
     "Llamar a Paolo para pedirle disculpas por el tren.",
     "Encontrarse en el bar a las tres."
    ]
@@ -295,8 +295,8 @@
   },
   "rd_a2hito_relato": {
    "2": [
-    "Un helado de chocolate en la playa",
-    "Una pizza en el restaurante del pueblo",
+    "Un helado",
+    "Una pizza",
     "Un sándwich"
    ]
   },
@@ -365,7 +365,7 @@
    "1": [
     "Marco y Anna",
     "Sara y Luca",
-    "Nadie más, solo nosotros dos"
+    "Nadie más, solo ellos dos"
    ]
   },
   "rd_a2m08_a": {
@@ -396,9 +396,9 @@
     "A Roma, con el tren regional de las tres"
    ],
    "4": [
-    "Validar el boleto",
-    "Pagar de nuevo el boleto en la taquilla",
-    "Pedir un taxi en la puerta de la estación"
+    "Solo para ese tren",
+    "Para cualquier tren del día",
+    "Para los trenes regionales"
    ]
   },
   "rd_a2m10_a": {
@@ -611,7 +611,7 @@
     "Caffè Roma Nuova, en la plaza central"
    ],
    "3": [
-    "Un café, dos capuchinos y pasteles",
+    "Un café, un capuchino y pasteles",
     "Solo agua mineral con limón y hielo, sin nada más",
     "Una pizza margarita y dos cervezas en la barra"
    ]
@@ -679,9 +679,9 @@
   },
   "rd_stemmi": {
    "2": [
-    "De su playa de arena blanca, muy famosa",
-    "De sus montañas",
-    "De sus artesanos"
+    "Por su playa de arena blanca",
+    "Por sus montañas",
+    "Por sus artesanos"
    ],
    "4": [
     "A los herreros, que trabajan el hierro en la ciudad",
@@ -717,9 +717,9 @@
   },
   "rd_valentina": {
    "1": [
-    "Corre en el parque de Parma antes de ir a la universidad",
+    "Corre en el parque de la universidad",
     "Toma un café en el bar bajo su casa",
-    "Desayuna en la biblioteca con sus amigas Francesca y Antonella"
+    "Desayuna en la biblioteca con sus amigas"
    ],
    "4": [
     "La clásica",

@@ -1,0 +1,214 @@
+{
+ "_nota": "Lección 33 partida en dos (decisión del usuario, 2026-12-26). Las formas de noi, voi y loro casi no se preguntaban: escritas por la IA, porque en Tatoeba no hay frases cortas de estas formas con el sujeto escrito, que hace falta para saber qué persona va. Sin revisión de un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Io do il libro ad Anna.",
+   "es": "Yo le doy el libro a Anna."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Tu dai l'acqua al cane?",
+   "es": "¿Tú le das agua al perro?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Lui dà un caffè a Marco.",
+   "es": "Él le da un café a Marco."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Noi diamo il pane al cane.",
+   "es": "Nosotros le damos el pan al perro."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Noi diamo un libro a Sara.",
+   "es": "Nosotros le damos un libro a Sara."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Voi date l'acqua al gatto?",
+   "es": "¿Ustedes le dan agua al gato?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Voi date il libro a Marco?",
+   "es": "¿Ustedes le dan el libro a Marco?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Loro danno il latte al gatto.",
+   "es": "Ellos le dan leche al gato."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Io dico la verità.",
+   "es": "Yo digo la verdad."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Tu dici di no?",
+   "es": "¿Tú dices que no?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Noi diciamo la verità.",
+   "es": "Nosotros decimos la verdad."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Noi diciamo sempre grazie.",
+   "es": "Nosotros siempre decimos gracias."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Voi dite di sì?",
+   "es": "¿Ustedes dicen que sí?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Voi dite la verità?",
+   "es": "¿Ustedes dicen la verdad?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Loro dicono di no.",
+   "es": "Ellos dicen que no."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_2",
+   "nivel": "A1",
+   "it": "Loro dicono sempre la verità.",
+   "es": "Ellos siempre dicen la verdad."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Tu esci stasera?",
+   "es": "¿Tú sales esta noche?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Tu esci con Marta?",
+   "es": "¿Tú sales con Marta?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Lei esce alle otto.",
+   "es": "Ella sale a las ocho."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Lui esce di casa presto.",
+   "es": "Él sale de casa temprano."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Noi usciamo stasera.",
+   "es": "Nosotros salimos esta noche."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Noi usciamo alle nove.",
+   "es": "Nosotros salimos a las nueve."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Noi non usciamo oggi.",
+   "es": "Nosotros no salimos hoy."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Voi uscite stasera?",
+   "es": "¿Ustedes salen esta noche?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Voi uscite con Paolo?",
+   "es": "¿Ustedes salen con Paolo?"
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Voi uscite sempre insieme.",
+   "es": "Ustedes siempre salen juntos."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Loro escono stasera.",
+   "es": "Ellos salen esta noche."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Loro escono alle sette.",
+   "es": "Ellos salen a las siete."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Loro non escono mai.",
+   "es": "Ellos no salen nunca."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Noi beviamo un caffè.",
+   "es": "Nosotros tomamos un café."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Loro bevono acqua.",
+   "es": "Ellos beben agua."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Loro bevono il tè.",
+   "es": "Ellos toman té."
+  },
+  {
+   "codigo": "ERR_PRESENT_IRREGULAR_3",
+   "nivel": "A1",
+   "it": "Loro non bevono vino.",
+   "es": "Ellos no beben vino."
+  }
+ ],
+ "de_tatoeba": [],
+ "rechazadas": [
+  {
+   "id": "s_3782348",
+   "nota": "repetida: «Tu bevi caffè?» y «Tu bevi il caffè?» son la misma pregunta"
+  },
+  {
+   "id": "s_5528082",
+   "nota": "repetida: la misma frase con el adjetivo en otro orden"
+  }
+ ]
+}

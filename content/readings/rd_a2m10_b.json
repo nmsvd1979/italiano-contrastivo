@@ -102,7 +102,7 @@
       "evidence": 2
     },
     {
-      "prompt_es": "¿Qué medio de transporte prefiere finalmente?",
+      "prompt_es": "¿Qué medio de transporte eligen al final?",
       "options": [
         "El auto",
         "El tren",

@@ -2,6 +2,8 @@
  "_nota": "Frase de ejemplo de las palabras que ninguna oración de la ruta traía (ronda 12 del loop). «tatoeba»: elegidas entre pares directos italiano–español de Tatoeba (CC BY 2.0 FR), con autor e id («forza» viene de un par vía inglés, comprobado: es el mismo refrán). «publicadas»: oraciones que la app ya publica. Las que faltan las escribió la IA: EJEMPLOS_PALABRAS en scripts/autorales.py. Las une scripts/tarjetas_palabras.py.",
  "publicadas": {
   "complimenti": "Complimenti, Marco!",
+  "bicchiere": "Questo è un bicchiere d'acqua.",
+  "foresta": "Siamo nella foresta.",
   "allora": "Allora conosci Silvia?",
   "troppa": "Ho troppa fame per studiare.",
   "troppi": "Ci sono troppi turisti.",

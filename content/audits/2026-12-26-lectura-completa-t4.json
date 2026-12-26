@@ -1,0 +1,294 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 4: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Ho viaggiato in treno.",
+   "es": "Viajé en tren."
+  },
+  {
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Ieri ho camminato molto.",
+   "es": "Ayer caminé mucho."
+  },
+  {
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Vado regolarmente in palestra.",
+   "es": "Voy regularmente al gimnasio."
+  },
+  {
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Faccio sport regolarmente.",
+   "es": "Hago deporte regularmente."
+  },
+  {
+   "codigo": "ERR_TEMPO_FA_DA",
+   "nivel": "A2",
+   "it": "Ho letto il libro in due giorni.",
+   "es": "Leí el libro en dos días."
+  },
+  {
+   "codigo": "ERR_PRIMA_DI",
+   "nivel": "A2",
+   "it": "Ho mangiato dopo essere tornato a casa.",
+   "es": "Comí después de volver a casa."
+  },
+  {
+   "codigo": "ERR_PRIMA_DI",
+   "nivel": "A2",
+   "it": "Dopo essere arrivato, ho chiamato Anna.",
+   "es": "Después de llegar, llamé a Anna."
+  },
+  {
+   "codigo": "ERR_VOC_COMUNICAZIONE",
+   "nivel": "A1",
+   "it": "Il tuo schermo è rotto.",
+   "es": "Tu pantalla está rota."
+  },
+  {
+   "codigo": "ERR_VOC_COMUNICAZIONE",
+   "nivel": "A1",
+   "it": "Il mio schermo è nuovo.",
+   "es": "Mi pantalla es nueva."
+  },
+  {
+   "codigo": "ERR_VOC_COMUNICAZIONE",
+   "nivel": "A1",
+   "it": "La rete non funziona.",
+   "es": "La red no funciona."
+  },
+  {
+   "codigo": "ERR_VOC_COMUNICAZIONE",
+   "nivel": "A1",
+   "it": "Oggi la rete non funziona.",
+   "es": "Hoy la red no funciona."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "id": "s_7014971",
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Ho nuotato ieri.",
+   "es": "Nadé ayer."
+  },
+  {
+   "id": "s_7016986",
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Hai nuotato molto?",
+   "es": "¿Nadaste mucho?"
+  },
+  {
+   "id": "s_778305",
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Ho camminato fino alla stazione.",
+   "es": "Caminé hasta la estación."
+  },
+  {
+   "id": "s_3808980",
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Tom ha camminato.",
+   "es": "Tom caminó."
+  },
+  {
+   "id": "s_5508529",
+   "codigo": "ERR_AUX_ESSERE",
+   "nivel": "A1",
+   "it": "Come hai dormito?",
+   "es": "¿Cómo dormiste?"
+  },
+  {
+   "id": "s_350389",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Cosa hai fatto ieri?",
+   "es": "¿Qué hiciste ayer?"
+  },
+  {
+   "id": "s_2792938",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Hai fatto i compiti?",
+   "es": "¿Hiciste la tarea?"
+  },
+  {
+   "id": "s_4996704",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho visto un amico.",
+   "es": "Vi a un amigo."
+  },
+  {
+   "id": "s_430304",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho già visto il film.",
+   "es": "Ya vi la película."
+  },
+  {
+   "id": "s_2560896",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho detto la verità.",
+   "es": "Dije la verdad."
+  },
+  {
+   "id": "s_376551",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho scritto una lettera.",
+   "es": "Escribí una carta."
+  },
+  {
+   "id": "s_6002850",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho perso il treno.",
+   "es": "Perdí el tren."
+  },
+  {
+   "id": "s_3343446",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho perso le mie chiavi.",
+   "es": "Perdí mis llaves."
+  },
+  {
+   "id": "s_8613194",
+   "codigo": "ERR_PP_PARTICIPI_IRREG",
+   "nivel": "A2",
+   "it": "Ho aperto la porta.",
+   "es": "Abrí la puerta."
+  },
+  {
+   "id": "s_4264075",
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Mangia lentamente.",
+   "es": "Come lentamente."
+  },
+  {
+   "id": "s_3194920",
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Tom parla lentamente.",
+   "es": "Tom habla lentamente."
+  },
+  {
+   "id": "s_1297624",
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Parla chiaramente.",
+   "es": "Habla claramente."
+  },
+  {
+   "id": "s_1514998",
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Corro velocemente.",
+   "es": "Corro velozmente."
+  },
+  {
+   "id": "s_2435898",
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Impara velocemente.",
+   "es": "Él aprende velozmente."
+  },
+  {
+   "id": "s_3477260",
+   "codigo": "ERR_AVVERBI_MENTE",
+   "nivel": "A2",
+   "it": "Era felicemente sposato.",
+   "es": "Él estaba felizmente casado."
+  },
+  {
+   "id": "s_1599147",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "nivel": "A2",
+   "it": "Ho fatto il lavoro in tre giorni.",
+   "es": "Hice el trabajo en tres días."
+  },
+  {
+   "id": "s_1599162",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "nivel": "A2",
+   "it": "Ha fatto il lavoro in due giorni.",
+   "es": "Él hizo el trabajo en dos días."
+  },
+  {
+   "id": "s_10282700",
+   "codigo": "ERR_PRIMA_DI",
+   "nivel": "A2",
+   "it": "È partita cinque minuti dopo essere arrivata.",
+   "es": "Ella se fue cinco minutos después de llegar."
+  },
+  {
+   "id": "s_6536916",
+   "codigo": "ERR_VOC_COMUNICAZIONE",
+   "nivel": "A1",
+   "it": "La linea è occupata.",
+   "es": "La línea está ocupada."
+  },
+  {
+   "id": "s_10252087",
+   "codigo": "ERR_VOC_COMUNICAZIONE",
+   "nivel": "A1",
+   "it": "La linea è ancora occupata.",
+   "es": "La línea todavía está ocupada."
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_3353952",
+   "nota": "mismo español que s_4621"
+  },
+  {
+   "id": "s_1552076",
+   "nota": "misma pregunta que s_1552075"
+  },
+  {
+   "id": "s_1552078",
+   "nota": "misma pregunta que s_1552077"
+  },
+  {
+   "id": "s_409512",
+   "nota": "misma pregunta que s_819231, que usa «compila», el verbo de la ficha"
+  },
+  {
+   "id": "s_1548597",
+   "nota": "misma pregunta que s_1548596 en el mismo segundo intento"
+  },
+  {
+   "id": "s_5345812",
+   "nota": "misma pregunta que s_5345809"
+  },
+  {
+   "id": "s_9708708",
+   "nota": "pide «ricreazione», que nadie enseñó y es parte de lo evaluado"
+  },
+  {
+   "id": "s_969524",
+   "nota": "«lottare» es luchar; para pelear con palabras se dice «litigare»"
+  },
+  {
+   "id": "s_629456",
+   "nota": "«alla domenica» es regional; la app enseña «la domenica»"
+  },
+  {
+   "id": "s_5197826",
+   "nota": "«nella strada» suena a calco; lo normal es «per strada»"
+  },
+  {
+   "id": "s_2038698",
+   "nota": "el español no pide ningún adverbio"
+  }
+ ]
+}

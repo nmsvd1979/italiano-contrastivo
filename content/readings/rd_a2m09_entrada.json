@@ -63,14 +63,14 @@
     },
     {
       "id": "rd_a2m09_entrada_08",
-      "it": "Devo cambiare? Ci arrivo direttamente?",
-      "es": "¿Tengo que cambiar? ¿Llego directamente?",
+      "it": "Devo cambiare o ci arrivo direttamente?",
+      "es": "¿Tengo que cambiar o llego directamente?",
       "speaker": "Marco"
     },
     {
       "id": "rd_a2m09_entrada_09",
-      "it": "Sì, ci arriva senza cambiare.",
-      "es": "Sí, llega sin cambiar.",
+      "it": "Ci arriva direttamente, senza cambiare.",
+      "es": "Llega directamente, sin cambiar.",
       "speaker": "Impiegato"
     },
     {
@@ -81,8 +81,8 @@
     },
     {
       "id": "rd_a2m09_entrada_11",
-      "it": "Sono trentadue euro. Convalidi il biglietto prima di salire.",
-      "es": "Son treinta y dos euros. Valide el boleto antes de subir.",
+      "it": "Sono trentadue euro. Il biglietto vale solo per questo treno.",
+      "es": "Son treinta y dos euros. El boleto vale solo para este tren.",
       "speaker": "Impiegato"
     },
     {
@@ -140,11 +140,11 @@
       "evidence": 7
     },
     {
-      "prompt_es": "¿Qué debe hacer Marco antes de subir?",
+      "prompt_es": "¿Para qué tren vale el boleto?",
       "options": [
-        "Validar el boleto",
-        "Pagar de nuevo",
-        "Pedir un taxi"
+        "Solo para ese tren",
+        "Para cualquier tren del día",
+        "Para los trenes regionales"
       ],
       "answer": 0,
       "evidence": 11

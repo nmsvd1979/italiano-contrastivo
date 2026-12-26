@@ -122,7 +122,7 @@ def test_los_codigos_cubiertos():
         "ERR_AUX_ESSERE", "ERR_PREP_PLACE", "ERR_CE_AGREEMENT", "ERR_PERSONAL_A",
         "ERR_POSSESSIVE_ARTICLE", "ERR_PREP_ARTICLE_CONTRACTION", "ERR_COMPARATIVE_DI", "ERR_TENERE_AVERE",
         "ERR_ARTICLE_ALLOMORPH", "ERR_PARTICIPLE_AGREEMENT", "ERR_POSSESSIVE_SPELLING", "ERR_CONGIUNTIVO_OPINION",
-        "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL",
+        "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3", "ERR_PRESENT_MODAL",
         "ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL",
         "ERR_VOC_FAMILIA", "ERR_VOC_CIBO", "ERR_VOC_CASA", "ERR_VOC_CITTA", "ERR_VOC_TEMPO", "ERR_VOC_CORPO", "ERR_VOC_ANIMALI", "ERR_VOC_LAVORO", "ERR_VOC_NUMERI", "ERR_VOC_INTERROG",
         "ERR_VOC_ABITI", "ERR_VOC_COLORI", "ERR_VOC_CLIMA", "ERR_VOC_TRASPORTI", "ERR_VOC_BAR", "ERR_VOC_TEMPOLIBERO",
@@ -136,7 +136,7 @@ def test_los_codigos_cubiertos():
 
 
 NEW_CODES = set(calques_a2.GENERATORS) | {"ERR_ARTICLE_ALLOMORPH", "ERR_POSSESSIVE_ARTICLE", "ERR_PERSONAL_A", "ERR_PARTICIPLE_AGREEMENT", "ERR_POSSESSIVE_SPELLING", "ERR_CONGIUNTIVO_OPINION",
-             "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL",
+             "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_IRREGULAR_3", "ERR_PRESENT_MODAL",
              "ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_PIACERE_ACCORDO",
              "ERR_GENERE_ES", "ERR_INDEFINITE_ARTICLE", "ERR_RIFLESSIVO_PRONOME", "ERR_PARTICIPIO_ES", "ERR_ORA_ES", "ERR_CHIAMARSI", "ERR_PRONOME_TONICO"}
 
@@ -188,7 +188,7 @@ def test_ningun_calco_aparece_en_el_corpus_validado(parte):
             if code == "ERR_COMPARATIVE_DI":  # «che me» solo es calco tras «più/meno + adjetivo»; «prima che me lo scordi» es otra cosa
                 phrase = r"(?:più|meno) \w+ " + re.escape(phrase)
             if c.kind == "omission":  # «tua idea» está dentro de «la tua idea»: solo cuenta si no lleva artículo antes
-                bare = search(r"(?<!il )(?<!la )(?<!le )(?<!lo )(?<!i )(?<!gli )(?<!una )(?<!un )(?<!nel )(?<!del )(?<!al )(?<!dal )(?<!sul )(?<!col )(?<!più )(?<!è )(?<!sei )(?<!era )(?<!sono )" + re.escape(phrase))  # «una mia amica», «nel nostro tè» y «non sei più mio amico» (uso predicativo) son correctos
+                bare = search(r"(?<!il )(?<!la )(?<!le )(?<!lo )(?<!i )(?<!gli )(?<!una )(?<!un )(?<!nel )(?<!del )(?<!al )(?<!dal )(?<!sul )(?<!col )(?<!più )(?<!è )(?<!sei )(?<!era )(?<!sono )(?<!anche )" + re.escape(phrase))  # «una mia amica», «nel nostro tè» y «non sei più mio amico» (uso predicativo) son correctos
                 assert not bare, (code, phrase)
             else:
                 pattern = phrase if code == "ERR_COMPARATIVE_DI" else re.escape(phrase)
@@ -238,9 +238,9 @@ def test_imperativo_voi_solo_si_es_mandato(it):
     assert find_calque("ERR_IMPERATIVO_VOI", it) is None   # sin «!» ni «per favore», con sujeto o en pregunta no es un mandato claro
 
 
-@pytest.mark.parametrize("it,ok", [("Io so nuotare.", "so"), ("Lui beve il caffè.", "beve"), ("Loro escono stasera.", "escono")])
+@pytest.mark.parametrize("it,ok", [("Io so nuotare.", "so"), ("Loro dicono di no.", "dicono"), ("Lui beve il caffè.", "beve"), ("Loro escono stasera.", "escono")])
 def test_segunda_tanda_de_irregulares(it, ok):
-    c = find_calque("ERR_PRESENT_IRREGULAR_2", it)
+    c = find_calque("ERR_PRESENT_IRREGULAR_2", it) or find_calque("ERR_PRESENT_IRREGULAR_3", it)
     assert c and c.correct == ok and find_calque("ERR_PRESENT_IRREGULAR", it) is None
 
 

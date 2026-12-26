@@ -712,7 +712,7 @@
       "after": [
         "u84"
       ],
-      "goal_es": "Contar por qué perdiste el tren, repetir lo que te dijeron («Mi ha detto: …»), unir las ideas con infatti, invece y non solo… ma anche, y reaccionar con Che sfortuna! y Che fortuna!"
+      "goal_es": "Contar por qué perdiste el tren, repetir lo que te dijeron («Mi ha detto: …»), unir las ideas con infatti (de hecho), invece (en cambio) y non solo… ma anche (no solo… sino también), y reaccionar con Che sfortuna! y Che fortuna!"
     },
     {
       "id": "rp_a2m10_e",
@@ -1033,7 +1033,7 @@
       "minutes": 3,
       "speak_min": 1,
       "after": [
-        "u58"
+        "u08"
       ],
       "source": {
         "book": "Piacere! Elementary Italian",
@@ -1042,7 +1042,7 @@
         "url": "https://pressbooks.uiowa.edu/piacere/chapter/conversazione-un-salto-nel-passato/",
         "chapter": "Conversazione: Un salto nel passato"
       },
-      "intro_es": "Cuenta en 1–2 minutos algo que hiciste en un viaje o un día, real o inventado, con «ho + participio» (ho mangiato, ho visto…). Sin leer.",
+      "intro_es": "Cuenta en 1–2 minutos algo que hiciste en un viaje o un día, real o inventado, con «ho + participio» (ho mangiato, ho visto…) y «sono andato / andata». Sin leer.",
       "questions": [
         {
           "it": "Che cosa hai visto?",
@@ -1063,9 +1063,14 @@
           "it": "Chi hai incontrato?",
           "es": "¿A quién encontraste?",
           "audio": "e7153f7b14fd"
+        },
+        {
+          "it": "Dove sei andato/a?",
+          "es": "¿Adónde fuiste?",
+          "audio": "9f850b9953c6"
         }
       ],
-      "adaptation": "Se usaron solo las preguntas con «avere» (passato prossimo de «ho + participio»). Se omitieron «Dove sei andato/a?», «Chi è venuto con te?» y «Che cosa ti è piaciuto?» (auxiliar «essere»: A2).",
+      "adaptation": "Se omitieron «Chi è venuto con te?» y «Che cosa ti è piaciuto?».",
       "checklist_es": [
         "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
         "No leí: hablé de corrido, aunque con pausas.",
@@ -2385,7 +2390,7 @@
         "items": [
           {
             "it": "Come posso aiutarla?",
-            "es": "¿Cómo puedo ayudarla?",
+            "es": "¿En qué puedo ayudarlo o ayudarla?",
             "audio": "68d3be919e8b"
           },
           {
@@ -2919,6 +2924,14 @@
         "es": "¿A quién encontraste?",
         "task": "ht_passato",
         "audio": "e7153f7b14fd"
+      },
+      {
+        "id": "iq_ht_passato_5",
+        "module": "m11",
+        "it": "Dove sei andato/a?",
+        "es": "¿Adónde fuiste?",
+        "task": "ht_passato",
+        "audio": "9f850b9953c6"
       },
       {
         "id": "iq_m12_1",

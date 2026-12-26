@@ -1,0 +1,271 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 5: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "nuevas": [
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Signor Rossi, La ringrazio.",
+   "es": "Señor Rossi, le agradezco. (usted)"
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Signore, La ringrazio molto.",
+   "es": "Señor, le agradezco mucho. (usted)"
+  },
+  {
+   "codigo": "ERR_COMPARATIVO_IRREG",
+   "nivel": "A2",
+   "it": "È meglio andare a piedi.",
+   "es": "Es mejor ir a pie."
+  },
+  {
+   "codigo": "ERR_INDEFINITI",
+   "nivel": "A2",
+   "it": "Non conosco nessuno studente qui.",
+   "es": "No conozco a ningún estudiante aquí."
+  },
+  {
+   "codigo": "ERR_INDEFINITI",
+   "nivel": "A2",
+   "it": "Non ho nessuno zio.",
+   "es": "No tengo ningún tío."
+  },
+  {
+   "codigo": "ERR_INDEFINITI",
+   "nivel": "A2",
+   "it": "Non ho nessun'idea.",
+   "es": "No tengo ninguna idea."
+  },
+  {
+   "codigo": "ERR_INDEFINITI",
+   "nivel": "A2",
+   "it": "Non ho nessun'amica qui.",
+   "es": "No tengo ninguna amiga aquí."
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "nivel": "A2",
+   "it": "Il mio costume è blu.",
+   "es": "Mi traje de baño es azul."
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "nivel": "A2",
+   "it": "Ho comprato un costume nuovo.",
+   "es": "Compré un traje de baño nuevo."
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "nivel": "A2",
+   "it": "Dov'è il mio costume?",
+   "es": "¿Dónde está mi traje de baño?"
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "nivel": "A2",
+   "it": "La tenda della camera è blu.",
+   "es": "La cortina del dormitorio es azul."
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "nivel": "A2",
+   "it": "Chiudi la tenda, per favore.",
+   "es": "Cierra la cortina, por favor."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Sono nato nel duemilatré.",
+   "es": "Nací en 2003. (escribe el año con letras)"
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Siamo arrivati nel duemilaventi.",
+   "es": "Llegamos en 2020. (escribe el año con letras)"
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Il corso inizia l'otto ottobre.",
+   "es": "El curso empieza el ocho de octubre."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Il mio compleanno è l'undici marzo.",
+   "es": "Mi cumpleaños es el once de marzo."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Lavoro qui dal 2015.",
+   "es": "Trabajo aquí desde 2015."
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Studio italiano dal 2020.",
+   "es": "Estudio italiano desde 2020."
+  },
+  {
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "Casco obbligatorio.",
+   "es": "Casco obligatorio. (cartel)"
+  },
+  {
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "Biglietto obbligatorio.",
+   "es": "Boleto obligatorio. (cartel)"
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Ho preso una multa.",
+   "es": "Me pusieron una multa."
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Quanto costa la multa?",
+   "es": "¿Cuánto cuesta la multa?"
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Devo fare la fila.",
+   "es": "Tengo que hacer la fila."
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Devo presentare la domanda.",
+   "es": "Tengo que presentar la solicitud."
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Il comune apre alle nove.",
+   "es": "El ayuntamiento abre a las nueve."
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Domani vado in comune.",
+   "es": "Mañana voy al ayuntamiento."
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Devo versare duecento euro.",
+   "es": "Tengo que depositar doscientos euros."
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Posso versare i soldi qui?",
+   "es": "¿Puedo depositar el dinero aquí?"
+  },
+  {
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Devo spedire una lettera.",
+   "es": "Tengo que enviar una carta."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "id": "s_6963463",
+   "codigo": "ERR_COMPARATIVO_IRREG",
+   "nivel": "A2",
+   "it": "È meglio non parlare così tanto.",
+   "es": "Es mejor no hablar tanto."
+  },
+  {
+   "id": "s_5470833",
+   "codigo": "ERR_COMPARATIVO_IRREG",
+   "nivel": "A2",
+   "it": "È meglio tornare in macchina.",
+   "es": "Es mejor volver en auto."
+  },
+  {
+   "id": "s_1697692",
+   "codigo": "ERR_INDEFINITI",
+   "nivel": "A2",
+   "it": "Non vedo nessuna differenza.",
+   "es": "No veo ninguna diferencia."
+  },
+  {
+   "id": "s_4598",
+   "codigo": "ERR_INDEFINITI",
+   "nivel": "A2",
+   "it": "Non c'è nessuna soluzione.",
+   "es": "No hay ninguna solución."
+  },
+  {
+   "id": "s_3849916",
+   "codigo": "ERR_VOC_FALSI_CASA",
+   "nivel": "A2",
+   "it": "Abbiamo dormito in una tenda.",
+   "es": "Dormimos en una tienda de campaña."
+  },
+  {
+   "id": "s_441405",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "Non toccare.",
+   "es": "No tocar. (cartel)"
+  },
+  {
+   "id": "s_350301",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "Non entrare.",
+   "es": "No entrar. (cartel)"
+  },
+  {
+   "id": "s_794993",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "È permesso fumare.",
+   "es": "Está permitido fumar."
+  },
+  {
+   "id": "s_5166062",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "Non è permesso parcheggiare qua.",
+   "es": "No está permitido estacionar aquí."
+  },
+  {
+   "id": "s_7418982",
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Perché stai aspettando in fila?",
+   "es": "¿Por qué estás esperando en la fila?"
+  },
+  {
+   "id": "s_5059808",
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Compila la domanda.",
+   "es": "Rellena la solicitud."
+  },
+  {
+   "id": "s_1549366",
+   "codigo": "ERR_VOC_UFFICI",
+   "nivel": "A2",
+   "it": "Vorrei spedire questo pacco in Giappone.",
+   "es": "Quisiera enviar este paquete a Japón."
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_5213768",
+   "nota": "pide «potrei», que se enseña recién en u97, y su opción falsa «poterei» obliga a adivinarlo; la lección conserva más de 40 frases"
+  }
+ ]
+}

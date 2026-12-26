@@ -197,7 +197,6 @@
   "Qui il caffè è buono, secondo me."
  ],
  "a_371f0a51": [
-  "Lei è anche d'accordo con noi.",
   "Anche lei concorda con noi."
  ],
  "a_375bf60e": [
@@ -1389,7 +1388,6 @@
   "Bisogna saper leggere tra le righe."
  ],
  "s_1083201": [
-  "Vado in vacanze per due mesi.",
   "Vado per due mesi in vacanza.",
   "Vado in ferie per due mesi."
  ],
@@ -1496,7 +1494,9 @@
  "s_1100207": [
   "Siamo abituati a portare le scarpe.",
   "Siamo abituati a indossare le scarpe.",
-  "Siamo abituati a portare scarpe."
+  "Siamo abituati a portare scarpe.",
+  "Siamo abituati a indossare scarpe.",
+  "Siamo abituati ad indossare scarpe."
  ],
  "s_1100328": [
   "La sua casa è vicina al fiume.",
@@ -4233,8 +4233,7 @@
  ],
  "s_1636882": [
   "Lui si alza di buon'ora.",
-  "Lui si leva presto.",
-  "Lui si sveglia presto."
+  "Lui si leva presto."
  ],
  "s_1642444": [
   "Vorrei un tavolo accanto alla finestra."
@@ -5734,7 +5733,8 @@
   "La frutta rossa mi piace molto."
  ],
  "s_2512106": [
-  "Potete riposare."
+  "Potete riposare.",
+  "Vi potete riposare."
  ],
  "s_2512174": [
   "C'era molta gente nel parco.",
@@ -6070,8 +6070,8 @@
   "Avevo ragione dopotutto."
  ],
  "s_2681907": [
-  "Non capisco inglese.",
-  "Non comprendo l'inglese."
+  "Non comprendo l'inglese.",
+  "Non capisco l'inglese."
  ],
  "s_2681920": [
   "Mi piace davvero il pesce.",
@@ -10191,13 +10191,14 @@
   "Sto andando a fare il bagno."
  ],
  "s_4621": [
-  "Partiamo in treno.",
   "Siamo partite con il treno.",
   "Noi siamo partiti in treno.",
   "Siamo partite in treno.",
   "Siamo partiti in treno.",
   "Siamo partite col treno.",
-  "Partiamo con il treno."
+  "Ce ne siamo andati in treno.",
+  "Ce ne siamo andate in treno.",
+  "Siamo andati via in treno."
  ],
  "s_4624931": [
   "Ci sono tante persone qui.",
@@ -10852,11 +10853,7 @@
   "Per cortesia, accendi la luce."
  ],
  "s_529428": [
-  "In che anno siete nati?",
-  "In che anno sono nati?",
-  "In quale anno siete nati?",
-  "In quale anno siete nate?",
-  "In quale anno siete nati voi?"
+  "In quale anno siete nate?"
  ],
  "s_529432": [
   "In che anno siete nate?",
@@ -13736,7 +13733,6 @@
   "Credo che lui sia felice."
  ],
  "s_850891": [
-  "Le piacciono i gatti.",
   "I gatti piacciono a Susan.",
   "A Susan i gatti piacciono.",
   "I gatti a Susan piacciono."
@@ -14077,9 +14073,6 @@
  ],
  "s_896797": [
   "Vengo da Kyoto."
- ],
- "s_896936": [
-  "Lo specchio riflette la luce."
  ],
  "s_897647": [
   "Ti consiglio di ritornare a casa."
@@ -14966,7 +14959,15 @@
   "Sei brava quanto lei.",
   "Tu sei bravo quanto lei.",
   "Tu sei brava quanto lei.",
-  "Tu sei tanto buono quanto lei."
+  "Tu sei tanto buono quanto lei.",
+  "Tu sei buono come lei.",
+  "Sei buono come lei.",
+  "Tu sei buona come lei.",
+  "Sei buona come lei.",
+  "Sei buono quanto lei.",
+  "Sei buona quanto lei.",
+  "Tu sei buono quanto lei.",
+  "Tu sei buona quanto lei."
  ],
  "a_71efded1": [
   "Mio fratello è simpatico quanto te."
@@ -15404,8 +15405,7 @@
   "Lui è più bravo di me ad insegnare.",
   "Lui è migliore di me a insegnare.",
   "Lui è migliore di me nell'insegnare.",
-  "Lui è migliore di me per insegnare.",
-  "Lui è meglio di me a insegnare."
+  "Lui è migliore di me per insegnare."
  ],
  "s_610182": [
   "Suo fratello ha più pazienza di lui."
@@ -17576,7 +17576,8 @@
  ],
  "s_383008": [
   "Scusi, questa signora chi è?",
-  "Mi scusi, questa signora chi è?"
+  "Mi scusi, questa signora chi è?",
+  "Mi scusi, chi è questa signora?"
  ],
  "s_1090834": [
   "Questa scatola è colma di libri.",
@@ -19181,7 +19182,6 @@
   "Scrivo, poi leggo."
  ],
  "s_1867236": [
-  "Ho bisogno del latte.",
   "Mi serve il latte.",
   "Mi serve latte.",
   "Ho bisogno di latte.",
@@ -20908,7 +20908,10 @@
  "s_950274": [
   "Un fiume largo attraversa la città.",
   "Un largo fiume attraversa la città.",
-  "Un ampio fiume attraversa la città."
+  "Un ampio fiume attraversa la città.",
+  "Per la città scorre un largo fiume.",
+  "Per la città scorre un fiume largo.",
+  "Attraverso la città scorre un fiume largo."
  ],
  "s_4550": [
   "Mi è piaciuto questo film.",
@@ -21308,7 +21311,9 @@
  ],
  "s_5692302": [
   "È qui il mio album.",
-  "Qui c'è il mio album."
+  "Qui c'è il mio album.",
+  "Il mio album è qua.",
+  "Il mio album si trova qui."
  ],
  "s_2700896": [
   "Con Windows il mio programma non è compatibile."
@@ -21357,7 +21362,8 @@
   "Prendiamo in affitto l'appartamento."
  ],
  "s_9712469": [
-  "Ciao. Voi come state oggi?"
+  "Ciao. Voi come state oggi?",
+  "Salve. Come state oggi?"
  ],
  "s_2856760": [
   "Buongiorno. Voi come state oggi?"
@@ -21844,8 +21850,8 @@
   "Mi vergogno perché mi sono comportato in modo stupido."
  ],
  "s_380824": [
-  "Ho deciso di dirle che l'amo.",
-  "Ho deciso di dirle che le voglio bene."
+  "Ho deciso di dirgli che l'amo.",
+  "Ho deciso di dirgli che le voglio bene."
  ],
  "s_2581334": [
   "Ho viaggiato in Europa.",
@@ -22033,7 +22039,8 @@
   "Vedo le lacrime nei tuoi occhi."
  ],
  "s_378160": [
-  "Ho fatto due passi."
+  "Ho fatto due passi.",
+  "Io ho fatto una passeggiata."
  ],
  "s_11896822": [
   "Il gioco è sul punto di iniziare."
@@ -22392,7 +22399,9 @@
   "Bisogna dar tempo al tempo."
  ],
  "s_388784": [
-  "Non bisogna preparare un piatto differente per ogni persona."
+  "Non bisogna preparare un piatto differente per ogni persona.",
+  "Non si deve preparare un piatto diverso per ogni persona.",
+  "Non si deve preparare un piatto differente per ogni persona."
  ],
  "a_530ca7a6": [
   "Nel lavoro precedente bisognava indossare la divisa.",
@@ -22516,7 +22525,9 @@
   "Quando verrete a casa nostra, portate le foto."
  ],
  "a_2ec2ad3b": [
-  "Dimmelo subito quando lo saprai."
+  "Dimmelo subito quando lo saprai.",
+  "Quando lo sai, dimmelo subito.",
+  "Dimmelo subito quando lo sai."
  ],
  "s_1079440": [
   "Andremo quando smetterà di piovere.",
@@ -22526,5 +22537,281 @@
  "a_9c0c5adb": [
   "Nel 2018 abbiamo comprato la casa.",
   "Abbiamo acquistato la casa nel 2018."
+ ],
+ "s_2302281": [
+  "A che ora termini?"
+ ],
+ "a_05520eb2": [
+  "Loro terminano domani."
+ ],
+ "a_9355e253": [
+  "Signora, giri a destra."
+ ],
+ "a_b7d24df3": [
+  "Giri a sinistra, signore."
+ ],
+ "a_551f9f99": [
+  "Signora, vada dritto.",
+  "Vada diritto, signora.",
+  "Vada sempre dritto, signora."
+ ],
+ "a_a4a2832f": [
+  "Vada dritto fino alla piazza, signore.",
+  "Signore, vada diritto fino alla piazza.",
+  "Signore, vada sempre dritto fino alla piazza."
+ ],
+ "s_2950605": [
+  "Vado verso casa."
+ ],
+ "s_4356748": [
+  "Siamo fra amici."
+ ],
+ "s_1666947": [
+  "Il gatto sta giocando con la palla."
+ ],
+ "s_715348": [
+  "La penna è sulla tavola."
+ ],
+ "s_1008719": [
+  "Non ne vale la pena."
+ ],
+ "s_2480120": [
+  "C'è un capello nella mia minestra."
+ ],
+ "s_1922010": [
+  "Tu porti gli occhiali?",
+  "Usi gli occhiali?"
+ ],
+ "s_2576235": [
+  "Ho male ai piedi.",
+  "I piedi mi fanno male."
+ ],
+ "s_1740700": [
+  "Ho male agli occhi.",
+  "Gli occhi mi fanno male."
+ ],
+ "s_777324": [
+  "A lui piacciono le tigri."
+ ],
+ "s_379667": [
+  "Abbiamo acqua a sufficienza."
+ ],
+ "s_3264179": [
+  "Quella non è una tigre."
+ ],
+ "a_336865ec": [
+  "La ringrazio, signor Rossi."
+ ],
+ "a_1494a218": [
+  "La ringrazio molto, signore."
+ ],
+ "a_448c01dc": [
+  "È meglio andarci a piedi."
+ ],
+ "a_e11ff9f2": [
+  "Qui non conosco nessuno studente.",
+  "Non conosco nessuno studente qua."
+ ],
+ "a_9d6ac692": [
+  "Non ho zii."
+ ],
+ "a_0cdd80ed": [
+  "Non ho nessuna idea.",
+  "Non ho alcuna idea."
+ ],
+ "a_7b007e30": [
+  "Qui non ho nessun'amica.",
+  "Non ho nessuna amica qui.",
+  "Qui non ho nessuna amica."
+ ],
+ "a_1974fd79": [
+  "Il mio costume da bagno è blu.",
+  "Il mio costume è azzurro."
+ ],
+ "a_65801d86": [
+  "Ho comprato un nuovo costume.",
+  "Ho comprato un costume da bagno nuovo.",
+  "Ho comprato un nuovo costume da bagno."
+ ],
+ "a_a3de5cae": [
+  "Dov'è il mio costume da bagno?"
+ ],
+ "a_d6f160f8": [
+  "La tenda della camera da letto è blu.",
+  "La tenda della camera è azzurra."
+ ],
+ "a_ad618d1c": [
+  "Per favore, chiudi la tenda.",
+  "Chiudi la tenda, per piacere."
+ ],
+ "a_33be2699": [
+  "Sono nata nel duemilatré."
+ ],
+ "a_a361a7ca": [
+  "Siamo arrivate nel duemilaventi."
+ ],
+ "a_a229bc2f": [
+  "Il corso comincia l'otto ottobre.",
+  "Il corso inizia l'8 ottobre."
+ ],
+ "a_082338b6": [
+  "Il mio compleanno è l'11 marzo."
+ ],
+ "a_3dadc0e5": [
+  "Lavoro qua dal 2015."
+ ],
+ "a_a3c8219d": [
+  "Studio l'italiano dal 2020."
+ ],
+ "a_da4e2dd8": [
+  "Il casco è obbligatorio.",
+  "È obbligatorio il casco."
+ ],
+ "a_eb89daaf": [
+  "Il biglietto è obbligatorio.",
+  "È obbligatorio il biglietto."
+ ],
+ "a_534d12f2": [
+  "Mi hanno fatto una multa.",
+  "Mi hanno dato una multa.",
+  "Ho ricevuto una multa."
+ ],
+ "a_1448dc29": [
+  "Devo fare la coda.",
+  "Devo mettermi in fila."
+ ],
+ "a_ae8c11a6": [
+  "Il municipio apre alle nove.",
+  "Alle nove apre il comune."
+ ],
+ "a_50a0bf9c": [
+  "Domani vado al comune.",
+  "Vado in comune domani.",
+  "Domani vado in municipio."
+ ],
+ "a_5a119b7f": [
+  "Devo depositare duecento euro."
+ ],
+ "a_f15a3fa4": [
+  "Posso depositare i soldi qui?",
+  "Posso versare qui i soldi?"
+ ],
+ "a_aaf2f420": [
+  "Devo mandare una lettera.",
+  "Devo inviare una lettera."
+ ],
+ "a_be0a9302": [
+  "Io ho fatto un giro in bicicletta."
+ ],
+ "s_4264075": [
+  "Mangia piano.",
+  "Lui mangia lentamente.",
+  "Lei mangia lentamente."
+ ],
+ "s_3194920": [
+  "Tom parla piano."
+ ],
+ "s_1514998": [
+  "Io corro velocemente.",
+  "Corro veloce."
+ ],
+ "s_2435898": [
+  "Lui impara velocemente.",
+  "Impara rapidamente.",
+  "Impara in fretta."
+ ],
+ "s_3477260": [
+  "Lui era felicemente sposato."
+ ],
+ "s_1297624": [
+  "Parla in modo chiaro.",
+  "Lui parla chiaramente.",
+  "Lei parla chiaramente."
+ ],
+ "a_e034292c": [
+  "Vado in palestra regolarmente."
+ ],
+ "a_2b8f297e": [
+  "Faccio regolarmente sport."
+ ],
+ "a_6bc4db8d": [
+  "Ho mangiato dopo essere tornata a casa.",
+  "Dopo essere tornato a casa ho mangiato.",
+  "Dopo essere tornata a casa ho mangiato."
+ ],
+ "a_075f6cc1": [
+  "Dopo essere arrivata, ho chiamato Anna.",
+  "Ho chiamato Anna dopo essere arrivato.",
+  "Ho chiamato Anna dopo essere arrivata."
+ ],
+ "s_10282700": [
+  "Lei è partita cinque minuti dopo essere arrivata.",
+  "Se n'è andata cinque minuti dopo essere arrivata.",
+  "È andata via cinque minuti dopo essere arrivata."
+ ],
+ "s_7014971": [
+  "Ieri ho nuotato."
+ ],
+ "a_d9c61f88": [
+  "Ho camminato molto ieri."
+ ],
+ "a_3e96a9cc": [
+  "Ho viaggiato con il treno."
+ ],
+ "s_350389": [
+  "Che cosa hai fatto ieri?",
+  "Che hai fatto ieri?",
+  "Cos'hai fatto ieri?"
+ ],
+ "s_2792938": [
+  "Hai fatto il compito?"
+ ],
+ "s_430304": [
+  "Il film l'ho già visto.",
+  "Ho già visto quel film."
+ ],
+ "s_3343446": [
+  "Ho perso le chiavi."
+ ],
+ "a_0982c0f0": [
+  "Il libro l'ho letto in due giorni.",
+  "In due giorni ho letto il libro."
+ ],
+ "s_1599162": [
+  "Lui ha fatto il lavoro in due giorni."
+ ],
+ "a_5694fd3d": [
+  "La rete oggi non funziona."
+ ],
+ "s_11890000": [
+  "Noi vorremmo andare in montagna.",
+  "Ci piacerebbe andare in montagna."
+ ],
+ "s_3374810": [
+  "Vorremmo conti separati.",
+  "Noi vorremmo dei conti separati.",
+  "Vorremmo i conti separati."
+ ],
+ "s_1692629": [
+  "Tom è forte e alto."
+ ],
+ "s_729894": [
+  "Casa mia è vecchia e brutta.",
+  "La mia casa è brutta e vecchia."
+ ],
+ "s_4939114": [
+  "Tua moglie come si chiama?",
+  "Qual è il nome di tua moglie?"
+ ],
+ "s_617179": [
+  "Si mangia bene in questo ristorante."
+ ],
+ "s_2800856": [
+  "Quanti impiegati hai?"
+ ],
+ "s_1247330": [
+  "Voi ci mancate molto.",
+  "Ci mancate tanto.",
+  "Sentiamo molto la vostra mancanza."
  ]
 }

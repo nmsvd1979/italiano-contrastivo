@@ -33,18 +33,18 @@
    ],
    [
     "nuestro, nuestra",
-    "il nostro, la nostra",
-    "la nostra casa"
+    "il nostro, la nostra, i nostri, le nostre",
+    "la nostra casa, i nostri libri"
    ],
    [
     "su (de ustedes), vuestro",
-    "il vostro, la vostra",
-    "il vostro corso"
+    "il vostro, la vostra, i vostri, le vostre",
+    "il vostro corso, le vostre case"
    ],
    [
     "su (de ellos): siempre con artículo",
-    "il loro, la loro",
-    "la loro casa"
+    "il loro, la loro, i loro, le loro",
+    "la loro casa, i loro amici"
    ],
    [
     "Un solo pariente: sin artículo",
@@ -163,6 +163,11 @@
     "¿hay varias cosas?",
     "ci sono…?",
     "Ci sono camere libere?"
+   ],
+   [
+    "alguien está, no está",
+    "c'è, non c'è",
+    "C'è Paolo?"
    ]
   ],
   "say": "Mira la habitación donde estás: di una cosa que hay y otra de la que hay varias.",
@@ -263,9 +268,14 @@
     "Vado in Toscana."
    ],
    [
-    "un país en plural",
+    "los Estados Unidos",
     "negli",
     "Vado negli Stati Uniti."
+   ],
+   [
+    "los Países Bajos",
+    "nei",
+    "Vado nei Paesi Bassi."
    ],
    [
     "a casa de alguien",
@@ -405,14 +415,14 @@
     "Anna è andata a casa."
    ],
    [
-    "ir (varios)",
-    "siamo andati",
+    "ir (varios / solo mujeres)",
+    "siamo andati / siamo andate",
     "Siamo andati al cinema."
    ],
    [
-    "ir (solo mujeres)",
-    "siamo andate",
-    "Siamo andate al mare."
+    "estar: estuve",
+    "sono stato, sono stata",
+    "Sono stata a Verona. (lo practicas en A2)"
    ],
    [
     "venir, salir",
@@ -1020,7 +1030,7 @@
    ],
    [
     "Bien o mal",
-    "stare: sto bene, sto male",
+    "stare: sto, stai, sta, stiamo, state, stanno (bene, male)",
     "I miei genitori stanno bene."
    ],
    [
@@ -1168,6 +1178,10 @@
     "Ti manco."
    ],
    [
+    "los extraño (a ustedes)",
+    "Mi mancate."
+   ],
+   [
     "extraño a mi familia (una)",
     "Mi manca la mia famiglia."
    ],
@@ -1192,50 +1206,6 @@
   "trap": {
    "right": "Mi mancano i miei amici.",
    "wrong": "Mi manca i miei amici."
-  }
- },
- "u111": {
-  "head": [
-   "Verbo",
-   "yo, tú, él o ella",
-   "nosotros, ustedes, ellos"
-  ],
-  "lead": "«So» viene de «sapere» (saber): «so nuotare», sé nadar. Sapere y otros cuatro verbos no siguen la regla.",
-  "model": {
-   "es": "Sé cocinar y en la mañana bebo café.",
-   "it": "So cucinare e la mattina bevo il caffè."
-  },
-  "rows": [
-   [
-    "dar (dare)",
-    "do, dai, dà",
-    "diamo, date, danno"
-   ],
-   [
-    "decir (dire)",
-    "dico, dici, dice",
-    "diciamo, dite, dicono"
-   ],
-   [
-    "saber (sapere)",
-    "so, sai, sa",
-    "sappiamo, sapete, sanno"
-   ],
-   [
-    "salir (uscire)",
-    "esco, esci, esce",
-    "usciamo, uscite, escono"
-   ],
-   [
-    "beber (bere)",
-    "bevo, bevi, beve",
-    "beviamo, bevete, bevono"
-   ]
-  ],
-  "say": "Cuenta algo que sabes hacer y algo que bebes en la mañana.",
-  "trap": {
-   "right": "Noi usciamo stasera.",
-   "wrong": "Noi esciamo stasera."
   }
  },
  "u112": {
@@ -2097,9 +2067,9 @@
     "Bevo dell'acqua."
    ],
    [
-    "con cantidad exacta",
+    "con cantidad exacta o con «non»",
     "no se pone",
-    "Compro tre mele."
+    "Compro tre mele. Non bevo vino."
    ]
   ],
   "say": "Estás en el mercado: pide dos cosas sin decir la cantidad exacta.",
@@ -2211,6 +2181,45 @@
    "wrong": "I miei amichi sono simpatichi."
   }
  },
+ "u129": {
+  "head": [
+   "Verbo",
+   "yo, tú, él o ella",
+   "nosotros, ustedes, ellos"
+  ],
+  "lead": "«So» viene de «sapere» (saber): «so nuotare», sé nadar. Sapere, dare y dire no siguen la regla.",
+  "model": {
+   "es": "Sé cocinar y sé nadar, pero no sé bailar.",
+   "it": "So cucinare e so nuotare, ma non so ballare."
+  },
+  "rows": [
+   [
+    "dar (dare)",
+    "do, dai, dà",
+    "diamo, date, danno"
+   ],
+   [
+    "decir (dire)",
+    "dico, dici, dice",
+    "diciamo, dite, dicono"
+   ],
+   [
+    "saber (sapere)",
+    "so, sai, sa",
+    "sappiamo, sapete, sanno"
+   ],
+   [
+    "saber hacer algo",
+    "so, sai, sa… + infinitivo",
+    "So nuotare. (Sé nadar.)"
+   ]
+  ],
+  "say": "Cuenta dos cosas que sabes hacer y una que no.",
+  "trap": {
+   "right": "Io so cucinare.",
+   "wrong": "Io sapo cucinare."
+  }
+ },
  "u13": {
   "head": [
    "Persona",
@@ -2258,6 +2267,55 @@
   "trap": {
    "right": "Ho vent'anni.",
    "wrong": "Tengo vent'anni."
+  }
+ },
+ "u130": {
+  "head": [
+   "Persona",
+   "uscire (salir)",
+   "bere (beber)"
+  ],
+  "lead": "«Salgo» es «esco», pero «salimos» es «usciamo»: uscire cambia el comienzo según la persona. Bere usa siempre bev-.",
+  "model": {
+   "es": "Salgo de casa a las ocho y en la mañana bebo café.",
+   "it": "Esco di casa alle otto e la mattina bevo il caffè."
+  },
+  "rows": [
+   [
+    "yo",
+    "esco",
+    "bevo"
+   ],
+   [
+    "tú",
+    "esci",
+    "bevi"
+   ],
+   [
+    "él, ella",
+    "esce",
+    "beve"
+   ],
+   [
+    "nosotros",
+    "usciamo",
+    "beviamo"
+   ],
+   [
+    "ustedes",
+    "uscite",
+    "bevete"
+   ],
+   [
+    "ellos",
+    "escono",
+    "bevono"
+   ]
+  ],
+  "say": "Di a qué hora sales de casa y qué bebes en la mañana.",
+  "trap": {
+   "right": "Noi usciamo stasera.",
+   "wrong": "Noi esciamo stasera."
   }
  },
  "u14": {
@@ -2489,9 +2547,9 @@
     "gelato, pagina"
    ],
    [
-    "cia, cio, gia, gio",
-    "igual de suave; la i no se pronuncia",
-    "ciao, giorno"
+    "cia, cio, ciu, gia, gio, giu",
+    "igual de suave; la i no se pronuncia, salvo si lleva el acento (farmacia)",
+    "ciao, giorno, giugno"
    ],
    [
     "che, chi",
@@ -2538,9 +2596,9 @@
     "sci, scimmia"
    ],
    [
-    "scia, scio",
-    "«sha», «sho»; la i no se pronuncia (en «sciare», sí)",
-    "fascia, sciopero"
+    "scia, scio, scie",
+    "«sha», «sho», «she»; la i no se pronuncia (en «sciare» y «scia», estela, sí)",
+    "fascia, sciopero, scienza"
    ],
    [
     "sche",
@@ -2841,6 +2899,11 @@
     "hotel, restaurante",
     "l'albergo, il ristorante",
     "L'albergo è caro."
+   ],
+   [
+    "a, en (sin artículo)",
+    "a scuola, a teatro; in ospedale, in banca",
+    "Sono in ospedale."
    ]
   ],
   "say": "¿Qué hay cerca de tu casa? Nombra un lugar que hay y otro que no hay.",
@@ -3541,6 +3604,11 @@
     "Gioco a calcio."
    ],
    [
+    "hacer otro deporte",
+    "fare + deporte",
+    "Faccio ciclismo."
+   ],
+   [
     "tocar la guitarra, el piano",
     "suonare la chitarra, il pianoforte",
     "Ana suona il pianoforte."
@@ -3659,9 +3727,9 @@
   },
   "rows": [
    [
-    "este, esta; estos, estas",
+    "este, esta (ante vocal también quest'); estos, estas",
     "questo, questa; questi, queste",
-    "questo libro, queste case"
+    "questo libro, quest'amico, queste case"
    ],
    [
     "ese, aquel (como il)",
@@ -3743,7 +3811,7 @@
     "C'è troppa gente."
    ],
    [
-    "tanto, tanta, tantos, tantas",
+    "tanto, tanta… (y también mucho, mucha…)",
     "tanto, tanta, tanti, tante",
     "Ho tanti amici."
    ],
@@ -3780,7 +3848,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "«Nunca» va en dos partes: «non» antes del verbo y «mai» después. «Non dormo mai» es «nunca duermo».",
+  "lead": "«Nunca» son dos palabras: «non dormo mai». «Siempre», «ya» y «todavía» van después del verbo: «dormo sempre».",
   "model": {
    "es": "Siempre estudio de noche y nunca ceno tarde.",
    "it": "Studio sempre di sera e non ceno mai tardi."
@@ -3945,9 +4013,9 @@
     "C'è uno sconto?"
    ],
    [
-    "caja, recibo",
-    "la cassa, la ricevuta",
-    "Dov'è la cassa?"
+    "caja, boleta de compra, recibo",
+    "la cassa, lo scontrino, la ricevuta",
+    "Ecco lo scontrino."
    ],
    [
     "hacer la compra",
@@ -4130,6 +4198,11 @@
     "El idioma",
     "italiano, spagnolo, inglese",
     "Parlo spagnolo."
+   ],
+   [
+    "Para deletrear",
+    "a, bi, ci, di, e, effe, gi, acca, i, elle, emme, enne, o, pi, cu, erre, esse, ti, u, vu, zeta",
+    "Luis: elle, u, i, esse."
    ]
   ],
   "say": "Di de qué nacionalidad eres y pregúntale a un chico si es italiano.",
@@ -4456,8 +4529,8 @@
     "Il sentiero è lungo."
    ],
    [
-    "tierra, suelo",
-    "la terra",
+    "tierra; en el suelo",
+    "la terra; per terra",
     "Il libro è per terra."
    ],
    [
@@ -5322,8 +5395,8 @@
    ],
    [
     "El artículo",
-    "il → i, lo → gli, la → le",
-    "i libri, gli studenti, le case"
+    "il → i; lo, l' → gli; la, l' → le",
+    "i libri, gli amici, le case"
    ]
   ],
   "say": "Di dos cosas que tienes en casa, más de una de cada una, con su número.",
@@ -5493,9 +5566,9 @@
     "Forse è tardi."
    ],
    [
-    "a lo mejor, ojalá",
+    "a lo mejor; sola: ¡ojalá!",
     "magari",
-    "Magari domani."
+    "Vieni in Italia? Magari!"
    ],
    [
     "lamentablemente",
@@ -5680,8 +5753,8 @@
     "leggere → leggendo"
    ],
    [
-    "Especiales: fare, dire",
-    "facendo, dicendo",
+    "Especiales: fare, dire, bere",
+    "facendo, dicendo, bevendo",
     "Che cosa stai facendo?"
    ]
   ],
@@ -5842,13 +5915,23 @@
     "Hai scelto il vino?"
    ],
    [
-    "cerrado",
-    "chiudere → chiuso",
-    "Ho chiuso la finestra."
+    "hecho, visto",
+    "fare → fatto, vedere → visto",
+    "Ho fatto colazione."
    ],
    [
-    "decidido, gastado",
-    "decidere → deciso, spendere → speso",
+    "dicho, escrito",
+    "dire → detto, scrivere → scritto",
+    "Ho scritto a Marco."
+   ],
+   [
+    "perdido, abierto",
+    "perdere → perso, aprire → aperto",
+    "Ho perso le chiavi."
+   ],
+   [
+    "cerrado, decidido, gastado",
+    "chiudere → chiuso, decidere → deciso, spendere → speso",
     "Ho speso dieci euro."
    ],
    [
@@ -5896,9 +5979,9 @@
     "Sono rimasta a casa."
    ],
    [
-    "me gustó, costó",
-    "mi è piaciuto, è costato",
-    "Il film mi è piaciuto."
+    "me gustó (cambia según la cosa), costó",
+    "mi è piaciuto il film, mi è piaciuta la pizza; è costato",
+    "La pizza mi è piaciuta."
    ],
    [
     "me volví, logré",
@@ -6161,9 +6244,9 @@
     "Studio italiano da due anni."
    ],
    [
-    "durante dos años (ya terminó)",
+    "por dos años: ya terminó, o es un plan",
     "per due anni",
-    "Ho studiato per due anni."
+    "Ho studiato per due anni. Parto per due mesi."
    ],
    [
     "dentro de dos días",
@@ -6331,6 +6414,11 @@
     "después de comer (al hablar)",
     "dopo mangiato",
     "Dopo mangiato, un caffè!"
+   ],
+   [
+    "después de salir (verbos con «essere»)",
+    "dopo essere uscito / uscita",
+    "Dopo essere uscita, ho chiamato Anna."
    ]
   ],
   "say": "Cuenta qué haces antes de salir de casa y qué haces después de cenar.",
@@ -6345,7 +6433,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "El verbo decide: «vedere» y «aiutare» piden «lo, la, li, le»; «telefonare», «dire» y «piacere» piden «gli, le».",
+  "lead": "«Vedere, aiutare, chiamare, ringraziare» piden «lo, la, li, le»; «telefonare, dire, rispondere, piacere» piden «gli, le».",
   "model": {
    "es": "Paolo es un amigo mío. Lo veo a menudo y le gusta cocinar.",
    "it": "Paolo è un mio amico. Lo vedo spesso e gli piace cucinare."
@@ -6380,6 +6468,11 @@
     "le digo (a usted, hombre o mujer)",
     "Le + dire, telefonare, piacere",
     "Le piace Roma, signore?"
+   ],
+   [
+    "le agradezco, lo ayudo (a usted, hombre o mujer)",
+    "La + ringraziare, aiutare, chiamare",
+    "La ringrazio, signore."
    ],
    [
     "les digo (a ellos o a ellas)",
@@ -6568,6 +6661,11 @@
     "Oggi sto meglio."
    ],
    [
+    "es mejor (conviene)",
+    "è meglio",
+    "È meglio aspettare."
+   ],
+   [
     "peor (persona o cosa)",
     "peggiore",
     "È il giorno peggiore."
@@ -6578,8 +6676,8 @@
     "Lui canta peggio di me."
    ],
    [
-    "buenísimo, bellísimo",
-    "-issimo, con dos eses",
+    "buenísimo, buenísima, buenísimos…",
+    "sin la vocal final + -issimo, -issima, -issimi, -issime",
     "La torta è buonissima."
    ],
    [
@@ -6745,7 +6843,7 @@
     "Ho le chiavi in tasca."
    ],
    [
-    "costumbre, traje de baño",
+    "traje de baño (también costumbre de un pueblo)",
     "il costume",
     "Metto il costume al mare."
    ],
@@ -6804,8 +6902,8 @@
     "accanto al bar, accanto alla banca"
    ],
    [
-    "debajo de (sin «a» ni «di»)",
-    "sotto",
+    "debajo de (ante un nombre, sin «a» ni «di»)",
+    "sotto (pero: sotto di me, sotto di lui)",
     "Il gatto è sotto il tavolo."
    ]
   ],
@@ -6833,24 +6931,29 @@
     "La banca apre alle otto."
    ],
    [
-    "de nueve a cinco",
-    "dalle nove alle cinque",
+    "de nueve a cinco; hasta las seis",
+    "dalle nove alle cinque; fino alle sei",
     "Lavoro dalle nove alle cinque."
    ],
    [
-    "hasta las seis",
-    "fino alle sei",
-    "Studio fino alle sei."
+    "en 2020",
+    "nel 2020 (se lee «duemilaventi»)",
+    "Sono arrivato nel 2020."
    ],
    [
-    "en 2020",
-    "nel 2020",
-    "Sono arrivato nel 2020."
+    "desde 2010",
+    "dal 2010",
+    "Abito qui dal 2010."
    ],
    [
     "el 3 de mayo (sin «de»)",
     "il 3 maggio",
     "Parto il 3 maggio."
+   ],
+   [
+    "el 8, el 11 de mayo",
+    "l'otto, l'undici maggio",
+    "Parto l'otto maggio."
    ],
    [
     "el 1 de mayo",
@@ -6863,13 +6966,8 @@
     "Abito al terzo piano."
    ],
    [
-    "quinto a séptimo",
-    "quinto, sesto, settimo",
-    "La camera è al settimo piano."
-   ],
-   [
-    "octavo a décimo (all' ante vocal)",
-    "all'ottavo, al nono, al decimo",
+    "quinto a décimo (all' ante vocal)",
+    "al quinto, sesto, settimo, all'ottavo, al nono, al decimo",
     "L'ufficio è all'ottavo piano."
    ]
   ],
@@ -6966,6 +7064,11 @@
     "Dov'è il bancomat?"
    ],
    [
+    "depositar dinero, enviar",
+    "versare, spedire",
+    "Vorrei versare cento euro."
+   ],
+   [
     "multa, impuesto",
     "la multa, la tassa",
     "Devo pagare una multa."
@@ -6995,10 +7098,10 @@
  "u97": {
   "head": [
    "Verbo",
-   "Futuro (yo)",
+   "Futuro",
    "Condicional (yo)"
   ],
-  "lead": "«Hablaré» y «hablaría» tienen el mismo comienzo: «parler-». Cambia el final: -ò para lo que harás, -ei para lo que harías.",
+  "lead": "En futuro todos los verbos terminan igual: -ò, -ai, -à, -emo, -ete, -anno. Lo que cambia es el comienzo: «andare» hace «andrò».",
   "model": {
    "es": "Mañana iré a la playa y volveré a casa a las ocho.",
    "it": "Domani andrò al mare e tornerò a casa alle otto."
@@ -7006,48 +7109,43 @@
   "rows": [
    [
     "hablar (parlare: la a pasa a e)",
-    "parlerò",
+    "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno",
     "parlerei"
    ],
    [
     "ser, estar (essere)",
-    "sarò",
+    "sarò, sarai, sarà, saremo, sarete, saranno",
     "sarei"
    ],
    [
     "ir (andare)",
-    "andrò",
+    "andrò, andrai…",
     "andrei"
    ],
    [
     "tener, haber (avere)",
-    "avrò",
+    "avrò, avrai…",
     "avrei"
    ],
    [
     "poder, deber (potere, dovere)",
-    "potrò, dovrò",
+    "potrò, dovrò…",
     "potrei, dovrei"
    ],
    [
     "saber, ver (sapere, vedere)",
-    "saprò, vedrò",
+    "saprò, vedrò…",
     "saprei, vedrei"
    ],
    [
     "venir, querer (venire, volere)",
-    "verrò, vorrò",
+    "verrò, vorrò…",
     "verrei, vorrei"
    ],
    [
     "hacer, dar, quedarse (fare, dare, stare)",
-    "farò, darò, starò",
+    "farò, darò, starò…",
     "farei, darei, starei"
-   ],
-   [
-    "él o ella: será, sería",
-    "sarà, andrà, potrà",
-    "sarebbe, andrebbe, potrebbe"
    ]
   ],
   "say": "Di adónde irás mañana y a qué hora volverás a casa.",

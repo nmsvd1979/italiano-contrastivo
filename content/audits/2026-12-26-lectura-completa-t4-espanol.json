@@ -1,0 +1,41 @@
+{
+ "_nota": "Lectura completa del 2026-12-26, tramo 4: dos lectores IA y un tercero que comprobó cada hallazgo. Frases reales de Tatoeba donde las hay; las `nuevas` las escribió la IA. Sin revisión de un nativo.",
+ "veredictos": [
+  {
+   "id": "s_4621",
+   "it": "Siamo partiti con il treno.",
+   "es": "Nos fuimos en tren.",
+   "nota": "t4_A#10"
+  },
+  {
+   "id": "s_529428",
+   "it": "In che anno siete nate?",
+   "es": "¿En qué año nacieron ustedes (chicas)?",
+   "nota": "t4_A#11"
+  },
+  {
+   "id": "s_1710362",
+   "it": "C'era un libro sul banco?",
+   "es": "¿Había un libro sobre el pupitre?",
+   "nota": "t4_B#27"
+  },
+  {
+   "id": "s_378160",
+   "it": "Ho fatto una passeggiata.",
+   "es": "Yo di un paseo.",
+   "nota": "t4_B#28"
+  },
+  {
+   "id": "a_be0a9302",
+   "it": "Ho fatto un giro in bicicletta.",
+   "es": "Yo di una vuelta en bicicleta.",
+   "nota": "t4_B#28"
+  },
+  {
+   "id": "s_772483",
+   "it": "Quell'uomo è morto.",
+   "es": "Ese hombre murió.",
+   "nota": "t4_B#21"
+  }
+ ]
+}

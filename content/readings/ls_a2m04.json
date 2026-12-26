@@ -1,6 +1,6 @@
 {
   "id": "ls_a2m04",
-  "title": "En el mercado",
+  "title": "Al mercato",
   "level": "A2",
   "kind": "dialogo",
   "authored": true,
@@ -28,7 +28,7 @@
     {
       "id": "ls_a2m04_02",
       "it": "Li ho presi stamattina. Sono ottimi.",
-      "es": "Los traje esta mañana. Son excelentes.",
+      "es": "Los compré esta mañana. Son excelentes.",
       "speaker": "Paolo"
     },
     {

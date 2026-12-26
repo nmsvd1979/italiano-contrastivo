@@ -78,7 +78,8 @@ describe("I3: la segunda versión de la prueba", () => {
   it("la ayuda no trae la palabra que se evalúa", () => {
     const bad = pack.course.units.flatMap((u) => [0, 1].flatMap((t) => testItems(u, pack, t) as { target?: string; new_words?: [string, string | null][]; id: string }[])).filter((x) => x.target && (x.new_words ?? []).some(([w]) => ` ${w.toLowerCase()} `.includes(` ${x.target!.toLowerCase()} `)));
     expect(bad.map((x) => x.id)).toEqual([]);
-    expect(writeItemOf({ ...byId.get("s_812801")!, new_words: [["ho bisogno di", "necesito"], ["amici", "amigos"]] }, "ERR_GN_Z_SPELLING", "bisogno").new_words).toEqual([["amici", "amigos"]]);
+    expect(writeItemOf({ ...byId.get("s_812801")!, new_words: [["ho bisogno di", "necesito"], ["amici", "amigos"]] }, "ERR_GN_Z_SPELLING", "bisogno").new_words).toEqual([["ho biso…o di", "necesito"], ["amici", "amigos"]]);
+    expect(writeItemOf({ ...byId.get("s_812801")!, new_words: [["ho bisogno di", "necesito"], ["ho", "tengo"]] }, "ERR_TENERE_AVERE", "ho").new_words).toEqual([["___ bisogno di", "necesito"]]);
   });
 });
 

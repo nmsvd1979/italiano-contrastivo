@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { acceptedForms, fitsHint, gradeWrite, hasTarget, missesLesson, missesRow, personHint, sameSentence, showsTarget as showsForm, SPELLING_CODES, targetIn, hintSaid, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
+import { MaskNote } from "../kit/NewWords";
 import { keepEndings } from "../kit/ending";
 import { reveal } from "../kit/reveal";
 import { useRun } from "../kit/RunContext";
@@ -294,7 +295,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         ? <div className="ask"><p className="eyebrow">Cambia esta frase</p><p className="es" lang="it">{from}</p><p className="es-line">para que diga: «{item.source_es}»{personHint(item.source_es, item.accepted_it) && ` ${personHint(item.source_es, item.accepted_it)}`}</p></div>
         : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Cómo se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}{asks && <p className="es-line">{asks[2]}</p>}</div>}
       {item.new_words && graded === null && (
-        <p className="newwords"><span>Ayuda</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && (glossFor(es).toLowerCase() === it.toLowerCase() ? " (igual que en español)" : ` = ${glossFor(es)}`)}</span>)}</p>
+        <p className="newwords"><span>Ayuda</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && (glossFor(es).toLowerCase() === it.toLowerCase() ? " (igual que en español)" : ` = ${glossFor(es)}`)}</span>)}<MaskNote words={item.new_words} /></p>
       )}
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />

@@ -177,7 +177,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "B2",
-    "explanation_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).",
+    "explanation_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el final del verbo cambia según la cosa contada: ne ho comprate tre (mele). Con tutto y tutti no se usa ne, sino lo, la, li, le: I libri? Li ho letti tutti.",
     "example_wrong": "Ho comprato due",
     "example_right": "Ne ho comprate due",
     "detectors": [
@@ -319,7 +319,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Los pronombres de objeto directo (lo, la, li, le) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani.",
+    "explanation_es": "El verbo decide. Con vedere, aiutare, chiamare y ringraziare van lo, la, li, le; con dire, telefonare y rispondere van gli y le. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella». Con usted, sea hombre o mujer, es La con los primeros y Le con los segundos: Signor Rossi, La ringrazio; Signor Rossi, Le telefono domani.",
     "example_wrong": "Gli vedo ogni giorno",
     "example_right": "Lo vedo ogni giorno",
     "detectors": [
@@ -398,7 +398,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).",
+    "explanation_es": "Mancare es «faltar»: mi manchi es, palabra por palabra, «me faltas», o sea, te extraño. El verbo va con lo que falta: mi manca la mia casa (una cosa), mi mancano i miei amici (varias).",
     "example_wrong": "Ti perdo molto",
     "example_right": "Mi manchi molto",
     "detectors": [
@@ -601,7 +601,7 @@
     "category": "GENDER_NUMBER_AGREEMENT",
     "sieve": null,
     "cefr_min": "B1",
-    "explanation_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda.",
+    "explanation_es": "Con ho, hai, ha…, si antes va lo, la, li o le, el final del verbo cambia igual que esa palabra: l'ho visto (a él), l'ho vista (a ella), li ho visti (a ellos), le ho viste (a ellas). En español no cambia nunca: lo he visto, las he visto.",
     "example_wrong": "Le ho visto",
     "example_right": "Le ho viste",
     "detectors": [
@@ -649,7 +649,7 @@
     "category": "ORTHOGRAPHIC",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
+    "explanation_es": "No copies las tildes del español. En italiano el acento se escribe solo en la última vocal (parlerò, città) y nunca dentro de la palabra: perdere, telefono (no *pérdere, *teléfono). Perché lleva é; è, caffè, tè y cioè llevan è.",
     "example_wrong": "pérdere",
     "example_right": "perdere",
     "detectors": [
@@ -665,7 +665,7 @@
     "category": "ORTHOGRAPHIC",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "El posesivo español 'mi' se escribe mio en italiano cuando es masculino singular.",
+    "explanation_es": "«Mi», «tu», «su» se dicen mio, tuo, suo y cambian según la cosa, no según el dueño: il mio libro, la mia casa, i miei libri, le mie amiche. «Il mi libro» no existe en italiano.",
     "example_wrong": "mi fratello",
     "example_right": "mio fratello",
     "detectors": [
