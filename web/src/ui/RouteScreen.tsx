@@ -74,10 +74,11 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
   const main = modules.find((m) => m.module.id === mainId);
   return (
     <main className="route">
+      <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Camino</a></p>
       <h1>Todo el camino</h1>
       <div className="route-head">
         {byModules
-          ? <p><b>{ms.done} de {ms.total} módulos completados</b> <small>({done} de {total} lecciones)</small></p>
+          ? <p><b>{ms.done} de {ms.total} módulos completados en total</b> <small>({done} de {total} lecciones)</small></p>
           : <p>{done} de {total} lecciones completadas. Cada lección tiene varios pasos; la siguiente se abre cuando apruebas la prueba (80 % o más).</p>}
         <progress max={byModules ? ms.total : total} value={byModules ? ms.done : done} aria-label={byModules ? "Módulos completados" : "Unidades completadas"} />
       </div>
@@ -115,8 +116,8 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                     {plannedRows}
                   </ul>
                 );
-                if (!openLevel || level.id === openLevel) return <><h2>{level.title}</h2>{list}</>;
                 const doneHere = mine.filter((m) => m.state === "completed").length;
+                if (!openLevel || level.id === openLevel) return <><h2>{level.title}</h2>{mine.length > 0 && <p className="legend">{doneHere} de {mine.length} módulos. Cada casa es un módulo; con todas las luces encendidas, está completo.</p>}{list}</>;
                 return (
                   <details className="level-fold">
                     <summary><h2>{level.title}</h2><small>{mine.length ? `${doneHere} de ${mine.length} módulos` : units.length ? `${units.length} ${units.length === 1 ? "lección" : "lecciones"}` : "Próximamente"}</small></summary>

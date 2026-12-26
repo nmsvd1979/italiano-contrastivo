@@ -1186,3 +1186,5 @@ main.plain details.how > summary { padding-inline: 0; }
 .fluency p:has(> span[lang="it"]) { margin: 0 0 var(--sp4); }
 .fluency p > .speaker { display: block; color: var(--muted); }
 .fluency p > span[lang="it"] { font-family: var(--serif); font-size: 21px; line-height: 1.5; }
+select { min-height: 44px; }
+.legend { font-size: var(--t-sm); line-height: 1.4; color: var(--muted); margin: 0 0 var(--sp2); }

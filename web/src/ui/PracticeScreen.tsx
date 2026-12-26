@@ -1,7 +1,6 @@
 import type { TodayPlan } from "../state/session";
 import { formatDuration } from "../state/timing";
 import type { WeakSpot } from "../state/weak";
-import { Tag } from "./kit/Tag";
 
 /** «Practicar»: todo lo que se hace fuera del orden de los módulos (repaso, hablar, escribir). */
 export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; weak: WeakSpot[] }) {
@@ -12,7 +11,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <h1>Practicar</h1>
       <p>Todo esto es opcional. Lo que toca hoy está en <a href="#/">Camino</a>.</p>
       <section aria-label="Repaso">
-        <div className="top"><h2>Repaso</h2><Tag strand="foco" /></div>
+        <h2>Repaso</h2>
         {pending > 0
           ? <p>{pending} {pending === 1 ? "tarjeta toca" : "tarjetas tocan"} hoy{review.filler > 0 && <>, más {review.filler} {review.filler === 1 ? "frase" : "frases"} de lecciones anteriores</>} · {formatDuration(review.seconds)}</p>
           : available > 0 ? <p>Práctica de recuperación de lecciones anteriores · {formatDuration(review.seconds)}</p>
@@ -20,28 +19,28 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
         {available > 0 && <p><a className="button primary block" href="#/repaso">Repasar</a></p>}
       </section>
       <section aria-label="Hablar">
-        <div className="top"><h2>Hablar</h2><Tag strand="salida" /></div>
+        <h2>Hablar</h2>
         <ul className="rows">
           <li><a href="#/hablar"><span>Juegos de roles, tareas y frases<small>Oyes, respondes en voz alta y te evalúas</small></span></a></li>
           <li><a href="#/conversar"><span>Conversar con la IA<small>Charla libre sobre una situación, con tus errores explicados</small></span></a></li>
         </ul>
       </section>
       <section aria-label="Escribir">
-        <div className="top"><h2>Escribir</h2><Tag strand="salida" /></div>
+        <h2>Escribir</h2>
         <ul className="rows">
           <li><a href="#/escribir"><span>Reconstruir un texto y escribir el tuyo<small>Lo lees, lo tapas y lo escribes de memoria</small></span></a></li>
           <li><a href="#/transformar"><span>Transformar frases<small>La misma frase con otra persona o en otro tiempo</small></span></a></li>
         </ul>
       </section>
       <section aria-label="Entrena el oído">
-        <div className="top"><h2>Entrena el oído</h2><Tag strand="foco" /></div>
+        <h2>Entrena el oído</h2>
         <ul className="rows">
           <li><a href="#/oido"><span>Consonantes simples y dobles<small>«nono» o «nonno»</small></span></a></li>
           <li><a href="#/acento"><span>El acento que cambia<small>«terapìa», no «terápia»</small></span></a></li>
         </ul>
       </section>
       <section aria-label="Leer más">
-        <div className="top"><h2>Leer más</h2><Tag strand="entrada" /></div>
+        <h2>Leer más</h2>
         <ul className="rows">
           <li><a href="#/leer"><span>Lecturas cortas y fáciles<small>Con contador de palabras leídas</small></span></a></li>
           <li><a href="#/real"><span>Italiano real<small>Una propuesta para hoy</small></span></a></li>
@@ -51,7 +50,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
         </ul>
       </section>
       <section aria-label="Lo que más te cuesta">
-        <div className="top"><h2>Lo que más te cuesta</h2><Tag strand="foco" /></div>
+        <h2>Lo que más te cuesta</h2>
         {weak.length > 0
           ? <><p>{weak.map((w) => w.title).join(" · ")}</p><p><a className="button primary block" href="#/debiles">Practicar 10 frases</a></p></>
           : <p><small>Aparece cuando un tema lleva al menos 5 intentos y menos del 80 % de aciertos a la primera.</small></p>}

@@ -36,6 +36,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
           <p className="figure"><b aria-hidden="true">{can.checked}</b><span aria-hidden="true">de {can.total} comprobados</span><span className="sr">{can.checked} de {can.total} comprobados</span></p>
           <progress max={can.total} value={can.checked} aria-label="«Sé hacer» comprobados con la prueba final" />
           {(can.marked > 0 || can.skipped > 0) && <p><small>No cuentan como comprobados: {can.marked > 0 ? `${can.marked} marcados por ti` : ""}{can.marked > 0 && can.skipped > 0 ? " y " : ""}{can.skipped > 0 ? `${can.skipped} saltados con la prueba de ubicación` : ""}.</small></p>}
+          <p className="legend">Las casas con luz son módulos completados.</p>
           <ul className="sealgrid" aria-label="Sellos de los módulos">
             {modules.filter((m) => m.module.level === level || m.state === "completed").map((m) => <li key={m.module.id}><Stamp index={m.index} number={m.number} earned={m.state === "completed"} size="sm" label={m.module.level === "A1" ? undefined : `Sello del módulo ${m.number} de ${m.module.level}, ${m.state === "completed" ? "ganado" : "pendiente"}`} /><small>{m.module.level === "A1" ? m.number : `${m.module.level}·${m.number}`}</small></li>)}
           </ul>

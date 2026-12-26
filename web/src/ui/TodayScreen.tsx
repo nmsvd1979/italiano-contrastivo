@@ -49,6 +49,8 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
   const action = rows[next] ?? nextAction(plan);
   const place = plan.place;
   const index = place?.view.index ?? plan.module?.view.index;
+  const lit = place?.view.units.filter((u) => u.state === "completed").length ?? 0;
+  const total = rows.reduce((t, r) => t + (r.done ? 0 : r.minutes), 0);
   const exam = plan.milestone && !plan.unit && !plan.module ? plan.milestone : null;
   return (
     <main className="today" data-tone={index === undefined ? undefined : toneOf(index)}>
@@ -66,6 +68,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
           <>
             <h1>{place.title}</h1>
             <p className="where"><span>{place.level}, módulo {place.module} de {place.modules}</span><span>{studied < WEEK_GOAL ? `${studied} de ${WEEK_GOAL} días esta semana` : `${studied} días esta semana`}</span></p>
+            <p className="legend">Cada ventana es una lección de este módulo. Llevas {lit} de {place.view.units.length} con la luz encendida.</p>
           </>
         ) : exam && !exam.passed ? (
           <>
@@ -82,6 +85,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       </div>
       <section aria-label="Tu plan de hoy">
         <h2>Tu plan de hoy</h2>
+        {rows.length > 1 && total > 0 && <p className="legend">{total} min en total. Puedes hacer solo una parte: se marca sola al terminarla.</p>}
         {today.note && <p className="note"><small>{today.note}</small></p>}
         {today.finished.length > 0 && <ul className="finished" aria-label="Ya hiciste hoy">{today.finished.map((t) => <li key={t}><span aria-hidden="true">✓</span> {t}<span className="sr-only"> · hecho hoy</span></li>)}</ul>}
         {rows.length > 0
