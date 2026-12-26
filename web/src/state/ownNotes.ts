@@ -3,6 +3,7 @@ import type { VerbsDoc } from "./verbs";
 import { isDeterminer, mixedRegister } from "./diagnose";
 import { wordsOf } from "./equivalents";
 import { adjOf, inflect, isInfinitive, isItalian, nounOf, tagsOf, verbForms } from "./lexicon";
+import { lessonCalques } from "./ownCalques";
 import { ownPatterns } from "./ownPatterns";
 import { ownRules } from "./ownRules";
 import { fromSpanish, type Known, present } from "./spanish";
@@ -64,10 +65,12 @@ export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string;
   // Primero lo que explica la causa; las reglas generales, solo donde aquello no dijo nada.
   const sure = patternSlips(text, verbs, about.codes), own = findSlips(text, verbs).filter((s) => !sure.some((o) => touches(s, o))), free = freeSlips(text, verbs, about).filter((s) => ![...sure, ...own].some((o) => touches(s, o)));
   const found = [...sure, ...free, ...own];
+  // Lo de la lección que fuera de ella podría ser otra cosa: «se parla greco» (docs/loop/ronda-23.md, barrido).
+  found.push(...lessonCalques(text, about.codes).map((r): Slip => ({ note: `Escribiste «${pair(text, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good })).filter((s) => !found.some((o) => touches(s, o))));
   const all = [...found, ...spanishWords(text, about, verbs).filter((s) => !found.some((o) => touches(s, o)))];
   all.push(...unknownWords(text, about, trap).filter((s) => !all.some((o) => touches(s, o))));
   // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
-  if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
+  if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:non\s+)?(?:ha|hanno|aveva|avevano)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «hay», «había» o «hubo», va con «ci» y «essere»: «c'è», «c'era», «c'è stato». «Ha» es «tiene» y «aveva», «tenía»." });
   // «Più libri di riviste» puede ser «más libros de revistas»: en la lección de comparar se pregunta, no se afirma (docs/loop/ronda-16-profesor.md, I4).
   if (about.codes?.includes("ERR_COMPARATIVE_DI")) for (const m of text.matchAll(/(?<!\p{L})(più|meno)\s+((?:\p{L}+\s+)?\p{L}+)\s+di\s+(\p{Ll}+)(?!\p{L})/giu)) {
     const x = m[2].toLowerCase().split(/\s+/).at(-1)!, y = m[3].toLowerCase(), two = isInfinitive(x) && isInfinitive(y) && !/^(?:cercare|smettere|finire|decidere|dire|chiedere|pensare|sperare|credere|dimenticare|evitare|sognare|permettere|rischiare|tentare|promettere|accettare)$/.test(x);

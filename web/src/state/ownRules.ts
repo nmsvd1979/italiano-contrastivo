@@ -5,6 +5,7 @@ import { determiner, DETS, FIXED } from "./typicalErrors";
 import { adjOf, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
 import { formsOf, type VerbsDoc } from "./verbs";
 import { verbIndex } from "./verbForms";
+import { ownCalques } from "./ownCalques";
 import { ownVerbRules } from "./ownVerbRules";
 
 /**
@@ -38,13 +39,16 @@ const KIND = (g?: "m" | "f", n?: "s" | "p") => [g === "f" ? "femenino" : g === "
 
 /** «Casi» también es «casos»: solo es «casi» en español delante de estas. */
 const CASI = /^\s+(?:sempre|mai|tutt[oaie]|niente|nulla|nessuno|ogni|un[ao]?|le|pront[oaie])(?!\p{L})/u;
+const WHERE = /^(?:a|ai|agli|al|all|alla|alle|allo|in|ne(?:i|gli|l|ll|lla|lle|llo)|su|su(?:i|gli|l|ll|lla|lle|llo)|da|da(?:i|gli|l|ll|lla|lle|llo)|con|tra|fra|per|di|sopra|sotto|dietro|davanti|dentro|fuori|accanto|vicin[oaie]|lontan[oaie]|oltre|qui|qua|lì|là|giù|casa|en|aquí|allí|ahí|sobre|encima|debajo|cerca|detrás|delante)$/;
 /** «Estar» es «stare» con bien, mal y gerundio, y «essere» con lo demás. La palabra que sigue lo dice (docs/loop/ronda-13-profesor.md, G1). */
 function whichOf(w: string, options: string[], before: string, after: string): { good: string; why: string } | undefined {
   const next = lower(/^\s+(?:(?:molto|così|un po['’]|già|sempre|anche|tanto|troppo|muy|tan|ya|abbastanza)\s+)*(\p{L}+)/u.exec(after)?.[1] ?? "");
   if (/^est/.test(w)) {
     if (/^(?:bene|male|meglio|peggio|bien|mal)$/.test(next) || /[ae]ndo$/.test(next)) return { good: options[0], why: /ndo$/.test(next) ? "«Estar» + gerundio es «stare»." : `Con «${next}», «estar» es «stare».` };
+    // «Lo zaino está sulla sedia», «dove está»: con «su» y con «dónde» proponía «sta» debajo de un modelo con «è» (docs/loop/ronda-23-principiante.md, I1).
+    if (WHERE.test(next) || /^(?:dove|dov|donde|dónde|cos|cosa|chi|qui|lì|là|qua)$/.test(before)) return { good: options[1], why: "Dónde está algo o alguien se dice con «essere»." };
     if (next && !persons0(next) && (adjOf(next) || /(?:ado|ido|ada|ida)$/.test(next))) return { good: options[1], why: `Cómo está alguien («${next}») se dice con «essere»; «stare» va con «bene» y «male».` };
-    if (/^(?:a|in|en|aquí|qui|qua|lì|là|nel|nella|nello|al|alla|da|con)$/.test(next)) return { good: options[1], why: "Dónde está algo o alguien se dice con «essere»." };
+    if (next) return { good: options[1], why: "«Estar» es casi siempre «essere». «Stare» va con «bene», con «male» y con el gerundio." };
   }
   if (w === "hay" && next) { const n = nounOf(next)?.n; if (n === "p" || NUMBERS.test(next)) return { good: "ci sono", why: "Son varios: va en plural." }; if (n === "s" || /^un/.test(next)) return { good: "c'è", why: "Es uno solo." }; }
   if (w === "mañana" && /^(?:la|una|questa|ogni|di|della)$/.test(before)) return { good: "mattina", why: "Aquí es la parte del día." };
@@ -224,6 +228,6 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all(`(?<=(?:^|[.!?,;:]|(?<!\\p{L})(?:e|ma|io|tu|noi|voi|non|di \\p{L}+))\\s*)(ho|hai|abbiamo|avete|hanno|bevo|bevi|beviamo|bevete|bevono|mangio|mangi|mangiamo|mangiate|mangiano|prendo|prendi|prendiamo|prendete|prendono|voglio|vuoi|vogliamo|volete|vogliono|vorrei|compro|compri|compriamo|comprate|comprano|leggo|leggi|leggiamo|leggete|leggono)\\s+(due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molt[ie]|tant[ie]|tantissim[ie]|poch[ie]|parecchi|parecchie)(?=(?:\\s+(?:al giorno|alla settimana|a settimana|al mese|all['’]anno|ogni giorno))?\\s*(?:[.!?;]|$))`)) add(m.index, m[1], keepCase(m[1], `ne ${lower(m[1])}`), "Cuando dices cuántos sin repetir la cosa, «ne» va delante del verbo.");
   // «Facilemente», «lentomente».
   for (const m of all("(?<![\\p{L}'’])\\p{L}+mente(?!\\p{L})")) { const fix = menteFix(m[0]); if (fix) add(m.index, m[0], fix.good, fix.why); }
-  for (const r of ownVerbRules(text, verbs)) if (!out.some((o) => o.start < r.start + r.bad.length && r.start < o.start + o.bad.length)) out.push(r);
+  for (const r of [...ownVerbRules(text, verbs), ...ownCalques(text)]) if (!out.some((o) => o.start < r.start + r.bad.length && r.start < o.start + o.bad.length)) out.push(r);
   return out;
 }

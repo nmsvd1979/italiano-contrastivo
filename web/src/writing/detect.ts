@@ -164,6 +164,7 @@ const RULES: Rule[] = [
       if (afterCopula(t.slice(0, s)) && !/(?<!\p{L})qual(?:i|e)?\s+(?:è|sono)\s+$/iu.test(t.slice(0, s))) return false;   // «qual è vostro libro?» sí
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
+      if (p !== undefined && /^(?:el|los|las)$/.test(p)) return false;   // «el mio gatto»: el artículo ya está, en español. Los dos avisos juntos daban «il il mio» (docs/loop/ronda-23-principiante.md, menor 8)
       if (p === "a" && /^(?:umile|modesto)?(?:parere|avviso|giudizio|modo|nome|favore|carico|agio|tempo|disposizione|umile|modesto|volta)$/.test(m[2].toLowerCase())) return false;
       if ((p === "in" && /^(?:compagnia|presenza|assenza|difesa)$/i.test(m[2])) || (p === "con" && /^(?:rammarico|sorpresa|gran|grande|piacere)$/i.test(m[2])) || /^(?:dio|car[oaie]|signor[ei])$/i.test(m[2]) || (p !== undefined && /^(?:solo|sola|soli|sole|stess[oaie])$/.test(p))) return false;   // «in sua compagnia», «con mia sorpresa», «mio Dio», «gli stessi tuoi problemi»   // «a mio parere», «a suo tempo»: frases hechas sin artículo
       if (p !== undefined && POSTNOUN.has(p)) return false;   // «a casa mia questo pomeriggio», «colpa mia»: posesivo pospuesto
