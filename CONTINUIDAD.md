@@ -9,7 +9,7 @@ Registro de avances. Lo más reciente arriba.
 **Hecho:** 27 videos más con palabras previas y tres preguntas con su segundo. Entran seis de ALMA Edizioni y salen cuatro de L-Pack. Quedan 51 videos en los módulos: 39 con preguntas y 12 sin subtítulos, que NotebookLM no puede leer. Hay 125 audios nuevos de las palabras previas. Detalle en `docs/videos-elegidos-2026-12-27.md`.
 **Límite del método:** NotebookLM lee la transcripción; no ve ni oye. Los tres videos de control coincidieron con el análisis anterior.
 **Descartado:** canales pequeños con imágenes que parecen generadas por IA.
-**Comprobado:** raíz 29, web 4.191, Python 2.007, tipos y compilación (16,68 MB de 17). Los 50 videos recorridos hasta la última pregunta a 390 px claro y 320 px oscuro, con YouTube bloqueado (el primero no alcanzó a cargar en ese recorrido; no cambió).
+**Comprobado:** raíz 29, web 4.191, Python 2.007, tipos y compilación (16,68 MB de 17). Los 50 videos recorridos hasta la última pregunta a 390 y 320 px, en claro, con YouTube bloqueado (el primero no alcanzó a cargar en ese recorrido; no cambió).
 **Sin comprobar:** iPhone, audio, micrófono, reproducción de cada video y revisión de un nativo.
 **Cuaderno:** «Videos de italiano por revisar», en la cuenta de NotebookLM del usuario; se puede borrar.
 **Siguiente paso:** permiso para publicar; luego, prueba en el iPhone.
