@@ -18,12 +18,13 @@ Plan detallado de referencia: al final de este archivo
 | 5 | Etapa «Primeros pasos» | course.json, course.py, pantallas de pasos | 3 | no | principiante simulado la termina sin pedir lo no enseñado | hecha | recorrida entera a 390 y 320 px, claro y oscuro; `scripts/primeros_pasos.py` corta si se pide algo no enseñado; 47dde297 |
 | 6 | Revisar A1 en orden | contenido A1 y prueba nueva | 5 | no | cero casos sin enseñar o sin ayuda; prueba automática | hecha | `scripts/palabras_nuevas.py` corta la generación; `tests/py/test_palabras_nuevas.py`; 742c032e |
 | 7 | Botón «Empezar de cero» | SettingsScreen.tsx, backup.ts | - | sí | copia, confirmación y restauración probadas | hecha | `web/src/ui/firstSteps.test.tsx`; e6bbfd7e |
-| 8 | Revisión final y publicación | - | 4 a 7 | no | pruebas completas; permiso del usuario | en curso | comienzo publicado (5bbba38b); falta el permiso para publicar el segundo repaso de videos |
+| 8 | Revisión final y publicación | - | 4 a 7 | no | pruebas completas; permiso del usuario | hecha | publicado con permiso: comienzo (5bbba38b) y segundo repaso de videos (62fd9d67); contenido en línea comprobado |
 
 ## Registro
 - 2026-12-26 23:55 · Plan aprobado por el usuario. Decisiones: rehacer solo el comienzo, botón para empezar de cero, Gemini hasta 40 videos.
 - 2026-12-27 · Maqueta aprobada. Construido todo; pruebas completas en verde. Gemini se detuvo en 13 videos por la cuota gratuita. Falta permiso para publicar.
 - 2026-12-27 · Publicado con permiso (5bbba38b). Segundo repaso de videos con NotebookLM, por pedido del usuario.
+- 2026-12-27 · Segundo repaso publicado con permiso (62fd9d67). El plan sigue activo solo por la tarea 4: falta la prueba en el iPhone.
 
 ---
 

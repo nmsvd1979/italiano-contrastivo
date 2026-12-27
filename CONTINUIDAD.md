@@ -4,7 +4,7 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
-## 2026-12-27 (106) — Segundo repaso de videos con NotebookLM (sin publicar)
+## 2026-12-27 (106) — Segundo repaso de videos con NotebookLM (publicado)
 **Pedido:** revisar los videos que faltaban con NotebookLM, no con la API de Gemini.
 **Hecho:** 27 videos más con palabras previas y tres preguntas con su segundo. Entran seis de ALMA Edizioni y salen cuatro de L-Pack. Quedan 51 videos en los módulos: 39 con preguntas y 12 sin subtítulos, que NotebookLM no puede leer. Hay 125 audios nuevos de las palabras previas. Detalle en `docs/videos-elegidos-2026-12-27.md`.
 **Límite del método:** NotebookLM lee la transcripción; no ve ni oye. Los tres videos de control coincidieron con el análisis anterior.
@@ -12,7 +12,7 @@ Registro de avances. Lo más reciente arriba.
 **Comprobado:** raíz 29, web 4.191, Python 2.007, tipos y compilación (16,68 MB de 17). Los 50 videos recorridos hasta la última pregunta a 390 y 320 px, en claro, con YouTube bloqueado (el primero no alcanzó a cargar en ese recorrido; no cambió).
 **Sin comprobar:** iPhone, audio, micrófono, reproducción de cada video y revisión de un nativo.
 **Cuaderno:** «Videos de italiano por revisar», en la cuenta de NotebookLM del usuario; se puede borrar.
-**Siguiente paso:** permiso para publicar; luego, prueba en el iPhone.
+**Publicado** con permiso del usuario (62fd9d67); enlaces e índice de audio en línea con el mismo contenido que el repositorio, y los 125 audios nuevos responden. **Siguiente paso:** prueba del usuario en el iPhone.
 
 ## 2026-12-27 (105) — Empezar desde cero y materiales externos nuevos (publicado)
 **Plan:** `planes/2026-12-26-desde-cero-y-materiales.md`.
