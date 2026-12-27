@@ -13,6 +13,31 @@ const installed = () => { try { return window.matchMedia("(display-mode: standal
 
 type Notice = { kind: "ok" | "error"; text: string; /** Junto a qué botón se muestra; sin esto, al pie. */ near?: "copia" };
 
+/** «Empezar de cero»: borra el avance, pero antes ofrece la copia. Dos toques, el segundo con el nombre de lo que pasa. */
+/** Lo que queda a medias fuera de la base (ejercicios abiertos, borradores, prueba de ubicación): sin borrarlo, una lección nueva se abriría por la mitad. */
+const HALF_DONE = /^italiano-contrastivo\.(run|words|borrador|ubicacion|failed-test|pareja|intro\.(?!off))/;
+const clearHalfDone = () => { try { for (const k of Object.keys(localStorage)) if (HALF_DONE.test(k)) localStorage.removeItem(k); } catch { /* sin almacenamiento */ } };
+
+function RestartSection({ store, onSave, saved }: { store: Store; onSave: () => Promise<void>; /** La copia se acaba de guardar en esta pantalla. */ saved: boolean }) {
+  const [open, setOpen] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const wipe = async () => {
+    try { await store.replaceAll({ cards: [], logs: [], days: [], units: [], capsules: [], levels: [] }); clearHalfDone(); window.location.hash = "#/"; }
+    catch { setFailed(true); }
+  };
+  if (!open) return <p><button type="button" onClick={() => setOpen(true)}>Empezar de cero…</button></p>;
+  return (
+    <section className="note" aria-label="Empezar de cero">
+      <h3>Empezar de cero</h3>
+      <p>Se borran tus lecciones, repasos, días, resultados y borradores, y vuelves a «Primeros pasos». Tus ajustes se conservan. Sin una copia no se puede deshacer.</p>
+      <p><button type="button" className="primary" onClick={() => void onSave()}>{saved ? "Copia guardada. Guardar otra" : "1. Guardar una copia antes"}</button></p>
+      <p><button type="button" onClick={() => void wipe()}>{saved ? "2. Borrar y empezar de cero" : "2. Borrar sin copia y empezar de cero"}</button></p>
+      <p><button type="button" className="link" onClick={() => setOpen(false)}>Cancelar</button></p>
+      {failed && <p role="alert" className="alert">No se pudo borrar. Tu progreso sigue igual.</p>}
+    </section>
+  );
+}
+
 export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly: boolean }) {
   const [notice, setNotice] = useState<Notice | null>(null);
   const [theme, setTheme] = useState<Theme>(loadTheme);
@@ -123,6 +148,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       {/* Botón propio en español: el campo de archivo del navegador muestra su texto en el idioma del sistema («Choose File»). */}
       <p><label htmlFor="restore-file" className="button file-button">Restaurar desde una copia…</label></p>
       <input id="restore-file" className="sr" type="file" accept="application/json,.json" aria-label="Restaurar desde una copia" onChange={(e) => { void restore(e.target.files?.[0]); e.target.value = ""; }} />
+      <RestartSection store={store} onSave={save} saved={notice?.near === "copia" && notice.kind === "ok"} />
       <AiSettings />
       <h2>Audio sin conexión</h2>
       {audio ? (
