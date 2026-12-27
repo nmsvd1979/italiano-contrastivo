@@ -4,6 +4,16 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-27 (105) — Empezar desde cero y materiales externos nuevos (sin publicar)
+**Plan:** `planes/2026-12-26-desde-cero-y-materiales.md`.
+**Comienzo:** «Primeros pasos», cuatro lecciones antes del módulo 1, solo si no hay avance; se puede saltar y repetir desde Practicar. «Empezar de cero» en Ajustes ofrece una copia antes de borrar.
+**A1 en orden:** había 77 palabras pedidas sin enseñar ni explicar; ahora tienen ayuda. `scripts/palabras_nuevas.py` corta la generación si aparece otra.
+**Materiales:** salen One World, Loescher, Aula Fácil y los enlaces genéricos. Entran videos que se ven dentro de la app (`VideoRun.tsx`) y pódcast con el episodio exacto. De 49 videos en los módulos, 12 tienen palabras previas y preguntas; los demás avisan en pantalla que nadie los revisó. Lista en `docs/videos-elegidos-2026-12-27.md`.
+**Comprobado:** raíz 29, web 4.190, tipos, compilación (16,65 MB de 17). Python: 2.006 pasan y 1 falló porque la prueba de audio no conocía los textos nuevos; corregida y repetida sola, pasa. Primeros pasos entero y 90 pantallas de escucha, a 390 px claro y 320 px oscuro; 756 pantallas de A1 sin errores. Reproductor en Chrome real, con el primer video.
+**Sin comprobar:** iPhone, audio, micrófono, reproducción de cada video, nivel de los no analizados, revisión de un nativo.
+**Límite:** la cuota gratuita de Gemini se agotó tras 13 videos. Faltan m06–m12 y a2m02–a2m10.
+**Siguiente paso:** permiso del usuario para publicar; luego, su prueba en el iPhone.
+
 ## 2026-12-26 (104) — Sesiones que se distinguen y tiempos que cuadran (publicado)
 **Pedido:** que se note cuál sesión es cuál y que los tiempos coincidan o se explique por qué no.
 **Causa:** las etapas del módulo tenían una duración fija (6 min de textos hubiera 2 o 7), y el plan no llenaba el hueco. Con 45 min elegidos, el plan iba de 26 a 90.

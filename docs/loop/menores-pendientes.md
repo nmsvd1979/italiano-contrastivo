@@ -71,6 +71,7 @@ Detalles que los lectores anotaron y que no se corrigieron en su ronda. No cuent
 - **Ronda 23, huecos:** cerca de una de cada seis palabras equivocadas sigue saliendo como «Tu versión es distinta», sin restar, porque la app no sabe qué significa o el sitio admite varias clases de palabra.
 - **Pasada única (sin corregir):** a «a suo lato» le propone «al» y la frase es «accanto a lei»; una hora en cifras («Sono le 2:15») no recibe explicación propia.
 - **Lectura completa del 2026-12-26 (sin corregir):** en los falsos amigos (u92, u96, u99, u104, u105, u124, u125) «Escucha y elige» ofrece opciones absurdas; convendría elegir el significado. Falta un juego de rol de órdenes en m11. El requisito g26 de A2 («dice che…») se enseña, pero su prueba no trae la forma. Las 3 frases sueltas de «Il regalo» necesitan un rótulo «Otros ejemplos». Las lecciones u121 (57 palabras) y u123 (26) son largas. Falta confirmar que la prueba de u70 pregunte siempre di, da, con y per.
+- **Palabras sin ayuda en A2 (2026-12-27, sin corregir):** quedan unas 27 en preguntas de prueba; se listan con `scripts/palabras_nuevas.py --faltan`.
 
 ## Por barrer
 - Contar en cada lección cuántas preguntas de la prueba se aprueban con una variante que evita lo enseñado (así salió el partitivo en la ronda 17).

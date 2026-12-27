@@ -1,27 +1,28 @@
 # Plan: empezar desde cero y cambiar los materiales externos
 Estado: activo
-Última actualización: 2026-12-26 23:55
+Última actualización: 2026-12-27
 Objetivo: que alguien que no sabe nada de italiano pueda empezar, con materiales externos buenos y fáciles de usar.
 Terminado cuando: las 8 tareas están «hecha» y la versión está publicada con permiso del usuario.
 Plan detallado de referencia: al final de este archivo
 
 ## Preguntas para el usuario
-- (vacío)
+- T2 · ¿Sigo analizando con Gemini los videos de m06–m12 y a2m02–a2m10 cuando se renueve la cuota gratuita? · hoy se ven sin preguntas y con aviso.
 
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
 | 1 | Revisar todos los enlaces | docs/ | - | sí | tabla con decisión por enlace | hecha | `docs/revision-materiales-externos-2026-12-26.md` |
-| 2 | Elegir los reemplazos (hasta 40 videos con Gemini) | docs/ | 1 | no | cada módulo con una escucha que cumple la regla | en curso |  |
+| 2 | Elegir los reemplazos (hasta 40 videos con Gemini) | docs/ | 1 | no | cada módulo con una escucha que cumple la regla | en curso | 49 videos distintos en los módulos, 12 con análisis y preguntas; el resto, elegido por título, duración y ficha (cuota gratuita de Gemini agotada). `docs/videos-elegidos-2026-12-27.md` |
 | 3 | Maqueta del comienzo y del video | docs/maquetas/ | 2 | no | aprobada por el usuario | hecha | `docs/maquetas/2026-12-26-desde-cero/`; aprobada («Dale») |
-| 4 | Video dentro de la app | ListeningScreen, listening_links.json, load.ts, weekplan.ts | 3 | no | se reproduce, corrige preguntas, maneja sin internet | en curso | pantalla lista (47dde297) y probada en Chrome con el primer video; faltan los de los módulos |
+| 4 | Video dentro de la app | ListeningScreen, listening_links.json, load.ts, weekplan.ts | 3 | no | se reproduce, corrige preguntas, maneja sin internet | hecha, sin probar | pantalla probada en Chrome real con el primer video (47dde297); 90 pantallas de escucha abiertas sin errores; no se reprodujo cada video ni se probó en iPhone |
 | 5 | Etapa «Primeros pasos» | course.json, course.py, pantallas de pasos | 3 | no | principiante simulado la termina sin pedir lo no enseñado | hecha | recorrida entera a 390 y 320 px, claro y oscuro; `scripts/primeros_pasos.py` corta si se pide algo no enseñado; 47dde297 |
-| 6 | Revisar A1 en orden | contenido A1 y prueba nueva | 5 | no | cero casos sin enseñar o sin ayuda; prueba automática | en curso |  |
+| 6 | Revisar A1 en orden | contenido A1 y prueba nueva | 5 | no | cero casos sin enseñar o sin ayuda; prueba automática | hecha | `scripts/palabras_nuevas.py` corta la generación; `tests/py/test_palabras_nuevas.py`; 742c032e |
 | 7 | Botón «Empezar de cero» | SettingsScreen.tsx, backup.ts | - | sí | copia, confirmación y restauración probadas | hecha | `web/src/ui/firstSteps.test.tsx`; e6bbfd7e |
-| 8 | Revisión final y publicación | - | 4 a 7 | no | pruebas completas; permiso del usuario | pendiente |  |
+| 8 | Revisión final y publicación | - | 4 a 7 | no | pruebas completas; permiso del usuario | en curso | pruebas hechas; falta el permiso para publicar |
 
 ## Registro
 - 2026-12-26 23:55 · Plan aprobado por el usuario. Decisiones: rehacer solo el comienzo, botón para empezar de cero, Gemini hasta 40 videos.
+- 2026-12-27 · Maqueta aprobada. Construido todo; pruebas completas en verde. Gemini se detuvo en 13 videos por la cuota gratuita. Falta permiso para publicar.
 
 ---
 
