@@ -368,8 +368,8 @@
       "phrase_groups": [
         "ph_negozio"
       ],
-      "library": "aulafacil-a1",
-      "library_task_es": "Haz una lección A1 de Aula Fácil sobre compras.",
+      "library": "super-easy-italian",
+      "library_task_es": "Mira un video de Super Easy Italian sobre compras y di en voz alta tres frases que te sirvan.",
       "writing_es": "Escribe 4 frases para comprar una prenda: qué buscas, tu talla, el precio y cómo pagas.",
       "extra_readings": [
         "ls_m09",

@@ -212,22 +212,6 @@
   "warning": "El PDF con ejercicios y las transcripciones son de pago: es un sitio comercial que vende clases y membresía."
  },
  {
-  "id": "aulafacil-a1",
-  "title": "Aula Fácil: curso de italiano A1",
-  "url": "https://www.aulafacil.com/cursos/italiano/nivel-a1-t1407",
-  "kind": "curso",
-  "levels": [
-   "A1"
-  ],
-  "lang": "mixto",
-  "cost": "gratis",
-  "strand": "foco",
-  "note": "Curso gratuito de nivel A1 en español, con 17 unidades (presentarse, familia, rutina, turismo…), diálogos y ejercicios.",
-  "task": "Haz una unidad que corresponda a lo que estás viendo en la app y rehaz solo los diálogos hablando en voz alta.",
-  "verified": "2026-11-23",
-  "warning": "No evalué la calidad del italiano del curso. Para guardar el progreso o el certificado puede pedir cuenta (no confirmado)."
- },
- {
   "id": "integrazione-migranti",
   "title": "Portale Integrazione Migranti: aprender italiano en línea",
   "url": "https://integrazionemigranti.gov.it/en-gb/Dettaglio-approfondimento/id/53",
@@ -484,6 +468,70 @@
   "task": "Mira 10 minutos de un video con subtítulos en italiano. Al terminar, di en voz alta en dos frases de qué trató.",
   "verified": "2026-12-16",
   "warning": "No verificamos el nivel de cada video: los niveles de esta ficha son una estimación nuestra. El canal también promociona cursos de pago."
+ },
+ {
+  "id": "comprehensible-italian",
+  "title": "Comprehensible Italian: Super Beginner",
+  "url": "https://www.youtube.com/playlist?list=PLsLqwIIpVfdLaOmgsyaAh_JsW526TzTDm",
+  "kind": "video",
+  "levels": [
+   "A1"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Videos cortos para quien empieza de cero: una sola persona habla muy lento en italiano y señala dibujos u objetos.",
+  "task": "Mira uno que todavía no hayas visto, sin subtítulos. Luego di en voz alta tres palabras que reconociste.",
+  "verified": "2026-12-26",
+  "warning": "Una IA analizó algunos videos de esta lista; los demás no se revisaron."
+ },
+ {
+  "id": "italiano-si",
+  "title": "Italiano sì",
+  "url": "https://www.youtube.com/playlist?list=PLj4TrWpD0v3wq3sgVe72JWqz5zqkcQmBF",
+  "kind": "video",
+  "levels": [
+   "A1"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Lecciones solo en italiano, muy lentas, con figuras de papel y dibujos: ser, tener, nacionalidades, objetos.",
+  "task": "Elige el tema de tu módulo. Responde en voz alta las preguntas que hace la profesora.",
+  "verified": "2026-12-26",
+  "warning": "Una IA analizó algunos videos de esta lista; los demás no se revisaron."
+ },
+ {
+  "id": "podcast-italiano-principiante",
+  "title": "Podcast Italiano Principiante",
+  "url": "https://podcasts.apple.com/cl/podcast/id1756726796",
+  "kind": "podcast",
+  "levels": [
+   "A2"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Episodios de unos 5 a 20 minutos en italiano lento. Los primeros, llamados «Lettera» y «Cartolina», son los más cortos.",
+  "task": "Oye un episodio dos veces. La segunda, anota cinco palabras que ya conocías.",
+  "verified": "2026-12-26",
+  "warning": "Todo en italiano. Nadie los oyó para elegirlos."
+ },
+ {
+  "id": "teacher-stefano",
+  "title": "Italiano per principianti, con Teacher Stefano",
+  "url": "https://podcasts.apple.com/cl/podcast/id1793498810",
+  "kind": "podcast",
+  "levels": [
+   "A2"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Dos profesores conversan en italiano sobre la vida diaria. Cada episodio dura unos 10 minutos.",
+  "task": "Elige por el título un tema que conozcas y óyelo entero sin parar.",
+  "verified": "2026-12-26",
+  "warning": "Todo en italiano y a dos voces: en A1 puede ser difícil. Nadie los oyó para elegirlos."
  },
  {
   "id": "super-easy-italian",
