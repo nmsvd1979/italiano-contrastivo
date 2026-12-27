@@ -1,0 +1,66 @@
+{
+ "authored": true,
+ "review": "needs_review",
+ "note_es": "Lo escribió una IA para esta app. No lo revisó un hablante nativo. Las guías de lectura son aproximadas: manda el audio.",
+ "lessons": [
+  {"id": "sonidos", "title": "Cómo suena el italiano", "sub": "Las letras que suenan distinto que en español", "minutes": 8, "steps": [
+   {"t": "sound", "title": "Empieza por lo fácil", "text": "Casi todo se lee como en español. Las vocales suenan igual de claras. Toca cada palabra para oírla y repítela en voz alta.",
+    "groups": [{"head": "", "as": "Se leen como las ves", "words": [["casa", "casa", "🏠", "casa"], ["pane", "pan", "🍞", "pane"], ["vino", "vino", "🍷", "vino"]]}]},
+   {"t": "sound", "title": "La c cambia según la letra que sigue",
+    "groups": [{"head": "ce, ci", "as": "como la «ch» de chico", "words": [["ciao", "hola, chao", "👋", "chao"], ["cena", "cena", "🍽️", "chena"]]},
+               {"head": "che, chi", "as": "como en queso y quilo", "words": [["chiave", "llave", "🔑", "kiave"], ["chiesa", "iglesia", "⛪", "kiesa"]]}]},
+   {"t": "sound", "title": "La g hace lo mismo",
+    "groups": [{"head": "ge, gi", "as": "como la «j» inglesa de «jam»", "words": [["gelato", "helado", "🍨", "yelato"], ["buongiorno", "buenos días", "🌞", "buonyorno"]]},
+               {"head": "ghe, ghi", "as": "como en guerra y guitarra", "words": [["spaghetti", "espagueti", "🍝", "spaguetti"], ["ghiaccio", "hielo", "🧊", "guiaccho"]]}]},
+   {"t": "pick", "ask": "hear", "it": "gelato", "options": [["☕", "café"], ["🍨", "helado"], ["🍞", "pan"], ["🔑", "llave"]], "answer": 1, "why": "«gelato» es helado. La g delante de e suena como la «j» inglesa de «jam»."},
+   {"t": "pick", "ask": "hear", "it": "chiave", "options": [["⛪", "iglesia"], ["🍽️", "cena"], ["🔑", "llave"], ["🍷", "vino"]], "answer": 2, "why": "«chiave» es llave. La «chi» suena como en quilo."},
+   {"t": "sound", "title": "Tres sonidos que se escriben de otra forma",
+    "groups": [{"head": "gn", "as": "es nuestra ñ", "words": [["bagno", "baño", "🚽", "baño"], ["gnocchi", "ñoquis", "🥟", "ñokki"]]},
+               {"head": "gli", "as": "casi como «lli» dicho con la lengua pegada al paladar", "words": [["famiglia", "familia", "👨‍👩‍👧", "famillia"], ["aglio", "ajo", "🧄", "allio"]]},
+               {"head": "sce, sci", "as": "como «shh» para pedir silencio", "words": [["pesce", "pescado", "🐟", "peshe"], ["sciarpa", "bufanda", "🧣", "sharpa"]]}]},
+   {"t": "sound", "title": "Letras dobles, la z y la h",
+    "groups": [{"head": "letra doble", "as": "quédate un momento en ella", "words": [["gatto", "gato", "🐈", "gat-to"], ["mamma", "mamá", "👩", "mam-ma"]]},
+               {"head": "z", "as": "como «ts»", "words": [["pizza", "pizza", "🍕", "pittsa"], ["grazie", "gracias", "🙏", "gratsie"]]},
+               {"head": "h", "as": "no suena nunca", "words": [["hotel", "hotel", "🏨", "otel"]]}]},
+   {"t": "pick", "ask": "hear", "it": "pesce", "options": [["🐟", "pescado"], ["🍕", "pizza"], ["🧄", "ajo"], ["🐈", "gato"]], "answer": 0, "why": "«pesce» es pescado. La «sce» suena como «she»."},
+   {"t": "pick", "ask": "hear", "it": "aglio", "options": [["🧣", "bufanda"], ["🧊", "hielo"], ["🧄", "ajo"], ["🏠", "casa"]], "answer": 2, "why": "«aglio» es ajo. La «gli» suena casi como «lli»."},
+   {"t": "pick", "ask": "sound", "it": "cena", "options": [["", "chena"], ["", "sena"], ["", "kena"]], "answer": 0, "why": "La c delante de e suena como la «ch» de chico."},
+   {"t": "pick", "ask": "sound", "it": "bagno", "options": [["", "bagno, con g"], ["", "baño"], ["", "bano"]], "answer": 1, "why": "«gn» es nuestra ñ."},
+   {"t": "pick", "ask": "sound", "it": "chiesa", "options": [["", "chiesa, como chico"], ["", "shiesa"], ["", "kiesa"]], "answer": 2, "why": "Con h, la c suena fuerte: «chi» es como en quilo."}
+  ]},
+  {"id": "palabras", "title": "Tus primeras 12 palabras", "sub": "Con imagen y audio. Todavía no escribes.", "minutes": 8, "steps": [
+   {"t": "words", "title": "En la mesa", "words": [["acqua", "agua", "💧"], ["pane", "pan", "🍞"], ["latte", "leche", "🥛"], ["caffè", "café", "☕"]]},
+   {"t": "pick", "ask": "hear", "it": "acqua", "options": [["🥛", "leche"], ["💧", "agua"], ["☕", "café"], ["🍞", "pan"]], "answer": 1, "why": "«acqua» es agua."},
+   {"t": "pick", "ask": "hear", "it": "latte", "options": [["🥛", "leche"], ["🍞", "pan"], ["💧", "agua"], ["☕", "café"]], "answer": 0, "why": "«latte» es leche, no un café con leche."},
+   {"t": "pick", "ask": "read", "it": "pane", "options": [["☕", "café"], ["💧", "agua"], ["🥛", "leche"], ["🍞", "pan"]], "answer": 3, "why": "«pane» es pan."},
+   {"t": "words", "title": "En la casa", "words": [["casa", "casa", "🏠"], ["libro", "libro", "📕"], ["chiave", "llave", "🔑"], ["telefono", "teléfono", "☎️"]]},
+   {"t": "pick", "ask": "hear", "it": "telefono", "options": [["🔑", "llave"], ["☎️", "teléfono"], ["📕", "libro"], ["🏠", "casa"]], "answer": 1, "why": "«telefono» es teléfono. Se escribe sin tilde y la fuerza va en «le»: teLÉfono."},
+   {"t": "pick", "ask": "read", "it": "chiave", "options": [["📕", "libro"], ["🏠", "casa"], ["🔑", "llave"], ["☎️", "teléfono"]], "answer": 2, "why": "«chiave» es llave."},
+   {"t": "words", "title": "En la calle", "words": [["cane", "perro", "🐕"], ["gatto", "gato", "🐈"], ["treno", "tren", "🚆"], ["sole", "sol", "☀️"]]},
+   {"t": "pick", "ask": "hear", "it": "cane", "options": [["🍞", "pan"], ["🐈", "gato"], ["☀️", "sol"], ["🐕", "perro"]], "answer": 3, "why": "«cane» es perro. Pan es «pane»: solo cambia la primera letra."},
+   {"t": "pick", "ask": "hear", "it": "sole", "options": [["☀️", "sol"], ["🚆", "tren"], ["🐕", "perro"], ["🏠", "casa"]], "answer": 0, "why": "«sole» es sol."},
+   {"t": "pick", "ask": "read", "it": "treno", "options": [["🐈", "gato"], ["🚆", "tren"], ["☎️", "teléfono"], ["☀️", "sol"]], "answer": 1, "why": "«treno» es tren."},
+   {"t": "pick", "ask": "hear", "it": "pane", "options": [["🐕", "perro"], ["🥛", "leche"], ["🍞", "pan"], ["🔑", "llave"]], "answer": 2, "why": "«pane» es pan. Perro es «cane»."},
+   {"t": "pick", "ask": "hear", "it": "gatto", "options": [["🐈", "gato"], ["🐕", "perro"], ["🥛", "leche"], ["📕", "libro"]], "answer": 0, "why": "«gatto» es gato, con la t doble."}
+  ]},
+  {"id": "saludar", "title": "Saludar y dar las gracias", "sub": "Y cuándo se trata de tú o de usted", "minutes": 6, "steps": [
+   {"t": "words", "title": "Para saludar", "words": [["ciao", "hola o chao, con amigos", "👋"], ["buongiorno", "buenos días", "🌞"], ["arrivederci", "adiós, con cualquiera", "🚶"]]},
+   {"t": "pick", "ask": "say", "prompt": "Entras a una farmacia en la mañana. ¿Cómo saludas?", "it": "buongiorno", "options": [["", "arrivederci"], ["", "buongiorno"], ["", "ciao"]], "answer": 1, "why": "Con alguien que no conoces se dice «buongiorno». «Ciao» es para amigos."},
+   {"t": "pick", "ask": "say", "prompt": "Te encuentras con un amigo. ¿Cómo saludas?", "it": "ciao", "options": [["", "ciao"], ["", "arrivederci"]], "answer": 0, "why": "«Ciao» sirve con amigos, al llegar y al irte."},
+   {"t": "words", "title": "Para ser amable", "words": [["grazie", "gracias", "🙏"], ["prego", "de nada", "😊"], ["scusi", "disculpe, de usted", "✋"], ["scusa", "disculpa, de tú", "🤚"]]},
+   {"t": "pick", "ask": "say", "prompt": "Te dicen «grazie». ¿Qué respondes?", "it": "prego", "options": [["", "scusi"], ["", "prego"], ["", "grazie"]], "answer": 1, "why": "«Prego» es de nada."},
+   {"t": "pair", "title": "Tú o usted", "text": "Solo cambia el final. Con un desconocido, usa siempre la forma de usted.",
+    "sides": [["Con un amigo", "Come stai?", "¿Cómo estás?", "🧑‍🤝‍🧑", "stai"], ["Con alguien que no conoces", "Come sta?", "¿Cómo está usted?", "🧑‍🏫", "sta"]]},
+   {"t": "pick", "ask": "say", "prompt": "Le preguntas a tu amiga cómo está.", "it": "Come stai?", "options": [["", "Come sta?"], ["", "Come stai?"]], "answer": 1, "why": "Con una amiga: «Come stai?», con i al final."},
+   {"t": "pick", "ask": "say", "prompt": "Le preguntas a tu profesora, de usted, cómo está.", "it": "Come sta?", "options": [["", "Come sta?"], ["", "Come stai?"]], "answer": 0, "why": "De usted: «Come sta?», sin i."},
+   {"t": "pick", "ask": "say", "prompt": "Chocas sin querer con una persona en la calle.", "it": "scusi", "options": [["", "scusa"], ["", "prego"], ["", "scusi"]], "answer": 2, "why": "«Scusi» es disculpe, de usted. «Scusa» es disculpa, con un amigo."}
+  ]},
+  {"id": "dialogo", "title": "Tu primera conversación", "sub": "Primero la entiendes, después la dices", "minutes": 6, "steps": [
+   {"t": "phrases", "title": "Las frases que vas a usar", "words": [["Come ti chiami?", "¿Cómo te llamas?", "❓"], ["Mi chiamo Paolo. Piacere!", "Me llamo Paolo. ¡Mucho gusto!", "🤝"], ["Bene, grazie. E tu?", "Bien, gracias. ¿Y tú?", "🙂"], ["A presto!", "¡Hasta pronto!", "👋"]]},
+   {"t": "pick", "ask": "say", "prompt": "Quieres saber su nombre. ¿Qué preguntas?", "it": "Come ti chiami?", "options": [["", "Come ti chiami?"], ["", "Come stai?"], ["", "E tu?"]], "answer": 0, "why": "«Come ti chiami?» es ¿cómo te llamas?"},
+   {"t": "pick", "ask": "say", "prompt": "Te preguntan «Come stai?». ¿Qué respondes?", "it": "Bene, grazie. E tu?", "options": [["", "A presto!"], ["", "Come ti chiami?"], ["", "Bene, grazie. E tu?"]], "answer": 2, "why": "Dices cómo estás, das las gracias y devuelves la pregunta."},
+   {"t": "dialog", "title": "Escucha la conversación completa", "lines": [["Marta", "Ciao!", "¡Hola!"], ["Marta", "Come ti chiami?", "¿Cómo te llamas?"], ["Paolo", "Mi chiamo Paolo. Piacere!", "Me llamo Paolo. ¡Mucho gusto!"], ["Marta", "Come stai?", "¿Cómo estás?"], ["Paolo", "Bene, grazie. E tu?", "Bien, gracias. ¿Y tú?"], ["Marta", "Bene, grazie.", "Bien, gracias."], ["Paolo", "A presto!", "¡Hasta pronto!"]]},
+   {"t": "say", "title": "Ahora tú eres Paolo", "text": "Oye a Marta, responde en voz alta y después comprueba. Puedes decir tu propio nombre.", "turns": [["Come ti chiami?", "Mi chiamo Paolo. Piacere!", "Di tu nombre y «mucho gusto»"], ["Come stai?", "Bene, grazie. E tu?", "Di que bien, da las gracias y pregúntale a Marta"], ["A presto!", "A presto!", "Despídete"]]}
+  ]}
+ ]
+}

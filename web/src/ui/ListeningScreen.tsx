@@ -5,9 +5,10 @@ import { finishListening } from "../state/progress";
 import type { Store } from "../state/store";
 import type { ListenMode } from "../state/weekplan";
 import { FocusHead } from "./kit/FocusHead";
+import { isVideo, VideoRun } from "./VideoRun";
 
 /** Qué hacer en cada caso (plan de estudio §5) y los minutos que propone la semana. */
-const HOW: Record<ListenMode, { title: string; minutes: number; steps: string[] }> = {
+export const HOW: Record<ListenMode, { title: string; minutes: number; steps: string[] }> = {
   nuevo: { title: "Audio nuevo", minutes: 15, steps: ["Óyelo entero sin mirar el texto.", "Óyelo otra vez con pausas.", "Óyelo leyendo en italiano, si la página trae el texto.", "Óyelo una última vez sin texto y di en voz alta lo que reconociste: una palabra o una frase en italiano basta."] },
   segundo: { title: "Segundo audio", minutes: 12, steps: ["Óyelo dos veces sin mirar el texto.", "Óyelo leyendo en italiano, si la página trae el texto.", "Di en voz alta lo que reconociste: una palabra o una frase en italiano basta."] },
   video: { title: "Video", minutes: 12, steps: ["Míralo con subtítulos en italiano, si los tiene.", "Si una escena no se entiende, repítela.", "Usa subtítulos en español solo para esa escena."] },
@@ -38,6 +39,7 @@ export function ListeningScreen({ pack, store, moduleId, linkId, mode, back }: {
   }, []);
   useEffect(() => { void store.getUnit(moduleProgressId(moduleId)).then((p) => setHeard(!!p?.done[audioKey(linkId)])); }, [store, moduleId, linkId]);
   if (!link || !module) return <main><p>No encuentro ese audio.</p><p><a className="button" href="#/">Volver al camino</a></p></main>;
+  if (isVideo(link)) return <VideoRun link={link} mode={mode} place={module.title} back={back} onDone={(m) => finishListening(store, moduleId, linkId, mode, m, new Date())} />;
   const finish = async () => {
     if (saving.current) return;
     saving.current = true;

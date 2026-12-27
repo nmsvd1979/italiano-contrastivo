@@ -3,7 +3,7 @@ import type { ContentPack } from "../content/load";
 import { comunitariaFile, forVoice, say, type SpeakResult } from "../ui/speech";
 import { type AudioIndex, audioIdFor } from "./clips";
 
-type Pack = Pick<ContentPack, "sentences" | "lexemes" | "readings"> & Partial<Pick<ContentPack, "course" | "speaking">>;
+type Pack = Pick<ContentPack, "sentences" | "lexemes" | "readings"> & Partial<Pick<ContentPack, "course" | "speaking" | "firstSteps" | "links">>;
 type Value = { pack: Pack; index: AudioIndex; words: Map<string, string> } | null;
 const Ctx = createContext<Value>(null);
 

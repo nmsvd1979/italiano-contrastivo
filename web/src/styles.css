@@ -1243,3 +1243,28 @@ main.practice .kblock { margin: 0 0 var(--sp4); padding: 14px; border-radius: va
 .kblock > :last-child { margin-bottom: 0; }
 .kblock ul.rows { border-bottom: 0; border-color: color-mix(in srgb, var(--k) 25%, var(--bg)); } .kblock ul.rows li { border-color: color-mix(in srgb, var(--k) 25%, var(--bg)); }
 @media (max-width: 350px) { .sessions li { gap: 10px; padding: 12px 10px; } }
+
+/* ───────── 11. Primeros pasos y video ───────── */
+.sgroup { margin: 0 0 var(--sp4); }
+.sgroup h2 { font-family: var(--sans); font-size: var(--t-body); font-weight: 600; margin: 0 0 4px; } .sgroup h2 [lang="it"] { font-family: var(--serif); font-size: 22px; }
+.slist { list-style: none; padding: 0; margin: 0 0 var(--sp4); }
+.slist li { margin: 0; border-bottom: 1px solid var(--line); } .slist li:last-child { border-bottom: 0; }
+.sgroup .slist, .said .slist { margin: 0; }
+.srow { width: 100%; display: grid; grid-template-columns: 44px minmax(0, 1fr) auto 44px; gap: 12px; align-items: center; padding: 10px 0; border: 0; border-radius: 0; background: none; color: inherit; text-align: left; font-weight: 400; }
+.srow .emo { font-size: 32px; line-height: 1; text-align: center; }
+.srow .it { display: block; font-family: var(--serif); font-size: 25px; line-height: 1.2; overflow-wrap: break-word; } .slist.long .srow .it { font-size: 21px; }
+.srow:not(:has(> .emo:not(:empty))):has(> .emo) { grid-template-columns: minmax(0, 1fr) auto 44px; } .srow .emo:empty { display: none; }
+.srow small { display: block; font-size: var(--t-sm); color: var(--muted); } .srow .as { font-size: var(--t-sm); color: var(--b3); }
+.hear { width: 44px; height: 44px; border-radius: 50%; display: inline-grid; place-items: center; background: var(--accent-soft); color: var(--ink); flex: none; } .hear .icon { width: 22px; height: 22px; margin: 0; }
+.srow[data-heard="true"] .hear { background: none; box-shadow: inset 0 0 0 1.5px var(--line); }
+.hear-again { display: flex; align-items: center; gap: 12px; padding: 0; margin: 0 0 var(--sp4); border: 0; background: none; font-weight: 500; color: var(--ink); }
+.pics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .pics button { min-height: 116px; justify-content: center; font-size: 54px; line-height: 1; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--card); }
+.pics button:disabled { opacity: 1; } .pics [data-state="correct"] { background: var(--ok-bg); box-shadow: inset 0 0 0 2px var(--ok); } .pics [data-state="wrong"] { background: var(--bad-bg); box-shadow: inset 0 0 0 2px var(--bad); }
+.said { margin: var(--sp4) 0; padding: 14px 16px; border-radius: var(--r-l); background: var(--ok-bg); } .said[data-ok="false"] { background: var(--bad-bg); }
+.said p { margin: 4px 0 0; } .said [lang="it"].line { font-family: var(--serif); font-size: 21px; }
+.pairs { display: grid; gap: 12px; margin: 0 0 var(--sp4); } .pairs button { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; align-items: center; padding: 14px; text-align: left; font-weight: 400; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--card); color: var(--ink); }
+.pairs .emo { font-size: 32px; } .pairs b { display: block; font-weight: 600; } .pairs .it { display: block; font-family: var(--serif); font-size: 24px; } .pairs .it em { font-style: normal; font-weight: 650; color: var(--b3); } .pairs small { font-size: var(--t-sm); color: var(--muted); }
+.vid { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-l); overflow: hidden; background: #111; margin: 0 0 10px; } .vid iframe { display: block; width: 100%; height: 100%; border: 0; }
+.vtools { display: flex; gap: 8px; margin: 0 0 var(--sp4); } .vtools button { flex: 1; min-height: 44px; padding: 0 6px; font-size: 15px; justify-content: center; } .vtools [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+main.focus h2.ask { font-size: 23px; }
+@media (max-width: 350px) { .srow { grid-template-columns: 38px minmax(0, 1fr) auto 44px; gap: 8px; } .srow .it { font-size: 22px; } .vtools button { font-size: 14px; } }

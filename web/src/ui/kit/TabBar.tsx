@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Icon, type IconName } from "./Icon";
 
 /** Lo que se hace fuera del orden del camino vive en «Practicar». */
-const PRACTICE = ["#/practicar", "#/hablar", "#/conversar", "#/escribir", "#/biblioteca", "#/leer", "#/verbos", "#/fichas", "#/transformar", "#/oido", "#/prueba-dictado"];
+const PRACTICE = ["#/practicar", "#/hablar", "#/conversar", "#/escribir", "#/biblioteca", "#/leer", "#/verbos", "#/fichas", "#/primeros-pasos", "#/transformar", "#/oido", "#/prueba-dictado"];
 
 const TABS: { href: string; ico: IconName; label: string; match: (h: string) => boolean }[] = [
   { href: "#/", ico: "casa", label: "Camino", match: (h) => h === "#/" || h === "" || h === "#" || h.startsWith("#/ruta") || h.startsWith("#/unidad") || h.startsWith("#/modulo") },
@@ -41,4 +41,4 @@ export function TabBar({ hash }: { hash: string }) {
 }
 
 /** Pantallas de trabajo: sin menú ni distracciones. */
-export const isFocusRoute = (hash: string) => /^#\/(unidad\/u\d+\/\w+|modulo\/(?:[ab][12]m|m)\d+\/(?:entrada|cierre|fluidez|texto\/\w+)|repaso|acento|debiles|diferida|real|escucha\/|pareja\/|habla\/|leer\/|capsula\/|conversar\/|ubicacion|hito\/)/.test(hash);
+export const isFocusRoute = (hash: string) => /^#\/(unidad\/u\d+\/\w+|modulo\/(?:[ab][12]m|m)\d+\/(?:entrada|cierre|fluidez|texto\/\w+)|primeros-pasos\/|repaso|acento|debiles|diferida|real|escucha\/|pareja\/|habla\/|leer\/|capsula\/|conversar\/|ubicacion|hito\/)/.test(hash);

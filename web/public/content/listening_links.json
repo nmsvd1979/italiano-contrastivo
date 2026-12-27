@@ -7,6 +7,75 @@
   "url": "https://www.storybookscanada.ca/stories/it/",
   "source": "Storybooks Canada"
  },
+ "first": {
+  "id": "inicio-v1",
+  "title": "Clara se presenta",
+  "url": "https://youtu.be/JBB1zDNtxTk",
+  "source": "Comprehensible Italian",
+  "yt": "JBB1zDNtxTk",
+  "start": 0,
+  "end": 184,
+  "about_es": "Clara dice su nombre, su edad, qué idiomas habla y qué le gusta. Habla muy lento y señala dibujos.",
+  "look_es": "Busca cuántos hermanos tiene, qué idiomas habla y qué no le gusta.",
+  "subs": "no",
+  "words": [
+   {
+    "it": "Ho trent'anni",
+    "es": "Tengo treinta años"
+   },
+   {
+    "it": "parlo",
+    "es": "hablo"
+   },
+   {
+    "it": "figlia unica",
+    "es": "hija única"
+   },
+   {
+    "it": "mi piace",
+    "es": "me gusta"
+   },
+   {
+    "it": "guidare",
+    "es": "conducir, manejar"
+   }
+  ],
+  "questions": [
+   {
+    "prompt_es": "¿Cuántos hermanos tiene Clara?",
+    "options": [
+     "Uno",
+     "Ninguno",
+     "Dos"
+    ],
+    "answer": 1,
+    "it": "Io sono figlia unica.",
+    "at": 93
+   },
+   {
+    "prompt_es": "Además de italiano, inglés y neerlandés, ¿qué idioma habla?",
+    "options": [
+     "Alemán",
+     "Chino",
+     "Japonés"
+    ],
+    "answer": 2,
+    "it": "Parlo anche il giapponese.",
+    "at": 87
+   },
+   {
+    "prompt_es": "¿Qué no le gusta hacer?",
+    "options": [
+     "Conducir",
+     "Cocinar",
+     "Escuchar música"
+    ],
+    "answer": 0,
+    "it": "Non mi piace guidare la macchina.",
+    "at": 171
+   }
+  ]
+ },
  "modules": {
   "m01": {
    "weeks": 2,

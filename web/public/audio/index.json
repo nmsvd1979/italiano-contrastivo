@@ -1890,6 +1890,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "06050b0da332",
+    "sha1": "06050b0da332e3bc52b59ab4691e226904410a9e",
+    "text": "parlo",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "060cf5ef6657",
     "sha1": "060cf5ef665739dfc409dc479cb66599a69b8215",
     "text": "Faccio i miei compiti dopo la scuola.",
@@ -6111,6 +6118,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "14e833557d06",
+    "sha1": "14e833557d06a77a35a73e93cc9fe9606e84c4cf",
+    "text": "hotel",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "14eb81273590",
     "sha1": "14eb81273590178840adeffc8a998b9e6f9af8fa",
     "text": "Di che colore è la tua giacca?",
@@ -9768,6 +9782,13 @@
     "id": "21450a7ec905",
     "sha1": "21450a7ec90599bfe5a76ccab7c7617b4918be2c",
     "text": "gennaio",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "214583e9adbc",
+    "sha1": "214583e9adbc8cf535c7f161a8dcc7a4e3674835",
+    "text": "guidare",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -40068,6 +40089,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "85ef9b171c22",
+    "sha1": "85ef9b171c22942bd917c5ba3d180159c2cda090",
+    "text": "mi piace",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "85f2642fc7ed",
     "sha1": "3d988c1bc2abb5619029524837f6ff519308248e",
     "text": "Certo, prego.",
@@ -50419,6 +50447,13 @@
     "text": "Certo! A dopo, allora.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "a8b9d86ac2b7",
+    "sha1": "a8b9d86ac2b7e3c841ede86af9d9481faec0f3ce",
+    "text": "figlia unica",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "a8c1a8aee384",
@@ -69212,6 +69247,13 @@
     "id": "e816fcc6271f",
     "sha1": "e816fcc6271f20064f9c87bf90ba06deb59f1c87",
     "text": "Siamo orgogliosi di te.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e81b1467eceb",
+    "sha1": "e81b1467eceba346cbbe8557de9c715d017e9c8d",
+    "text": "Ho trent'anni",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

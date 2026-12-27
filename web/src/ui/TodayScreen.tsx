@@ -27,7 +27,7 @@ type Props = {
   plan: TodayPlan; today: WeekPlan;
   /** Meta del módulo («Avanzas cuando puedes…») y semana orientativa. */ goal?: string; week?: { n: number; of?: number } | null;
   onMinutes: (m: DayMinutes) => void;
-  storeError?: string | null; firstTime?: boolean; /** Hace 14 días o más que no guardas una copia del progreso. */ backupReminder?: boolean;
+  storeError?: string | null; firstTime?: boolean; firstStepsToday?: boolean; /** Hace 14 días o más que no guardas una copia del progreso. */ backupReminder?: boolean;
 };
 
 /** Lo que queda del módulo después de lo de hoy, en orden: lecciones y etapas. Lo que ya está en el plan del día no se repite. */
@@ -41,7 +41,7 @@ export function laterRows(view: ModuleView, today: { href: string }[]): { id: st
 const WEEK_GOAL = 5;
 
 /** Inicio («Camino»): la casa del módulo en curso, lo que toca hoy, lo que viene después y la semana. Diseño aprobado el 2026-12-26 (DESIGN.md). */
-export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, firstTime, backupReminder }: Props) {
+export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, firstTime, firstStepsToday, backupReminder }: Props) {
   const studied = today.week.filter((d) => d === "done").length;
   const later = plan.place ? laterRows(plan.place.view, today.rows) : [];
   const [shown, setShown] = useState(today.today);
@@ -61,6 +61,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       {place && <StreetScene house={houseOf(place.view)} />}
       {storeError && <p role="alert" className="alert">{storeError}</p>}
       {backupReminder && <p className="note"><small>Hace más de dos semanas que no guardas una copia de tu progreso, que vive solo en este teléfono. <a href="#/ajustes">Guardar copia</a></small></p>}
+      {firstStepsToday && <p className="note" role="status"><b>Terminaste Primeros pasos.</b> Ya puedes parar por hoy. Si quieres más, este es el módulo 1.</p>}
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>

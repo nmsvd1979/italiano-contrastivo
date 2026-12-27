@@ -14,6 +14,7 @@ $PY scripts/formas_prueba.py
 $PY scripts/palabras_nuevas.py | tail -1
 $PY scripts/tarjetas_palabras.py | tail -1
 $PY scripts/tarjetas_regla.py | tail -1
+$PY scripts/primeros_pasos.py
 ESPEAK_DATA_PATH="$PWD/$(find .venv -type d -name espeak-ng-data | head -1)" $PY -m pipeline tts | tail -1
 $PY -c "
 import json

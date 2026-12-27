@@ -26,6 +26,8 @@ import { StepScreen } from "./ui/StepScreen";
 import { UnitScreen } from "./ui/UnitScreen";
 import { ReviewScreen } from "./ui/ReviewScreen";
 import { TodayScreen } from "./ui/TodayScreen";
+import { FirstStepsHome, FirstStepsScreen } from "./ui/FirstSteps";
+import { FIRST_ID, firstStepsPending } from "./state/firstSteps";
 import { TabBar, isFocusRoute } from "./ui/kit/TabBar";
 import { useScrollTop } from "./ui/kit/useScrollTop";
 import { weekTotals } from "./state/strands";
@@ -99,11 +101,12 @@ function useDayData(store: Store): (DayData & { reload: () => void }) | null {
 function Today({ pack, store, storeError }: Ready) {
   const data = useDayData(store);
   if (!data) return <Loading />;
+  if (pack.firstSteps && !isPreview() && firstStepsPending(data.units, pack.firstSteps)) return <FirstStepsHome pack={pack} store={store} first={pack.firstSteps} progress={data.units.find((u) => u.unitId === FIRST_ID)} minutes={data.day.minutes ?? 45} today={localDate(new Date())} storeError={storeError} reload={data.reload} />;
   const samples = loadSamples(), date = localDate(new Date());
   const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples, pauseNew: pauseNewWords(data.days, date, data.cards, new Date()) });
   const today = weekPlan({ plan, day: data.day, days: data.days, units: data.units, pack, samples, weak: weakSpots(data.days, pack.course, date).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), date) });
   const links = plan.place && pack.links?.modules[plan.place.view.module.id];
-  return <TodayScreen plan={plan} today={today} goal={links?.goal_es} week={plan.place && links ? moduleWeek(plan.place.view.module, data.units, date, links.weeks) : null} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0}
+  return <TodayScreen plan={plan} today={today} goal={links?.goal_es} week={plan.place && links ? moduleWeek(plan.place.view.module, data.units, date, links.weeks) : null} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} firstStepsToday={!!data.units.find((u) => u.unitId === FIRST_ID)?.completed && !!data.day.stepsDone?.some((s) => s.startsWith(`${FIRST_ID}:`))}
     onMinutes={(m) => { void chooseMinutes(store, m, new Date()).then(data.reload, data.reload); }}
     backupReminder={!storeError && !isPreview() && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
 }
@@ -197,6 +200,7 @@ export function App() {
         : hash.startsWith("#/habla/") ? <HablaDiariaScreen pack={ready.pack} store={ready.store} moduleId={hash.slice("#/habla/".length)} />
         : hash === "#/real" || hash.startsWith("#/real/") ? <RealScreen pack={ready.pack} store={ready.store} id={hash.slice("#/real/".length) || undefined} />
         : listen && isListenMode(listen[3]) ? <ListeningScreen key={hash} pack={ready.pack} store={ready.store} moduleId={listen[1]} linkId={listen[2]} mode={listen[3]} back={listen[4] ? `#/modulo/${listen[1]}` : "#/"} />
+        : hash === "#/primeros-pasos" || hash.startsWith("#/primeros-pasos/") ? <FirstStepsScreen key={hash} pack={ready.pack} store={ready.store} part={hash.slice("#/primeros-pasos/".length) || undefined} />
         : hash.startsWith("#/pareja/") ? <PartnerSession key={hash} pack={ready.pack} store={ready.store} moduleId={hash.slice("#/pareja/".length)} />
         : hash.startsWith("#/escribir/") ? <WriteTodayScreen key={hash} pack={ready.pack} store={ready.store} moduleId={hash.slice("#/escribir/".length)} />
         : hash === "#/acento" ? <AcentoScreen pack={ready.pack} store={ready.store} />

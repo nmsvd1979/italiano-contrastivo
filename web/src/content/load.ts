@@ -132,9 +132,29 @@ export type StressWord = { it: string; es: string; right: [string, string, strin
 export type MinimalPair = { id: string; a: string; b: string; gloss_a: string; gloss_b: string; kind: string; clips: { voice: string; a: string; b: string }[] };
 export type Course = { version: number; levels: CourseLevel[]; modules?: CourseModule[]; units: Unit[]; planned: PlannedUnit[] };
 /** Un enlace externo de escucha o video. La app no copia el audio: solo abre la página. */
-export type ListeningLink = { id: string; title: string; url: string; source: string };
+export type ListeningLink = { id: string; title: string; url: string; source: string } & Partial<VideoInfo>;
+export type VideoQuestion = { prompt_es: string; options: string[]; answer: number; /** Lo que se oye en el video y en qué segundo. */ it: string; at: number };
+/** Un video de YouTube que se ve dentro de la app: el tramo que sirve, qué palabras saber antes y qué se pregunta. Lo describió una IA que lo vio (`docs/videos-elegidos-2026-12-27.md`). */
+export type VideoInfo = {
+  yt: string; /** Segundos del tramo. */ start: number; end: number; /** Qué se ve y cómo hablan, en una frase. */ about_es: string; /** Qué buscar al verlo. */ look_es: string;
+  subs: "italiano" | "automaticos" | "no"; words: { it: string; es: string; audio?: string }[]; questions: VideoQuestion[];
+};
+/** [italiano, español, dibujo, cómo suena (aproximado)] */
+export type FirstWord = [string, string, string, string?];
+export type FirstStep =
+  | { t: "sound"; title: string; text?: string; groups: { head: string; as: string; words: FirstWord[] }[] }
+  | { t: "words" | "phrases"; title: string; words: FirstWord[] }
+  /** `hear`: oye y elige el dibujo; `read`: lee y elige; `sound`: elige cómo suena; `say`: elige qué dirías. */
+  | { t: "pick"; ask: "hear" | "read" | "sound" | "say"; prompt?: string; it: string; options: [string, string][]; answer: number; why: string }
+  | { t: "pair"; title: string; text: string; /** [situación, italiano, español, dibujo, lo que cambia] */ sides: [string, string, string, string, string][] }
+  | { t: "dialog"; title: string; lines: [string, string, string][] }
+  /** [lo que oyes, lo que respondes, qué decir] */
+  | { t: "say"; title: string; text: string; turns: [string, string, string][] };
+export type FirstLesson = { id: string; title: string; sub: string; minutes: number; steps: FirstStep[] };
+/** «Primeros pasos» (`first_steps.json`, escrito por la IA en `content/primeros_pasos.json`): lo que va antes del módulo 1. */
+export type FirstSteps = { authored: boolean; note_es: string; lessons: FirstLesson[]; audio: Record<string, string> };
 export type ModuleLinks = { /** Semanas orientativas del módulo. */ weeks: number; /** «Avanzas cuando puedes…»: la meta del módulo. */ goal_es: string; listen: ListeningLink[]; video: ListeningLink[]; again: ListeningLink[]; help: ListeningLink[]; /** Por qué no hay video, si no lo hay. */ no_video_es?: string };
-export type ListeningLinks = { checked: string; /** Cuentos con audio para el sábado. */ story?: ListeningLink; modules: Record<string, ModuleLinks> };
+export type ListeningLinks = { checked: string; /** Cuentos con audio para el sábado. */ story?: ListeningLink; /** El primer video, al final de «Primeros pasos». */ first?: ListeningLink; modules: Record<string, ModuleLinks> };
 /** Guion de los 30 minutos con la pareja (`partner_scripts.json`). */
 export type PartnerScript = { listen_it: string; you_es: string; partner_it: string; twist_it: string; change_es: string; change_it: string; free_it: string[]; help: { it: string; es: string }[] };
 export type PartnerScripts = { authored: boolean; review: string; parts: { id: string; title: string; minutes: number }[]; pairs: [string, string][]; modules: Record<string, PartnerScript> };
@@ -142,6 +162,7 @@ export type PartnerScripts = { authored: boolean; review: string; parts: { id: s
 export type ContentPack = {
   /** Escucha real por módulo (enlaces). Sin el archivo, el módulo simplemente no los muestra. */
   links?: ListeningLinks | null;
+  firstSteps?: FirstSteps | null;
   partnerScripts?: PartnerScripts | null;
   course: Course;
   readings?: Reading[];
@@ -234,7 +255,7 @@ export function withDefaults(byKey: Record<string, Item[]>): Record<string, Item
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts, lessonCards, testTargets] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts, firstSteps, lessonCards, testTargets] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -256,6 +277,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<IntonationClip[]>(fetcher, base, "intonation.json").catch((): IntonationClip[] => []),
     getJson<ListeningLinks | null>(fetcher, base, "listening_links.json").catch((): ListeningLinks | null => null),
     getJson<PartnerScripts | null>(fetcher, base, "partner_scripts.json").catch((): PartnerScripts | null => null),
+    getJson<FirstSteps | null>(fetcher, base, "first_steps.json").catch((): FirstSteps | null => null),
     getJson<Record<string, LessonCard>>(fetcher, base, "lesson_cards.json").catch((): Record<string, LessonCard> => ({})),
     getJson<Record<string, string>>(fetcher, base, "test_targets.json").catch((): Record<string, string> => ({})),
   ]);
@@ -274,7 +296,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   reserveParts(course, sentences);
   for (const u of course.units) { if (lessonCards[u.id]) u.card = lessonCards[u.id]; u.explanation_es = ruleText(u.explanation_es ?? ""); if (u.ficha_es) u.ficha_es = ruleText(u.ficha_es); }
   for (const c of capsules) c.explanation.text_es = ruleText(c.explanation.text_es);
-  const pack: ContentPack = { testTargets, capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts };
+  const pack: ContentPack = { testTargets, capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts, firstSteps };
   // En desarrollo, un contenido mal formado se detecta al cargar; en el teléfono no se valida (costaba ~16.000 ítems por arranque).
   if (import.meta.env.DEV) validatePack(pack);
   return pack;

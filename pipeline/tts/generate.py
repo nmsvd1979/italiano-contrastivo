@@ -81,7 +81,7 @@ def texts_for_pack(pack_dir: Path) -> list[str]:
     first_voice = {s["it"] for r in readings for s in r["sentences"] if s.get("voice") != 2}
     lc = pack_dir / "lesson_cards.json"
     models = {c["model"]["it"] for c in json.loads(lc.read_text(encoding="utf8")).values() if c.get("model")} if lc.exists() else set()   # los modelos de «Ahora tú»
-    return sorted({s["it"] for s in sentences} | models | {l["form"] for l in lexemes} | first_voice | words | spoken | pair_words(pack_dir, "serena") | stress_words(pack_dir))
+    return sorted({s["it"] for s in sentences} | models | {l["form"] for l in lexemes} | first_voice | words | spoken | pair_words(pack_dir, "serena") | stress_words(pack_dir) | beginner_texts(pack_dir))
 
 
 def pair_words(pack_dir: Path, voice: str) -> set[str]:
@@ -95,6 +95,15 @@ def stress_words(pack_dir: Path) -> set[str]:
     """Palabras de «Entrena el acento» (scripts/acento.py las deja en stress_words.json)."""
     f = Path(pack_dir) / "stress_words.json"
     return {w["it"] for w in (json.loads(f.read_text(encoding="utf8")) if f.exists() else [])}
+
+
+def beginner_texts(pack_dir: Path) -> set[str]:
+    """Lo que se oye en «Primeros pasos» (scripts/primeros_pasos.py) y las palabras que se enseñan antes de cada video (listening_links.json)."""
+    f, g = Path(pack_dir) / "first_steps.json", Path(pack_dir) / "listening_links.json"
+    out = set(json.loads(f.read_text(encoding="utf8"))["audio"]) if f.exists() else set()
+    links = json.loads(g.read_text(encoding="utf8")) if g.exists() else {"modules": {}}
+    every = [links.get("first") or {}] + [x for m in links["modules"].values() for k in ("listen", "video", "again", "help") for x in m.get(k, [])]
+    return out | {w["it"] for x in every for w in x.get("words", [])}
 
 
 def second_voice_texts(pack_dir: Path) -> list[str]:

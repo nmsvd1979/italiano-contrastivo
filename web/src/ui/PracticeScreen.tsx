@@ -55,6 +55,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <section className="kblock" data-kind="estudiar" aria-label="Consultar">
         <Head kind="estudiar">Consultar</Head>
         <ul className="rows">
+          <li><a href="#/primeros-pasos"><span>Primeros pasos<small>Cómo suena el italiano, primeras palabras y saludos</small></span></a></li>
           <li><a href="#/verbos"><span>Verbos<small>Tablas de conjugación y práctica</small></span></a></li>
           <li><a href="#/fichas"><span>Fichas útiles<small>Género, italiano hablado, partitivo, neanche y «dice che…»</small></span></a></li>
         </ul>
