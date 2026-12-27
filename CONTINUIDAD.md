@@ -4,6 +4,16 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-27 (107) — Medir el nivel y adaptar el plan (sin publicar)
+**Pedido:** saber de verdad su nivel y que la app se adapte. **Plan:** `planes/2026-12-27-medir-nivel.md`.
+**Decisión:** el nivel lo dice solo el examen CILS de muestra, en el Mac; la prueba de la app dice solo qué lecciones se saben.
+**Hecho:** el examen entrega un código con puntajes y temas fallados, sin preguntas. Se pega en «Mi nivel» (`#/nivel`), que muestra el resultado por habilidad, propone comprobar las lecciones de esos temas y refuerza la habilidad débil; se puede volver al plan normal. La prueba corta de cada módulo hace dos preguntas por lección y salta solo las que tienen ambas bien. El examen final de la app es ahora «Ensayo final».
+**Corregido:** con 5 de 6 la prueba anterior daba por sabida también la lección fallada. El corte de B2 del examen era 60 % y son 11 de 20 (Linee guida CILS, p. 18).
+**Comprobado:** raíz 29, web 4.217, Python 2.007, tipos y compilación (16,71 MB de 17); examen del Mac, 58 de 58. Recorrido en navegador con resultado parcial, reprobado y aprobado, a 390 px claro y 320 px oscuro, sin errores ni desbordes. Con el Mac saturado, tres pruebas de la web fallaron una vez; solas y en la suite repetida pasan.
+**Sin comprobar:** iPhone, audio, micrófono, el examen hecho por el usuario y la pantalla final del ensayo en navegador (solo con pruebas automáticas).
+**Límites:** los modelos CILS son de 2017 y no certifican; escritura y habla las evalúa otra persona. Faltan las consignas de escritura de A1 y A2 (pedir permiso para descargarlas).
+**Siguiente paso:** permiso del usuario para publicar; después, que haga el examen A1 y pegue el código.
+
 ## 2026-12-27 (106) — Segundo repaso de videos con NotebookLM (publicado)
 **Pedido:** revisar los videos que faltaban con NotebookLM, no con la API de Gemini.
 **Hecho:** 27 videos más con palabras previas y tres preguntas con su segundo. Entran seis de ALMA Edizioni y salen cuatro de L-Pack. Quedan 51 videos en los módulos: 39 con preguntas y 12 sin subtítulos, que NotebookLM no puede leer. Hay 125 audios nuevos de las palabras previas. Detalle en `docs/videos-elegidos-2026-12-27.md`.

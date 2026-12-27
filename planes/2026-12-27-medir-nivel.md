@@ -14,14 +14,15 @@ Plan detallado de referencia: al final de este archivo
 | 1 | Maqueta | docs/maquetas/2026-12-27-medir-nivel/ | - | no | la aprueba el usuario | hecha | aprobada el 2026-12-27; recorrida a 390 y 320 px, claro y oscuro (c905ee43, e57136df) |
 | 2 | Examen del Mac: tema de cada pregunta de gramática, 7 de 12 en CILS y código para copiar | biblioteca/prueba-de-nivel/ (no versionado) | 1 | sí | 56 preguntas con tema; 53 comprobaciones y las nuevas | hecha | 58 de 58 pasan. Corte oficial leído en las Linee guida CILS, p. 18 del PDF: 7 de 12 en A1 y A2; en B2 eran 11 de 20, no el 60 % que se usaba |
 | 3 | Tabla de tema a lección que lo enseña | schemas/data/ | 1 | sí | cada tema apunta a su lección, revisado a mano | hecha | schemas/data/exam-topics.json, 16 temas; `refs` del programa dice dónde aparece, no dónde se enseña |
-| 4 | «Mi nivel» lee el código y suma escritura y habla | MiNivel.tsx, store.ts, backup.ts | 2, 3 | no | se guarda, respalda y restaura; copias antiguas sirven | pendiente | |
-| 5 | Prueba corta por módulo | diagnostico.ts, PlacementScreen.tsx, placementRun.ts | 1 | sí | ninguna lección se salta sin sus dos aciertos | pendiente | hoy, con 5 de 6 se da por sabida hasta la lección fallada |
-| 6 | El plan usa el resultado | weekplan.ts | 3, 4, 5 | no | los cuatro casos del plan con prueba automática | pendiente | |
-| 7 | Examen final como ensayo, textos y revisión final | MilestoneScreen.tsx, docs | 6 | no | ninguna pantalla asigna nivel por la prueba de la app; suites completas | pendiente | |
+| 4 | «Mi nivel» lee el código y suma escritura y habla | MiNivel.tsx, store.ts, backup.ts | 2, 3 | no | se guarda, respalda y restaura; copias antiguas sirven | hecha | b961307c; 29 pruebas en nivel.test.ts, con copia de seguridad; pantalla en NivelScreen.tsx |
+| 5 | Prueba corta por módulo | diagnostico.ts, PlacementScreen.tsx, placementRun.ts | 1 | sí | ninguna lección se salta sin sus dos aciertos | hecha | b961307c; diagnostico.test.ts. placementRun.ts se eliminó |
+| 6 | El plan usa el resultado | weekplan.ts | 3, 4, 5 | no | los cuatro casos del plan con prueba automática | hecha | b961307c; los cuatro casos en nivel.test.ts; recorrido en navegador con resultado parcial, reprobado y aprobado |
+| 7 | Examen final como ensayo, textos y revisión final | MilestoneScreen.tsx, docs | 6 | no | ninguna pantalla asigna nivel por la prueba de la app; suites completas | hecha | b961307c; raíz 29, web 4.217, Python 2.007, compilación 16,71 MB |
 
 ## Registro
 - 2026-12-27 · Plan aprobado por el usuario; solo autoriza la maqueta. Maqueta lista.
 - 2026-12-27 · Maqueta aprobada («pruebo y daré con eso»). Empieza la construcción, sin publicar.
+- 2026-12-27 · Las 7 tareas hechas (b961307c). Falta publicar: requiere permiso del usuario.
 
 ---
 # Plan: medir bien tu italiano y que la app se adapte
