@@ -148,8 +148,8 @@ describe("Módulo con escucha, video y pareja", () => {
     expect(screen.getAllByText("Visto ✓")).toHaveLength(1);
   });
   it("un módulo sin video lo dice", () => {
-    render(<ModuleScreen view={view("a2m04")} pack={pack} />);
-    expect(screen.getByText(pack.links!.modules.a2m04.no_video_es!)).toBeTruthy();
+    render(<ModuleScreen view={view("a2m02")} pack={pack} />);
+    expect(screen.getByText(pack.links!.modules.a2m02.no_video_es!)).toBeTruthy();
   });
 });
 

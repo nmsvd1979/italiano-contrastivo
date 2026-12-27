@@ -86,7 +86,7 @@ export function VideoRun({ link, mode, place, back, onDone }: { link: ListeningL
         <>
           <h1>{right} de {questions.length} respuestas correctas</h1>
           <p>{right === questions.length ? "Entendiste lo principal." : "Es normal que se escapen cosas. Vuelve a verlo: la segunda vez se entiende más."} Ahora di en voz alta una palabra o frase que hayas reconocido.</p>
-          <p><small>Las preguntas las escribió una IA que analizó el video; no las revisó un hablante nativo.</small></p>
+          <p><small>Las preguntas las escribió una IA a partir de lo que se dice en el video; no las revisó un hablante nativo.</small></p>
           {error && <p role="alert" className="alert">No se pudo guardar. Inténtalo de nuevo.</p>}
           <div className="actions-bottom"><button type="button" className="primary block" onClick={() => void save()}>Terminar</button></div>
         </>

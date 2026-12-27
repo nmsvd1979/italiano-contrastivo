@@ -39,6 +39,10 @@ describe("enlaces de escucha por módulo", () => {
       if (v.questions!.length) expect(new Set(v.questions!.map((q) => q.answer)).size, `${v.id}: la correcta no está siempre en el mismo lugar`).toBeGreaterThan(1);
     }
   });
+  it("casi todos los videos tienen palabras y preguntas; los que no, son los que no traen subtítulos", () => {
+    const videos = Object.values(links.modules).flatMap((m) => [...m.listen, ...m.video]).filter((x) => x.yt);
+    for (const v of videos) if (!v.questions!.length) expect(v.subs, v.id).toBe("no");   // con subtítulos se puede leer y preguntar
+  });
   it("los primeros cinco módulos tienen al menos un video analizado, y no vuelven los sitios descartados", () => {
     for (const id of ids.slice(0, 5)) expect(links.modules[id].listen.some((l) => l.questions?.length), id).toBe(true);
     expect(JSON.stringify(links)).not.toMatch(/oneworlditaliano|Loescher/);

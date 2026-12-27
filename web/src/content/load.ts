@@ -134,7 +134,7 @@ export type Course = { version: number; levels: CourseLevel[]; modules?: CourseM
 /** Un enlace externo de escucha o video. La app no copia el audio: solo abre la página. */
 export type ListeningLink = { id: string; title: string; url: string; source: string; /** Lo que dura un episodio de pódcast, en minutos. */ min?: number } & Partial<VideoInfo>;
 export type VideoQuestion = { prompt_es: string; options: string[]; answer: number; /** Lo que se oye en el video y en qué segundo. */ it: string; at: number };
-/** Un video de YouTube que se ve dentro de la app: el tramo que sirve, qué palabras saber antes y qué se pregunta. Lo describió una IA que lo vio (`docs/videos-elegidos-2026-12-27.md`). */
+/** Un video de YouTube que se ve dentro de la app: el tramo que sirve, qué palabras saber antes y qué se pregunta. Lo describió una IA: unos los vio y de otros leyó la transcripción (`docs/videos-elegidos-2026-12-27.md`). */
 export type VideoInfo = {
   yt: string; /** Segundos del tramo. */ start: number; end: number; /** Qué se ve y cómo hablan, en una frase. */ about_es: string; /** Qué buscar al verlo. */ look_es: string;
   subs: "italiano" | "automaticos" | "no"; words: { it: string; es: string; audio?: string }[]; questions: VideoQuestion[];

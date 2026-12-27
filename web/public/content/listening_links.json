@@ -787,13 +787,68 @@
      "url": "https://youtu.be/FMiJBf2J0fI",
      "source": "Comprehensible Italian",
      "yt": "FMiJBf2J0fI",
-     "start": 0,
-     "end": 300,
-     "about_es": "Según su ficha, Clara muestra billeteras, mochilas y zapatos y dice de quién es cada cosa.",
-     "look_es": "Escucha «mio», «mia» y «suo», «sua».",
+     "start": 27,
+     "end": 336,
+     "about_es": "Clara muestra billeteras, mochilas y zapatos y dice de quién es cada cosa. Muy lento, con objetos a la vista.",
+     "look_es": "Busca qué es de ella y qué es de su marido.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "di chi è?",
+       "es": "¿de quién es?"
+      },
+      {
+       "it": "mio marito",
+       "es": "mi marido"
+      },
+      {
+       "it": "il portafogli",
+       "es": "la billetera"
+      },
+      {
+       "it": "lo zaino",
+       "es": "la mochila"
+      },
+      {
+       "it": "le scarpe",
+       "es": "los zapatos"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿De quién es la primera billetera que muestra?",
+       "options": [
+        "De Clara",
+        "De su marido",
+        "De los dos"
+       ],
+       "answer": 1,
+       "it": "Questo è il portafogli di mio marito.",
+       "at": 132
+      },
+      {
+       "prompt_es": "¿De quién es la primera mochila?",
+       "options": [
+        "De Clara",
+        "De su marido",
+        "No lo dice"
+       ],
+       "answer": 0,
+       "it": "Questo zaino qua è il mio.",
+       "at": 217
+      },
+      {
+       "prompt_es": "¿De quién son los primeros zapatos?",
+       "options": [
+        "No lo dice",
+        "De Clara",
+        "De su marido"
+       ],
+       "answer": 2,
+       "it": "Queste scarpe sono di mio marito.",
+       "at": 322
+      }
+     ]
     }
    ],
    "video": [
@@ -964,13 +1019,68 @@
      "url": "https://youtu.be/8AkLfxu38M0",
      "source": "Comprehensible Italian",
      "yt": "8AkLfxu38M0",
-     "start": 0,
-     "end": 182,
-     "about_es": "Según su ficha, Clara muestra lo que hace desde que despierta hasta que sale de casa.",
-     "look_es": "Anota tres cosas que hace, en orden.",
+     "start": 13,
+     "end": 176,
+     "about_es": "Clara cuenta lo que hace desde que despierta hasta que sale de casa. Muy lento.",
+     "look_es": "Busca a qué hora despierta y qué hace después de desayunar.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "mi sveglio",
+       "es": "me despierto"
+      },
+      {
+       "it": "mi vesto",
+       "es": "me visto"
+      },
+      {
+       "it": "mi lavo i denti",
+       "es": "me lavo los dientes"
+      },
+      {
+       "it": "mi trucco",
+       "es": "me maquillo"
+      },
+      {
+       "it": "faccio colazione",
+       "es": "desayuno"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿A qué hora se despierta Clara?",
+       "options": [
+        "A las seis",
+        "A las siete",
+        "A las ocho"
+       ],
+       "answer": 1,
+       "it": "Alle sette di mattina io mi sveglio.",
+       "at": 33
+      },
+      {
+       "prompt_es": "¿Qué hace después de vestirse?",
+       "options": [
+        "Se lava los dientes",
+        "Se peina",
+        "Desayuna"
+       ],
+       "answer": 0,
+       "it": "Dopo essermi vestita, io mi lavo i denti.",
+       "at": 53
+      },
+      {
+       "prompt_es": "¿Qué hace después de desayunar?",
+       "options": [
+        "Se maquilla",
+        "Vuelve a dormir",
+        "Sale de casa"
+       ],
+       "answer": 2,
+       "it": "Dopo aver fatto colazione, io esco di casa.",
+       "at": 161
+      }
+     ]
     }
    ],
    "video": [
@@ -980,13 +1090,68 @@
      "url": "https://youtu.be/F4XWtchHCx8",
      "source": "Super Easy Italian",
      "yt": "F4XWtchHCx8",
-     "start": 0,
-     "end": 300,
-     "about_es": "Los presentadores hablan de su rutina y la de los italianos. Son los primeros 5 minutos.",
-     "look_es": "Busca dos horas y qué se hace a esa hora.",
+     "start": 34,
+     "end": 310,
+     "about_es": "Personas en la calle cuentan su día típico. Hablan a velocidad normal: es difícil para este nivel.",
+     "look_es": "Busca qué hace cada uno al despertar.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "la giornata tipo",
+       "es": "el día típico"
+      },
+      {
+       "it": "la palestra",
+       "es": "el gimnasio"
+      },
+      {
+       "it": "la gatta",
+       "es": "la gata"
+      },
+      {
+       "it": "un pisolino",
+       "es": "una siesta"
+      },
+      {
+       "it": "vado a letto",
+       "es": "me voy a la cama"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Adónde va primero la persona que despierta a las 5:30?",
+       "options": [
+        "Al gimnasio",
+        "A la biblioteca",
+        "Al trabajo"
+       ],
+       "answer": 0,
+       "it": "Mi sveglio alle cinque e mezza, vado in palestra.",
+       "at": 66
+      },
+      {
+       "prompt_es": "Una persona hace algo antes de desayunar. ¿Qué es?",
+       "options": [
+        "Se ducha",
+        "Sale a correr",
+        "Da de comer a su gata"
+       ],
+       "answer": 2,
+       "it": "Prima di fare colazione do da mangiare alla mia gatta.",
+       "at": 104
+      },
+      {
+       "prompt_es": "¿Cuánto dura la siesta de una de las personas?",
+       "options": [
+        "Una hora",
+        "Media hora",
+        "Diez minutos"
+       ],
+       "answer": 1,
+       "it": "Dopo pranzo faccio un pisolino di circa mezz'ora.",
+       "at": 204
+      }
+     ]
     },
     {
      "id": "m05-v2b",
@@ -994,13 +1159,68 @@
      "url": "https://youtu.be/6NhdY1yIrKo",
      "source": "Super Easy Italian",
      "yt": "6NhdY1yIrKo",
-     "start": 0,
-     "end": 300,
-     "about_es": "Matteo muestra un día normal, hablando lento. Son los primeros 5 minutos.",
-     "look_es": "Compara su mañana con la tuya: di en voz alta una diferencia.",
+     "start": 120,
+     "end": 250,
+     "about_es": "Matteo cuenta, con humor, su mañana de verdad. Habla lento.",
+     "look_es": "Busca a qué hora despierta y qué hace hacia las 12:30.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "un cornetto",
+       "es": "un cruasán"
+      },
+      {
+       "it": "la scrivania",
+       "es": "el escritorio"
+      },
+      {
+       "it": "sistemo un po' casa",
+       "es": "ordeno un poco la casa"
+      },
+      {
+       "it": "do da mangiare a Brody",
+       "es": "doy de comer a Brody (su perra)"
+      },
+      {
+       "it": "apparecchio la tavola",
+       "es": "pongo la mesa"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿A qué hora se despierta Matteo casi siempre?",
+       "options": [
+        "A las seis",
+        "A las nueve",
+        "A las once"
+       ],
+       "answer": 1,
+       "it": "La mattina mi sveglio alle nove.",
+       "at": 120
+      },
+      {
+       "prompt_es": "¿Dónde compra el desayuno?",
+       "options": [
+        "En el bar de abajo",
+        "En el supermercado",
+        "En la estación"
+       ],
+       "answer": 0,
+       "it": "Vado al bar sotto casa.",
+       "at": 145
+      },
+      {
+       "prompt_es": "¿Qué hace hacia las 12:30?",
+       "options": [
+        "Sale a pasear",
+        "Duerme",
+        "Cocina"
+       ],
+       "answer": 2,
+       "it": "Verso le dodici e mezza inizio a cucinare.",
+       "at": 222
+      }
+     ]
     }
    ],
    "again": [
@@ -1045,13 +1265,68 @@
      "url": "https://youtu.be/EiqF9U2BU1k",
      "source": "Comprehensible Italian",
      "yt": "EiqF9U2BU1k",
-     "start": 0,
-     "end": 300,
-     "about_es": "Según su ficha, Clara cuenta qué saben hacer ella y su marido: cocinar, cantar, idiomas, conducir. Son los primeros 5 minutos.",
-     "look_es": "Anota una cosa que ella sabe hacer y una que no.",
+     "start": 42,
+     "end": 330,
+     "about_es": "Clara cuenta qué saben y qué no saben hacer ella y su marido. Muy lento.",
+     "look_es": "Busca una cosa que ella no sabe hacer y qué idioma habla solo su marido.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "io so cucinare",
+       "es": "sé cocinar"
+      },
+      {
+       "it": "io non so guidare",
+       "es": "no sé conducir"
+      },
+      {
+       "it": "la pallacanestro",
+       "es": "el básquetbol, el baloncesto"
+      },
+      {
+       "it": "suonare la batteria",
+       "es": "tocar la batería"
+      },
+      {
+       "it": "quattro lingue",
+       "es": "cuatro idiomas"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué es lo segundo que Clara sabe hacer?",
+       "options": [
+        "Cantar",
+        "Nadar",
+        "Dibujar"
+       ],
+       "answer": 0,
+       "it": "La seconda cosa che io so fare è cantare.",
+       "at": 72
+      },
+      {
+       "prompt_es": "¿Qué es lo primero que Clara no sabe hacer?",
+       "options": [
+        "Cocinar",
+        "Bailar",
+        "Conducir"
+       ],
+       "answer": 2,
+       "it": "La prima cosa che io non so fare è guidare.",
+       "at": 139
+      },
+      {
+       "prompt_es": "¿Qué idioma habla su marido y Clara no?",
+       "options": [
+        "Japonés",
+        "Español",
+        "Inglés"
+       ],
+       "answer": 1,
+       "it": "Sa anche parlare spagnolo.",
+       "at": 281
+      }
+     ]
     }
    ],
    "video": [
@@ -1061,13 +1336,68 @@
      "url": "https://youtu.be/LD4UoO1wyoM",
      "source": "Super Easy Italian",
      "yt": "LD4UoO1wyoM",
-     "start": 0,
-     "end": 300,
-     "about_es": "Los presentadores muestran cómo decir «me gusta». Son los primeros 5 minutos.",
-     "look_es": "Anota tres cosas que les gustan.",
+     "start": 38,
+     "end": 189,
+     "about_es": "Una entrevista en broma sobre lo que le gusta a cada uno: té, música, sofá. Pronuncian claro.",
+     "look_es": "Busca cuánto té toma y qué hace de verdad los viernes.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "stare a casa",
+       "es": "quedarse en casa"
+      },
+      {
+       "it": "il divano",
+       "es": "el sofá"
+      },
+      {
+       "it": "una tazza di tè",
+       "es": "una taza de té"
+      },
+      {
+       "it": "mi piacciono",
+       "es": "me gustan"
+      },
+      {
+       "it": "gli stivali",
+       "es": "las botas"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuántas tazas de té toma al día en invierno?",
+       "options": [
+        "Dos",
+        "Siete",
+        "Diez"
+       ],
+       "answer": 1,
+       "it": "Mi piace bere tanto tè, sette tazze al giorno.",
+       "at": 52
+      },
+      {
+       "prompt_es": "¿De qué años son los grupos de rock que le gustan?",
+       "options": [
+        "De los 70",
+        "De los 80",
+        "De los 90"
+       ],
+       "answer": 0,
+       "it": "Mi piacciono i gruppi degli anni Settanta.",
+       "at": 84
+      },
+      {
+       "prompt_es": "¿Qué le gusta de verdad los viernes en la noche?",
+       "options": [
+        "Ir a la discoteca",
+        "Cenar con amigos",
+        "Quedarse en el sofá"
+       ],
+       "answer": 2,
+       "it": "Mi piace stare sul divano, mangiare la pizza e guardare Netflix.",
+       "at": 153
+      }
+     ]
     }
    ],
    "again": [
@@ -1105,13 +1435,68 @@
      "url": "https://youtu.be/7kkVgSHvSOk",
      "source": "ALMA Edizioni",
      "yt": "7kkVgSHvSOk",
-     "start": 0,
-     "end": 129,
-     "about_es": "Cómo pedir y dar indicaciones en la ciudad.",
-     "look_es": "Escucha «a destra», «a sinistra» y «dritto».",
+     "start": 9,
+     "end": 128,
+     "about_es": "Un presentador explica cómo pedir y dar indicaciones. Habla a velocidad normal.",
+     "look_es": "Busca cuándo se puede tratar de tú y qué es «traversa».",
      "subs": "italiano",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "scusi",
+       "es": "disculpe (usted)"
+      },
+      {
+       "it": "a destra",
+       "es": "a la derecha"
+      },
+      {
+       "it": "a sinistra",
+       "es": "a la izquierda"
+      },
+      {
+       "it": "dritto",
+       "es": "derecho, recto"
+      },
+      {
+       "it": "l'incrocio",
+       "es": "el cruce"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué prefiere hacer para encontrar el camino?",
+       "options": [
+        "Usar internet",
+        "Preguntar",
+        "Mirar el mapa"
+       ],
+       "answer": 1,
+       "it": "Preferisco chiedere informazioni.",
+       "at": 24
+      },
+      {
+       "prompt_es": "¿A quién se puede tratar de tú?",
+       "options": [
+        "A alguien muy joven",
+        "A un turista",
+        "A un policía"
+       ],
+       "answer": 0,
+       "it": "Con una persona molto giovane possiamo dare del tu.",
+       "at": 34
+      },
+      {
+       "prompt_es": "¿Qué quiere decir «traversa»?",
+       "options": [
+        "Esquina",
+        "Plaza",
+        "Calle"
+       ],
+       "answer": 2,
+       "it": "Traversa significa strada.",
+       "at": 64
+      }
+     ]
     },
     {
      "id": "m07-a2b",
@@ -1120,12 +1505,67 @@
      "source": "Italiano sì",
      "yt": "yf2SwQtCpq4",
      "start": 0,
-     "end": 300,
-     "about_es": "La profesora pregunta dónde está el zorro en cada dibujo. Muy lento, según su ficha.",
-     "look_es": "Responde tú antes que ella: «è su…», «è in…».",
+     "end": 295,
+     "about_es": "La profesora muestra dibujos de animales y pregunta dónde está cada uno. Muy lento y repite todo.",
+     "look_es": "Responde tú antes que ella: «è sopra…», «è sotto…».",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "dov'è?",
+       "es": "¿dónde está?"
+      },
+      {
+       "it": "sopra",
+       "es": "encima de"
+      },
+      {
+       "it": "sotto",
+       "es": "debajo de"
+      },
+      {
+       "it": "la volpe",
+       "es": "el zorro"
+      },
+      {
+       "it": "l'ombrello",
+       "es": "el paraguas"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Dónde está el zorro?",
+       "options": [
+        "Debajo de los libros",
+        "Encima de los libros",
+        "Detrás de los libros"
+       ],
+       "answer": 1,
+       "it": "La volpe è sopra ai libri.",
+       "at": 32
+      },
+      {
+       "prompt_es": "¿Quién está sobre la rama?",
+       "options": [
+        "El búho",
+        "La rana",
+        "La mariposa"
+       ],
+       "answer": 0,
+       "it": "Il gufo è sopra il ramo.",
+       "at": 132
+      },
+      {
+       "prompt_es": "¿Dónde está la ballena?",
+       "options": [
+        "Dentro del paraguas",
+        "Encima del paraguas",
+        "Debajo del paraguas"
+       ],
+       "answer": 2,
+       "it": "La balena è sotto l'ombrello.",
+       "at": 241
+      }
+     ]
     }
    ],
    "video": [
@@ -1135,13 +1575,68 @@
      "url": "https://youtu.be/QLOwFazevZc",
      "source": "Super Easy Italian",
      "yt": "QLOwFazevZc",
-     "start": 0,
-     "end": 300,
-     "about_es": "Vocabulario de la casa. Son los primeros 5 minutos.",
-     "look_es": "Anota cuatro partes de la casa o muebles que reconozcas.",
+     "start": 35,
+     "end": 295,
+     "about_es": "Los presentadores buscan a su perra por la casa y nombran muebles y lugares. Hablan lento.",
+     "look_es": "Busca qué hay en el sillón y a qué lugar van al final.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "il divano",
+       "es": "el sofá"
+      },
+      {
+       "it": "la poltrona",
+       "es": "el sillón"
+      },
+      {
+       "it": "i cuscini",
+       "es": "los cojines"
+      },
+      {
+       "it": "la scrivania",
+       "es": "el escritorio"
+      },
+      {
+       "it": "lo scaffale",
+       "es": "la estantería"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué hay sobre el sillón amarillo?",
+       "options": [
+        "Una manta",
+        "Dos cojines",
+        "Un libro"
+       ],
+       "answer": 1,
+       "it": "Sopra la poltrona gialla, solo due cuscini.",
+       "at": 128
+      },
+      {
+       "prompt_es": "¿Cómo está la estantería?",
+       "options": [
+        "Muy desordenada",
+        "Vacía",
+        "Rota"
+       ],
+       "answer": 0,
+       "it": "Uno scaffale molto disordinato.",
+       "at": 231
+      },
+      {
+       "prompt_es": "¿Adónde van a buscarla al final del tramo?",
+       "options": [
+        "Al balcón",
+        "A la cocina",
+        "Al baño"
+       ],
+       "answer": 2,
+       "it": "Andiamo a cercarla in bagno.",
+       "at": 287
+      }
+     ]
     }
    ],
    "again": [
@@ -1186,13 +1681,68 @@
      "url": "https://youtu.be/A177CXhVPWo",
      "source": "Comprehensible Italian",
      "yt": "A177CXhVPWo",
-     "start": 0,
-     "end": 158,
-     "about_es": "Según su ficha, Clara muestra un desayuno típico en casa y en el bar.",
-     "look_es": "Anota dos cosas que se comen y una que se bebe.",
+     "start": 9,
+     "end": 145,
+     "about_es": "Clara cuenta qué se desayuna en Italia, en casa y en el bar. Muy lento.",
+     "look_es": "Busca qué beben los niños y qué se come en el bar.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "la colazione",
+       "es": "el desayuno"
+      },
+      {
+       "it": "di solito",
+       "es": "normalmente"
+      },
+      {
+       "it": "salato",
+       "es": "salado"
+      },
+      {
+       "it": "le fette biscottate",
+       "es": "las tostadas de paquete"
+      },
+      {
+       "it": "il cornetto",
+       "es": "el cruasán"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cómo es el desayuno en Italia?",
+       "options": [
+        "Salado",
+        "Dulce",
+        "Picante"
+       ],
+       "answer": 1,
+       "it": "In Italia la colazione è dolce.",
+       "at": 37
+      },
+      {
+       "prompt_es": "¿Qué beben los niños?",
+       "options": [
+        "Leche",
+        "Jugo",
+        "Té"
+       ],
+       "answer": 0,
+       "it": "I bambini bevono di solito il latte per colazione.",
+       "at": 93
+      },
+      {
+       "prompt_es": "¿Qué se come normalmente en el bar?",
+       "options": [
+        "Huevos",
+        "Tostadas",
+        "Un cruasán"
+       ],
+       "answer": 2,
+       "it": "Al bar di solito si mangia un cornetto.",
+       "at": 123
+      }
+     ]
     },
     {
      "id": "m08-a2b",
@@ -1200,13 +1750,68 @@
      "url": "https://youtu.be/mx_GNib2ESk",
      "source": "Comprehensible Italian",
      "yt": "mx_GNib2ESk",
-     "start": 0,
-     "end": 199,
-     "about_es": "Según su ficha, Clara dice qué sabores le gustan y cuáles no.",
-     "look_es": "Escucha «mi piace» y «non mi piace»: anota un sabor de cada uno.",
+     "start": 7,
+     "end": 161,
+     "about_es": "Clara dice qué sabores de helado le gustan y cuáles no. Muy lento.",
+     "look_es": "Busca un sabor que le gusta y uno que no.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "il gusto",
+       "es": "el sabor"
+      },
+      {
+       "it": "la fragola",
+       "es": "la frutilla, la fresa"
+      },
+      {
+       "it": "la panna",
+       "es": "la crema, la nata"
+      },
+      {
+       "it": "non mi piace",
+       "es": "no me gusta"
+      },
+      {
+       "it": "la zuppa inglese",
+       "es": "postre italiano de bizcocho y crema"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuál pone entre los sabores de fruta?",
+       "options": [
+        "Stracciatella",
+        "Yogur",
+        "Mango"
+       ],
+       "answer": 2,
+       "it": "I gusti alla frutta sono, ad esempio, limone, fragola, frutti di bosco, mango, mela.",
+       "at": 54
+      },
+      {
+       "prompt_es": "¿Qué sabor le gusta?",
+       "options": [
+        "Chocolate",
+        "Limón",
+        "Manzana"
+       ],
+       "answer": 0,
+       "it": "I gusti di gelato che mi piacciono sono mango, cioccolato e yogurt.",
+       "at": 120
+      },
+      {
+       "prompt_es": "¿Qué sabor no le gusta?",
+       "options": [
+        "Mango",
+        "Limón",
+        "Yogur"
+       ],
+       "answer": 1,
+       "it": "I gusti di gelato che non mi piacciono sono limone e zuppa inglese.",
+       "at": 141
+      }
+     ]
     }
    ],
    "video": [
@@ -1216,13 +1821,68 @@
      "url": "https://youtu.be/gDBprkNkXM0",
      "source": "ALMA Edizioni",
      "yt": "gDBprkNkXM0",
-     "start": 0,
-     "end": 147,
-     "about_es": "Frases para pedir en el bar y en el restaurante, y cuánto se deja de propina.",
-     "look_es": "Anota una frase para pedir y busca qué es «la mancia».",
+     "start": 10,
+     "end": 140,
+     "about_es": "Un presentador explica cómo invitar, pedir y dejar propina. Habla a velocidad normal.",
+     "look_es": "Busca qué forma no es amable y cuánto deja de propina.",
      "subs": "italiano",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "ti offro un caffè",
+       "es": "te invito un café"
+      },
+      {
+       "it": "vorrei",
+       "es": "quisiera"
+      },
+      {
+       "it": "il conto",
+       "es": "la cuenta"
+      },
+      {
+       "it": "la mancia",
+       "es": "la propina"
+      },
+      {
+       "it": "il resto",
+       "es": "el vuelto, el cambio"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "Si alguien dice «ti offro un caffè», ¿qué hará?",
+       "options": [
+        "Pagarlo",
+        "Prepararlo",
+        "Pedírtelo"
+       ],
+       "answer": 0,
+       "it": "Offrire significa pagare.",
+       "at": 30
+      },
+      {
+       "prompt_es": "¿Qué forma no es amable para pedir?",
+       "options": [
+        "Vorrei",
+        "Voglio",
+        "Prendo"
+       ],
+       "answer": 1,
+       "it": "Non è gentile dire «voglio un caffè».",
+       "at": 48
+      },
+      {
+       "prompt_es": "En el ejemplo, ¿cuánto deja de propina?",
+       "options": [
+        "Nada",
+        "Un euro",
+        "Dos euros"
+       ],
+       "answer": 2,
+       "it": "I due euro di resto li lascio come mancia.",
+       "at": 120
+      }
+     ]
     }
    ],
    "again": [
@@ -1253,27 +1913,137 @@
      "url": "https://youtu.be/4giZCjOpW5M",
      "source": "ALMA Edizioni",
      "yt": "4giZCjOpW5M",
-     "start": 0,
-     "end": 97,
-     "about_es": "Frases para comprar comida por cantidad: litros, kilos y «etti» (cien gramos).",
-     "look_es": "Anota dos cantidades.",
+     "start": 8,
+     "end": 90,
+     "about_es": "Un presentador enojado hace las compras y explica las cantidades. Habla a velocidad normal.",
+     "look_es": "Busca cuántas manzanas quiere y cuánto son «due etti».",
      "subs": "italiano",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "fare la spesa",
+       "es": "hacer las compras de comida"
+      },
+      {
+       "it": "un chilo di mele",
+       "es": "un kilo de manzanas"
+      },
+      {
+       "it": "un etto",
+       "es": "cien gramos"
+      },
+      {
+       "it": "il prosciutto crudo",
+       "es": "el jamón crudo"
+      },
+      {
+       "it": "quant'è al chilo?",
+       "es": "¿cuánto cuesta el kilo?"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuántas manzanas quiere?",
+       "options": [
+        "Medio kilo",
+        "Un kilo",
+        "Dos kilos"
+       ],
+       "answer": 1,
+       "it": "Voglio un chilo di mele.",
+       "at": 17
+      },
+      {
+       "prompt_es": "¿Cuánto son «due etti»?",
+       "options": [
+        "200 gramos",
+        "20 gramos",
+        "2 kilos"
+       ],
+       "answer": 0,
+       "it": "Due etti sono duecento grammi.",
+       "at": 41
+      },
+      {
+       "prompt_es": "¿Por qué conviene preguntar el precio por kilo?",
+       "options": [
+        "Porque es más barato",
+        "Porque es fin de semana",
+        "Porque hay jamones de distinto precio"
+       ],
+       "answer": 2,
+       "it": "Ci sono diversi tipi di prosciutto e diversi prezzi.",
+       "at": 61
+      }
+     ]
     },
     {
-     "id": "m09-a2b",
-     "title": "Comprar zapatos y ropa",
-     "url": "https://youtu.be/FtivR4nockI",
-     "source": "L-Pack",
-     "yt": "FtivR4nockI",
-     "start": 0,
-     "end": 130,
-     "about_es": "Un diálogo en una tienda, sobre tallas. Es más rápido.",
-     "look_es": "Busca qué compra y qué talla pide.",
-     "subs": "no",
-     "words": [],
-     "questions": []
+     "id": "m09-a2c",
+     "title": "Come mi sta?",
+     "url": "https://youtu.be/DEGz5NPvn8U",
+     "source": "ALMA Edizioni",
+     "yt": "DEGz5NPvn8U",
+     "start": 8,
+     "end": 98,
+     "about_es": "Un presentador habla de ropa: cómo decir si algo queda bien, tallas y rebajas. Habla a velocidad normal.",
+     "look_es": "Busca para qué se usa «taglia» y qué son los «saldi».",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "come mi sta?",
+       "es": "¿cómo me queda?"
+      },
+      {
+       "it": "ti sta a pennello",
+       "es": "te queda perfecto"
+      },
+      {
+       "it": "la taglia",
+       "es": "la talla"
+      },
+      {
+       "it": "la misura",
+       "es": "la medida, el número"
+      },
+      {
+       "it": "i saldi",
+       "es": "las rebajas"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuándo dice «ti sta a pennello»?",
+       "options": [
+        "Cuando la talla es justa",
+        "Cuando la ropa es cara",
+        "Cuando no le gusta"
+       ],
+       "answer": 0,
+       "it": "Ti sta a pennello, perché la taglia è quella giusta.",
+       "at": 30
+      },
+      {
+       "prompt_es": "¿Para qué se usa «taglia»?",
+       "options": [
+        "Solo para zapatos",
+        "Solo para ropa",
+        "Para todo"
+       ],
+       "answer": 1,
+       "it": "La taglia è solo per i vestiti.",
+       "at": 37
+      },
+      {
+       "prompt_es": "¿Qué pasa en los «saldi»?",
+       "options": [
+        "Cierran las tiendas",
+        "Llega ropa nueva",
+        "Hay grandes descuentos"
+       ],
+       "answer": 2,
+       "it": "I negozi fanno sconti fino al settanta, ottanta per cento.",
+       "at": 53
+      }
+     ]
     }
    ],
    "video": [
@@ -1283,13 +2053,68 @@
      "url": "https://youtu.be/W9ecfj5N0Vo",
      "source": "Super Easy Italian",
      "yt": "W9ecfj5N0Vo",
-     "start": 0,
-     "end": 300,
-     "about_es": "Palabras y frases para comprar en el mercado. Son los primeros 5 minutos.",
-     "look_es": "Anota tres productos que reconozcas.",
+     "start": 193,
+     "end": 382,
+     "about_es": "Dos presentadores compran miel, queso y pollo en un mercado. Pronuncian claro, con frases largas.",
+     "look_es": "Busca qué se pregunta al llegar a una fila.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "il miele",
+       "es": "la miel"
+      },
+      {
+       "it": "maturo",
+       "es": "maduro"
+      },
+      {
+       "it": "la coda",
+       "es": "la fila"
+      },
+      {
+       "it": "due etti",
+       "es": "doscientos gramos"
+      },
+      {
+       "it": "il pollo arrosto",
+       "es": "el pollo asado"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Por qué compra miel?",
+       "options": [
+        "Porque está barata",
+        "Porque se le acabó",
+        "Porque es un regalo"
+       ],
+       "answer": 1,
+       "it": "Il mio è finito.",
+       "at": 197
+      },
+      {
+       "prompt_es": "¿Qué se pregunta al llegar a una fila?",
+       "options": [
+        "Quién es el último",
+        "Cuánto cuesta",
+        "A qué hora cierran"
+       ],
+       "answer": 0,
+       "it": "Scusate, chi è l'ultimo?",
+       "at": 280
+      },
+      {
+       "prompt_es": "¿Para cuántas personas es un pollo entero?",
+       "options": [
+        "Para una",
+        "Para dos",
+        "Para cuatro"
+       ],
+       "answer": 2,
+       "it": "Vorrei un pollo intero, che di solito è per quattro persone.",
+       "at": 357
+      }
+     ]
     }
    ],
    "again": [
@@ -1320,13 +2145,68 @@
      "url": "https://youtu.be/7RPP_oVdkxk",
      "source": "Comprehensible Italian",
      "yt": "7RPP_oVdkxk",
-     "start": 0,
-     "end": 300,
-     "about_es": "Según su ficha, Clara compara su cuerpo con el de un gato y un pez. Muy lento.",
+     "start": 13,
+     "end": 312,
+     "about_es": "Clara compara su cuerpo con el de un gato y un pez. Muy lento.",
      "look_es": "Toca cada parte de tu cuerpo cuando la nombre.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "gli occhi",
+       "es": "los ojos"
+      },
+      {
+       "it": "le orecchie",
+       "es": "las orejas"
+      },
+      {
+       "it": "le braccia",
+       "es": "los brazos"
+      },
+      {
+       "it": "le zampe",
+       "es": "las patas"
+      },
+      {
+       "it": "la coda",
+       "es": "la cola"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuántas patas tiene Mimi?",
+       "options": [
+        "Dos",
+        "Tres",
+        "Cuatro"
+       ],
+       "answer": 2,
+       "it": "Mimi ha quattro zampe.",
+       "at": 141
+      },
+      {
+       "prompt_es": "¿Qué animal es Pino?",
+       "options": [
+        "Un gato",
+        "Un pez",
+        "Un perro"
+       ],
+       "answer": 1,
+       "it": "Pino è un pesce.",
+       "at": 185
+      },
+      {
+       "prompt_es": "¿Clara tiene cola?",
+       "options": [
+        "No",
+        "Sí",
+        "No lo dice"
+       ],
+       "answer": 0,
+       "it": "No, io non ho una coda.",
+       "at": 305
+      }
+     ]
     },
     {
      "id": "m10-a2b",
@@ -1348,13 +2228,68 @@
      "url": "https://youtu.be/1DKFNvzkyco",
      "source": "ALMA Edizioni",
      "yt": "1DKFNvzkyco",
-     "start": 0,
-     "end": 116,
-     "about_es": "Frases para explicar qué te duele.",
-     "look_es": "Anota dos síntomas.",
+     "start": 8,
+     "end": 107,
+     "about_es": "Un presentador explica cómo decir que te sientes mal. Va rápido y es difícil para A1.",
+     "look_es": "No busques entender todo: anota dos dolores.",
      "subs": "italiano",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "mal di testa",
+       "es": "dolor de cabeza"
+      },
+      {
+       "it": "mal di schiena",
+       "es": "dolor de espalda"
+      },
+      {
+       "it": "la febbre",
+       "es": "la fiebre"
+      },
+      {
+       "it": "l'antidolorifico",
+       "es": "el analgésico"
+      },
+      {
+       "it": "la pelle",
+       "es": "la piel"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué le dices a alguien con «hai una brutta cera»?",
+       "options": [
+        "Que tiene mal aspecto",
+        "Que tiene razón",
+        "Que llega tarde"
+       ],
+       "answer": 0,
+       "it": "Significa: non hai un bell'aspetto.",
+       "at": 35
+      },
+      {
+       "prompt_es": "¿Qué se toma para el dolor?",
+       "options": [
+        "Un jarabe",
+        "Una aspirina",
+        "Una vitamina"
+       ],
+       "answer": 1,
+       "it": "Prendiamo un antidolorifico, un'aspirina.",
+       "at": 56
+      },
+      {
+       "prompt_es": "¿Por qué se va al dermatólogo?",
+       "options": [
+        "Por la espalda",
+        "Por los dientes",
+        "Por la piel"
+       ],
+       "answer": 2,
+       "it": "Per irritazioni alla pelle andiamo da un dermatologo.",
+       "at": 72
+      }
+     ]
     }
    ],
    "video": [
@@ -1364,13 +2299,68 @@
      "url": "https://youtu.be/MgPBaYc_2Gs",
      "source": "Super Easy Italian",
      "yt": "MgPBaYc_2Gs",
-     "start": 0,
-     "end": 300,
-     "about_es": "Cómo decir qué te duele. Son los primeros 5 minutos.",
+     "start": 34,
+     "end": 200,
+     "about_es": "Katy no se siente bien, y con eso enseñan a decir qué te duele. Hablan lento.",
      "look_es": "Anota dos dolores y dilos en voz alta: «ho mal di…».",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "mal di pancia",
+       "es": "dolor de barriga"
+      },
+      {
+       "it": "mal di stomaco",
+       "es": "dolor de estómago"
+      },
+      {
+       "it": "mal di gola",
+       "es": "dolor de garganta"
+      },
+      {
+       "it": "mal di denti",
+       "es": "dolor de muelas"
+      },
+      {
+       "it": "più in su",
+       "es": "más arriba"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué le dolía a Katy al despertar?",
+       "options": [
+        "La cabeza y la barriga",
+        "La espalda y la garganta",
+        "Los dientes y el oído"
+       ],
+       "answer": 0,
+       "it": "Ho mal di testa, ho mal di pancia.",
+       "at": 41
+      },
+      {
+       "prompt_es": "El estómago, ¿dónde está respecto de la barriga?",
+       "options": [
+        "Más abajo",
+        "Más arriba",
+        "Al costado"
+       ],
+       "answer": 1,
+       "it": "Questo è mal di stomaco, più in su.",
+       "at": 126
+      },
+      {
+       "prompt_es": "¿Qué excusa da Matteo para no ver el episodio?",
+       "options": [
+        "Tiene sueño",
+        "Tiene que trabajar",
+        "Le duelen los dientes"
+       ],
+       "answer": 2,
+       "it": "Ho mal di denti.",
+       "at": 162
+      }
+     ]
     }
    ],
    "again": [
@@ -1435,6 +2425,75 @@
    "goal_es": "pedir una hora y dejar un mensaje",
    "listen": [
     {
+     "id": "m12-a1c",
+     "title": "Che giorno è?",
+     "url": "https://youtu.be/kbZL0-mrBfg",
+     "source": "ALMA Edizioni",
+     "yt": "kbZL0-mrBfg",
+     "start": 9,
+     "end": 146,
+     "about_es": "Un presentador explica cómo decir la fecha y los días, lo que necesitas para pedir una hora. Habla a velocidad normal.",
+     "look_es": "Busca qué fecha da de ejemplo y qué quiere decir «il giovedì».",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "che giorno è oggi?",
+       "es": "¿qué día es hoy?"
+      },
+      {
+       "it": "la data",
+       "es": "la fecha"
+      },
+      {
+       "it": "il primo settembre",
+       "es": "el uno de septiembre"
+      },
+      {
+       "it": "ogni giovedì",
+       "es": "todos los jueves"
+      },
+      {
+       "it": "la stagione",
+       "es": "la estación del año"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué fecha da como ejemplo?",
+       "options": [
+        "El 4 de octubre",
+        "El 14 de octubre",
+        "El 24 de octubre"
+       ],
+       "answer": 1,
+       "it": "Oggi è il quattordici ottobre.",
+       "at": 26
+      },
+      {
+       "prompt_es": "¿Cuándo juegan al tenis Giovanni y Andrea?",
+       "options": [
+        "Todos los jueves",
+        "Solo este jueves",
+        "Un jueves al mes"
+       ],
+       "answer": 0,
+       "it": "Giovanni e Andrea giocano a tennis il giovedì.",
+       "at": 62
+      },
+      {
+       "prompt_es": "¿Qué son las «mezze stagioni»?",
+       "options": [
+        "Verano e invierno",
+        "Invierno y primavera",
+        "Primavera y otoño"
+       ],
+       "answer": 2,
+       "it": "Le mezze stagioni sono la primavera e l'autunno.",
+       "at": 109
+      }
+     ]
+    },
+    {
      "id": "m12-a1b",
      "title": "Pedir una cita",
      "url": "https://youtu.be/4susrxmmhTY",
@@ -1444,20 +2503,6 @@
      "end": 181,
      "about_es": "Un diálogo para fijar una cita. Es difícil para A1.",
      "look_es": "Busca el día y la hora.",
-     "subs": "no",
-     "words": [],
-     "questions": []
-    },
-    {
-     "id": "m12-a2b",
-     "title": "Cancelar una cita",
-     "url": "https://youtu.be/dDVW4Tf7YQ0",
-     "source": "L-Pack",
-     "yt": "dDVW4Tf7YQ0",
-     "start": 0,
-     "end": 141,
-     "about_es": "El diálogo que sigue: hay que cancelar la cita.",
-     "look_es": "¿Por qué la cancela?",
      "subs": "no",
      "words": [],
      "questions": []
@@ -1584,13 +2629,68 @@
      "url": "https://youtu.be/ZTOV1aCoUKI",
      "source": "Easy Italian",
      "yt": "ZTOV1aCoUKI",
-     "start": 0,
-     "end": 300,
-     "about_es": "Entrevistas en la calle, a velocidad normal. Son los primeros 5 minutos.",
+     "start": 28,
+     "end": 262,
+     "about_es": "Personas en la calle cuentan qué hicieron ayer. Hablan a velocidad normal.",
      "look_es": "Anota tres cosas que la gente hizo ayer.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "mi sono svegliata",
+       "es": "me desperté (ella)"
+      },
+      {
+       "it": "ho pranzato",
+       "es": "almorcé"
+      },
+      {
+       "it": "ho cenato",
+       "es": "cené"
+      },
+      {
+       "it": "mio nipote",
+       "es": "mi sobrino o mi nieto"
+      },
+      {
+       "it": "da mia nonna",
+       "es": "en casa de mi abuela"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Con quién tomó café una de las chicas?",
+       "options": [
+        "Con su hermana",
+        "Con su mamá",
+        "Con una amiga"
+       ],
+       "answer": 1,
+       "it": "Ho bevuto il caffè con mia mamma.",
+       "at": 60
+      },
+      {
+       "prompt_es": "¿Dónde jugó una persona con «mio nipote»?",
+       "options": [
+        "En el parque",
+        "En casa",
+        "En la playa"
+       ],
+       "answer": 0,
+       "it": "Ho giocato con lui al parco.",
+       "at": 87
+      },
+      {
+       "prompt_es": "¿Dónde almorzó otra persona?",
+       "options": [
+        "En un restaurante",
+        "En la universidad",
+        "En casa de su abuela"
+       ],
+       "answer": 2,
+       "it": "Ieri ho pranzato da mia nonna.",
+       "at": 183
+      }
+     ]
     }
    ],
    "again": [
@@ -1656,6 +2756,75 @@
      "title": "Viaggio a Parigi",
      "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-2/",
      "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m03-a2c",
+     "title": "Volevo dirti una cosa",
+     "url": "https://youtu.be/v9LWZ4LpBMQ",
+     "source": "ALMA Edizioni",
+     "yt": "v9LWZ4LpBMQ",
+     "start": 8,
+     "end": 107,
+     "about_es": "Un presentador explica qué decir cuando alguien te cuenta algo: sorpresa, buena o mala noticia. Va rápido y es difícil.",
+     "look_es": "Anota una expresión de sorpresa y una para una mala noticia.",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "volevo dirti una cosa",
+       "es": "quería decirte algo"
+      },
+      {
+       "it": "ma dai!",
+       "es": "¡no me digas!"
+      },
+      {
+       "it": "non ci credo",
+       "es": "no lo puedo creer"
+      },
+      {
+       "it": "che peccato!",
+       "es": "¡qué lástima!"
+      },
+      {
+       "it": "la notizia",
+       "es": "la noticia"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cómo suena «volevo» al lado de «vorrei»?",
+       "options": [
+        "Más formal",
+        "Más amistoso",
+        "Más urgente"
+       ],
+       "answer": 1,
+       "it": "L'imperfetto dà alla frase un tono più amichevole.",
+       "at": 31
+      },
+      {
+       "prompt_es": "¿Qué expresa «ma dai»?",
+       "options": [
+        "Sorpresa",
+        "Enojo",
+        "Aburrimiento"
+       ],
+       "answer": 0,
+       "it": "Possiamo usare esclamazioni di sorpresa come «ma dai».",
+       "at": 42
+      },
+      {
+       "prompt_es": "¿Cuál sirve para una buena noticia?",
+       "options": [
+        "Che guaio",
+        "Che disastro",
+        "Che meraviglia"
+       ],
+       "answer": 2,
+       "it": "Quando la notizia è buona possiamo dire «che bello», «che fortuna», «che meraviglia».",
+       "at": 93
+      }
+     ]
     }
    ],
    "video": [
@@ -1665,13 +2834,68 @@
      "url": "https://youtu.be/xIF_X3f1r6M",
      "source": "Easy Italian",
      "yt": "xIF_X3f1r6M",
-     "start": 0,
-     "end": 300,
-     "about_es": "Parejas cuentan en la calle cómo se conocieron, a velocidad normal. Son los primeros 5 minutos.",
-     "look_es": "Elige una pareja: ¿dónde estaban y qué pasó?",
+     "start": 27,
+     "end": 172,
+     "about_es": "Parejas y amigos cuentan en la calle cómo se conocieron. Hablan rápido: es difícil para A2.",
+     "look_es": "No busques entender todo: ¿dónde se conocieron?",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "ci siamo conosciuti",
+       "es": "nos conocimos"
+      },
+      {
+       "it": "amici d'infanzia",
+       "es": "amigos de la infancia"
+      },
+      {
+       "it": "il tirocinio",
+       "es": "la práctica profesional"
+      },
+      {
+       "it": "tramite un amico",
+       "es": "por medio de un amigo"
+      },
+      {
+       "it": "il coinquilino",
+       "es": "el compañero de piso"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Dónde se conocieron las dos amigas en 2013?",
+       "options": [
+        "En el colegio",
+        "En la universidad",
+        "En un viaje"
+       ],
+       "answer": 1,
+       "it": "Ci siamo conosciute il primo anno di università.",
+       "at": 103
+      },
+      {
+       "prompt_es": "¿Dónde se conocieron los fisioterapeutas?",
+       "options": [
+        "En un hospital",
+        "En un gimnasio",
+        "En un bar"
+       ],
+       "answer": 0,
+       "it": "Ci siamo conosciuti a tirocinio, in ospedale.",
+       "at": 119
+      },
+      {
+       "prompt_es": "¿Cómo conoció ella a Matteo?",
+       "options": [
+        "Por una aplicación",
+        "En el trabajo",
+        "Por un amigo"
+       ],
+       "answer": 2,
+       "it": "Ci siamo conosciuti tramite un amico di un amico.",
+       "at": 133
+      }
+     ]
     }
    ],
    "again": [
@@ -1697,6 +2921,77 @@
    "goal_es": "hablar de un regalo sin repetir los nombres",
    "listen": [
     {
+     "id": "a2m04-a1c",
+     "title": "Tanti auguri!",
+     "url": "https://youtu.be/QwoVPO0VW60",
+     "source": "ALMA Edizioni",
+     "yt": "QwoVPO0VW60",
+     "start": 9,
+     "end": 142,
+     "about_es": "Un presentador felicita a sus amigos por cumpleaños, viajes y otras ocasiones. Habla a velocidad normal.",
+     "look_es": "Busca qué se responde a «in bocca al lupo».",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "tanti auguri",
+       "es": "muchas felicidades"
+      },
+      {
+       "it": "fare un brindisi",
+       "es": "brindar"
+      },
+      {
+       "it": "in bocca al lupo",
+       "es": "suerte (en un examen)"
+      },
+      {
+       "it": "il battesimo",
+       "es": "el bautizo"
+      },
+      {
+       "it": "la laurea",
+       "es": "el título universitario"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué se dice al brindar?",
+       "options": [
+        "Auguri",
+        "Salute",
+        "Buon viaggio"
+       ],
+       "answer": 1,
+       "it": "In questi casi si dice salute, cin cin.",
+       "at": 44
+      },
+      {
+       "prompt_es": "¿Qué se responde a «in bocca al lupo»?",
+       "options": [
+        "Crepi",
+        "Grazie",
+        "Prego"
+       ],
+       "answer": 0,
+       "it": "Lei giustamente risponde crepi, perché non si dice grazie.",
+       "at": 75
+      },
+      {
+       "prompt_es": "¿Para qué ocasión usa «congratulazioni»?",
+       "options": [
+        "Para un viaje",
+        "Para la Navidad",
+        "Para un bautizo"
+       ],
+       "answer": 2,
+       "it": "Congratulazioni al battesimo, congratulazioni alla laurea.",
+       "at": 122
+      }
+     ]
+    }
+   ],
+   "video": [
+    {
      "id": "a2m04-a1b",
      "title": "Una fiesta de cumpleaños",
      "url": "https://youtu.be/cw26yUT0gco",
@@ -1711,7 +3006,6 @@
      "questions": []
     }
    ],
-   "video": [],
    "again": [
     {
      "id": "a2m04-r1b",
@@ -1721,7 +3015,6 @@
      "min": 4.6
     }
    ],
-   "no_video_es": "El video de este módulo está en «Escucha real».",
    "help": [
     {
      "id": "a2m04-h1",
@@ -1763,13 +3056,68 @@
      "url": "https://youtu.be/pMuI9y2eAiw",
      "source": "Super Easy Italian",
      "yt": "pMuI9y2eAiw",
-     "start": 0,
-     "end": 300,
-     "about_es": "Cómo decir «más que» y «menos que». Son los primeros 5 minutos.",
-     "look_es": "Anota dos comparaciones.",
+     "start": 194,
+     "end": 366,
+     "about_es": "Comparan a Katie con la perra Brody. Hablan lento.",
+     "look_es": "Busca quién tiene más de cada cosa.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "più di",
+       "es": "más que"
+      },
+      {
+       "it": "meno di",
+       "es": "menos que"
+      },
+      {
+       "it": "socievole",
+       "es": "sociable"
+      },
+      {
+       "it": "i rametti",
+       "es": "las ramitas"
+      },
+      {
+       "it": "i soldi",
+       "es": "el dinero"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Quién es más tranquila?",
+       "options": [
+        "Brody",
+        "Katie",
+        "Las dos igual"
+       ],
+       "answer": 1,
+       "it": "Katie è più calma di Brody.",
+       "at": 199
+      },
+      {
+       "prompt_es": "¿Quién come más ramitas?",
+       "options": [
+        "Brody",
+        "Katie",
+        "Ninguna"
+       ],
+       "answer": 0,
+       "it": "Brody mangia più rametti di Katie.",
+       "at": 295
+      },
+      {
+       "prompt_es": "¿De qué tiene menos Brody?",
+       "options": [
+        "De comida",
+        "De pelo",
+        "De dinero"
+       ],
+       "answer": 2,
+       "it": "Brody ha meno soldi di Katie.",
+       "at": 340
+      }
+     ]
     }
    ],
    "again": [
@@ -1895,13 +3243,68 @@
      "url": "https://youtu.be/PcRKQ9fv2l4",
      "source": "Super Easy Italian",
      "yt": "PcRKQ9fv2l4",
-     "start": 0,
-     "end": 300,
-     "about_es": "Una forma fácil de hablar de tus planes. Son los primeros 5 minutos.",
-     "look_es": "Anota dos planes.",
+     "start": 222,
+     "end": 330,
+     "about_es": "Matteo prepara un viaje y responde preguntas sobre sus planes. Hablan lento.",
+     "look_es": "Busca a qué hora sale el tren y quién va a buscarlo.",
      "subs": "automaticos",
-     "words": [],
-     "questions": []
+     "words": [
+      {
+       "it": "la spiaggia",
+       "es": "la playa"
+      },
+      {
+       "it": "l'asciugamano",
+       "es": "la toalla"
+      },
+      {
+       "it": "il ritardo",
+       "es": "el atraso, el retraso"
+      },
+      {
+       "it": "viene a prendermi",
+       "es": "viene a buscarme"
+      },
+      {
+       "it": "più o meno",
+       "es": "más o menos"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Por qué no lleva traje de baño?",
+       "options": [
+        "No sabe nadar",
+        "Es febrero",
+        "No lo encuentra"
+       ],
+       "answer": 1,
+       "it": "Siamo a febbraio, quindi non vai in spiaggia.",
+       "at": 231
+      },
+      {
+       "prompt_es": "¿A qué hora sale el tren?",
+       "options": [
+        "A las 10:20",
+        "A las 4:00",
+        "A las 12:20"
+       ],
+       "answer": 0,
+       "it": "Il treno parte alle dieci e venti.",
+       "at": 250
+      },
+      {
+       "prompt_es": "¿Quién va a buscarlo al llegar?",
+       "options": [
+        "Un taxi",
+        "Su tío",
+        "Su mamá"
+       ],
+       "answer": 2,
+       "it": "Patti viene a prendermi.",
+       "at": 269
+      }
+     ]
     }
    ],
    "again": [
@@ -1972,18 +3375,73 @@
    "goal_es": "reservar, reclamar y cambiar un pasaje",
    "listen": [
     {
-     "id": "a2m09-a1b",
-     "title": "Reservar un viaje",
-     "url": "https://youtu.be/YSVARx3YZTQ",
-     "source": "L-Pack",
-     "yt": "YSVARx3YZTQ",
-     "start": 0,
-     "end": 241,
-     "about_es": "Un diálogo para reservar un viaje.",
-     "look_es": "¿A dónde va y cuándo?",
-     "subs": "no",
-     "words": [],
-     "questions": []
+     "id": "a2m09-a1c",
+     "title": "In vacanza",
+     "url": "https://youtu.be/xT9K4kDGwfI",
+     "source": "ALMA Edizioni",
+     "yt": "xT9K4kDGwfI",
+     "start": 8,
+     "end": 110,
+     "about_es": "Un presentador da consejos para reservar y llama a la recepción por un problema. Va rápido y es difícil.",
+     "look_es": "Busca qué falta en el baño y qué pasa con el televisor.",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "prenotare",
+       "es": "reservar"
+      },
+      {
+       "it": "annullare",
+       "es": "cancelar"
+      },
+      {
+       "it": "la colazione è compresa",
+       "es": "el desayuno está incluido"
+      },
+      {
+       "it": "gli asciugamani",
+       "es": "las toallas"
+      },
+      {
+       "it": "non funziona",
+       "es": "no funciona"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Por qué hay que reservar antes en agosto?",
+       "options": [
+        "Cierran los hoteles",
+        "Todos salen de vacaciones",
+        "Llueve mucho"
+       ],
+       "answer": 1,
+       "it": "Agosto è il mese in cui tutti gli italiani partono per le vacanze.",
+       "at": 30
+      },
+      {
+       "prompt_es": "¿Qué falta en el baño?",
+       "options": [
+        "El agua caliente",
+        "La luz",
+        "El jabón"
+       ],
+       "answer": 0,
+       "it": "In bagno non c'è l'acqua calda.",
+       "at": 77
+      },
+      {
+       "prompt_es": "¿Qué pasa con el televisor?",
+       "options": [
+        "Está muy alto",
+        "Es muy pequeño",
+        "Solo tiene un canal"
+       ],
+       "answer": 2,
+       "it": "C'è solo un canale, in una lingua incomprensibile.",
+       "at": 94
+      }
+     ]
     },
     {
      "id": "a2m09-a2b",
@@ -2053,18 +3511,73 @@
    ],
    "video": [
     {
-     "id": "a2m10-v1b",
-     "title": "Una entrevista de trabajo",
-     "url": "https://youtu.be/uMYqaEN9VbY",
-     "source": "L-Pack",
-     "yt": "uMYqaEN9VbY",
-     "start": 0,
-     "end": 242,
-     "about_es": "Una entrevista para trabajar en un hotel.",
-     "look_es": "¿Qué experiencia tiene?",
-     "subs": "no",
-     "words": [],
-     "questions": []
+     "id": "a2m10-v1c",
+     "title": "Che lavoro fai?",
+     "url": "https://youtu.be/HHIbXoYgo1s",
+     "source": "ALMA Edizioni",
+     "yt": "HHIbXoYgo1s",
+     "start": 8,
+     "end": 136,
+     "about_es": "Un presentador explica palabras del trabajo: contrato, sueldo, vacaciones. Va rápido y es difícil.",
+     "look_es": "Busca qué tipo de contrato no tiene fecha de término.",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "il contratto",
+       "es": "el contrato"
+      },
+      {
+       "it": "lo stipendio",
+       "es": "el sueldo"
+      },
+      {
+       "it": "le ferie",
+       "es": "las vacaciones del trabajo"
+      },
+      {
+       "it": "la disoccupazione",
+       "es": "el desempleo"
+      },
+      {
+       "it": "all'estero",
+       "es": "en el extranjero"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cómo es un contrato «a tempo indeterminato»?",
+       "options": [
+        "De un año",
+        "Sin fecha de término",
+        "Por un proyecto"
+       ],
+       "answer": 1,
+       "it": "A tempo indeterminato, cioè senza data di fine rapporto.",
+       "at": 31
+      },
+      {
+       "prompt_es": "¿Qué es «dare le dimissioni»?",
+       "options": [
+        "Renunciar",
+        "Pedir vacaciones",
+        "Despedir a alguien"
+       ],
+       "answer": 0,
+       "it": "Sono io che mi licenzio.",
+       "at": 66
+      },
+      {
+       "prompt_es": "¿Qué es la «fuga dei cervelli»?",
+       "options": [
+        "Hay pocas universidades",
+        "La gente trabaja poco",
+        "Se van a trabajar a otro país"
+       ],
+       "answer": 2,
+       "it": "Vanno all'estero per cercare lavoro.",
+       "at": 131
+      }
+     ]
     }
    ],
    "again": [
