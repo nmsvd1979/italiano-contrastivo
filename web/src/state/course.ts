@@ -45,17 +45,23 @@ export function followingStep(p: UnitProgress, step: StepId, unit: Unit): StepId
 /** Unidad opcional (vocabulario ampliado): no cuenta para el examen de hito ni bloquea las demás. */
 export const isOptional = (unit: Unit): boolean => unit.level.endsWith("+");
 
+/** Dada por sabida con una prueba, sin estudiarla en la app. */
+export const isPlaced = (p: UnitProgress): boolean => p.mastery === "ubicacion" || p.mastery === "comprobada";
+/** La lección que entró primero al plan ya se estudió. */
+export const closeWanted = (p: UnitProgress, now: Date): UnitProgress => { const { wanted, ...rest } = p; return wanted ? { ...rest, wantedDone: now.toISOString() } : p; };
+
 export type UnitState = "completed" | "current" | "locked";
-export type UnitView = { unit: Unit; state: UnitState; progress: UnitProgress; next: StepId | null; index: number; preview?: boolean };
+export type UnitView = { unit: Unit; state: UnitState; progress: UnitProgress; next: StepId | null; index: number; preview?: boolean; /** Abierta fuera del orden del camino (la pidió tu examen o es de un módulo que dejaste atrás): no bloquea nada. */ aside?: boolean };
 
 /** Estado de cada unidad: la primera sin completar es la actual; las siguientes quedan bloqueadas. */
-export function unitViews(course: Course, all: UnitProgress[], unlockAll: boolean = isPreview()): UnitView[] {
+export function unitViews(course: Course, all: UnitProgress[], unlockAll: boolean = isPreview(), /** Lecciones de módulos que dejaste atrás. */ aside: ReadonlySet<string> = new Set()): UnitView[] {
   const byId = new Map(all.map((p) => [p.unitId, p]));
   const found = { core: false, optional: false };  // las unidades opcionales (nivel «A1+») van en su propia cadena y nunca bloquean el camino principal
   return course.units.map((unit, index) => {
     const progress = byId.get(unit.id) ?? emptyProgress(unit.id);
     const chain = isOptional(unit) ? "optional" : "core";
     let state: UnitState;
+    if (!progress.completed && aside.has(unit.id)) return { unit, state: "current", progress, next: nextStep(progress, unit), index, preview: unlockAll, aside: true };
     if (progress.completed) state = "completed";
     else if (!found[chain] || unlockAll) { state = "current"; found[chain] = true; }
     else state = "locked";
@@ -63,7 +69,7 @@ export function unitViews(course: Course, all: UnitProgress[], unlockAll: boolea
   });
 }
 
-export const currentView = (views: UnitView[]): UnitView | undefined => views.find((v) => v.state === "current" && !isOptional(v.unit)) ?? views.find((v) => v.state === "current");
+export const currentView = (views: UnitView[]): UnitView | undefined => views.find((v) => v.state === "current" && !v.aside && !isOptional(v.unit)) ?? views.find((v) => v.state === "current" && !v.aside);
 
 /** Un paso solo se puede hacer si es el siguiente de la unidad actual (o repetir uno ya hecho de una unidad desbloqueada). */
 export function canDoStep(view: UnitView, step: StepId): boolean {
@@ -89,7 +95,7 @@ export function applyTest(p: UnitProgress, correct: number, total: number, now: 
   const ratio = total ? correct / total : 0;
   const best = Math.max(p.testBest ?? 0, ratio);
   if (ratio >= PASS_RATIO) {
-    return { passed: true, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: { ...p.done, prueba: now.toISOString() }, completed: true, completedAt: now.toISOString(), mastery: p.mastery === "ubicacion" ? "ubicacion" : "prueba" } };
+    return { passed: true, progress: { ...closeWanted(p, now), tries: (p.tries ?? 0) + 1, testBest: best, done: { ...p.done, prueba: now.toISOString() }, completed: true, completedAt: now.toISOString(), mastery: p.mastery === "ubicacion" ? "ubicacion" : "prueba" } };
   }
   // Una lección ya aprobada no vuelve a «Prueba · pendiente» por repetirla y fallar (docs/loop/ronda-19-disenador.md, M1).
   if (p.completed) return { passed: false, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best } };
@@ -101,6 +107,9 @@ export function masterByPlacement(p: UnitProgress, now: Date): UnitProgress {
   const at = now.toISOString();
   return { ...p, done: Object.fromEntries([...STEPS, ...EXTRA_STEPS].map((s) => [s, at])), testBest: 1, completed: true, completedAt: at, mastery: "ubicacion" };
 }
+
+/** Comprobada con la prueba corta: cuenta como hecha y vuelve en los repasos. Sin pasos marcados: si después la fallas, se estudia entera. */
+export const masterByCheck = (p: UnitProgress, now: Date): UnitProgress => ({ ...closeWanted(p, now), done: {}, testBest: p.testBest, completed: true, completedAt: now.toISOString(), mastery: "comprobada" });
 
 export function summary(views: UnitView[]): { done: number; total: number; current?: UnitView } {
   const core = views.filter((v) => !isOptional(v.unit));

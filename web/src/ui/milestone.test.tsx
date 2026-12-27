@@ -75,7 +75,7 @@ describe("examen de hito A1", () => {
     render(<MilestoneScreen pack={pack} store={store} />);
     fireEvent.click(await screen.findByText("Empezar"));
     await answerAll(pack);
-    expect(await screen.findByText("¡Nivel A1 completado!")).toBeTruthy();
+    expect(await screen.findByText("Listo para medirte en A1")).toBeTruthy();
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A1"))).toMatchObject({ completed: true, testBest: 1 });
     void masterByPlacement; void emptyProgress;
   });
@@ -132,7 +132,7 @@ describe("examen de hito A1", () => {
     fireEvent.click(await screen.findByRole("button", { name: "Terminé" }));
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
     fireEvent.click(screen.getByRole("button", { name: "Ver mi resultado" }));
-    expect(await screen.findByText("¡Nivel A1 completado!")).toBeTruthy();
+    expect(await screen.findByText("Listo para medirte en A1")).toBeTruthy();
     expect(screen.getByText(/Hablar \(tu propia nota\)/)).toBeTruthy();
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A1"))).toMatchObject({ completed: true });
   });
@@ -176,7 +176,7 @@ describe("hito: lectura de textos no vistos", () => {
     fireEvent.click(await screen.findByRole("button", { name: "Terminé" }));
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
     fireEvent.click(screen.getByRole("button", { name: "Ver mi resultado" }));
-    expect(await screen.findByText("¡Nivel A1 completado!")).toBeTruthy();
+    expect(await screen.findByText("Listo para medirte en A1")).toBeTruthy();
     expect(screen.getByText("Leer").closest("li")!.textContent).toMatch(/\d+ de \d+Alcanza/);
   });
   it("no aprueba si no entiendes los textos aunque el resto salga perfecto", async () => {

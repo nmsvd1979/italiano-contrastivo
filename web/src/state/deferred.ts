@@ -1,5 +1,6 @@
 import type { Course, PackSentence, Unit } from "../content/load";
 import type { Item } from "../generated/item";
+import { isPlaced } from "./course";
 import { lastDates } from "./strands";
 import type { DayProgress, UnitProgress } from "./store";
 import { writeItemOf } from "./write";
@@ -18,7 +19,7 @@ export const DIFERIDA_KEY = "diferida";
 
 const DAY_MS = 86_400_000;
 const eligible = (p: UnitProgress, now: Date) =>
-  p.completed && p.mastery !== "ubicacion" && !!p.completedAt && now.getTime() - new Date(p.completedAt).getTime() >= DEFERRED_AFTER_DAYS * DAY_MS;
+  p.completed && !isPlaced(p) && !!p.completedAt && now.getTime() - new Date(p.completedAt).getTime() >= DEFERRED_AFTER_DAYS * DAY_MS;
 
 /** Unidades que ya se pueden probar: completadas con la prueba (no por ubicación) hace 14 días o más y que se aprenden escribiendo. Las más antiguas primero. */
 export function deferredUnits(course: Pick<Course, "units">, units: UnitProgress[], now: Date): Unit[] {

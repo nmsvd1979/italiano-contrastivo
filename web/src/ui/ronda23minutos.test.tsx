@@ -46,9 +46,9 @@ describe("los minutos de estudio cuentan en todas las pantallas de práctica", (
   });
   it("la prueba de ubicación y la agenda", async () => {
     clockOn();
-    const a = memoryStore(), one = render(<PlacementScreen pack={pack} store={a} />);
-    await act(async () => { await new Promise((r) => setTimeout(r, 20)); });   // «Empezar» se activa al leer los intentos anteriores
-    fireEvent.click(screen.getByText("Empezar"));
+    const a = memoryStore(), one = render(<PlacementScreen pack={pack} store={a} scope="m01" />);
+    await act(async () => { await new Promise((r) => setTimeout(r, 20)); });   // lee los intentos anteriores
+    fireEvent.click(screen.getByText(/^Empezar, /));
     await spend(20);
     one.unmount();
     expect(await seconds(a)).toBeGreaterThanOrEqual(19);

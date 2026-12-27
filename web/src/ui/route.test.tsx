@@ -1,3 +1,4 @@
+import { moduleViews } from "../state/modules";
 import { reserveParts } from "../content/load";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { readFileSync } from "node:fs";
@@ -90,39 +91,44 @@ describe("persistencia de la ruta", () => {
     await placeUnits(store, [pack.course.units[0]], NOW);
     expect((await store.allCards()).map((c) => c.id)).toEqual([`error_code:${pack.course.units[0].codes[0]}`]);
     expect((await store.allLogs()).length).toBe(1);
-    expect((await store.allUnits())[0].mastery).toBe("ubicacion");
+    expect((await store.allUnits())[0].mastery).toBe("comprobada");
   });
 });
 
-describe("diagnóstico «Qué sabes y qué no»", () => {
-  it("al empezar muestra el primer módulo con su número de bloque", async () => {
-    reserveParts(pack.course, pack.sentences);   // igual que al cargar el contenido en la app
-    const store = memoryStore();
-    render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
-    expect(screen.getByText(/Recorre los módulos/)).toBeTruthy();
-    await waitFor(() => expect((screen.getByText("Empezar") as HTMLButtonElement).disabled).toBe(false));   // espera a saber si hay una a medias
-    fireEvent.click(screen.getByText("Empezar"));
-    const first = pack.course.modules!.find((m) => m.units.length > 0)!;
-    expect(await screen.findByText(new RegExp(first.title.slice(0, 12)))).toBeTruthy();
-    expect(screen.getByText(/Módulo 1 de/)).toBeTruthy();
-    expect((await store.allUnits()).length).toBe(0);
-  });
-});
-
-describe("diagnóstico: respuestas reales", () => {
-  it("un módulo contestado bien queda sabido y sus unidades se guardan al instante", async () => {
+describe("prueba corta de un módulo", () => {
+  const first = pack.course.modules!.find((m) => m.units.length > 0)!;
+  /** Contesta bien todo, salvo las posiciones de `miss` («No lo sé»). */
+  const run = async (store: ReturnType<typeof memoryStore>, miss: number[] = []) => {
     const { answerRight } = await import("../test/answerItem");
-    const { diagnosticItems } = await import("../state/diagnostico");
-    reserveParts(pack.course, pack.sentences);
-    localStorage.clear();   // la prueba anterior dejó una a medias
+    const { checkItems, moduleUnits } = await import("../state/diagnostico");
+    reserveParts(pack.course, pack.sentences);   // igual que al cargar el contenido en la app
+    localStorage.clear();
+    const { items } = checkItems(moduleUnits(first, pack), pack);
+    render(<PlacementScreen pack={pack} store={store} scope={first.id} />);
+    fireEvent.click(await screen.findByText(`Empezar, ${items.length} preguntas`));
+    for (const [k, item] of items.entries()) {
+      if (miss.includes(k)) { fireEvent.click(await screen.findByText("No lo sé")); fireEvent.click(await screen.findByText(/^(Continuar|Seguir)/)); }
+      else await answerRight(item);
+    }
+    await screen.findByText(/por estudiar, /);
+  };
+  it("todo bien: las lecciones quedan comprobadas y el módulo NO se salta", async () => {
     const store = memoryStore();
-    const first = pack.course.modules!.find((m) => m.units.length > 0)!;
-    render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
-    await waitFor(() => expect((screen.getByText("Empezar") as HTMLButtonElement).disabled).toBe(false));   // espera a saber si hay una a medias
-    fireEvent.click(screen.getByText("Empezar"));
-    for (const item of diagnosticItems(first, pack)) await answerRight(item);
-    await waitFor(async () => expect((await store.allUnits()).length).toBe(first.units.length));
-    expect((await store.allUnits()).every((u) => u.mastery === "ubicacion")).toBe(true);
+    await run(store);
+    await waitFor(async () => expect((await store.allLevels()).length).toBe(1));
+    const units = await store.allUnits();
+    expect(units.map((u) => u.unitId).sort()).toEqual([...first.units].sort());
+    expect(units.every((u) => u.mastery === "comprobada")).toBe(true);
+    const m = moduleViews(pack.course, units, false).modules[0];
+    expect([m.state, m.next, m.byPlacement]).toEqual(["current", "entrada", false]);
+  });
+  it("una sola respuesta mala deja esa lección por estudiar, y solo esa", async () => {
+    const store = memoryStore();
+    await run(store, [1]);
+    await waitFor(async () => expect((await store.allLevels()).length).toBe(1));
+    expect((await store.allUnits()).map((u) => u.unitId).sort()).toEqual(first.units.slice(1).sort());
+    expect((await store.allLevels())[0]).toMatchObject({ kind: "diagnostico", scope: first.id, lessons: { sabe: first.units.length - 1, por_estudiar: 1 } });
+    expect(screen.getByText("Acertaste una sola.")).toBeTruthy();
   });
 });
 

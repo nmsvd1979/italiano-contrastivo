@@ -30,11 +30,11 @@ export function canDoSummary(modules: ModuleView[]): { known: number; checked: n
   for (const m of modules) {
     if (!m.module.can_do_es.length) continue;
     const items = m.module.can_do_es.map((text): CanDoItem => ({
-      text, state: m.state === "completed" ? (m.byPlacement ? "saltado" : "completado") : m.progress.done[canDoKey(text)] ? "marcado" : "pendiente",
+      text, state: m.state === "completed" && (m.byPlacement || !m.progress.skipped || m.progress.completed) ? (m.byPlacement ? "saltado" : "completado") : m.progress.done[canDoKey(text)] ? "marcado" : "pendiente",
     }));
     known += items.filter((i) => i.state !== "pendiente").length;
     total += items.length;
-    groups.push({ moduleId: m.module.id, title: m.module.title, index: m.index, number: m.number, level: m.module.level, state: m.state, items });
+    groups.push({ moduleId: m.module.id, title: m.module.title, index: m.index, number: m.number, level: m.module.level, state: m.aside ? "locked" : m.state, items });
   }
   const all = groups.flatMap((g) => g.items);
   const count = (s: CanDoItem["state"]) => all.filter((i) => i.state === s).length;

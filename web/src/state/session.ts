@@ -56,6 +56,8 @@ export type TodayPlan = {
   review: { due: number; newAvailable: number; /** Palabras nuevas que esperan a los próximos días por el cupo diario. */ waitingWords?: number; /** Cupo de palabras nuevas de hoy (12, o 18 si la fila es larga). */ newWordsCap?: number; doneToday: number; cap: number; seconds: number; filler: number };
   /** Unidad actual y su siguiente paso (null si no queda ninguna unidad por hacer). */
   unit: { view: UnitView; step: StepId; seconds: number } | null;
+  /** La lección que entra primero por tu examen, tu prueba corta o un repaso (una por día). */
+  first?: UnitView;
   /** Paso propio del módulo actual (Entrada, Salida, Fluidez o Cierre) cuando no toca una lección. */
   module: { view: ModuleView; step: ModuleStepId; seconds: number } | null;
   route: { done: number; total: number };
@@ -98,8 +100,8 @@ export function pendingMilestone(course: Course, modules: ModuleView[], units: U
   return last && flagged(last) && complete(last) && passed(last) ? { level: last, passed: true } : null;
 }
 
-export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayProgress; now: Date; units?: UnitProgress[]; samples?: Samples; pauseNew?: boolean }): TodayPlan {
-  const { pack, cards, now, units = [], samples = {}, pauseNew = false } = input;
+export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayProgress; now: Date; units?: UnitProgress[]; samples?: Samples; pauseNew?: boolean; /** «Plan normal»: el camino en su orden, sin lecciones adelantadas. */ normal?: boolean }): TodayPlan {
+  const { pack, cards, now, units = [], samples = {}, pauseNew = false, normal = false } = input;
   const day = normalizeDay(input.day, now);
   const quota = withinNewWordQuota(dueCards(cards, now, Infinity), day, pauseNew);
   const due = quota.cards.length;
@@ -113,11 +115,14 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
   const anyCur = currentView(views);
   const cur = anyCur && isOptional(anyCur.unit) && cm ? undefined : anyCur;   // mientras un módulo pide un paso propio, no se ofrece una unidad opcional
   const step = cur?.next ?? null;
+  const oneToday = units.some((u) => u.wantedDone && localDate(new Date(u.wantedDone)) === day.date);   // de a una por día: el resto del tiempo sigue tu camino
+  const first = normal || oneToday ? undefined : views.find((v) => v.progress.wanted);
   const modStep = cm && cm.next && cm.next !== "capsulas" ? cm.next : null;
   return {
     review: { due, waitingWords: quota.waiting, newWordsCap: quota.cap, newAvailable: freshAllowed(units) && !pauseNew ? Math.min(NEW_LEXEMES_PER_BATCH, room, unseenLexemes(pack, cards).length) : 0, doneToday: day.reviewsDone, cap, seconds, filler: queue.filter((e) => "filler" in e).length },
     unit: cur && step ? { view: cur, step, seconds: stepSeconds(cur.unit, step, pack, samples) } : null,
     module: cm && modStep ? { view: cm, step: modStep, seconds: stageSeconds(cm, modStep, pack, samples) } : null,
+    ...(first ? { first } : {}),
     route: { done: summary(views).done, total: views.length },
     stepsToday: (day.stepsDone ?? []).length,
     milestone: pendingMilestone(pack.course, mv.modules, units),

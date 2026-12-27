@@ -41,7 +41,7 @@ Elegida por el usuario el 2026-12-26 entre tres opciones sobre la app real.
 - Un solo botón principal por pantalla, fijo abajo. Dice a dónde lleva: «Seguir con Entrada».
 
 ## Nombres
-Barra: Camino, Practicar y Progreso. «Todo el camino» muestra los módulos. Etapas: Entrada, Lecciones, Textos, Hablar y escribir, Soltura y Prueba final. Las direcciones internas (`#/ruta`, `#/modulo/…`) no cambiaron.
+Barra: Camino, Practicar y Progreso. «Todo el camino» muestra los módulos. Etapas: Entrada, Lecciones, Textos, Hablar y escribir, Soltura y Prueba final. El examen de la app se llama «Ensayo final de A1»: el nivel lo dice el examen oficial, en «Mi nivel». Las direcciones internas (`#/ruta`, `#/modulo/…`) no cambiaron.
 
 ## Movimiento
 Solo la ventana que se enciende al terminar una lección y el sello del módulo. Se quita si el teléfono pide menos movimiento.

@@ -16,9 +16,10 @@ export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPen
   if (plan.review.due > 0) return { href: "#/repaso", label: "Repaso" };
   if (refuerzoPending) return { href: "#/debiles", label: "Refuerzo" };
   if (diferidaPending) return { href: "#/diferida", label: "Prueba diferida" };
+  if (plan.first) return { href: `#/unidad/${plan.first.unit.id}`, label: "Lección" };
   if (plan.unit) return { href: `#/unidad/${plan.unit.view.unit.id}/${plan.unit.step}`, label: STEP_LABEL[plan.unit.step] };
   if (plan.module) return { href: `#/modulo/${plan.module.view.module.id}/${plan.module.step}`, label: MODULE_STEP_LABEL[plan.module.step] };
-  if (plan.milestone && !plan.milestone.passed) return { href: `#/hito/${plan.milestone.level}`, label: `Examen de nivel ${plan.milestone.level}` };
+  if (plan.milestone && !plan.milestone.passed) return { href: `#/hito/${plan.milestone.level}`, label: `Ensayo final de ${plan.milestone.level}` };
   if (pending + plan.review.filler > 0) return { href: "#/repaso", label: "Repaso" };
   return { href: "#/ruta", label: "Ver todo el camino" };
 }
@@ -27,7 +28,7 @@ type Props = {
   plan: TodayPlan; today: WeekPlan;
   /** Meta del módulo («Avanzas cuando puedes…») y semana orientativa. */ goal?: string; week?: { n: number; of?: number } | null;
   onMinutes: (m: DayMinutes) => void;
-  storeError?: string | null; firstTime?: boolean; firstStepsToday?: boolean; /** Hace 14 días o más que no guardas una copia del progreso. */ backupReminder?: boolean;
+  storeError?: string | null; firstTime?: boolean; firstStepsToday?: boolean; /** El plan de hoy usa tu examen o tu prueba corta, o podría usarlo. */ adapted?: { normal: boolean; exam: boolean; toggle: () => void }; /** Hace 14 días o más que no guardas una copia del progreso. */ backupReminder?: boolean;
 };
 
 /** Lo que queda del módulo después de lo de hoy, en orden: lecciones y etapas. Lo que ya está en el plan del día no se repite. */
@@ -41,7 +42,7 @@ export function laterRows(view: ModuleView, today: { href: string }[]): { id: st
 const WEEK_GOAL = 5;
 
 /** Inicio («Camino»): la casa del módulo en curso, lo que toca hoy, lo que viene después y la semana. Diseño aprobado el 2026-12-26 (DESIGN.md). */
-export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, firstTime, firstStepsToday, backupReminder }: Props) {
+export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, firstTime, firstStepsToday, adapted, backupReminder }: Props) {
   const studied = today.week.filter((d) => d === "done").length;
   const later = plan.place ? laterRows(plan.place.view, today.rows) : [];
   const [shown, setShown] = useState(today.today);
@@ -65,7 +66,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>
-          <p>Elige cuánto tiempo tienes y sigue las filas en orden. Cada módulo es una situación, por ejemplo presentarte: la oyes, la estudias, la dices, la escribes y la usas con otra persona. Lo que no alcances hoy no se acumula. ¿Ya sabes algo de italiano? <a href="#/ubicacion">Haz la prueba de ubicación</a>.</p>
+          <p>Elige cuánto tiempo tienes y sigue las filas en orden. Cada módulo es una situación, por ejemplo presentarte: la oyes, la estudias, la dices, la escribes y la usas con otra persona. Lo que no alcances hoy no se acumula. ¿Ya sabes algo de italiano? <a href="#/ubicacion">Comprueba qué lecciones ya sabes</a>.</p>
         </details>
       )}
       <div className="hero">
@@ -77,17 +78,24 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
           </>
         ) : exam && !exam.passed ? (
           <>
-            <h1>Examen de nivel {exam.level}</h1>
-            <p><small>Completaste los módulos. Ahora la prueba de todo el nivel.</small></p>
+            <h1>Ensayo final de {exam.level}</h1>
+            <p><small>Completaste los módulos. Ahora, un ensayo de todo el nivel antes de medirte.</small></p>
           </>
         ) : exam ? (
-          <><h1>{exam.level} completo</h1><p>El siguiente nivel está en construcción.</p></>
+          <><h1>Terminaste los módulos de {exam.level}</h1><p>Estás listo para <a href="#/nivel">medirte con el examen de muestra</a>. El siguiente nivel de la app está en construcción.</p></>
         ) : plan.unit ? (
           <h1>{plan.unit.view.unit.title}</h1>
         ) : (
           <h1>Completaste todas las lecciones disponibles</h1>
         )}
       </div>
+      {adapted && (
+        <section className="adapt" aria-label="Tu plan y tu resultado">
+          {adapted.normal ? <p><b>Estás en el plan normal.</b> Tu resultado sigue guardado.</p>
+            : <p><b>Tu plan cambió por tu {adapted.exam ? "examen" : "prueba corta"}.</b> {[plan.first && `Hoy entra primero «${plan.first.unit.title}»`, rows.some((r) => r.id.startsWith("refuerzo-")) && "se suma una sesión de lo que más te falta"].filter(Boolean).join(", y ")}.</p>}
+          <button type="button" onClick={adapted.toggle}>{adapted.normal ? "Usar mi resultado" : "Volver al plan normal"}</button>
+        </section>
+      )}
       <section aria-label="Tu plan de hoy">
         <h2>Tu plan de hoy</h2>
         <fieldset className="time">
@@ -120,6 +128,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
             <ol className="klist" aria-label="Después, en este módulo">{later.map((r) => <li key={r.id}><KindTile kind={r.kind} /><b>{r.label}</b>{today.times?.[r.id] ? <span className="mins">{formatDuration(today.times[r.id])}</span> : null}</li>)}</ol>
           </details>
         )}
+        {place && place.view.units.some((u) => u.state !== "completed") && <p><a className="tap" href={`#/ubicacion/${place.view.module.id}`}>¿Ya sabes algo de este módulo?</a></p>}
         <p><a className="tap" href="#/ruta">Ver todo el camino</a></p>
         {allDone && <p role="status"><strong>Listo por hoy.</strong> <small>Si te sobra tiempo, puedes seguir; no hace falta.</small></p>}
       </section>

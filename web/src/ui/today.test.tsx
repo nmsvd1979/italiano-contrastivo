@@ -86,10 +86,10 @@ describe("Hoy: encabezado", () => {
   });
   it("con los módulos hechos muestra el examen y, aprobado, que el nivel está completo", () => {
     show(plan({ milestone: { level: "A2", passed: false } as TodayPlan["milestone"] }), week({ rows: [] }));
-    expect(screen.getByText("Examen de nivel A2")).toBeTruthy();
+    expect(screen.getByText("Ensayo final de A2")).toBeTruthy();
     cleanup();
     show(plan({ milestone: { level: "A2", passed: true } as TodayPlan["milestone"] }), week({ rows: [] }));
-    expect(screen.getByText(/A2 completo/)).toBeTruthy();
+    expect(screen.getByText(/Terminaste los módulos de A2/)).toBeTruthy();
   });
 });
 

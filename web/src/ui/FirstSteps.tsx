@@ -48,7 +48,7 @@ export function FirstStepsHome({ pack, store, first, progress, minutes, today, s
       <section aria-label="Si ya sabes algo">
         <h2>¿Ya sabes algo de italiano?</h2>
         <p><button type="button" className="link" onClick={() => { void skipFirstSteps(store, new Date()).then(reload, reload); }}>Ya sé saludar y presentarme: ir al módulo 1</button></p>
-        <p><a className="tap" href="#/ubicacion">Hacer la prueba para saber dónde empezar</a></p>
+        <p><a className="tap" href="#/ubicacion">Comprobar qué lecciones ya sé</a></p>
       </section>
       {next >= 0 && <div className="actions-bottom above-tabs"><a className="button primary block" href={rows[next].href}>{done ? "Seguir" : "Empezar"}: {rows[next].label}</a></div>}
     </main>

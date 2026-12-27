@@ -33,9 +33,9 @@ describe("ruta rediseñada", () => {
     const v = moduleViews(pack.course, mods.flatMap((m) => m.units.map(placed)), false);
     expect(v.modules.filter((m) => m.module.level === "A1").every((m) => m.state === "completed")).toBe(true);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
-    expect(screen.getByText("Seguir con el examen de nivel A1").getAttribute("href")).toBe("#/hito/A1");
-    expect(screen.getByText("Examen de nivel A1").closest("details")).toBeNull();   // no queda escondido en un nivel plegado
-    expect(screen.getByText("Examen de nivel A1").closest("a")?.getAttribute("href")).toBe("#/hito/A1");
+    expect(screen.getByText("Seguir con el ensayo final de A1").getAttribute("href")).toBe("#/hito/A1");
+    expect(screen.getByText("Ensayo final de A1").closest("details")).toBeNull();   // no queda escondido en un nivel plegado
+    expect(screen.getByText("Ensayo final de A1").closest("a")?.getAttribute("href")).toBe("#/hito/A1");
   });
   it("el método y las horas de referencia siguen disponibles, plegados", () => {
     const v = moduleViews(pack.course, [], false);

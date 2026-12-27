@@ -81,7 +81,7 @@ describe("examen de hito A2: texto propio", () => {
     expect(screen.getByText(/Con esto el texto cuenta/)).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Seguir" }));
     await oral();
-    expect(await screen.findByText("¡Nivel A2 completado!")).toBeTruthy();
+    expect(await screen.findByText("Listo para medirte en A2")).toBeTruthy();
     expect(screen.getByText(/Un texto: \d+ palabras, 0 errores típicos detectados, 4 de 4/)).toBeTruthy();
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A2"))).toMatchObject({ completed: true });
   });
@@ -128,7 +128,7 @@ describe("examen de hito A2: texto propio", () => {
     render(<MilestoneScreen pack={pack} store={store} level="A2" />);
     fireEvent.click(await screen.findByRole("button", { name: "Hacer la parte oral" }));
     await oral();
-    expect(await screen.findByText("¡Nivel A2 completado!")).toBeTruthy();
+    expect(await screen.findByText("Listo para medirte en A2")).toBeTruthy();
     expect(screen.getByText(/Hablar \(lo valoró tu pareja\)/)).toBeTruthy();
     const u = (await store.getUnit(hitoId("A2")))!;
     expect([u.completed, u.tries, u.pendingExam]).toEqual([true, 1, undefined]);

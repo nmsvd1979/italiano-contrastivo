@@ -1,6 +1,6 @@
 import { INTERVIEW_ID } from "./interview";
 import type { Course, CourseModule, Unit } from "../content/load";
-import { emptyProgress, isOptional, unitViews, type UnitView } from "./course";
+import { emptyProgress, isOptional, nextStep, unitViews, type UnitView } from "./course";
 import { hitoId } from "./milestone";
 import { isPreview } from "./preview";
 import type { Item } from "../generated/item";
@@ -37,6 +37,8 @@ export type ModuleView = {
   steps: { id: ModuleNext; done: boolean; open: boolean }[];
   /** Todo el módulo se saltó con la prueba de ubicación. */
   byPlacement: boolean;
+  /** Lo dejaste atrás porque tu examen oficial cubre su nivel: sigue abierto, pero no es lo que toca. */
+  aside?: boolean;
   preview?: boolean;
 };
 
@@ -47,11 +49,12 @@ const hasProgress = (p: UnitProgress) => p.completed || Object.keys(p.done).leng
  * unidad suya), quedan bloqueadas; así el resto de la app (Hoy, pasos, ubicación) sigue usando solo vistas de unidad.
  */
 export function moduleViews(course: Course, all: UnitProgress[], unlockAll: boolean = isPreview()): { modules: ModuleView[]; units: UnitView[] } {
-  const base = unitViews(course, all, unlockAll);
   const modules = course.modules ?? [];
+  const byId = new Map(all.map((p) => [p.unitId, p]));
+  const left = new Set(modules.filter((m) => byId.get(moduleProgressId(m))?.skipped).map((m) => m.id));
+  const base = unitViews(course, all, unlockAll, new Set(modules.filter((m) => left.has(m.id)).flatMap((m) => m.units)));
   if (!modules.length) return { modules: [], units: base };
   const byUnit = new Map(base.map((v) => [v.unit.id, v]));
-  const byId = new Map(all.map((p) => [p.unitId, p]));
   const out: ModuleView[] = [];
   const replaced = new Map<string, UnitView>();
   let previousDone = true;
@@ -62,30 +65,31 @@ export function moduleViews(course: Course, all: UnitProgress[], unlockAll: bool
   modules.forEach((module, index) => {
     // El primer módulo de un nivel solo se abre con el hito del nivel anterior aprobado (si ese nivel lo declara).
     const crossing = previousLevel !== undefined && previousLevel !== module.level;
-    const levelGate = unlockAll || !crossing || !levelHasMilestone(previousLevel!) || hitoPassed(previousLevel!);
+    const levelGate = unlockAll || !crossing || !levelHasMilestone(previousLevel!) || hitoPassed(previousLevel!) || modules.some((m) => m.level === previousLevel && left.has(m.id));
     const number = (perLevel.get(module.level) ?? 0) + 1;
     perLevel.set(module.level, number);
     const units = module.units.map((id) => byUnit.get(id)).filter((v): v is UnitView => !!v);
     const progress = byId.get(moduleProgressId(module)) ?? emptyProgress(moduleProgressId(module));
     const byPlacement = units.length > 0 && units.every((v) => v.progress.mastery === "ubicacion");
     const capsulasDone = units.every((v) => v.progress.completed);
-    const started = units.some((v) => hasProgress(v.progress));
+    const started = units.some((v) => hasProgress(v.progress) && v.progress.mastery !== "comprobada" && !v.progress.wanted && !v.progress.wantedDone);   // saber una lección, o estudiarla antes por tu examen, no salta la Entrada
     const entradaGates = !started && !progress.done.entrada;       // sin progreso previo, la Entrada abre las lecciones
-    const completed = (byPlacement || progress.completed) && levelGate;   // un módulo de un nivel aún cerrado no cuenta como hecho aunque sus unidades se hayan saltado
-    const unlocked = unlockAll || (previousDone && levelGate);
+    const skipped = left.has(module.id);
+    const completed = (byPlacement || progress.completed || (skipped && capsulasDone)) && levelGate;   // un módulo de un nivel aún cerrado no cuenta como hecho aunque sus unidades se hayan saltado
+    const unlocked = unlockAll || skipped || (previousDone && levelGate);
     const done = (id: ModuleNext) => (id === "capsulas" ? capsulasDone : !!progress.done[id as ModuleStepId]) || completed;
     const order: ModuleNext[] = ["entrada", "capsulas", ...((module.extra_readings ?? []).length > 0 ? ["textos" as const] : []), "salida", "fluidez", "cierre"];   // «Textos reales» solo en los módulos que traen textos
     const required = (id: ModuleNext) => id !== "entrada" || entradaGates || !!progress.done.entrada;   // si ya empezaste unidades, la Entrada es recomendada pero no bloquea
     const steps = order.map((id, i) => ({ id, done: done(id), open: unlockAll || (unlocked && (completed || order.slice(0, i).filter(required).every(done))) }));
     const state: ModuleState = completed ? "completed" : unlocked ? "current" : "locked";
     const next: ModuleNext | null = completed || !unlocked ? null : (steps.find((st) => !st.done && required(st.id))?.id ?? null);
-    out.push({ module, index, number, state, units, progress, next, steps, byPlacement, preview: unlockAll });
+    out.push({ module, index, number, state, units, progress, next, steps, byPlacement, preview: unlockAll, ...(skipped && !completed ? { aside: true } : {}) });
     // Gating de unidades: bloqueadas si el módulo está bloqueado o si falta la Entrada que las abre.
     for (const v of units) {
-      if (v.progress.completed) continue;
+      if (v.progress.completed || v.aside) continue;
       if ((!unlocked && !unlockAll) || (entradaGates && !unlockAll)) replaced.set(v.unit.id, { ...v, state: "locked", next: null });
     }
-    previousDone = completed;
+    previousDone = completed || skipped;
     previousLevel = module.level;
   });
   // Con módulos definidos, una unidad que no está en ninguno (A2, B1…) no se ofrece: la ruta es el único camino. Las opcionales («A1+») siguen libres.
@@ -93,13 +97,16 @@ export function moduleViews(course: Course, all: UnitProgress[], unlockAll: bool
   if (!unlockAll) for (const v of base) if (!inModule.has(v.unit.id) && !v.progress.completed && !isOptional(v.unit)) replaced.set(v.unit.id, { ...v, state: "locked", next: null });
   // Tras bloquear unidades hay que mantener la regla «una sola unidad actual por cadena»: si la actual quedó bloqueada, ninguna otra del núcleo se abre.
   const units = base.map((v) => replaced.get(v.unit.id) ?? v);
-  const firstLockedCurrent = base.findIndex((v) => replaced.has(v.unit.id) && v.state === "current" && !v.unit.level.endsWith("+"));
-  const gated = firstLockedCurrent < 0 ? units : units.map((v, i) => (i > firstLockedCurrent && v.state === "current" && !v.unit.level.endsWith("+") && !unlockAll ? { ...v, state: "locked" as const, next: null } : v));
-  return { modules: out, units: gated };
+  const firstLockedCurrent = base.findIndex((v) => replaced.has(v.unit.id) && v.state === "current" && !v.aside && !v.unit.level.endsWith("+"));
+  const gated = firstLockedCurrent < 0 ? units : units.map((v, i) => (i > firstLockedCurrent && v.state === "current" && !v.aside && !v.unit.level.endsWith("+") && !unlockAll ? { ...v, state: "locked" as const, next: null } : v));
+  // Las que pidió tu examen o tu prueba corta se abren aunque su módulo todavía no toque.
+  const opened = gated.map((v) => (v.state === "locked" && v.progress.wanted ? { ...v, state: "current" as const, next: nextStep(v.progress, v.unit), aside: true } : v));
+  const now = new Map(opened.filter((v) => v.aside).map((v) => [v.unit.id, v]));
+  return { modules: now.size ? out.map((m) => ({ ...m, units: m.units.map((v) => now.get(v.unit.id) ?? v) })) : out, units: opened };
 }
 
 /** El módulo actual: el primero con estado «current». */
-export const currentModule = (views: ModuleView[]): ModuleView | undefined => views.find((m) => m.state === "current");
+export const currentModule = (views: ModuleView[]): ModuleView | undefined => views.find((m) => m.state === "current" && !m.aside);
 
 /** Resultado del cierre: ≥80 % completa el módulo; si no, hay que repetir la Salida y la Fluidez antes de reintentar. */
 export function applyModuleTest(p: UnitProgress, correct: number, total: number, now: Date): { progress: UnitProgress; passed: boolean } {

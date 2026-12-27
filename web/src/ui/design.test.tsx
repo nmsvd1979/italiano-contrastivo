@@ -83,7 +83,7 @@ describe("modo concentrado", () => {
     expect(screen.getByText("¡5 aciertos seguidos!")).toBeTruthy();
   });
   it("las pantallas de trabajo ocultan el menú y las demás lo muestran", () => {
-    expect(["#/unidad/u03/practica", "#/repaso", "#/capsula/cap_x", "#/ubicacion"].every(isFocusRoute)).toBe(true);
+    expect(["#/unidad/u03/practica", "#/repaso", "#/capsula/cap_x", "#/ubicacion/m01"].every(isFocusRoute)).toBe(true);
     expect(["#/", "#/ruta", "#/unidad/u03", "#/escribir", "#/ajustes"].some(isFocusRoute)).toBe(false);
     render(<TabBar hash="#/ruta" />);
     expect(screen.getByText("Camino").closest("a")?.getAttribute("aria-current")).toBe("page");

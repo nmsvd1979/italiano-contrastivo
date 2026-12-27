@@ -83,7 +83,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
         <ul className="caps">
           {view.units.map((u) => {
             const steps = stepsFor(u.unit);
-            const canOpen = u.state === "completed" || (capsulesOpen && u.state === "current");
+            const canOpen = u.state === "completed" || (u.state === "current" && (capsulesOpen || !!u.aside));
             const isNow = canOpen && u.state === "current" && !!u.next;
             return (
               <li key={u.unit.id} data-state={canOpen ? u.state : "locked"}>
@@ -150,6 +150,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
         })}
       </ol>
       {module.gap_es && <p className="note"><small>⚠ Lo que le falta a este módulo: {module.gap_es}</small></p>}
+      {capsulesDone < view.units.length && <p><a className="tap" href={`#/ubicacion/${module.id}`}>¿Ya sabes algo de este módulo?</a></p>}
       <details className="how">
         <summary>Al terminar sabrás</summary>
         <ul>{module.can_do_es.map((c) => <li key={c}>{c}</li>)}</ul>

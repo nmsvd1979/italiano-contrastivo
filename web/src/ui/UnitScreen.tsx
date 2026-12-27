@@ -58,7 +58,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
       {!!progress.done.practica && (
         <p><small>Práctica extra, opcional: {EXTRA_STEPS.map((s, i) => <span key={s}>{i > 0 && " · "}<a href={`#/unidad/${unit.id}/${s}`}>{STEP_LABEL[s]}</a></span>)}</small></p>
       )}
-      {progress.mastery === "ubicacion" ? <p><small>Saltada con la prueba de ubicación. Puedes hacerla igual.</small></p> : progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
+      {progress.mastery === "comprobada" ? <p><small>Comprobada con la prueba corta, sin estudiarla. Puedes hacerla igual.</small></p> : progress.mastery === "ubicacion" ? <p><small>Saltada con la prueba de ubicación. Puedes hacerla igual.</small></p> : progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
       {next && (
         <div className="actions-bottom above-tabs">
           <a className="button primary block" href={`#/unidad/${unit.id}/${next}`}>Seguir con {STEP_LABEL[next]}, {formatDuration(stepSeconds(unit, next, pack, samples))}</a>

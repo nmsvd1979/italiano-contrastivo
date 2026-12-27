@@ -33,7 +33,11 @@ const isUnit = (u: unknown): u is UnitProgress => {
 
 const isLevel = (l: unknown): l is LevelRecord => {
   const x = l as LevelRecord;
-  return typeof x?.id === "string" && typeof x.date === "string" && (x.kind === "oficial" || x.kind === "diagnostico");
+  const map = (v: unknown, ok: (e: unknown) => boolean) => v === undefined || (typeof v === "object" && v !== null && !Array.isArray(v) && Object.values(v).every(ok));
+  const num = (v: unknown) => typeof v === "number" && Number.isFinite(v);
+  return typeof x?.id === "string" && typeof x.date === "string" && (x.kind === "oficial" || x.kind === "diagnostico")
+    && map(x.scores, (s) => typeof s === "object" && s !== null && Object.values(s).every(num)) && map(x.topics, (t) => Array.isArray(t) && t.length === 2 && t.every(num))
+    && (x.checked === undefined || (Array.isArray(x.checked) && x.checked.every((c) => typeof c === "string")));
 };
 
 const PHASES = ["trigger", "explanation", "retrieval", "closing"];

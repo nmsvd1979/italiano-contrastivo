@@ -53,7 +53,8 @@ import { wordStats } from "./state/words";
 import { paceSummary } from "./state/pace";
 import { PracticeScreen } from "./ui/PracticeScreen";
 import { ProgressScreen } from "./ui/ProgressScreen";
-import { MiNivel } from "./ui/MiNivel";
+import { NivelCard, NivelScreen } from "./ui/NivelScreen";
+import { type Nivel, nivelOf, planIsNormal, setPlanNormal } from "./state/nivel";
 import { DictationTestScreen } from "./ui/DictationTestScreen";
 import { LibraryScreen } from "./ui/LibraryScreen";
 import { ModuleScreen } from "./ui/ModuleScreen";
@@ -80,7 +81,7 @@ function useHash() {
   return hash;
 }
 
-type DayData = { cards: Card[]; day: DayProgress; units: UnitProgress[]; days: DayProgress[] };
+type DayData = { cards: Card[]; day: DayProgress; units: UnitProgress[]; days: DayProgress[]; nivel: Nivel | null };
 
 /** Carga lo guardado del día; al volver a la app (p. ej. otro día) se recalcula. */
 function useDayData(store: Store): (DayData & { reload: () => void }) | null {
@@ -93,7 +94,7 @@ function useDayData(store: Store): (DayData & { reload: () => void }) | null {
   }, []);
   useEffect(() => {
     const now = new Date();
-    Promise.all([store.allCards(), store.getDay(localDate(now)), store.allUnits(), store.allDays()]).then(([cards, day, units, days]) => setData({ cards, day: normalizeDay(day, now), units, days }));
+    Promise.all([store.allCards(), store.getDay(localDate(now)), store.allUnits(), store.allDays(), store.allLevels()]).then(([cards, day, units, days, levels]) => setData({ cards, day: normalizeDay(day, now), units, days, nivel: nivelOf(levels) }));
   }, [store, tick]);
   return data && { ...data, reload: () => setTick((t) => t + 1) };
 }
@@ -103,10 +104,12 @@ function Today({ pack, store, storeError }: Ready) {
   if (!data) return <Loading />;
   if (pack.firstSteps && !isPreview() && firstStepsPending(data.units, pack.firstSteps)) return <FirstStepsHome pack={pack} store={store} first={pack.firstSteps} progress={data.units.find((u) => u.unitId === FIRST_ID)} minutes={data.day.minutes ?? 45} today={localDate(new Date())} storeError={storeError} reload={data.reload} />;
   const samples = loadSamples(), date = localDate(new Date());
-  const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples, pauseNew: pauseNewWords(data.days, date, data.cards, new Date()) });
-  const today = weekPlan({ plan, day: data.day, days: data.days, units: data.units, pack, samples, weak: weakSpots(data.days, pack.course, date).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), date) });
+  // El plan usa tu examen y tus pruebas cortas salvo que hayas vuelto al plan normal.
+  const adaptId = data.nivel?.id ?? (data.units.some((u) => u.wanted) ? "prueba" : null), normal = !!adaptId && planIsNormal(adaptId);
+  const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples, pauseNew: pauseNewWords(data.days, date, data.cards, new Date()), normal });
+  const today = weekPlan({ plan, day: data.day, days: data.days, units: data.units, pack, samples, weak: weakSpots(data.days, pack.course, date).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), date), nivel: normal ? null : data.nivel });
   const links = plan.place && pack.links?.modules[plan.place.view.module.id];
-  return <TodayScreen plan={plan} today={today} goal={links?.goal_es} week={plan.place && links ? moduleWeek(plan.place.view.module, data.units, date, links.weeks) : null} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} firstStepsToday={!!data.units.find((u) => u.unitId === FIRST_ID)?.completed && !!data.day.stepsDone?.some((s) => s.startsWith(`${FIRST_ID}:`))}
+  return <TodayScreen plan={plan} today={today} goal={links?.goal_es} week={plan.place && links ? moduleWeek(plan.place.view.module, data.units, date, links.weeks) : null} storeError={storeError} adapted={adaptId && (normal || plan.first || today.rows.some((r) => r.id.startsWith("refuerzo-"))) ? { normal, exam: !!data.nivel, toggle: () => { setPlanNormal(normal ? null : adaptId); data.reload(); } } : undefined} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} firstStepsToday={!!data.units.find((u) => u.unitId === FIRST_ID)?.completed && !!data.day.stepsDone?.some((s) => s.startsWith(`${FIRST_ID}:`))}
     onMinutes={(m) => { void chooseMinutes(store, m, new Date()).then(data.reload, data.reload); }}
     backupReminder={!storeError && !isPreview() && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
 }
@@ -123,8 +126,8 @@ function Progress({ pack, store }: Ready) {
   if (!data) return <Loading />;
   const today = localDate(new Date());
   const modules = moduleViews(pack.course, data.units).modules;
-  const current = modules.find((m) => m.state !== "completed")?.module.level ?? "A1";   // el nivel que estás cursando: el del primer módulo sin completar
-  return <><ProgressScreen week={weekTotals(data.days, today)} days={data.days} today={today} modules={modules} weak={weakSpots(data.days, pack.course, today)} pace={paceSummary(data.days, today, pack.course.levels, current)} words={wordStats(data.cards, pack.course.units)}><MiNivel store={store} /></ProgressScreen></>;
+  const current = (modules.find((m) => m.state !== "completed" && !m.aside) ?? modules.find((m) => m.state !== "completed"))?.module.level ?? "A1";   // el nivel que estás cursando: el del primer módulo sin completar
+  return <><ProgressScreen week={weekTotals(data.days, today)} days={data.days} today={today} modules={modules} weak={weakSpots(data.days, pack.course, today)} pace={paceSummary(data.days, today, pack.course.levels, current)} words={wordStats(data.cards, pack.course.units)}><NivelCard store={store} /></ProgressScreen></>;
 }
 
 function useViews(ready: Ready, hash: string) {
@@ -146,7 +149,7 @@ function Routes({ ready, hash }: { ready: Ready; hash: string }) {
   const txt = hash.match(new RegExp(`^#/modulo/(${MODULE_ID})/texto/(\\w+)$`));
   const examen = hash.match(/^#\/hito\/([AB][12])$/);
   if (examen) return <MilestoneScreen pack={ready.pack} store={ready.store} level={examen[1]} />;
-  if (hash === "#/ubicacion") return <PlacementScreen pack={ready.pack} store={ready.store} units={ready.pack.course.units} />;
+  if (hash === "#/ubicacion" || hash.startsWith("#/ubicacion/")) return <PlacementScreen key={hash} pack={ready.pack} store={ready.store} scope={hash.slice("#/ubicacion/".length) || undefined} />;
   if (!views) return <Loading />;
   if (hash === "#/ruta") return <RouteScreen views={views.units} modules={views.modules} pack={ready.pack} hito={hito} />;
   if (txt) return <ModuleTextScreen key={hash} moduleId={txt[1]} textId={txt[2]} pack={ready.pack} store={ready.store} />;
@@ -209,6 +212,7 @@ export function App() {
         : hash === "#/verbos" ? <VerbsScreen doc={ready.pack.verbs} store={ready.store} />
         : hash.startsWith("#/leer/") ? <FreeReadingScreen key={hash} pack={ready.pack} store={ready.store} id={hash.slice("#/leer/".length)} />
         : hash === "#/practicar" ? <Practice {...ready} />
+        : hash === "#/nivel" || hash.startsWith("#/nivel/") ? <NivelScreen key={hash} pack={ready.pack} store={ready.store} view={hash.slice("#/nivel/".length) || undefined} />
         : hash === "#/progreso" ? <Progress {...ready} />
         : hash === "#/conversar" || hash.startsWith("#/conversar/") ? <ChatScreen key={hash} pack={ready.pack} store={ready.store} moduleId={hash.slice("#/conversar/".length) || undefined} />
         : hash === "#/hablar" ? <SpeakingScreen pack={ready.pack} store={ready.store} />
@@ -217,7 +221,7 @@ export function App() {
         : hash === "#/escribir" ? <WriteScreen pack={ready.pack} store={ready.store} />
         : hash === "#/ajustes" ? <SettingsScreen store={ready.store} memoryOnly={ready.storeError !== null} />
         : hash === "#/acerca" ? <AboutScreen manifest={ready.pack.manifest} sentences={ready.pack.sentences} readings={ready.pack.readings} words={ready.pack.wordCards} />
-        : hash === "#/ruta" || hash === "#/ubicacion" || hash.startsWith("#/hito/") || hash.startsWith("#/unidad/") || hash.startsWith("#/modulo/") ? <Routes ready={ready} hash={hash} />
+        : hash === "#/ruta" || hash.startsWith("#/ubicacion") || hash.startsWith("#/hito/") || hash.startsWith("#/unidad/") || hash.startsWith("#/modulo/") ? <Routes ready={ready} hash={hash} />
         : capsule ? <CapsuleScreen key={capsule.id} capsule={capsule} store={ready.store} sentences={ready.pack.course?.units.find((u) => u.codes[0] === capsule.target_error_codes[0])?.productive === false ? undefined : ready.pack.sentences} />
         : <Today {...ready} />}
     {!isFocusRoute(hash) && <footer className="version"><small>Versión {buildInfo().id}</small></footer>}

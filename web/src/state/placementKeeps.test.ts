@@ -31,7 +31,7 @@ describe("repasar una unidad saltada por la prueba de ubicación", () => {
   });
   it("el módulo saltado sigue completado y el siguiente abierto tras repasar una de sus unidades", async () => {
     const store = memoryStore();
-    await placeUnits(store, unitsOf(M1.units), NOW);
+    for (const u of M1.units) await store.putUnit(masterByPlacement(emptyProgress(u), NOW));   // avance guardado con la prueba de antes: no se recalcula
     const antes = moduleViews(course, await store.allUnits(), false);
     expect(antes.modules[0]).toMatchObject({ state: "completed", byPlacement: true });
     await finishTest(store, M1.units[0], 10, 10, NOW);          // repasa y aprueba la prueba de una unidad

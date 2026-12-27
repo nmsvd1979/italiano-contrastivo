@@ -13,6 +13,7 @@ import { afterReview, normalizeDay, pendingMisses, pickItem, ratingFor, reviewQu
 import { fixItemOf } from "../state/fixes";
 import { newCard, review } from "../state/srs";
 import { localDate, type Store } from "../state/store";
+import { wantFromReview } from "../state/progress";
 import { formatDuration, loadSamples } from "../state/timing";
 import { SpeakButton } from "./SpeakButton";
 import { WordRecall } from "./items/WordRecall";
@@ -145,6 +146,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     const { card: updated, log } = review(base, rating, at);
     await store.putCard(updated);
     await store.addReviewLog(log);
+    if (rating === 1 && base.subject.kind === "error_code") await wantFromReview(store, pack.course, base.subject.ref, at);
     const day = normalizeDay(await store.getDay(localDate(at)), at);
     await store.putDay(afterReview(day, !!card && isNewWord(card)));
     next(rating === 1 ? missedOf() : undefined);

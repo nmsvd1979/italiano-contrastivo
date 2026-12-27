@@ -25,7 +25,13 @@ export type UnitProgress = {
   completedAt?: string;
   /** Veces que se rindió la prueba (de la lección, del Cierre o del hito): rota las frases para no repetir siempre las mismas. */
   tries?: number;
-  mastery?: "prueba" | "ubicacion";
+  /** Cómo se completó: con su prueba, saltada por la antigua prueba de ubicación, o comprobada con sus dos preguntas de la prueba corta. */
+  mastery?: "prueba" | "ubicacion" | "comprobada";
+  /** Lección que entra primero en el plan, y por qué: la fallaste en el examen, en la prueba corta o en un repaso. Se cierra al estudiarla. */
+  wanted?: { at: string; by: "examen" | "prueba" | "repaso" };
+  wantedDone?: string;
+  /** Solo en «mod:…»: su nivel ya lo cubre el examen oficial y elegiste seguir en el siguiente. Sus lecciones quedan abiertas. */
+  skipped?: string;
   /** Sesiones con la pareja de un módulo (solo en «mod:…»). No abren ni cierran nada. */
   sessions?: PartnerSessionLog[];
   /** La segunda práctica quedó opcional: la primera salió con 90 % o más al primer intento. Fallar la prueba lo quita. */
@@ -46,8 +52,17 @@ export function withSplits(units: UnitProgress[]): UnitProgress[] {
 }
 
 /** Todo el progreso de una vez: lo que guarda y repone la copia de seguridad. */
-/** Un resultado de nivel: el examen oficial que la persona anota (por habilidad) o el resumen del diagnóstico por módulo. */
-export type LevelRecord = { id: string; date: string; kind: "oficial" | "diagnostico"; examen?: string; skills?: Record<string, string>; modules?: { sabe: number; a_medias: number; por_estudiar: number } };
+/**
+ * Un resultado: el examen oficial (por habilidad; anotado a mano o leído del código del examen) o el resumen de una prueba de la app.
+ * `scores`: puntos de 12 por nivel y habilidad. `topics`: fallos y total por tema. `checked`: lecciones de esos temas que ya comprobaste.
+ * `lessons`: resultado de una prueba corta (`scope`: id del módulo o «examen»). `modules`: resumen de la antigua prueba de ubicación.
+ */
+export type LevelRecord = {
+  id: string; date: string; kind: "oficial" | "diagnostico"; examen?: string; skills?: Record<string, string>;
+  scores?: Record<string, Record<string, number>>; topics?: Record<string, [number, number]>; checked?: string[];
+  scope?: string; lessons?: { sabe: number; por_estudiar: number };
+  modules?: { sabe: number; a_medias: number; por_estudiar: number };
+};
 export type Snapshot = { cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units: UnitProgress[]; capsules: CapsuleProgress[]; levels?: LevelRecord[] };
 
 export interface Store {

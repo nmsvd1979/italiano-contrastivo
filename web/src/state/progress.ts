@@ -1,6 +1,6 @@
 import type { Course, Unit } from "../content/load";
 import type { Card } from "../generated/card";
-import { applyPractice, applyTest, emptyProgress, markStep, masterByPlacement } from "./course";
+import { applyPractice, applyTest, closeWanted, emptyProgress, markStep, masterByCheck } from "./course";
 import { applyModuleTest, fluidezKey, hablaKey, hablaMissing, markModuleStep, audioKey, moduleProgressId, salidaKey, salidaMissing, textoKey, textosMissing, unvoicedKey, type ModuleStepId, type SalidaPart } from "./modules";
 import { newCard, review } from "./srs";
 import { localDate, type DayMinutes, type PartnerSessionLog, type Store, type StepId, type UnitProgress } from "./store";
@@ -42,7 +42,7 @@ export async function finishStep(store: Store, unitId: string, step: StepId, now
   const before = await load(store, unitId);
   const marked = markStep(before, step, now);
   const p = step === "practica" && score && !before.completed && !before.done.practica ? applyPractice(marked, score.correct, score.total) : marked;
-  await store.putUnit(p);
+  await store.putUnit(step === "practica" && before.completed && before.mastery !== "comprobada" ? closeWanted(p, now) : p);   // una lección ya hecha se recupera con su práctica
   await bumpDay(store, `${unitId}:${step}`, now);
   return p;
 }
@@ -55,17 +55,36 @@ export async function finishTest(store: Store, unitId: string, correct: number, 
   return r;
 }
 
-/** Ubicación: las unidades dominadas se completan y su código entra al repaso espaciado (primer repaso «Bien»). */
+/** Prueba corta: las lecciones con sus dos aciertos quedan hechas y su tema entra al repaso espaciado (primer repaso «Bien»). Lo que ya estaba hecho no cambia. */
 export async function placeUnits(store: Store, mastered: Unit[], now: Date): Promise<void> {
   const have = new Set((await store.allCards()).map((c: Card) => c.id));
   for (const u of mastered) {
-    await store.putUnit(masterByPlacement(await load(store, u.id), now));
+    const p = await load(store, u.id);
+    await store.putUnit(p.completed ? closeWanted(p, now) : masterByCheck(p, now));
     const id = `error_code:${u.codes[0]}`;
     if (!have.has(id)) {
       const { card, log } = review(newCard({ kind: "error_code", ref: u.codes[0] }, "not_applicable", now), 3, now, { origin: "review" });
       await store.putCard(card);
       await store.addReviewLog(log);
     }
+  }
+}
+
+/** Estas lecciones entran primero al plan. */
+export async function wantUnits(store: Store, units: Unit[], by: NonNullable<UnitProgress["wanted"]>["by"], now: Date): Promise<void> {
+  for (const u of units) { const p = await load(store, u.id); if (!p.wanted) await store.putUnit({ ...p, wanted: { at: now.toISOString(), by } }); }
+}
+/** Fallaste en un repaso el tema de una lección que solo habías comprobado con dos preguntas: vuelve al plan. */
+export async function wantFromReview(store: Store, course: Course, code: string, now: Date): Promise<void> {
+  const unit = course.units.find((u) => u.codes[0] === code);
+  if (unit && (await store.getUnit(unit.id))?.mastery === "comprobada") await wantUnits(store, [unit], "repaso", now);
+}
+/** Deja atrás los módulos sin terminar de un nivel que tu examen oficial ya cubre, o vuelve a ellos (`on` = false). */
+export async function leaveLevel(store: Store, course: Course, level: string, on: boolean, now: Date): Promise<void> {
+  for (const m of (course.modules ?? []).filter((x) => x.level === level)) {
+    const { skipped, ...p } = await load(store, moduleProgressId(m));
+    if (on && !p.completed) await store.putUnit({ ...p, skipped: skipped ?? now.toISOString() });
+    else if (!on && skipped) await store.putUnit(p);
   }
 }
 

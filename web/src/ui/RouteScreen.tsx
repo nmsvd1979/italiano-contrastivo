@@ -1,6 +1,6 @@
 import { Icon } from "./kit/Icon";
 import type { ContentPack } from "../content/load";
-import { isOptional, STEP_LABEL, stepsFor, summary, type UnitView } from "../state/course";
+import { isOptional, isPlaced, STEP_LABEL, stepsFor, summary, type UnitView } from "../state/course";
 import { stepSeconds } from "../state/steps";
 import { formatDuration, loadSamples } from "../state/timing";
 import { hitoId, milestoneOpen } from "../state/milestone";
@@ -24,21 +24,21 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <li key={`hito-${levelId}`} className="mod-row" data-state={state}>
         <span className="n" aria-hidden="true">★</span>
         <span className="label">
-          {open ? <a href={`#/hito/${levelId}`}><strong>Examen de nivel {levelId}</strong></a> : <strong>Examen de nivel {levelId}</strong>}
+          {open ? <a href={`#/hito/${levelId}`}><strong>Ensayo final de {levelId}</strong></a> : <strong>Ensayo final de {levelId}</strong>}
           <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? `Listo: preguntas, lecturas y hablar, de todo ${levelId}` : `Se abre al completar todos los módulos de ${levelId}`}</small>
         </span>
       </li>
     );
   };
   // Un solo botón grande: el del primer módulo en curso o, si no queda ninguno, el del examen (en modo de prueba todos están abiertos).
-  const mainId = modules.find((m) => m.state === "current")?.module.id;
+  const mainId = modules.find((m) => m.state === "current" && !m.aside)?.module.id;
   // El nivel en curso se ve abierto; los demás, plegados.
   // Con todos los módulos de un nivel hechos y su examen sin aprobar, lo que toca es ese examen: el nivel siguiente todavía está cerrado.
   const examLevel = pack.course.levels.find((l) => {
     const mine = modules.filter((m) => m.module.level === l.id);
     return l.milestone === true && mine.length > 0 && mine.every((m) => m.state === "completed") && !hito?.[hitoId(l.id)]?.completed;
   })?.id;
-  const openLevel = modules.find((m) => m.state === "current")?.module.level ?? examLevel ?? modules.find((m) => m.state !== "completed")?.module.level;
+  const openLevel = modules.find((m) => m.state === "current" && !m.aside)?.module.level ?? examLevel ?? modules.find((m) => m.state !== "completed")?.module.level;
   /** La calle de un nivel, de tres en tres casas; debajo de cada una, su nombre. */
   const street = (mine: ModuleView[]) => Array.from({ length: Math.ceil(mine.length / 3) }, (_, k) => mine.slice(3 * k, 3 * k + 3)).map((group) => (
     <li key={group[0].module.id} className="street-block">
@@ -46,7 +46,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <ul className="house-names">
         {group.map((m) => {
           const title = `${m.number}. ${m.module.title}`;
-          const state = m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.module.id === mainId ? "Vas aquí" : m.state === "current" ? "En curso" : "";
+          const state = m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.module.id === mainId ? "Vas aquí" : m.aside ? "Abierto, lo dejaste atrás" : m.state === "current" ? "En curso" : "";
           return (
             <li key={m.module.id} data-state={m.module.id === mainId ? "now" : m.state}>
               {m.state === "locked" ? <span>{title}<span className="sr"> · bloqueado</span></span> : <a href={`#/modulo/${m.module.id}`}>{title}</a>}
@@ -64,7 +64,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <span className="label">
         {v.state === "locked" ? <strong>{v.unit.title}</strong> : <a href={`#/unidad/${v.unit.id}`}><strong>{v.unit.title}</strong></a>}
         <small>
-          {v.state === "completed" ? `Completada${v.progress.mastery === "ubicacion" ? " (por la prueba de ubicación)" : ""}`
+          {v.state === "completed" ? `Completada${isPlaced(v.progress) ? " (por una prueba, sin estudiarla)" : ""}`
             : v.state === "current" ? `${isOptional(v.unit) ? "Opcional, empieza cuando quieras" : "Siguiente"}: ${STEP_LABEL[v.next ?? "descubre"]}`
             : isOptional(v.unit) ? "Opcional: se abre al completar la anterior de este bloque" : "En construcción: se abre cuando termines el nivel anterior"}
         </small>
@@ -139,7 +139,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                   <span className="label">
                   {v.state === "locked" ? <strong>{v.unit.title}</strong> : <a href={`#/unidad/${v.unit.id}`}><strong>{v.unit.title}</strong></a>}
                   <small>
-                    {v.state === "completed" ? `Completada${v.progress.mastery === "ubicacion" ? " (por la prueba de ubicación)" : ""}`
+                    {v.state === "completed" ? `Completada${isPlaced(v.progress) ? " (por una prueba, sin estudiarla)" : ""}`
                       : v.state === "current" ? `${isOptional(v.unit) ? "Opcional, empieza cuando quieras" : "Siguiente"}: ${STEP_LABEL[v.next ?? "descubre"]} (${formatDuration(stepSeconds(v.unit, v.next ?? "descubre", pack, samples))}) · ${stepsFor(v.unit).filter((s) => v.progress.done[s]).length} de ${stepsFor(v.unit).length} pasos`
                       : isOptional(v.unit) ? "Opcional: se abre al completar la anterior de este bloque" : "Se abre al completar la anterior"}
                   </small>
@@ -154,7 +154,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                   <li data-state={h?.completed ? "completed" : open ? "current" : "locked"}>
                     <span className="node" aria-hidden="true">{h?.completed || open ? "★" : <Icon name="candado" />}</span>
                     <span className="label">
-                      {open ? <a href="#/hito/A1"><strong>Examen de nivel A1</strong></a> : <strong>Examen de nivel A1</strong>}
+                      {open ? <a href="#/hito/A1"><strong>Ensayo final de A1</strong></a> : <strong>Ensayo final de A1</strong>}
                       <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? "Listo: preguntas, lecturas y hablar, de todo A1" : "Se abre al completar todos los módulos de A1"}</small>
                     </span>
                   </li>
@@ -190,7 +190,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       )}
       {!main && examLevel && (
         <div className="actions-bottom above-tabs">
-          <a className="button primary block" href={`#/hito/${examLevel}`}>Seguir con el examen de nivel {examLevel}</a>
+          <a className="button primary block" href={`#/hito/${examLevel}`}>Seguir con el ensayo final de {examLevel}</a>
         </div>
       )}
       {main?.next && (

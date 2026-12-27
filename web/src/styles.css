@@ -1268,3 +1268,27 @@ main.practice .kblock { margin: 0 0 var(--sp4); padding: 14px; border-radius: va
 .vtools { display: flex; gap: 8px; margin: 0 0 var(--sp4); } .vtools button { flex: 1; min-height: 44px; padding: 0 6px; font-size: 15px; justify-content: center; } .vtools [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
 main.focus h2.ask { font-size: 23px; }
 @media (max-width: 350px) { .srow { grid-template-columns: 38px minmax(0, 1fr) auto 44px; gap: 8px; } .srow .it { font-size: 22px; } .vtools button { font-size: 14px; } }
+
+/* ───────── Mi nivel y prueba corta de lecciones (2026-12-27) ───────── */
+.lvl { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 var(--sp2); }
+.lvl b { font: 700 56px/1 var(--title); letter-spacing: -.03em; }
+.lvl b[data-long] { font-size: 38px; }
+.lvl span { color: var(--muted); }
+.skills { width: 100%; border-collapse: collapse; margin: var(--sp4) 0; }
+.skills th, .skills td { text-align: left; padding: 12px 6px 12px 0; border-top: 1px solid var(--line); font-weight: 400; vertical-align: baseline; }
+.skills thead th { border: 0; padding-block: 0 6px; font-size: var(--t-cap); color: var(--muted); }
+.skills tbody th { font-weight: 600; }
+.skills td b { display: block; font-size: var(--t-cap); }
+.skills td[data-ok="true"] b, .nres .q[data-ok="true"] { color: var(--ok); }
+.skills td[data-ok="false"] b, .nres .q[data-ok="false"] { color: var(--bad); }
+.skills td[data-ok="none"] { color: var(--muted); }
+.nlist { list-style: none; padding: 0; margin: 0 0 var(--sp4); }
+.nlist li { border-top: 1px solid var(--line); padding: 13px 0; margin: 0; }
+.nlist li > b, .nlist li > small { display: block; }
+.nlist li:has(> a.tap) { padding: 4px 0 10px; }
+.nlist .nres { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; }
+.nlist .nres small { grid-column: 1; }
+.nlist .nres .q { grid-column: 2; grid-row: 1; font-size: var(--t-cap); font-weight: 600; padding-top: 3px; }
+main > section.adapt { background: var(--accent-soft); border: 0; border-radius: var(--r-l); padding: 14px 16px; }
+.adapt p { margin: 0 0 var(--sp2); }
+.adapt button { min-height: 44px; }

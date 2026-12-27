@@ -24,7 +24,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
   const can = canDoSummary(modules);
   const cal = fourWeeks(days, today);
   const trend = deferredTrend(days);
-  const level = modules.find((m) => m.state === "current")?.module.level ?? modules[0]?.module.level;
+  const level = modules.find((m) => m.state === "current" && !m.aside)?.module.level ?? modules[0]?.module.level;
   // Cada sección aparece con su primer dato: el primer día esto eran cinco pantallas de ceros (docs/loop/ronda-01-disenador.md, I5).
   const waiting = [weak.evaluated === 0 && "lo que más te cuesta", trend.length === 0 && "lo que recuerdas al cabo de unas semanas", cal.studiedDays === 0 && "tu constancia", !(pace && pace.totalHours > 0) && "tu ritmo"].filter((x): x is string => !!x);
   return (
@@ -116,7 +116,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
         <h2>Últimas 4 semanas</h2>
         <p><b>{cal.studiedDays} {cal.studiedDays === 1 ? "día" : "días"} de estudio{cal.seconds > 0 ? ` · ${total(cal.seconds)} en total` : ""}</b></p>
         <div className="cal" aria-hidden="true">
-          {DOW.map((l) => <span key={l} className="dow">{l}</span>)}
+          {DOW.map((l, i) => <span key={i} className="dow">{l}</span>)}
           {cal.cells.map((c) => <i key={c.date} data-level={c.level} data-future={c.future ? "true" : undefined} />)}
         </div>
         <p className="cal-key"><span><i aria-hidden="true" />menos de 10 min</span><span><i aria-hidden="true" />10 min o más</span></p>

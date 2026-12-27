@@ -41,17 +41,17 @@ describe("diseñador, G1: el sujeto mal colocado no es correcto", () => {
   });
 });
 
-describe("diseñador, I1: «Qué sabes y qué no» se retoma", () => {
+describe("diseñador, I1: la prueba corta se retoma", () => {
   it("al salir a medias ofrece seguir donde quedaste, o empezar de nuevo", async () => {
     window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
-    const store = memoryStore(), open = () => render(<PlacementScreen pack={pack} store={store} />);
-    let view = open(); await waitFor(() => expect((screen.getByText("Empezar") as HTMLButtonElement).disabled).toBe(false));
-    fireEvent.click(screen.getByText("Empezar"));
+    const first = pack.course.modules![0], n = first.units.length * 2;
+    const store = memoryStore(), open = () => render(<PlacementScreen pack={pack} store={store} scope={first.id} />);
+    let view = open(); fireEvent.click(await screen.findByText(`Empezar, ${n} preguntas`));
     for (let i = 0; i < 2; i++) { fireEvent.click(screen.getAllByText("No lo sé")[0]); fireEvent.click(screen.getByText("Continuar")); }
-    expect(document.body.textContent).toContain("3 / 6"); view.unmount();
-    view = open(); fireEvent.click(await screen.findByText(/Seguir en el módulo\s*1/));
-    expect(document.body.textContent).toContain("Retomado donde lo dejaste"); expect(document.body.textContent).toContain("3 / 6"); view.unmount();
-    open(); fireEvent.click(await screen.findByText("Empezar de nuevo")); expect(document.body.textContent).toContain("1 / 6");
+    expect(document.body.textContent).toContain(`3 / ${n}`); view.unmount();
+    view = open(); fireEvent.click(await screen.findByText("Seguir donde quedaste"));
+    expect(document.body.textContent).toContain("Retomado donde lo dejaste"); expect(document.body.textContent).toContain(`3 / ${n}`); view.unmount();
+    open(); fireEvent.click(await screen.findByText("Empezar de nuevo")); expect(document.body.textContent).toContain(`1 / ${n}`);
   });
 });
 

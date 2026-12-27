@@ -15,7 +15,7 @@ type Notice = { kind: "ok" | "error"; text: string; /** Junto a qué botón se m
 
 /** «Empezar de cero»: borra el avance, pero antes ofrece la copia. Dos toques, el segundo con el nombre de lo que pasa. */
 /** Lo que queda a medias fuera de la base (ejercicios abiertos, borradores, prueba de ubicación): sin borrarlo, una lección nueva se abriría por la mitad. */
-const HALF_DONE = /^italiano-contrastivo\.(run|words|borrador|ubicacion|failed-test|pareja|intro\.(?!off))/;
+const HALF_DONE = /^italiano-contrastivo\.(run|plan-normal|words|borrador|ubicacion|failed-test|pareja|intro\.(?!off))/;
 const clearHalfDone = () => { try { for (const k of Object.keys(localStorage)) if (HALF_DONE.test(k)) localStorage.removeItem(k); } catch { /* sin almacenamiento */ } };
 
 function RestartSection({ store, onSave, saved }: { store: Store; onSave: () => Promise<void>; /** La copia se acaba de guardar en esta pantalla. */ saved: boolean }) {
@@ -124,7 +124,8 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       <h2>Sonido</h2>
       <p><label className="check"><input type="checkbox" checked={sound} onChange={(e) => toggleSound(e.target.checked)} /> Sonido breve al acertar o fallar</label><br /><small>Apagado por defecto. Solo suena si el teléfono no está en silencio.</small></p>
       <ul className="rows">
-        <li><a href="#/ubicacion"><span>Qué sabes y qué no<small>Una prueba corta para saber dónde empezar</small></span></a></li>
+        <li><a href="#/ubicacion"><span>Qué lecciones ya sabes<small>Dos preguntas por lección para saltarte lo que sabes</small></span></a></li>
+        <li><a href="#/nivel"><span>Mi nivel<small>El examen de muestra y qué hacer con su resultado</small></span></a></li>
         <li><a href="#/acerca"><span>Acerca de<small>Licencias y cómo se revisó el contenido</small></span></a></li>
       </ul>
       <h2>Tu progreso</h2>

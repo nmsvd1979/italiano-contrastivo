@@ -88,7 +88,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   // La hora de examen no sumaba ni un minuto a Progreso (docs/loop/ronda-23-disenador.md, I1). La parte oral cuenta lo suyo aparte (TaskRun, PartnerOral).
   useStrandTimer(store, phase === "text" ? "salida" : phase === "read" ? "entrada" : "foco", phase === "run" || phase === "read" || phase === "text");
   if (open === null) return <p>Cargando…</p>;
-  if (!open) return <main><p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Todo el camino</a></p><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver todo el camino</a></p></main>;
+  if (!open) return <main><p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Todo el camino</a></p><h1>Ensayo final de {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver todo el camino</a></p></main>;
 
   const draftKey = (k: number) => `hito:${level}:${tries}:${k}`;
   const save = async (s: ReturnType<typeof scoreMilestone>, oral: Oral | null) => {
@@ -132,7 +132,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     return (
       <main className="center">
         {res.passedAll && <Ring />}
-        <h1>{res.passedAll ? `¡Nivel ${level} completado!` : "Todavía no"}</h1>
+        <h1>{res.passedAll ? `Listo para medirte en ${level}` : "Todavía no"}</h1>
         <p className="figure" style={{ justifyContent: "center" }}><b>{Math.round(res.total * 100)} %</b><span>en total; hace falta {pct65} %</span></p>
         <ul className="weaklist examparts" aria-label="Resultado por parte">
           {[...parts].sort((x, y) => +x.ok - +y.ok).map(({ name, t, oral, ok }) => (
@@ -148,6 +148,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <p>{res.passedAll
           ? `Cumpliste el criterio: ${pct65} % o más en total, ${pctPart} % o más en cada parte${texts.length ? ", dos textos que cuentan" : ""} y la parte oral.`
           : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja, sin ningún «No»" : "la mitad de la rúbrica oral"}. Reintenta cuando quieras: ${VERSION_NOTE}.`}</p>
+        {res.passedAll && <p>Esto es un ensayo con lo que enseña la app: tu nivel lo dice un examen oficial. <a href="#/nivel">Mídete con el examen de muestra</a>; si ya lo hiciste, usa otro modelo oficial, porque de ese recuerdas las respuestas.</p>}
         <Missed ids={res.missed} pack={pack} />
         {(res.oral || res.texts.length > 0) && <p><small>{res.oral?.by === "pareja" ? "Los textos los evaluaste tú y la parte oral, tu pareja" : res.texts.length ? "Los textos y la parte oral los evaluaste tú" : "La parte oral la evalúas tú"}: la app no mide la calidad de tu italiano ni tu pronunciación.</small></p>}
         {startedAt.current > 0 && !resumed.current && <p><small>Tiempo total: {clock((finishedAt.current - startedAt.current) / 1000)} (sugerido: unos {Math.round(examSecs / 60)} min).</small></p>}
@@ -194,8 +195,8 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     return (
       <main>
         <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Todo el camino</a></p>
-        <h1>Examen de nivel {level}</h1>
-        <ul className="exam-parts" aria-label="Partes del examen">
+        <h1>Ensayo final de {level}</h1>
+        <ul className="exam-parts" aria-label="Partes del ensayo">
           <li><strong>{exam.recognition} preguntas</strong> de elegir, completar y ordenar</li>
           <li><strong>{exam.write} frases</strong> para escribir en italiano y <strong>{exam.listen} dictados</strong></li>
           {readings.length > 0 && <li><strong>{readings.length} textos nuevos</strong>: {readings.filter((x) => x.listenOnly).length} para escuchar y {readings.filter((x) => !x.listenOnly).length} para leer</li>}
@@ -204,7 +205,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         </ul>
         <p>Dura unos <strong>{Math.round(examSecs / 60)} min</strong>. Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte.</p>
         <details className="ficha">
-          <summary><strong>Las reglas del examen</strong></summary>
+          <summary><strong>Las reglas del ensayo</strong></summary>
           <ul>
             <li>No hay segundo intento ni se repite lo fallado: adivinar no alcanza.</li>
             <li>Ves la ayuda de las palabras que no se enseñaron. Los textos van sin traducción y los de escuchar no se muestran.</li>
@@ -282,7 +283,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <h1>Hablar con tu pareja</h1>
         <p>Tu pareja te hace cinco o seis preguntas que no has visto y valora si te entendió. Hablas unos {task ? task.speak_min ?? task.minutes : 3} minutos; con la preparación y la valoración, reserva 10.</p>
         <p><button type="button" className="block" onClick={() => void later()}>Guardar y hacerla en nuestra sesión</button></p>
-        <p><small>Hasta que alguien te escuche, el nivel queda sin cerrar: la app no puede saber si se te entiende.</small></p>
+        <p><small>Hasta que alguien te escuche, el ensayo queda sin cerrar: la app no puede saber si se te entiende.</small></p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={() => setPhase("oral-pair")}>Hacerla ahora</button></div>
       </main>
     );
