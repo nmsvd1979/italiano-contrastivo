@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medir mi nivel</title>
+<meta name="claude:search" content="Maqueta navegable de una app para aprender italiano. Muestra el resultado de un examen por habilidad, las lecciones por comprobar, una prueba corta y el plan de estudio adaptado. Todos los datos son de ejemplo.">
+<style>/*APP*/</style>
+<style>
+.mk { position: sticky; top: 0; z-index: 8; background: var(--ink); color: var(--bg); padding: 6px 16px; }
+.mk div { max-width: 520px; margin: 0 auto; display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.mk label { margin: 0; white-space: nowrap; font-weight: 500; } .mk select { flex: 1; min-width: 0; font-size: 16px; padding: 6px 8px; min-height: 44px; }
+.lvl { display: flex; align-items: baseline; gap: 12px; margin: 0 0 4px; } .lvl b { font: 600 56px/1 var(--serif); }
+.skills { width: 100%; border-collapse: collapse; margin: var(--sp5) 0 var(--sp4); font-variant-numeric: tabular-nums; }
+.skills th, .skills td { text-align: left; padding: 12px 6px 12px 0; border-top: 1px solid var(--line); font-weight: 400; vertical-align: baseline; }
+.skills thead th { border: 0; padding-block: 0 6px; font-size: var(--t-cap); color: var(--muted); }
+.skills tbody th { font-weight: 600; } .skills td b { display: block; font-size: var(--t-cap); font-weight: 600; }
+.skills .y b { color: var(--ok); } .skills .n b { color: var(--bad); } .skills .none { color: var(--muted); }
+.plain-list { list-style: none; padding: 0; margin: 0 0 var(--sp4); } .plain-list li { border-top: 1px solid var(--line); padding: 13px 0; margin: 0; }
+.plain-list b { display: block; } .plain-list small { display: block; }
+.res { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 2px 12px; } .res small { grid-column: 1; } .res .q { grid-column: 2; grid-row: 1; font-size: var(--t-cap); font-weight: 600; padding-top: 3px; }
+.res .q.y { color: var(--ok); } .res .q.n { color: var(--bad); }
+main h2 { margin-top: var(--sp6); } .lead { font-size: 18px; } textarea { font-size: 17px; }
+.why { border-left: 0; background: var(--accent-soft); padding: 14px; border-radius: var(--r-l); } .why p { margin: 0 0 6px; }
+.why button { min-height: 44px; margin-top: 6px; }
+main button.quiet { background: none; border-color: transparent; color: var(--accent); padding-inline: 0; }
+.back { margin: -8px 0 4px; }
+</style></head><body>
+<div class="mk"><div><label for="ir">Ejemplo</label><select id="ir"></select></div></div>
+<div id="app"></div>
+<script>{
+const IC = { oido:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>', biblioteca:'<path d="M4 5a2 2 0 0 1 2-2h5v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v16h5a2 2 0 0 1 2 2z"/>', practicar:'<path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/>', progreso:'<path d="M5 20v-6M12 20V5M19 20v-9"/>', mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/>', prueba:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM8.5 13.5l2.5 2.5 4.5-5"/>', ruta:'<circle cx="6" cy="5" r="2"/><circle cx="18" cy="19" r="2"/><path d="M8 5h7a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/>' };
+const icon = n => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[n]}</svg>`;
+const KI = { repasar:'practicar', entender:'oido', estudiar:'biblioteca', producir:'mic', prueba:'prueba' };
+const KN = { repasar:'repasar', entender:'entender', estudiar:'estudiar', producir:'producir', prueba:'prueba' };
+const tabs = on => `<nav class="tabbar" aria-label="Principal">${[['camino','ruta','Camino'],['practicar','practicar','Practicar'],['nivel','progreso','Progreso']].map(([h,i,t]) => `<a href="#${h==='practicar'?'camino':h}" ${h===on?'aria-current="page"':''}>${icon(i)}${t}</a>`).join('')}</nav>`;
+const go = (href, text) => `<div class="actions-bottom"><a class="button primary block" href="#${href}">${text}</a></div>`;
+
+/* Un resultado por caso. CILS: 12 puntos por habilidad, se aprueba con 7. null = no hizo ese examen o no se evaluó. */
+const CASES = {
+  resultado: { level:'A1', rows:[['Lectura',11,9],['Escucha',10,5],['Gramática',9,6]], title:'Tienes A1 en lo que ya mediste', text:'En A2 ya apruebas lectura. Te faltan escucha y gramática.', next:['que-hacer','Ver qué hacer ahora'] },
+  'resultado-sin-a1': { level:'Aún no A1', rows:[['Lectura',9,null],['Escucha',4,null],['Gramática',10,null]], title:'Lo que falta es escucha', text:'Aprobaste lectura y gramática. No repites el curso; tu plan suma más escucha.', next:['camino','Ver mi plan'] },
+  'resultado-a1-lecciones': { level:'A1', rows:[['Lectura',10,null],['Escucha',9,null],['Gramática',8,null]], title:'Tienes A1 y te faltan 3 lecciones', text:'Avanzas a A2. Las 3 lecciones de A1 que fallaste entran de a poco en tu plan.', next:['camino','Ver mi plan'] },
+  'resultado-a2': { level:'A2', rows:[['Lectura',12,11],['Escucha',11,9],['Gramática',12,10]], title:'Tienes A2 en lo que ya mediste', text:'No necesitas hacer A1 completo. Sus lecciones quedan abiertas, con una prueba corta para encontrar vacíos.', next:['antes-a1','Buscar vacíos'] } };
+const cell = p => p === null ? '<td class="none">Sin hacer</td>' : `<td class="${p>=7?'y':'n'}">${p} de 12<b>${p>=7?'Aprobado':'No aprobado'}</b></td>`;
+const result = id => { const c = CASES[id]; return `<main class="today"><p class="back"><a class="tap" href="#nivel">Mi nivel</a></p>
+  <p class="lvl"><b${c.level.length>2?' style="font-size:40px"':''}>${c.level}</b><span>nivel parcial</span></p><h1 style="font-size:26px">${c.title}</h1><p class="lead">${c.text}</p>
+  <table class="skills"><thead><tr><th>Habilidad</th><th>Examen A1</th><th>Examen A2</th></tr></thead><tbody>${c.rows.map(r=>`<tr><th>${r[0]}</th>${cell(r[1])}${cell(r[2])}</tr>`).join('')}
+  <tr><th>Escritura</th><td colspan="2" class="none">Sin evaluar</td></tr><tr><th>Habla</th><td colspan="2" class="none">Sin evaluar</td></tr></tbody></table>
+  <details class="how"><summary>Cómo se decide tu nivel</summary><p>Tu nivel es el de tu habilidad más baja, porque el examen CILS pide aprobar cada una por separado, con 7 de 12.</p><p>Es parcial hasta que un profesor evalúe tu escritura y tu habla. Es un examen de muestra: orienta, no certifica.</p></details></main>${go(...c.next)}${tabs('nivel')}`; };
+
+const S = { origin:'examen', step:0, ans:[], done:false, normal:false, plan:'resultado' };
+const Q = {
+  examen: [{ meta:'¿Avere o essere?', es:'Ella se quedó.', a:'Lei ', b:' rimasta.', opts:['è','ha'], ok:'è', why:'«Rimanere» forma el pasado con essere, aunque en español digas «se ha quedado», con haber.' },
+           { meta:'¿Avere o essere?', es:'Me quedé en casa todo el día.', write:['sono rimasto a casa tutto il giorno','sono rimasta a casa tutto il giorno'], show:'Sono rimasto a casa tutto il giorno.', why:'Con essere, el participio cambia: rimasto o rimasta. Las dos valen aquí.' }],
+  modulo: [{ meta:'Reflexivos en pasado', es:'Luca se despertó tarde.', a:'Luca si ', b:' svegliato tardi.', opts:['è','ha'], ok:'è', why:'Los reflexivos forman el pasado con essere.' },
+           { meta:'Reflexivos en pasado', es:'Me levanté temprano.', write:['mi sono alzato presto','mi sono alzata presto'], show:'Mi sono alzato presto.', why:'Mi + sono + alzato o alzata.' }] };
+Q.a1 = [{ meta:'Essere y avere', es:'Soy Ana.', a:'', b:' Ana.', opts:['Sono','Ho'], ok:'Sono', why:'«Soy» es sono, de essere. «Ho» es «tengo», de avere.' }, { meta:'Presentarte', es:'Me llamo Ana.', write:['mi chiamo ana','io mi chiamo ana'], show:'Mi chiamo Ana.', why:'«Me llamo» es mi chiamo.' }];
+const TOT = { examen:8, modulo:6, a1:8 };
+const EXIT = { examen:'que-hacer', modulo:'antes-modulo', a1:'antes-a1' };
+const norm = t => t.toLowerCase().normalize('NFC').replace(/[.,!?¿¡]/g,'').replace(/\s+/g,' ').trim();
+const quiz = () => { const q = Q[S.origin][S.step], n = TOT[S.origin], good = S.ans[S.step];
+  return `<main class="focus"><div class="focus-head"><a class="x button" href="#${EXIT[S.origin]}" aria-label="Salir">×</a><div class="tramos">${Array.from({length:n},(_,i)=>`<i class="${i<S.step+(S.done?1:0)?'d':''}"></i>`).join('')}</div><span class="count">${S.step+1} de ${n}</span></div>
+  <div class="item"><p>${q.write?'Escribe en italiano':'Elige la palabra que falta'}</p><div class="ask"><p class="es">${q.es}</p>${q.write?'':`<p class="big" lang="it">${q.a}<b>${S.done?q.ok:'____'}</b>${q.b}</p>`}</div>
+  ${q.write?`<label class="sr" for="resp">Tu frase en italiano</label><textarea id="resp" lang="it" rows="2" autocapitalize="off" autocomplete="off" spellcheck="false" ${S.done?'disabled':''}>${S.done?S.text.replace(/[<&]/g,''):''}</textarea>`:`<ul class="options">${q.opts.map(o=>`<li><button type="button" lang="it" data-opt="${o}" ${S.done?`disabled data-state="${o===q.ok?'correct':o===S.pick?'wrong':''}"`:''}>${o}</button></li>`).join('')}</ul>`}</div></main>
+  ${S.done?`<div class="feedback" data-state="${good?'correct':'wrong'}" role="status"><div><p class="head"><span class="fb-icon" aria-hidden="true">${good?'✓':'×'}</span>${good?'Correcto':'Casi'}</p>${q.write&&!good?`<p class="answer" lang="it">${q.show}</p>`:''}<p class="why" style="background:none;padding:0">${q.why}</p><button type="button" class="primary block" data-next>${S.step?'Ver resultado':'Seguir'}</button></div></div>`:q.write?'<div class="actions-bottom"><button type="button" class="primary block" data-check>Comprobar</button></div>':''}`; };
+
+const lesson = (t, ok, why) => `<li class="res"><b>${t}</b><span class="q ${ok===2?'y':'n'}">${ok} de 2</span><small>${why}</small></li>`;
+const mine = () => S.ans.length === 2 ? S.ans.filter(Boolean).length : 0;
+const outcome = () => { const n = mine(), ex = S.origin === 'examen', title = ex ? '¿Avere o essere?' : 'Reflexivos en pasado';
+  const a1 = [['Essere y avere',+!!S.ans[0]+1],['Presentarte',+!!S.ans[1]+1],['Saludar y ser cortés',2],['Sonidos: c y g',1]];
+  const all = S.origin === 'a1' ? a1 : ex ? [[title,n],['Plurales en -ci, -chi, -che',1],['Cómo es (adjetivos)',2],['Participios del pasado',2]] : [[title,n],['Siamo andati: el participio concuerda',2],['Già, non… ancora, appena',1]];
+  const bad = all.filter(x=>x[1]<2), good = all.filter(x=>x[1]===2);
+  return `<main class="today"><h1>${bad.length} por estudiar, ${good.length} ${good.length===1?'sabida':'sabidas'}</h1><p class="lead">${ex?'Ya sabemos qué errores del examen eran descuidos y cuáles no.':'Este módulo te queda más corto.'}</p>
+  <h2>Entran primero en tu plan</h2><ul class="plain-list">${bad.map(x=>lesson(...x,x[1]?'Acertaste una sola: la estudias.':'La estudias desde el principio.')).join('')}</ul>
+  <h2>Quedan para repaso</h2><ul class="plain-list">${good.map(x=>lesson(...x,'Si la fallas en los repasos, vuelve a tu plan.')).join('')}</ul>
+  <p class="legend">En esta maqueta respondes 2 de las ${TOT[S.origin]} preguntas. Los demás resultados son de ejemplo.</p></main>${go('camino','Ver mi plan')}${tabs('camino')}`; };
+
+const R = ['repasar','Repaso del día','Lo que toca recordar',5], H = ['producir','Contar tu día','Hablar',5];
+const PLANS = {
+  resultado: { h:'Contar lo que hiciste', where:'A2, módulo 1 de 10', why:'Suma escucha y pone primero las lecciones que fallaste.', normal:[['repasar','Repaso del día','Lo que toca recordar',5],['entender','Entrada: un fin de semana','Oír y leer',8],['estudiar','Participios del pasado','Lección 1 de 5',12],['producir','Contar tu día','Hablar',5]], rows:[['repasar','Repaso del día','Con las palabras que fallaste',5],['entender','Escucha extra','Por tu 5 de 12 en escucha',8],['estudiar','¿Avere o essere?','Por tus errores en pasado',12],['producir','Contar tu día','Hablar',5]] },
+  'resultado-sin-a1': { h:'Dar tus datos', where:'A1, módulo 2 de 12', why:'Suma escucha, que es lo que te falta para A1.', normal:[R,['entender','Entrada: dar tus datos','Oír y leer',8],['estudiar','Países y nacionalidades','Lección 1 de 6',12],['producir','Decir tus datos','Hablar',5]], rows:[R,['entender','Escucha extra','Por tu 4 de 12 en escucha',15],['producir','Decir tus datos','Hablar',5],['prueba','Comprobar qué entendiste','3 preguntas de la escucha',5]] },
+  'resultado-a1-lecciones': { h:'Contar lo que hiciste', where:'A2, módulo 1 de 10', why:'Avanzas en A2 y hoy recuperas una lección de A1.', normal:[['repasar','Repaso del día','Lo que toca recordar',5],['entender','Entrada: un fin de semana','Oír y leer',8],['estudiar','Participios del pasado','Lección 1 de 5',12],['producir','Contar tu día','Hablar',5]], rows:[R,['estudiar','Plurales: libro, libri','De A1, por tu prueba corta',10],['entender','Entrada: un fin de semana','A2, oír y leer',10],H] } };
+PLANS['resultado-a2'] = PLANS.resultado;
+const V = {
+  nivel: () => `<main class="today"><h1>Mi nivel</h1><p class="lead">Todavía sin medir. La app funciona igual; medirte sirve para saber qué reforzar.</p>
+    <h2>Cómo medirte</h2><ul class="plain-list"><li><b>Haz el examen en tu Mac</b><small>Es un examen CILS de muestra. Parte por A1; si lo apruebas, haz A2. Lectura, escucha y gramática toman unos 90 minutos en A1.</small></li><li><b>Copia el código del resultado</b><small>Aparece al terminar. Lleva tus puntajes y los temas que fallaste.</small></li><li><b>Pégalo aquí</b><small>La app te dice qué comprobar y ajusta tu plan.</small></li></ul>
+    <details class="how"><summary>Qué mide cada prueba</summary><p><b>El examen de muestra</b> dice tu nivel, habilidad por habilidad.</p><p><b>La prueba corta de cada módulo</b> dice qué lecciones ya sabes. No dice tu nivel.</p></details>
+    <p><button type="button" class="block" style="width:100%" data-teacher>Anotar escritura y habla</button></p><p class="legend" id="prof" role="status"></p></main>${go('pegar','Pegar mi resultado')}${tabs('nivel')}`,
+  pegar: () => `<main class="today"><p class="back"><a class="tap" href="#nivel">Mi nivel</a></p><h1>Pega tu resultado</h1><label for="code">Código del examen</label><textarea id="code" rows="3" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Empieza con ITA"></textarea><p id="err" role="alert"></p>
+    <p class="legend">El código no lleva tu nombre ni las preguntas del examen.</p><h2>Para probar la maqueta</h2><p style="display:grid;gap:10px"><button type="button" data-code="ITA1-L11.9-E10.5-G9.6-T4K7">Poner un código correcto</button><button type="button" data-code="ITA1-L11.9-E10">Poner un código cortado</button></p></main><div class="actions-bottom"><button type="button" class="primary block" data-read>Leer resultado</button></div>${tabs('nivel')}`,
+  'que-hacer': () => `<main class="today"><p class="back"><a class="tap" href="#resultado">Tu resultado</a></p><h1>Qué hacer ahora</h1>
+    <h2>Comprobar 4 lecciones</h2><p>Un error puede ser un descuido. Son 2 preguntas por lección.</p><ul class="plain-list"><li><b>¿Avere o essere?</b><b style="font-weight:400">Participios del pasado</b><small>Fallaste 6 de 10 verbos en pasado.</small></li><li><b>Cómo es (adjetivos)</b><b style="font-weight:400">Plurales en -ci, -chi, -che</b><small>Fallaste 4 de 10 adjetivos.</small></li></ul>
+    <h2>Reforzar</h2><ul class="plain-list"><li><b>Escucha</b><small>5 de 12 en A2. Tu plan sumará una escucha más por día.</small></li><li><b>Palabras</b><small>Fallaste 4 de 8. Vuelven en tus repasos.</small></li></ul>
+    <h2>Falta medir</h2><ul class="plain-list"><li><b>Escritura y habla</b><small>Pídele a un profesor que las evalúe con la pauta oficial.</small></li></ul></main><div class="actions-bottom"><button type="button" class="primary block" data-start="examen">Comprobar, 8 preguntas</button></div>${tabs('nivel')}`,
+  prueba: quiz, 'resultado-prueba': outcome,
+  'antes-modulo': () => `<main class="today"><p class="back"><a class="tap" href="#camino">Camino</a></p><h1>¿Ya sabes algo de este módulo?</h1><p class="lead">Contar lo que hiciste. Con 6 preguntas ves qué lecciones puedes saltarte.</p>
+    <ul class="plain-list">${[['¿Avere o essere?','Ya comprobada'],['Participios del pasado','Ya comprobada'],['Reflexivos en pasado','2 preguntas'],['Siamo andati: el participio concuerda','2 preguntas'],['Già, non… ancora, appena','2 preguntas']].map(x=>`<li><b>${x[0]}</b><small>${x[1]}</small></li>`).join('')}</ul>
+    <p>Solo saltas una lección si aciertas sus 2 preguntas. Entender, hablar, escribir y la prueba final del módulo se mantienen.</p><p><a class="tap" href="#camino">Prefiero estudiar todo</a></p></main><div class="actions-bottom"><button type="button" class="primary block" data-start="modulo">Hacer la prueba corta</button></div>${tabs('camino')}`,
+  'antes-a1': () => `<main class="today"><p class="back"><a class="tap" href="#resultado-a2">Tu resultado</a></p><h1>Buscar vacíos de A1</h1><p class="lead">Módulo 1: Saludar y presentarte. Son 8 preguntas; estudias solo lo que falles.</p>
+    <ul class="plain-list">${['Saludar y ser cortés','Presentarte','Sonidos: c y g','Essere y avere'].map(x=>`<li><b>${x}</b><small>2 preguntas</small></li>`).join('')}</ul><p>Vas módulo por módulo y puedes parar cuando quieras.</p></main><div class="actions-bottom"><button type="button" class="primary block" data-start="a1">Hacer la prueba corta</button></div>${tabs('camino')}`,
+  camino: () => { const P = PLANS[S.plan], rows = S.normal ? P.normal : P.rows;
+    return `<main class="today"><h1>${P.h}</h1><p class="where"><span>${P.where}</span></p>
+    <div class="why">${S.normal?'<p><b>Estás en el plan normal.</b> Tu resultado sigue guardado.</p><button type="button" data-plan>Usar mi resultado</button>':'<p><b>Tu plan cambió por tu examen.</b> ${P.why}</p><button type="button" data-plan>Volver al plan normal</button>'}</div>
+    <h2>Tu plan de hoy</h2><p class="tsum"><b>${rows.reduce((t,x)=>t+x[3],0)} min</b> en 4 sesiones</p><div class="tbar" aria-hidden="true">${rows.map(r=>`<span data-kind="${r[0]}" style="flex-grow:${r[3]}"><i></i>${r[3]}</span>`).join('')}</div>
+    <ol class="sessions">${rows.map((r,i)=>`<li data-state="${i?'todo':'now'}" data-kind="${r[0]}"><span class="ktile" data-kind="${r[0]}" aria-hidden="true">${icon(KI[r[0]])}</span><span class="stext"><span class="kname">Sesión ${i+1}: ${KN[r[0]]}</span><b>${r[1]}</b><small>${r[2]}</small></span><span class="mins">${r[3]} min</span></li>`).join('')}</ol>
+    <p><a class="tap" href="#antes-modulo">¿Ya sabes algo de este módulo?</a></p></main>${tabs('camino')}`; },
+};
+for (const k in CASES) V[k] = () => { S.plan = k; S.normal = false; return result(k); };
+const NAMES = [['nivel','1. Mi nivel, sin medir'],['pegar','2. Pegar resultado'],['resultado','3. Tu resultado'],['que-hacer','4. Qué hacer ahora'],['prueba','5. Prueba corta'],['resultado-prueba','6. Resultado por lección'],['camino','7. Plan adaptado'],['antes-modulo','8. Antes de un módulo'],['resultado-sin-a1','Caso: sabe lecciones, no A1'],['resultado-a1-lecciones','Caso: A1 con vacíos'],['resultado-a2','Caso: ya tiene A2'],['antes-a1','Caso: buscar vacíos de A1']];
+const sel = document.getElementById('ir'), app = document.getElementById('app');
+sel.innerHTML = NAMES.map(n=>`<option value="${n[0]}">${n[1]}</option>`).join('');
+const id = () => V[location.hash.slice(1)] ? location.hash.slice(1) : 'nivel';
+const draw = (top = true) => { sel.value = id(); app.innerHTML = V[id()](); if (top) scrollTo(0,0); };
+const answer = ok => { S.ans[S.step] = ok; S.done = true; draw(false); app.querySelector('[data-next]').focus({preventScroll:true}); };
+sel.onchange = () => { if (sel.value === 'prueba') Object.assign(S,{step:0,ans:[],done:false}); location.hash = sel.value; };
+addEventListener('hashchange', () => draw());
+app.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if ('code' in d) { document.getElementById('code').value = d.code; document.getElementById('err').innerHTML = ''; }
+  else if ('read' in d) { const v = document.getElementById('code').value.trim(), err = document.getElementById('err');
+    if (/^ITA1-L[\d.]+-E[\d.]+-G[\d.]+-T\w{3,}$/.test(v)) location.hash = 'resultado';
+    else { err.className = 'alert'; err.textContent = v ? 'El código está incompleto. Vuelve al examen, usa «Copiar resultado» y pégalo entero.' : 'Pega aquí el código que te dio el examen.'; } }
+  else if ('teacher' in d) document.getElementById('prof').textContent = 'Aquí anotarías el nivel que te dio tu profesor en cada una.';
+  else if ('start' in d) { Object.assign(S,{origin:d.start,step:0,ans:[],done:false}); location.hash = 'prueba'; }
+  else if ('opt' in d) { S.pick = d.opt; answer(d.opt === Q[S.origin][S.step].ok); }
+  else if ('check' in d) { S.text = document.getElementById('resp').value; if (!S.text.trim()) { document.getElementById('resp').focus(); return; } answer(Q[S.origin][S.step].write.includes(norm(S.text))); }
+  else if ('next' in d) { if (S.step) location.hash = 'resultado-prueba'; else { S.step = 1; S.done = false; draw(); } }
+  else if ('plan' in d) { S.normal = !S.normal; draw(false); } });
+draw();
+}</script></body></html>
