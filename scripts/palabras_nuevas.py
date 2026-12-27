@@ -203,7 +203,7 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                     if t.is_alpha and form not in listed and form not in aim and form not in seen_words and (not conjugates or t.lemma_.lower() not in seen_words):
                         gloss = extra.get(form) or glosses.get(form)
                         if gloss is None:
-                            if missing is not None and asked and t.pos_ != "PROPN":
+                            if missing is not None and t.pos_ != "PROPN" and not any(form in re.findall(r"[^\W\d_]+", k.lower()) or k.startswith(form[:4]) for k in by_sentence.get(sid, {})):
                                 missing.append((u["id"], form, by_id[sid]["it"], by_id[sid].get("es", "")))
                             continue
                         if gloss == form and len(form) < 4:   # «no» = «no»: no ayuda
@@ -272,6 +272,11 @@ def main() -> None:
             no_gloss = [i for i in with_new if any(g is None for _, g in out[i])]
             print(f"{level}: {len(test)} oraciones de prueba; {len(with_new)} ({len(with_new) * 100 // max(1, len(test))} %) traen palabras no enseñadas; "
                   f"{len(no_gloss)} ({len(no_gloss) * 100 // max(1, len(test))} %) con alguna sin glosa")
+    # A1 no puede pedir nada sin haberlo enseñado ni explicarlo: si falta una ayuda, no se publica.
+    level = {u["id"]: u["level"] for u in course["units"]}
+    a1 = [f"{uid}: «{form}» en «{it}»" for uid, form, it, _ in missing if level[uid].startswith("A1")]
+    if a1 and "--faltan" not in sys.argv:
+        sys.exit("Palabras de A1 sin enseñar ni explicar (agrégalas a content/glosas_ayuda.json):\n  " + "\n  ".join(a1))
     if "--faltan" in sys.argv:
         for uid, form, it, es in missing:
             print(f"{uid}\t{form}\t{it}\t{es}")
@@ -280,7 +285,7 @@ def main() -> None:
                 if g is None:
                     s = next(x for x in sentences if x["id"] == sid)
                     print(f"?\t{w}\t{s['it']}\t{s['es']}")
-    print(f"  palabras nuevas: {len(out)} oraciones con ayuda → {OUT.relative_to(ROOT)}")
+    print(f"  palabras nuevas: {len(out)} oraciones con ayuda → {OUT.name}")
 
 
 if __name__ == "__main__":

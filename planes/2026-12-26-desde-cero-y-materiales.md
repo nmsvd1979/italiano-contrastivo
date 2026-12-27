@@ -13,11 +13,11 @@ Plan detallado de referencia: al final de este archivo
 |---|-------|-------------------|------------|----------|--------------|--------|------|
 | 1 | Revisar todos los enlaces | docs/ | - | sí | tabla con decisión por enlace | hecha | `docs/revision-materiales-externos-2026-12-26.md` |
 | 2 | Elegir los reemplazos (hasta 40 videos con Gemini) | docs/ | 1 | no | cada módulo con una escucha que cumple la regla | en curso |  |
-| 3 | Maqueta del comienzo y del video | docs/maquetas/ | 2 | no | aprobada por el usuario | en curso | `docs/maquetas/2026-12-26-desde-cero/`; espera visto bueno |
-| 4 | Video dentro de la app | ListeningScreen, listening_links.json, load.ts, weekplan.ts | 3 | no | se reproduce, corrige preguntas, maneja sin internet | pendiente |  |
-| 5 | Etapa «Primeros pasos» | course.json, course.py, pantallas de pasos | 3 | no | principiante simulado la termina sin pedir lo no enseñado | pendiente |  |
-| 6 | Revisar A1 en orden | contenido A1 y prueba nueva | 5 | no | cero casos sin enseñar o sin ayuda; prueba automática | pendiente |  |
-| 7 | Botón «Empezar de cero» | SettingsScreen.tsx, backup.ts | - | sí | copia, confirmación y restauración probadas | pendiente |  |
+| 3 | Maqueta del comienzo y del video | docs/maquetas/ | 2 | no | aprobada por el usuario | hecha | `docs/maquetas/2026-12-26-desde-cero/`; aprobada («Dale») |
+| 4 | Video dentro de la app | ListeningScreen, listening_links.json, load.ts, weekplan.ts | 3 | no | se reproduce, corrige preguntas, maneja sin internet | en curso | pantalla lista (47dde297) y probada en Chrome con el primer video; faltan los de los módulos |
+| 5 | Etapa «Primeros pasos» | course.json, course.py, pantallas de pasos | 3 | no | principiante simulado la termina sin pedir lo no enseñado | hecha | recorrida entera a 390 y 320 px, claro y oscuro; `scripts/primeros_pasos.py` corta si se pide algo no enseñado; 47dde297 |
+| 6 | Revisar A1 en orden | contenido A1 y prueba nueva | 5 | no | cero casos sin enseñar o sin ayuda; prueba automática | en curso |  |
+| 7 | Botón «Empezar de cero» | SettingsScreen.tsx, backup.ts | - | sí | copia, confirmación y restauración probadas | hecha | `web/src/ui/firstSteps.test.tsx`; e6bbfd7e |
 | 8 | Revisión final y publicación | - | 4 a 7 | no | pruebas completas; permiso del usuario | pendiente |  |
 
 ## Registro

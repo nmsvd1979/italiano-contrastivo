@@ -68,3 +68,10 @@ def test_del_verbo_evaluado_se_da_el_infinitivo_y_nunca_la_forma(monkeypatch):
         return [w for w, _ in palabras_nuevas.build(course, sentences, {"volare": "volar"}, Nlp())["b"]]
     assert "volare" in help_in("ERR_PRESENT_ERE_IRE") and "vola" not in help_in("ERR_PRESENT_ERE_IRE")
     assert "volare" not in help_in("ERR_SAPERE_CONOSCERE")   # ahí se pregunta qué verbo va
+
+
+def test_a1_no_pide_ninguna_palabra_sin_ensenarla_ni_explicarla(tmp_path, monkeypatch):
+    """Recorre las lecciones en orden, como quien empieza de cero: el script corta si una frase que se pide escribir trae algo no visto y sin ayuda."""
+    monkeypatch.setattr(palabras_nuevas, "OUT", tmp_path / "new_words.json")
+    monkeypatch.setattr(sys, "argv", ["palabras_nuevas.py"])
+    palabras_nuevas.main()

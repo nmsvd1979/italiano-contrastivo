@@ -2899,7 +2899,8 @@
    "uomini": "hombres (uno solo: uomo)"
   },
   "a_db7713a0": {
-   "vi": "se (vi chiamate = ustedes se llaman)"
+   "vi": "se (vi chiamate = ustedes se llaman)",
+   "chiamate": null
   },
   "s_14002417": {
    "guardare": "mirar, ver"
@@ -2921,6 +2922,25 @@
   },
   "s_5767932": {
    "chilometri": "kilómetros"
+  },
+  "s_3874029": {
+   "chiamate": null
+  },
+  "s_759942": {
+   "svegliarsi": "despertarse"
+  },
+  "a_b0d8cddd": {
+   "svegliarsi": "despertarse"
+  },
+  "s_3589968": {
+   "alzarsi": "levantarse"
+  },
+  "s_6893632": {
+   "annoiarsi": "aburrirse",
+   "annoi": null
+  },
+  "s_11800413": {
+   "rende": "pone"
   }
  },
  "_expresiones": {
@@ -3234,5 +3254,71 @@
  "buco": "agujero",
  "presentare": "presentar, entregar",
  "leggilo": "léelo",
- "luce": "luz"
+ "luce": "luz",
+ "contate": "cuenten (ustedes)",
+ "allacciarti": "amarrarte",
+ "toglierti": "quitarte",
+ "passarmi": "pasarme",
+ "seguo": "sigo",
+ "leggete": "lean (ustedes)",
+ "odia": "odia",
+ "vivendo": "viviendo",
+ "bevono": "beben",
+ "crescono": "crecen",
+ "stanno": "están",
+ "cantando": "cantando",
+ "sugli": "en los, sobre los",
+ "piccole": "pequeñas",
+ "piena": "llena",
+ "detesta": "odia, detesta",
+ "adatta": "adapta",
+ "azzurri": "azules, celestes",
+ "mantieni": "mantén",
+ "idee": "ideas",
+ "col": "con el (con + il)",
+ "malata": "enferma",
+ "correggimi": "corrígeme",
+ "rende": "se ve, rinde",
+ "sentendo": "sintiendo",
+ "aiutarti": "ayudarte",
+ "intendo": "quiero decir",
+ "ciò": "eso",
+ "nulla": "nada",
+ "sudo": "sudo",
+ "festeggiamo": "festejamos",
+ "ventisei": "veintiséis",
+ "mancano": "faltan",
+ "registrazione": "registro",
+ "annoi": "aburres",
+ "frustrato": "frustrado",
+ "capirmi": "entenderme",
+ "riposarvi": "descansar (ustedes)",
+ "piuttosto": "más bien, bastante",
+ "fabbricato": "fabricado",
+ "continuate": "sigan (ustedes)",
+ "comprarti": "comprarte",
+ "dormendo": "durmiendo",
+ "camminiamo": "caminamos",
+ "congela": "se congela",
+ "inclusa": "incluida",
+ "rubato": "robado",
+ "invecchia": "envejece",
+ "pettinando": "peinando",
+ "scomparendo": "desapareciendo",
+ "riproducono": "reproducen",
+ "sbrigarsi": "darse prisa",
+ "tieni": "guarda, ten",
+ "utilizzo": "uso",
+ "fatelo": "háganlo",
+ "fatela": "háganla",
+ "risparmiando": "ahorrando",
+ "vergogno": "me avergüenzo (mi vergogno)",
+ "capita": "pasa, sucede",
+ "fumi": "fume (usted)",
+ "fumate": "fumen (ustedes)",
+ "interrompete": "interrumpan (ustedes)",
+ "gnomo": "gnomo",
+ "profondo": "profundo",
+ "falso": "falso",
+ "greco": "griego"
 }
