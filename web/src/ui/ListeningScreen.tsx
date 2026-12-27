@@ -55,7 +55,7 @@ export function ListeningScreen({ pack, store, moduleId, linkId, mode, back }: {
       <h1>{link.title}</h1>
       <p><small>{link.source}{heard ? " · ya lo oíste" : ""}</small></p>
       {!online && <p role="status" className="note">Sin internet no se puede abrir. Queda pendiente y no bloquea nada: <a href="#/">sigue con otra parte del plan</a>.</p>}
-      <p><a className="button block" href={link.url} target="_blank" rel="noopener noreferrer">Abrir en {link.source} ↗</a></p>
+      <p><a className="button block" href={link.url} target="_blank" rel="noopener noreferrer">{link.min ? "Abrir el episodio" : `Abrir en ${link.source}`} ↗</a></p>
       <section aria-label="Qué hacer">
         <h2>Qué hacer</h2>
         <ol className="howto">{how.steps.map((s) => <li key={s}>{s}</li>)}</ol>

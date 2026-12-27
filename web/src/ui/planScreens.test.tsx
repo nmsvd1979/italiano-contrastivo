@@ -20,11 +20,11 @@ beforeEach(() => { localStorage.clear(); window.location.hash = ""; });
 afterEach(() => { cleanup(); vi.useRealTimers(); vi.unstubAllGlobals(); });
 
 describe("Escucha", () => {
-  const open = (store = memoryStore(), mode: "nuevo" | "dictado" = "nuevo", back = "#/") => { render(<ListeningScreen pack={pack} store={store} moduleId="m02" linkId="m02-a1" mode={mode} back={back} />); return store; };
+  const open = (store = memoryStore(), mode: "nuevo" | "dictado" = "nuevo", back = "#/") => { render(<ListeningScreen pack={pack} store={store} moduleId="a2m02" linkId="a2m02-a1b" mode={mode} back={back} />); return store; };
   it("abre el audio fuera, da los pasos y no califica las preguntas", () => {
     open();
     const a = screen.getByRole("link", { name: /^Abrir en/ });
-    expect(a.getAttribute("href")).toBe(pack.links!.modules.m02.listen[0].url);
+    expect(a.getAttribute("href")).toBe(pack.links!.modules.a2m02.listen[0].url);
     expect(a.getAttribute("rel")).toContain("noopener");
     expect(screen.getByText("¿Quiénes hablan?")).toBeTruthy();
     expect(screen.getByText(/La app no lo corrige/)).toBeTruthy();
@@ -36,7 +36,7 @@ describe("Escucha", () => {
     fireEvent.click(done); fireEvent.click(done);
     await waitFor(() => expect(window.location.hash).toBe("#/modulo/m02"));
     expect((await store.allDays())[0]).toMatchObject({ seconds: { entrada: 600 }, stepsDone: ["escucha-real:nuevo"] });
-    expect((await store.getUnit("mod:m02"))!.done["audio:m02-a1"]).toBeTruthy();
+    expect((await store.getUnit("mod:a2m02"))!.done["audio:a2m02-a1b"]).toBeTruthy();
   });
   it("sin internet lo dice y deja seguir", () => {
     vi.stubGlobal("navigator", { ...navigator, onLine: false });
@@ -142,10 +142,10 @@ describe("Módulo con escucha, video y pareja", () => {
     expect(screen.getByText("¿No entiendes una regla?")).toBeTruthy();
   });
   it("lo oído se marca y no cuenta como paso obligatorio", () => {
-    const p = { ...emptyProgress(moduleProgressId("m02")), done: { "audio:m02-a1": "2026-12-20T10:00:00.000Z" } };
+    const p = { ...emptyProgress(moduleProgressId("m02")), done: { "audio:m02-a1b": "2026-12-20T10:00:00.000Z" } };
     expect(view("m02", [p]).next).toBe(view("m02").next);
     render(<ModuleScreen view={view("m02", [p])} pack={pack} />);
-    expect(screen.getAllByText("Oído ✓")).toHaveLength(1);
+    expect(screen.getAllByText("Visto ✓")).toHaveLength(1);
   });
   it("un módulo sin video lo dice", () => {
     render(<ModuleScreen view={view("a2m04")} pack={pack} />);

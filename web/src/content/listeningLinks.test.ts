@@ -22,6 +22,28 @@ describe("enlaces de escucha por módulo", () => {
   it("un módulo sin video lo declara, y uno con video no", () => {
     for (const id of ids) expect(!!links.modules[id].no_video_es, id).toBe(links.modules[id].video.length === 0);
   });
+  it("cada video se ve dentro de la app: tramo válido, tarea, y preguntas con su segundo dentro del tramo", () => {
+    const videos = [links.first!, ...Object.values(links.modules).flatMap((m) => [...m.listen, ...m.video])].filter((x) => x.yt);
+    expect(videos.length).toBeGreaterThan(40);
+    expect(new Set(videos.map((v) => v.yt)).size).toBe(videos.length);   // ninguno repetido
+    for (const v of videos) {
+      expect(v.yt, v.id).toMatch(/^[\w-]{11}$/);
+      expect(v.end! - v.start! >= 60 && v.end! - v.start! <= 310, v.id).toBe(true);
+      expect(v.about_es && v.look_es, v.id).toBeTruthy();
+      expect([0, 3], v.id).toContain(v.questions!.length);
+      if (!v.questions!.length) expect(v.words, v.id).toEqual([]);   // sin análisis no se afirma qué se oye
+      for (const q of v.questions!) {
+        expect(new Set(q.options).size, v.id).toBe(3); expect(q.options[q.answer], v.id).toBeTruthy();
+        expect(q.at >= v.start! && q.at <= v.end!, `${v.id} ${q.prompt_es}`).toBe(true);
+      }
+      if (v.questions!.length) expect(new Set(v.questions!.map((q) => q.answer)).size, `${v.id}: la correcta no está siempre en el mismo lugar`).toBeGreaterThan(1);
+    }
+  });
+  it("los primeros cinco módulos tienen al menos un video analizado, y no vuelven los sitios descartados", () => {
+    for (const id of ids.slice(0, 5)) expect(links.modules[id].listen.some((l) => l.questions?.length), id).toBe(true);
+    expect(JSON.stringify(links)).not.toMatch(/oneworlditaliano|Loescher/);
+    for (const m of Object.values(links.modules)) for (const l of m.again) expect(l.url, l.id).toMatch(/\?i=\d+|podcast-episode\//);   // siempre el episodio exacto
+  });
   it("ids únicos y todos los enlaces con https", () => {
     const all = Object.values(links.modules).flatMap((m) => [...m.listen, ...m.video, ...m.again, ...m.help]);
     expect(new Set(all.map((x) => x.id)).size).toBe(all.length);

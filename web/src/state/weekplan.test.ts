@@ -10,7 +10,7 @@ import { planToday, reviewQueue } from "./session";
 import { newCard, review } from "./srs";
 import { WORD_PREFIX } from "./words";
 import { memoryStore, type DayMinutes, type DayProgress, type UnitProgress } from "./store";
-import { catchingUp, missedDays, moduleWeek, pauseNewWords, pickLink, WEEK_SHAPE, weekPlan, weekday } from "./weekplan";
+import { catchingUp, missedDays, moduleWeek, pauseNewWords, linkMinutes, pickLink, WEEK_SHAPE, weekPlan, weekday } from "./weekplan";
 
 const dir = join(__dirname, "../../public/content");
 const read = <T,>(f: string): T => JSON.parse(readFileSync(join(dir, f), "utf8")) as T;
@@ -49,8 +49,8 @@ describe("la semana tipo", () => {
     expect(ids(run(dateAt(5), 45))).toEqual(["repaso", "escucha-cuento", "contar", "reescribir"]);
     expect(ids(run(dateAt(6), 45))).toEqual(["pareja"]);
   });
-  it("15 min: repaso y reoír, cualquier día, y suman 15 con el repaso lleno", () => {
-    for (let i = 0; i < 7; i++) { const p = run(dateAt(i), 15, { day: { reviewsDone: 19 } }); expect(ids(p)).toEqual(["repaso", "escucha-reoir"]); expect(p.rows.reduce((n, r) => n + r.minutes, 0)).toBe(15); }
+  it("15 min: repaso y reoír, cualquier día, y suman casi 15 con el repaso lleno", () => {
+    for (let i = 0; i < 7; i++) { const p = run(dateAt(i), 15, { day: { reviewsDone: 19 } }); expect(ids(p)).toEqual(["repaso", "escucha-reoir"]); const sum = p.rows.reduce((n, r) => n + r.minutes, 0); expect(sum <= 16 && sum >= 12, `${sum}`).toBe(true); }
   });
   it("con una sola tarjeta el repaso no dice 8 minutos, y la lección usa el resto (ronda 13, menor 9)", () => {
     const one = run(MONDAY, 45), full = run(MONDAY, 45, { day: { reviewsDone: 19 } });
@@ -89,8 +89,9 @@ describe("la semana tipo", () => {
   });
   it("el primer día, sea cual sea, es entrar al módulo y después oír: la lección va antes del audio real, y no pide hablar ni escribir sin haber estudiado nada", () => {
     for (let i = 0; i < 7; i++) expect(ids(run(dateAt(i), 45, { units: [], cards: [], days: [] }))).toEqual(["leccion", "sigue-u37", "escucha-nuevo"]);
+    const first = run(MONDAY, 45, { units: [], cards: [], days: [] }).rows.reduce((n, r) => n + r.minutes, 0); expect(first >= 38 && first <= 48, `${first}`).toBe(true);
     expect(run(MONDAY, 45, { units: [], cards: [], days: [] }).rows[0].href).toBe("#/modulo/m01/entrada");
-    expect(ids(run(MONDAY, 75, { units: [], cards: [], days: [] })).slice(0, 3)).toEqual(["leccion", "sigue-u37", "escucha-nuevo"]);
+    expect(ids(run(MONDAY, 75, { units: [], cards: [], days: [] })).slice(0, 2)).toEqual(["leccion", "sigue-u37"]);
   });
   it("recién abierto un módulo, se habla y se escucha sobre el anterior; con una lección hecha, sobre el nuevo", () => {
     const fresh = midway().slice(0, -1);
@@ -106,11 +107,11 @@ describe("la semana tipo", () => {
 
 describe("el bloque de lección", () => {
   it("queda hecho cuando el siguiente paso ya no cabe, y mientras tanto ofrece lo que sigue", () => {
-    const before = run(MONDAY, 45).rows.find((r) => r.id === "leccion")!;
+    const before = run(dateAt(1), 45).rows.find((r) => r.id === "leccion")!;
     expect(before.done).toBe(false);
     const unit = mods[1].units[1];
     const units = [...midway(), { ...emptyProgress(unit), done: { descubre: "x", capsula: "x", practica: "x", palabras: "x" } }];
-    const after = run(MONDAY, 45, { units, day: { reviewsDone: 19, stepsDone: [`${unit}:descubre`, `${unit}:capsula`, `${unit}:practica`] } }).rows.find((r) => r.id === "leccion")!;
+    const after = run(dateAt(1), 45, { units, day: { reviewsDone: 19, stepsDone: [`${unit}:descubre`, `${unit}:capsula`, `${unit}:practica`] } }).rows.find((r) => r.id === "leccion")!;
     expect(after).toMatchObject({ done: true, subtitle: "Hecho hoy" });
   });
   it("el refuerzo le quita minutos a la lección, no se suma", () => {
@@ -158,13 +159,20 @@ describe("escucha del día", () => {
   const links = pack.links!.modules.m02;
   const p = (...h: string[]): UnitProgress => ({ ...emptyProgress("mod:m02"), done: Object.fromEntries(h.map((x, i) => [`audio:${x}`, `2026-12-1${i}`])) });
   it("nuevo va al primero sin oír; reoír, al último oído; sin nada oído, reoír es oír por primera vez", () => {
-    expect(pickLink(links, p(), "nuevo")).toMatchObject({ link: { id: "m02-a1" }, mode: "nuevo" });
-    expect(pickLink(links, p("m02-a1"), "segundo")).toMatchObject({ link: { id: "m02-a2" } });
-    expect(pickLink(links, p("m02-a2", "m02-a1"), "dictado")).toMatchObject({ link: { id: "m02-a1" }, mode: "dictado" });
-    expect(pickLink(links, p(), "repetir")).toMatchObject({ link: { id: "m02-a1" }, mode: "nuevo" });
-    expect(pickLink(links, p("m02-a1", "m02-a2", "m02-a3"), "nuevo")).toMatchObject({ mode: "reoir" });
+    expect(pickLink(links, p(), "nuevo")).toMatchObject({ link: { id: "m02-a1b" }, mode: "nuevo" });
+    expect(pickLink(links, p("m02-a1b"), "segundo")).toMatchObject({ link: { id: "m02-a2b" } });
+    expect(pickLink(links, p("m02-a2b", "m02-a1b"), "dictado")).toMatchObject({ link: { id: "m02-a1b" }, mode: "dictado" });
+    expect(pickLink(links, p(), "repetir")).toMatchObject({ link: { id: "m02-a1b" }, mode: "nuevo" });
+    expect(pickLink(links, p("m02-a1b", "m02-a2b"), "nuevo")).toMatchObject({ mode: "reoir" });
   });
-  it("un módulo sin video ofrece un audio", () => expect(pickLink(pack.links!.modules.a2m08, undefined, "video")!.link.id).toBe("a2m08-a1"));
+  it("un módulo sin video ofrece un audio", () => expect(pickLink(pack.links!.modules.a2m08, undefined, "video")!.link.id).toBe("a2m08-a1b"));
+  it("los minutos salen de lo que dura el material, no de un valor fijo", () => {
+    const v = links.listen[0], pod = pack.links!.modules.m11.listen[0];
+    expect(linkMinutes(v, "nuevo", 15)).toBe(Math.ceil((2 * (v.end! - v.start!)) / 60 + v.words!.length * 0.2 + 1.5));
+    expect(linkMinutes(v, "reoir", 7)).toBeLessThan(linkMinutes(v, "nuevo", 15));
+    expect(linkMinutes(pod, "facil", 15)).toBeLessThanOrEqual(5);   // un episodio de un minuto no son 15
+    expect(linkMinutes({ id: "x", title: "x", url: "https://x", source: "x" }, "nuevo", 15)).toBe(15);
+  });
   it("semana orientativa: 1 de 2, 2 de 2 y luego solo «3»", () => {
     const u = [{ ...emptyProgress("mod:m02"), done: { entrada: "2026-12-07T12:00:00.000Z" } }];
     expect(moduleWeek(mods[1], [], MONDAY, 2)).toEqual({ n: 1, of: 2 });
@@ -178,11 +186,11 @@ describe("lo que se guarda (opcional: no cambia lo anterior)", () => {
     const store = memoryStore();
     await store.putUnit({ ...emptyProgress("mod:m02"), done: { entrada: "x", "pareja:0": "y" } });
     await chooseMinutes(store, 15, at(MONDAY));
-    await finishListening(store, "m02", "m02-a1", "nuevo", 10, at(MONDAY));
+    await finishListening(store, "m02", "m02-a1b", "nuevo", 10, at(MONDAY));
     await finishPartnerSession(store, "m02", { at: at(MONDAY).toISOString(), seconds: 1500, achieved: "ayuda" });
     const u = (await store.getUnit("mod:m02"))!;
     expect(u).toMatchObject({ completed: false, sessions: [{ seconds: 1500, achieved: "ayuda" }] });
-    expect(Object.keys(u.done).sort()).toEqual(["audio:m02-a1", "entrada", "pareja:0"]);
+    expect(Object.keys(u.done).sort()).toEqual(["audio:m02-a1b", "entrada", "pareja:0"]);
     expect(await store.getDay(MONDAY)).toMatchObject({ minutes: 15, stepsDone: ["escucha-real:nuevo", "pareja"], seconds: { entrada: 600, salida: 1500 } });
     const other = memoryStore();
     await restoreBackup(other, parseBackup(JSON.stringify(await exportBackup(store, at(MONDAY)))));

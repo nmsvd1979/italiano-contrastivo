@@ -58,12 +58,12 @@ export function VideoRun({ link, mode, place, back, onDone }: { link: ListeningL
     <main className="focus">
       <FocusHead progress={step / total} exitHref={back} segments={{ total, done: step }} label="Avance del video" />
       {failed
-        ? <div className="said" data-ok="false" role="status"><b>El video no se pudo abrir aquí</b><p>Míralo en YouTube, desde el {clock(link.start)} hasta el {clock(link.end)}, y vuelve{ask ? " a responder" : ""}.</p><p><a className="button block" href={`https://www.youtube.com/watch?v=${link.yt}&t=${link.start}s`} target="_blank" rel="noopener noreferrer">Abrirlo en YouTube ↗</a></p></div>
+        ? <div className="said" data-ok="false" role="status"><b>El video no se pudo abrir aquí</b><p>Míralo en YouTube, desde el {clock(link.start)} hasta el {clock(link.end)}, y vuelve{questions.length ? " a responder" : ""}.</p><p><a className="button block" href={`https://www.youtube.com/watch?v=${link.yt}&t=${link.start}s`} target="_blank" rel="noopener noreferrer">Abrirlo en YouTube ↗</a></p></div>
         : <YouTube id={link.yt} title={link.title} start={link.start} end={link.end} subs={link.subs} handle={handle} onPlaying={(on) => { playing.current = on; }} onFail={() => setFailed(true)} onEnd={() => undefined} />}
       {phase === "ver" && (
         <>
           <h1>{link.title}</h1>
-          {ask ? <p>{link.look_es} Míralo dos veces si hace falta.</p> : <ol className="howto">{HOW[mode].steps.map((s) => <li key={s}>{s}</li>)}</ol>}
+          {ask ? <p>{link.words.length ? "" : `${link.about_es} `}{link.look_es} Míralo dos veces si hace falta.</p> : <ol className="howto">{HOW[mode].steps.map((s) => <li key={s}>{s}</li>)}</ol>}
           <p><small>Video de {link.source}, en YouTube, que puede mostrar un anuncio. {SUBS[link.subs]}{ask && !questions.length ? " Nadie lo analizó antes de enlazarlo: si no entiendes nada tras dos vistas, déjalo." : ""}</small></p>
           <div className="actions-bottom"><button type="button" className="primary block" onClick={() => (questions.length ? setPhase("preguntas") : void save())}>{questions.length ? `Ya lo vi: ${questions.length} preguntas` : "Hecho"}</button></div>
         </>

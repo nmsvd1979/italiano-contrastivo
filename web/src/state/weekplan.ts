@@ -110,11 +110,11 @@ export function pickLink(links: ModuleLinks, p: UnitProgress | undefined, mode: 
   const fresh = links.listen.find((l) => !heard(l, p));
   return fresh ? { link: fresh, mode } : { link: last ?? links.listen[0], mode: "reoir" };
 }
-/** Minutos que toma un enlace según lo que se hace con él: un video, dos vistas más sus palabras y preguntas; un episodio corto, dos veces. Sin ese dato, los que propone la semana. */
+/** Minutos que toma un enlace según lo que se hace con él: un video, dos vistas (una, en un día corto) más sus palabras y preguntas; un episodio corto, dos veces. Sin ese dato, los que propone la semana. */
 export function linkMinutes(l: ListeningLink, mode: ListenMode, planned: number): number {
   const once = l.end !== undefined ? (l.end - (l.start ?? 0)) / 60 : l.min;
   if (once === undefined) return planned;
-  if (mode === "nuevo" || mode === "segundo" || mode === "video") return Math.max(4, Math.ceil(2 * once + (l.words?.length ?? 0) * 0.2 + (l.questions?.length ?? 0) * 0.5));
+  if (mode === "nuevo" || mode === "segundo" || mode === "video") return Math.max(4, Math.ceil((planned < 10 ? 1 : 2) * once + (l.words?.length ?? 0) * 0.2 + (l.questions?.length ?? 0) * 0.5));
   if (mode === "facil") return Math.max(3, Math.ceil(once > 5 ? once : 2 * once));
   return Math.min(planned, Math.max(4, Math.ceil(2 * once)));
 }

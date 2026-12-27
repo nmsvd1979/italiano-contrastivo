@@ -1,6 +1,6 @@
 {
- "_comment": "Enlaces externos por módulo (docs/plan-de-estudio-a1-a2.md §6 y §7). Solo enlaces: la app no copia el audio. Nadie los escuchó al elegirlos: el nivel es el que declara cada sitio.",
- "checked": "2026-12-22",
+ "_comment": "Escucha externa por módulo (docs/videos-elegidos-2026-12-27.md). Solo enlaces: la app no copia audio ni video. Con «yt», el video se ve dentro de la app; si trae preguntas, una IA lo analizó y las escribió. Sin preguntas, nadie lo analizó: se eligió por su título y su ficha.",
+ "checked": "2026-12-27",
  "story": {
   "id": "cuentos",
   "title": "Un cuento con audio de Storybooks",
@@ -82,38 +82,225 @@
    "goal_es": "presentarte 30 segundos, con «tu» y con «Lei»",
    "listen": [
     {
-     "id": "m01-a1",
-     "title": "Saludar",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/salutare/",
-     "source": "One World Italiano"
+     "id": "m01-a1b",
+     "title": "Chi sei?",
+     "url": "https://youtu.be/PIMEoUQI73E",
+     "source": "Italiano sì",
+     "yt": "PIMEoUQI73E",
+     "start": 12,
+     "end": 195,
+     "about_es": "Elisa presenta a cinco personajes de papel. Habla muy lento y repite cada nombre.",
+     "look_es": "Fíjate en cómo se presenta cada uno: «io sono…».",
+     "subs": "no",
+     "words": [
+      {
+       "it": "lui",
+       "es": "él"
+      },
+      {
+       "it": "lei",
+       "es": "ella"
+      },
+      {
+       "it": "loro",
+       "es": "ellos, ellas"
+      },
+      {
+       "it": "Chi sei?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "it": "noi siamo",
+       "es": "nosotros somos"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cómo se llama el personaje de pelo rizado?",
+       "options": [
+        "Marco",
+        "Axel",
+        "Davide"
+       ],
+       "answer": 1,
+       "it": "Io sono Axel",
+       "at": 66
+      },
+      {
+       "prompt_es": "¿Qué se dicen Anna y Axel al conocerse?",
+       "options": [
+        "Piacere",
+        "Grazie",
+        "Prego"
+       ],
+       "answer": 0,
+       "it": "Ciao Anna, piacere",
+       "at": 74
+      },
+      {
+       "prompt_es": "¿Quiénes responden juntos «Noi siamo…»?",
+       "options": [
+        "Marco y Anna",
+        "Anna y Axel",
+        "Davide y Sara"
+       ],
+       "answer": 2,
+       "it": "Noi siamo Davide e Sara",
+       "at": 90
+      }
+     ]
     },
     {
-     "id": "m01-a2",
-     "title": "Presentarse",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/presentarsi/",
-     "source": "One World Italiano"
+     "id": "m01-a2b",
+     "title": "Come ti chiami?",
+     "url": "https://youtu.be/McE7qA8MBkQ",
+     "source": "Italiano sì",
+     "yt": "McE7qA8MBkQ",
+     "start": 13,
+     "end": 275,
+     "about_es": "La misma profesora pregunta y dice el nombre de cada personaje, muy despacio.",
+     "look_es": "Escucha la diferencia entre «mi chiamo», «ti chiami» y «si chiama».",
+     "subs": "automaticos",
+     "words": [
+      {
+       "it": "Come ti chiami?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "it": "mi chiamo",
+       "es": "me llamo"
+      },
+      {
+       "it": "si chiama",
+       "es": "se llama"
+      },
+      {
+       "it": "si chiamano",
+       "es": "se llaman"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cómo se llama el primer hombre que presenta?",
+       "options": [
+        "Davide",
+        "Axel",
+        "Marco"
+       ],
+       "answer": 2,
+       "it": "Lui si chiama Marco",
+       "at": 16
+      },
+      {
+       "prompt_es": "¿Cómo se llaman los dos niños?",
+       "options": [
+        "Davide y Sara",
+        "Marco y Anna",
+        "Sofia y Axel"
+       ],
+       "answer": 0,
+       "it": "Loro si chiamano Davide e Sara",
+       "at": 81
+      },
+      {
+       "prompt_es": "¿Qué nombre le dice a Anna el personaje de pelo rizado?",
+       "options": [
+        "Marco",
+        "Axel",
+        "Davide"
+       ],
+       "answer": 1,
+       "it": "Io mi chiamo Axel",
+       "at": 148
+      }
+     ]
     }
    ],
    "video": [
     {
-     "id": "m01-v1",
-     "title": "Presentarse en la calle",
-     "url": "https://youtu.be/ieyLUxtwch4",
-     "source": "Super Easy Italian"
+     "id": "m01-v1b",
+     "title": "Presentarse y presentar a alguien",
+     "url": "https://youtu.be/9YA95RUUiR8",
+     "source": "ALMA Edizioni",
+     "yt": "9YA95RUUiR8",
+     "start": 9,
+     "end": 124,
+     "about_es": "Un presentador explica qué se dice y qué se hace al conocer a alguien. Es más rápido que los anteriores.",
+     "look_es": "Busca qué saludo sirve para todos y qué responde quien no quiere conversar.",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "molto lieto",
+       "es": "encantado (formal)"
+      },
+      {
+       "it": "ti presento",
+       "es": "te presento"
+      },
+      {
+       "it": "Come va?",
+       "es": "¿Cómo va?"
+      },
+      {
+       "it": "due baci",
+       "es": "dos besos"
+      },
+      {
+       "it": "malissimo",
+       "es": "muy mal"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuándo se dice «molto lieto»?",
+       "options": [
+        "Al despedirse de un amigo",
+        "En un contexto formal",
+        "Solo por correo"
+       ],
+       "answer": 1,
+       "it": "ma in un contesto formale",
+       "at": 18
+      },
+      {
+       "prompt_es": "¿Qué pregunta sirve tanto para tú como para usted?",
+       "options": [
+        "Come va?",
+        "Come sta?",
+        "Come stai?"
+       ],
+       "answer": 0,
+       "it": "Come va?",
+       "at": 54
+      },
+      {
+       "prompt_es": "Según él, ¿qué pasa si respondes «malissimo»?",
+       "options": [
+        "Pareces apurado",
+        "Es la respuesta formal",
+        "Empiezas una conversación larga"
+       ],
+       "answer": 2,
+       "it": "cominciare una conversazione lunga",
+       "at": 113
+      }
+     ]
     }
    ],
    "again": [
     {
-     "id": "m01-r1",
-     "title": "L'alfabeto",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "id": "m01-r1b",
+     "title": "Piacere!",
+     "url": "https://podcasts.apple.com/cl/podcast/dialogo-piacere/id1550036213?i=1000506004434",
+     "source": "Italiano Bello",
+     "min": 0.5
     },
     {
-     "id": "m01-r2",
-     "title": "Piacere!",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "id": "m01-r2b",
+     "title": "L'alfabeto italiano",
+     "url": "https://podcasts.apple.com/cl/podcast/lalfabeto-italiano-21-parole/id1550036213?i=1000528898578",
+     "source": "Italiano Bello",
+     "min": 3.5
     }
    ],
    "help": [
@@ -130,38 +317,214 @@
    "goal_es": "dar tus datos y anotar un teléfono de oído",
    "listen": [
     {
-     "id": "m02-a1",
-     "title": "Unidad 1: presentarse, origen y edad",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-1/",
-     "source": "One World Italiano"
+     "id": "m02-a1b",
+     "title": "Sei italiano?",
+     "url": "https://youtu.be/vezdlMn7fJM",
+     "source": "Italiano sì",
+     "yt": "vezdlMn7fJM",
+     "start": 12,
+     "end": 226,
+     "about_es": "Con figuras y banderas, la profesora dice de dónde es cada persona. Muy lento.",
+     "look_es": "Fíjate en cómo cambia el final: italiano, italiana, italiani, italiane.",
+     "subs": "no",
+     "words": [
+      {
+       "it": "italiano, italiana",
+       "es": "italiano, italiana"
+      },
+      {
+       "it": "italiani, italiane",
+       "es": "italianos, italianas"
+      },
+      {
+       "it": "norvegese",
+       "es": "noruego, noruega"
+      },
+      {
+       "it": "anche",
+       "es": "también"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿De dónde es Marco?",
+       "options": [
+        "Noruega",
+        "Italia",
+        "España"
+       ],
+       "answer": 1,
+       "it": "Marco è italiano.",
+       "at": 22
+      },
+      {
+       "prompt_es": "¿Qué dice de Sara y Anna?",
+       "options": [
+        "Sono italiane",
+        "Sono italiani",
+        "Sono norvegesi"
+       ],
+       "answer": 0,
+       "it": "Sara e Anna sono italiane.",
+       "at": 83
+      },
+      {
+       "prompt_es": "¿De dónde es Erik?",
+       "options": [
+        "Italia",
+        "España",
+        "Noruega"
+       ],
+       "answer": 2,
+       "it": "Erik è norvegese.",
+       "at": 147
+      }
+     ]
     },
     {
-     "id": "m02-a2",
-     "title": "De dónde eres",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-nazionalita-provenienza/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "m02-a3",
-     "title": "La edad",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-eta/",
-     "source": "One World Italiano"
+     "id": "m02-a2b",
+     "title": "Contar hasta diez con objetos",
+     "url": "https://youtu.be/reT3KYTvZw0",
+     "source": "Comprehensible Italian",
+     "yt": "reT3KYTvZw0",
+     "start": 36,
+     "end": 292,
+     "about_es": "Clara cuenta cosas de su casa, de uno a diez, y las muestra.",
+     "look_es": "Cuenta con ella en voz alta.",
+     "subs": "automaticos",
+     "words": [
+      {
+       "it": "ci sono",
+       "es": "hay (varios)"
+      },
+      {
+       "it": "quaderni",
+       "es": "cuadernos"
+      },
+      {
+       "it": "bicchieri",
+       "es": "vasos"
+      },
+      {
+       "it": "forchette",
+       "es": "tenedores"
+      },
+      {
+       "it": "cucchiai",
+       "es": "cucharas"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuántos cuadernos cuenta?",
+       "options": [
+        "Dos",
+        "Tres",
+        "Cuatro"
+       ],
+       "answer": 1,
+       "it": "tre quaderni",
+       "at": 89
+      },
+      {
+       "prompt_es": "¿De qué objeto hay cuatro?",
+       "options": [
+        "Libros",
+        "Tenedores",
+        "Vasos"
+       ],
+       "answer": 2,
+       "it": "Ci sono quattro bicchieri.",
+       "at": 131
+      },
+      {
+       "prompt_es": "¿Cuántos tenedores hay?",
+       "options": [
+        "Cinco",
+        "Seis",
+        "Siete"
+       ],
+       "answer": 0,
+       "it": "Ci sono cinque forchette.",
+       "at": 165
+      }
+     ]
     }
    ],
    "video": [
     {
-     "id": "m02-v1",
-     "title": "Presentarse",
-     "url": "https://youtu.be/9YA95RUUiR8",
-     "source": "ALMA Edizioni"
+     "id": "m02-v1b",
+     "title": "Nacionalidades",
+     "url": "https://youtu.be/I-TGmOzlHEs",
+     "source": "Italiano sì",
+     "yt": "I-TGmOzlHEs",
+     "start": 11,
+     "end": 260,
+     "about_es": "Más nacionalidades con banderas: españoles, ingleses, chinos, franceses.",
+     "look_es": "Escucha cuáles cambian para hombre y mujer, y cuáles no.",
+     "subs": "no",
+     "words": [
+      {
+       "it": "spagnolo, spagnola",
+       "es": "español, española"
+      },
+      {
+       "it": "inglese",
+       "es": "inglés, inglesa"
+      },
+      {
+       "it": "cinese",
+       "es": "chino, china"
+      },
+      {
+       "it": "francese",
+       "es": "francés, francesa"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "Con dos mujeres de Italia, ¿qué dice?",
+       "options": [
+        "Italiani",
+        "Italiane",
+        "Italiana"
+       ],
+       "answer": 1,
+       "it": "Lei e lei sono italiane.",
+       "at": 27
+      },
+      {
+       "prompt_es": "¿Qué dice de la mujer de España?",
+       "options": [
+        "Lei è spagnolo",
+        "Lei è spagnole",
+        "Lei è spagnola"
+       ],
+       "answer": 2,
+       "it": "Lei è spagnola.",
+       "at": 63
+      },
+      {
+       "prompt_es": "¿Cómo es «inglese» cuando son varios?",
+       "options": [
+        "inglesi",
+        "inglese",
+        "inglesa"
+       ],
+       "answer": 0,
+       "it": "Loro sono inglesi.",
+       "at": 150
+      }
+     ]
     }
    ],
    "again": [
     {
-     "id": "m02-r1",
-     "title": "I numeri",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "id": "m02-r1b",
+     "title": "I numeri da 0 a 100",
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-i-numeri-da-0-a-100/id1550036213?i=1000507030335",
+     "source": "Italiano Bello",
+     "min": 2.3
     }
    ],
    "help": [
@@ -178,31 +541,156 @@
    "goal_es": "nombrar 15 cosas con su artículo y pedir que repitan",
    "listen": [
     {
-     "id": "m03-a1",
-     "title": "Videolección 3",
-     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-3/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "m03-a2",
-     "title": "Videolección 4",
-     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-4/",
-     "source": "One World Italiano"
+     "id": "m03-a1b",
+     "title": "Los colores de mi estuche",
+     "url": "https://youtu.be/pq734bFXVi4",
+     "source": "Comprehensible Italian",
+     "yt": "pq734bFXVi4",
+     "start": 22,
+     "end": 270,
+     "about_es": "Clara saca lápices y bolígrafos de su estuche y dice de qué color es cada uno. Muy lento.",
+     "look_es": "Busca cuántos lápices tiene y de qué color es el estuche.",
+     "subs": "automaticos",
+     "words": [
+      {
+       "it": "astuccio",
+       "es": "estuche"
+      },
+      {
+       "it": "matita",
+       "es": "lápiz"
+      },
+      {
+       "it": "penna",
+       "es": "bolígrafo"
+      },
+      {
+       "it": "rosso",
+       "es": "rojo"
+      },
+      {
+       "it": "nero",
+       "es": "negro"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Cuántos lápices de colores saca?",
+       "options": [
+        "Cinco",
+        "Tres",
+        "Diez"
+       ],
+       "answer": 0,
+       "it": "cinque matite colorate",
+       "at": 40
+      },
+      {
+       "prompt_es": "¿De qué color es su estuche?",
+       "options": [
+        "Verde",
+        "Rojo",
+        "Negro"
+       ],
+       "answer": 2,
+       "it": "Il mio astuccio è di colore nero",
+       "at": 170
+      },
+      {
+       "prompt_es": "¿Cuántos bolígrafos saca?",
+       "options": [
+        "Uno",
+        "Dos",
+        "Tres"
+       ],
+       "answer": 1,
+       "it": "due penne",
+       "at": 198
+      }
+     ]
     }
    ],
-   "video": [],
+   "video": [
+    {
+     "id": "m03-v1b",
+     "title": "Che cos'è questo?",
+     "url": "https://youtu.be/VH35M7MUbpI",
+     "source": "Italiano sì",
+     "yt": "VH35M7MUbpI",
+     "start": 90,
+     "end": 270,
+     "about_es": "La profesora muestra dibujos de animales y pregunta qué es cada uno.",
+     "look_es": "Responde tú antes que ella: «è un…» o «non è un…».",
+     "subs": "automaticos",
+     "words": [
+      {
+       "it": "Che cos'è questo?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "it": "un gatto",
+       "es": "un gato"
+      },
+      {
+       "it": "un leone",
+       "es": "un león"
+      },
+      {
+       "it": "un topo",
+       "es": "un ratón"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "Muestra un animal y pregunta si es un gato. ¿Qué era?",
+       "options": [
+        "Un gato",
+        "Un león",
+        "Un elefante"
+       ],
+       "answer": 1,
+       "it": "Questo non è un gatto. Questo è un leone.",
+       "at": 101
+      },
+      {
+       "prompt_es": "¿Qué animal presenta después?",
+       "options": [
+        "Un elefante",
+        "Una jirafa",
+        "Un ratón"
+       ],
+       "answer": 0,
+       "it": "Questo è un elefante.",
+       "at": 155
+      },
+      {
+       "prompt_es": "Al final muestra otro que tampoco es un gato. ¿Qué es?",
+       "options": [
+        "Un león",
+        "Una jirafa",
+        "Un ratón"
+       ],
+       "answer": 2,
+       "it": "È un topo.",
+       "at": 235
+      }
+     ]
+    }
+   ],
    "again": [
     {
-     "id": "m03-r1",
+     "id": "m03-r1b",
      "title": "I colori",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-i-colori/id1550036213?i=1000508863222",
+     "source": "Italiano Bello",
+     "min": 0.7
     },
     {
-     "id": "m03-r2",
-     "title": "Gli articoli",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "id": "m03-r2b",
+     "title": "Gli articoli determinativi",
+     "url": "https://podcasts.apple.com/cl/podcast/grammatica-gli-articoli-determinativi/id1550036213?i=1000506529488",
+     "source": "Italiano Bello",
+     "min": 1.6
     }
    ],
    "help": [
@@ -218,34 +706,174 @@
      "url": "https://youtu.be/r7kVPFjkHHY",
      "source": "Italianeando"
     }
-   ],
-   "no_video_es": "Los audios de este módulo ya son videolecciones: no hace falta otro video."
+   ]
   },
   "m04": {
    "weeks": 4,
    "goal_es": "describir a tres personas",
    "listen": [
     {
-     "id": "m04-a1",
-     "title": "Unidad 4: la familia y las profesiones",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-4/",
-     "source": "One World Italiano"
+     "id": "m04-a1b",
+     "title": "Mi árbol familiar",
+     "url": "https://youtu.be/-VgGKi3MGIM",
+     "source": "Comprehensible Italian",
+     "yt": "-VgGKi3MGIM",
+     "start": 16,
+     "end": 176,
+     "about_es": "Clara dibuja a su familia en la pizarra y dice quién es cada uno. Muy lento.",
+     "look_es": "Busca cuántos hijos tienen sus tíos y si ella está casada.",
+     "subs": "automaticos",
+     "words": [
+      {
+       "it": "zio, zia",
+       "es": "tío, tía"
+      },
+      {
+       "it": "nonno, nonna",
+       "es": "abuelo, abuela"
+      },
+      {
+       "it": "figli",
+       "es": "hijos"
+      },
+      {
+       "it": "sposata",
+       "es": "casada"
+      },
+      {
+       "it": "marito",
+       "es": "marido"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "El hermano de su mamá, ¿qué es de Clara?",
+       "options": [
+        "Su abuelo",
+        "Su primo",
+        "Su tío"
+       ],
+       "answer": 2,
+       "it": "Lui è mio zio.",
+       "at": 33
+      },
+      {
+       "prompt_es": "¿Cuántos hijos tienen sus tíos por parte de papá?",
+       "options": [
+        "Dos",
+        "Uno",
+        "Tres"
+       ],
+       "answer": 0,
+       "it": "Mia zia e mio zio hanno uno, due figli.",
+       "at": 117
+      },
+      {
+       "prompt_es": "¿Clara está casada?",
+       "options": [
+        "No",
+        "Sí",
+        "No lo dice"
+       ],
+       "answer": 1,
+       "it": "Io sono sposata.",
+       "at": 161
+      }
+     ]
+    },
+    {
+     "id": "m04-a2b",
+     "title": "¿Es mío o de mi marido?",
+     "url": "https://youtu.be/FMiJBf2J0fI",
+     "source": "Comprehensible Italian",
+     "yt": "FMiJBf2J0fI",
+     "start": 0,
+     "end": 300,
+     "about_es": "Según su ficha, Clara muestra billeteras, mochilas y zapatos y dice de quién es cada cosa.",
+     "look_es": "Escucha «mio», «mia» y «suo», «sua».",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m04-v1",
+     "id": "m04-v1b",
      "title": "La familia",
      "url": "https://youtu.be/XyapX7HhoJM",
-     "source": "ALMA Edizioni"
+     "source": "ALMA Edizioni",
+     "yt": "XyapX7HhoJM",
+     "start": 9,
+     "end": 120,
+     "about_es": "Un presentador cuenta cómo se habla en Italia de la pareja y de los padres. Más rápido y con más palabras.",
+     "look_es": "Busca qué pregunta puede ser indiscreta y cómo se dice «mis papás».",
+     "subs": "italiano",
+     "words": [
+      {
+       "it": "sposato",
+       "es": "casado"
+      },
+      {
+       "it": "genitori",
+       "es": "padres (papá y mamá)"
+      },
+      {
+       "it": "i miei",
+       "es": "mis padres"
+      },
+      {
+       "it": "coppia",
+       "es": "pareja"
+      },
+      {
+       "it": "convivono",
+       "es": "viven juntos"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Por qué no conviene preguntar «Sei sposata?»?",
+       "options": [
+        "Porque es muy personal",
+        "Porque está prohibido",
+        "Porque es muy formal"
+       ],
+       "answer": 0,
+       "it": "una domanda troppo personale",
+       "at": 30
+      },
+      {
+       "prompt_es": "¿Cómo dicen muchos «mis padres»?",
+       "options": [
+        "I genitori",
+        "I miei",
+        "La coppia"
+       ],
+       "answer": 1,
+       "it": "semplicemente «i miei»",
+       "at": 77
+      },
+      {
+       "prompt_es": "¿Qué elogio recomienda al ver la foto de una pareja?",
+       "options": [
+        "Che bella moglie!",
+        "Che bel ragazzo!",
+        "Che bella coppia che siete!"
+       ],
+       "answer": 2,
+       "it": "Che bella coppia che siete!",
+       "at": 118
+      }
+     ]
     }
    ],
    "again": [
     {
-     "id": "m04-r1",
+     "id": "m04-r1b",
      "title": "Maschile e femminile",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/grammatica-maschile-e-femminile/id1550036213?i=1000507623568",
+     "source": "Italiano Bello",
+     "min": 3.0
     }
    ],
    "help": [
@@ -262,38 +890,140 @@
    "goal_es": "contar tu día durante un minuto, con horas",
    "listen": [
     {
-     "id": "m05-a1",
-     "title": "Videolección 5",
-     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-5/",
-     "source": "One World Italiano"
+     "id": "m05-a1b",
+     "title": "Las cuatro estaciones",
+     "url": "https://youtu.be/N24uj8Cn6RA",
+     "source": "Comprehensible Italian",
+     "yt": "N24uj8Cn6RA",
+     "start": 180,
+     "end": 390,
+     "about_es": "Clara describe las estaciones con un calendario y dibujos. Muy lento.",
+     "look_es": "Busca cuándo empieza la primavera y qué pasa en otoño.",
+     "subs": "automaticos",
+     "words": [
+      {
+       "it": "primavera",
+       "es": "primavera"
+      },
+      {
+       "it": "d'estate",
+       "es": "en verano"
+      },
+      {
+       "it": "i fiori",
+       "es": "las flores"
+      },
+      {
+       "it": "le foglie",
+       "es": "las hojas"
+      },
+      {
+       "it": "comincia",
+       "es": "empieza"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿Qué empieza el 21 de marzo?",
+       "options": [
+        "El verano",
+        "La primavera",
+        "El otoño"
+       ],
+       "answer": 1,
+       "it": "Il ventuno marzo comincia la primavera.",
+       "at": 182
+      },
+      {
+       "prompt_es": "¿Qué se come en verano?",
+       "options": [
+        "Helado",
+        "Fruta",
+        "Pastel"
+       ],
+       "answer": 0,
+       "it": "si mangia il gelato",
+       "at": 291
+      },
+      {
+       "prompt_es": "¿Qué pasa en otoño?",
+       "options": [
+        "Salen las flores",
+        "Nieva",
+        "Caen las hojas"
+       ],
+       "answer": 2,
+       "it": "In autunno cadono molte foglie dagli alberi.",
+       "at": 369
+      }
+     ]
     },
     {
-     "id": "m05-a2",
-     "title": "Videolección 24",
-     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-24/",
-     "source": "One World Italiano"
+     "id": "m05-a2b",
+     "title": "Mi rutina de la mañana",
+     "url": "https://youtu.be/8AkLfxu38M0",
+     "source": "Comprehensible Italian",
+     "yt": "8AkLfxu38M0",
+     "start": 0,
+     "end": 182,
+     "about_es": "Según su ficha, Clara muestra lo que hace desde que despierta hasta que sale de casa.",
+     "look_es": "Anota tres cosas que hace, en orden.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m05-v1",
+     "id": "m05-v1b",
      "title": "La rutina diaria",
      "url": "https://youtu.be/F4XWtchHCx8",
-     "source": "Super Easy Italian"
+     "source": "Super Easy Italian",
+     "yt": "F4XWtchHCx8",
+     "start": 0,
+     "end": 300,
+     "about_es": "Los presentadores hablan de su rutina y la de los italianos. Son los primeros 5 minutos.",
+     "look_es": "Busca dos horas y qué se hace a esa hora.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "m05-v2",
+     "id": "m05-v2b",
      "title": "Un día en la vida de Matteo",
      "url": "https://youtu.be/6NhdY1yIrKo",
-     "source": "Super Easy Italian"
+     "source": "Super Easy Italian",
+     "yt": "6NhdY1yIrKo",
+     "start": 0,
+     "end": 300,
+     "about_es": "Matteo muestra un día normal, hablando lento. Son los primeros 5 minutos.",
+     "look_es": "Compara su mañana con la tuya: di en voz alta una diferencia.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m05-r1",
+     "id": "m05-r1b",
      "title": "La mia giornata",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/testo-la-mia-giornata/id1550036213?i=1000506117500",
+     "source": "Italiano Bello",
+     "min": 0.8
+    },
+    {
+     "id": "m05-r2b",
+     "title": "I giorni della settimana",
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-i-giorni-della-settimana/id1550036213?i=1000509722200",
+     "source": "Italiano Bello",
+     "min": 0.4
+    },
+    {
+     "id": "m05-r3b",
+     "title": "I mesi",
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-i-mesi/id1550036213?i=1000506365300",
+     "source": "Italiano Bello",
+     "min": 0.7
     }
    ],
    "help": [
@@ -310,26 +1040,50 @@
    "goal_es": "proponer, aceptar y rechazar un plan",
    "listen": [
     {
-     "id": "m06-a1",
-     "title": "Unidad 3: el tiempo libre",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-3/",
-     "source": "One World Italiano"
+     "id": "m06-a1b",
+     "title": "Lo que puedo y no puedo hacer",
+     "url": "https://youtu.be/EiqF9U2BU1k",
+     "source": "Comprehensible Italian",
+     "yt": "EiqF9U2BU1k",
+     "start": 0,
+     "end": 300,
+     "about_es": "Según su ficha, Clara cuenta qué saben hacer ella y su marido: cocinar, cantar, idiomas, conducir. Son los primeros 5 minutos.",
+     "look_es": "Anota una cosa que ella sabe hacer y una que no.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m06-v1",
+     "id": "m06-v1b",
      "title": "Decir lo que te gusta",
      "url": "https://youtu.be/LD4UoO1wyoM",
-     "source": "Super Easy Italian"
+     "source": "Super Easy Italian",
+     "yt": "LD4UoO1wyoM",
+     "start": 0,
+     "end": 300,
+     "about_es": "Los presentadores muestran cómo decir «me gusta». Son los primeros 5 minutos.",
+     "look_es": "Anota tres cosas que les gustan.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m06-r1",
+     "id": "m06-r1b",
      "title": "Ti va di venire?",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/dialogo-ti-va-di-venire/id1550036213?i=1000506355106",
+     "source": "Italiano Bello",
+     "min": 0.7
+    },
+    {
+     "id": "m06-r2b",
+     "title": "Il presente",
+     "url": "https://podcasts.apple.com/cl/podcast/grammatica-il-presente/id1550036213?i=1000506117499",
+     "source": "Italiano Bello",
+     "min": 2.0
     }
    ],
    "help": [
@@ -346,50 +1100,71 @@
    "goal_es": "describir tu casa y seguir una dirección de oído",
    "listen": [
     {
-     "id": "m07-a1",
-     "title": "Unidad 6: en la habitación",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-6/",
-     "source": "One World Italiano"
+     "id": "m07-a1b",
+     "title": "¿Está lejos el museo?",
+     "url": "https://youtu.be/7kkVgSHvSOk",
+     "source": "ALMA Edizioni",
+     "yt": "7kkVgSHvSOk",
+     "start": 0,
+     "end": 129,
+     "about_es": "Cómo pedir y dar indicaciones en la ciudad.",
+     "look_es": "Escucha «a destra», «a sinistra» y «dritto».",
+     "subs": "italiano",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "m07-a2",
-     "title": "Unidad 7: por la ciudad",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-7/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "m07-a3",
-     "title": "Pedir y dar direcciones",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-chiedere-dare-informazioni/",
-     "source": "One World Italiano"
+     "id": "m07-a2b",
+     "title": "¿Dónde está el zorro?",
+     "url": "https://youtu.be/yf2SwQtCpq4",
+     "source": "Italiano sì",
+     "yt": "yf2SwQtCpq4",
+     "start": 0,
+     "end": 300,
+     "about_es": "La profesora pregunta dónde está el zorro en cada dibujo. Muy lento, según su ficha.",
+     "look_es": "Responde tú antes que ella: «è su…», «è in…».",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m07-v1",
+     "id": "m07-v1b",
      "title": "La casa",
      "url": "https://youtu.be/QLOwFazevZc",
-     "source": "Super Easy Italian"
-    },
-    {
-     "id": "m07-v2",
-     "title": "¿Está lejos el museo?",
-     "url": "https://youtu.be/7kkVgSHvSOk",
-     "source": "ALMA Edizioni"
+     "source": "Super Easy Italian",
+     "yt": "QLOwFazevZc",
+     "start": 0,
+     "end": 300,
+     "about_es": "Vocabulario de la casa. Son los primeros 5 minutos.",
+     "look_es": "Anota cuatro partes de la casa o muebles que reconozcas.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m07-r1",
+     "id": "m07-r1b",
      "title": "Questa è la mia casa",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/testo-questa-%C3%A8-la-mia-casa/id1550036213?i=1000549545184",
+     "source": "Italiano Bello",
+     "min": 1.2
     },
     {
-     "id": "m07-r2",
+     "id": "m07-r2b",
      "title": "All'hotel",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/dialogo-allhotel/id1550036213?i=1000526106729",
+     "source": "Italiano Bello",
+     "min": 1.1
+    },
+    {
+     "id": "m07-r3b",
+     "title": "Vocabolario: la casa",
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-la-casa/id1550036213?i=1000529744189",
+     "source": "Italiano Bello",
+     "min": 1.4
     }
    ],
    "help": [
@@ -406,32 +1181,57 @@
    "goal_es": "pedir, preguntar y pagar sin guion",
    "listen": [
     {
-     "id": "m08-a1",
-     "title": "Unidad 2: pedir algo de comer",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-2/",
-     "source": "One World Italiano"
+     "id": "m08-a1b",
+     "title": "¿Qué desayunan los italianos?",
+     "url": "https://youtu.be/A177CXhVPWo",
+     "source": "Comprehensible Italian",
+     "yt": "A177CXhVPWo",
+     "start": 0,
+     "end": 158,
+     "about_es": "Según su ficha, Clara muestra un desayuno típico en casa y en el bar.",
+     "look_es": "Anota dos cosas que se comen y una que se bebe.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "m08-a2",
-     "title": "Unidad 12: en el restaurante",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-12/",
-     "source": "One World Italiano"
+     "id": "m08-a2b",
+     "title": "Sabores de helado",
+     "url": "https://youtu.be/mx_GNib2ESk",
+     "source": "Comprehensible Italian",
+     "yt": "mx_GNib2ESk",
+     "start": 0,
+     "end": 199,
+     "about_es": "Según su ficha, Clara dice qué sabores le gustan y cuáles no.",
+     "look_es": "Escucha «mi piace» y «non mi piace»: anota un sabor de cada uno.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m08-v1",
+     "id": "m08-v1b",
      "title": "Bar y restaurante",
      "url": "https://youtu.be/gDBprkNkXM0",
-     "source": "ALMA Edizioni"
+     "source": "ALMA Edizioni",
+     "yt": "gDBprkNkXM0",
+     "start": 0,
+     "end": 147,
+     "about_es": "Frases para pedir en el bar y en el restaurante, y cuánto se deja de propina.",
+     "look_es": "Anota una frase para pedir y busca qué es «la mancia».",
+     "subs": "italiano",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m08-r1",
+     "id": "m08-r1b",
      "title": "Al bar",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/dialogo-al-bar/id1550036213?i=1000506004435",
+     "source": "Italiano Bello",
+     "min": 0.6
     }
    ],
    "help": [
@@ -448,38 +1248,57 @@
    "goal_es": "comprar con talla y cantidad, y entender el precio de oído",
    "listen": [
     {
-     "id": "m09-a1",
-     "title": "Unidad 11: hacer compras",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-11/",
-     "source": "One World Italiano"
+     "id": "m09-a1b",
+     "title": "¿Cuánto quiere?",
+     "url": "https://youtu.be/4giZCjOpW5M",
+     "source": "ALMA Edizioni",
+     "yt": "4giZCjOpW5M",
+     "start": 0,
+     "end": 97,
+     "about_es": "Frases para comprar comida por cantidad: litros, kilos y «etti» (cien gramos).",
+     "look_es": "Anota dos cantidades.",
+     "subs": "italiano",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "m09-a2",
-     "title": "Ir de compras",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-shopping/",
-     "source": "One World Italiano"
+     "id": "m09-a2b",
+     "title": "Comprar zapatos y ropa",
+     "url": "https://youtu.be/FtivR4nockI",
+     "source": "L-Pack",
+     "yt": "FtivR4nockI",
+     "start": 0,
+     "end": 130,
+     "about_es": "Un diálogo en una tienda, sobre tallas. Es más rápido.",
+     "look_es": "Busca qué compra y qué talla pide.",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m09-v1",
+     "id": "m09-v1b",
      "title": "En el mercado",
      "url": "https://youtu.be/W9ecfj5N0Vo",
-     "source": "Super Easy Italian"
-    },
-    {
-     "id": "m09-v2",
-     "title": "Las cantidades",
-     "url": "https://youtu.be/4giZCjOpW5M",
-     "source": "ALMA Edizioni"
+     "source": "Super Easy Italian",
+     "yt": "W9ecfj5N0Vo",
+     "start": 0,
+     "end": 300,
+     "about_es": "Palabras y frases para comprar en el mercado. Son los primeros 5 minutos.",
+     "look_es": "Anota tres productos que reconozcas.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m09-r1",
+     "id": "m09-r1b",
      "title": "Al mercato",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/al-mercato-dialogo-dal-fruttivendolo/id1550036213?i=1000605953284",
+     "source": "Italiano Bello",
+     "min": 0.8
     }
    ],
    "help": [
@@ -496,44 +1315,78 @@
    "goal_es": "decir qué te duele y en qué trabajas",
    "listen": [
     {
-     "id": "m10-a1",
-     "title": "Unidad 9: qué tiempo hace",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-9/",
-     "source": "One World Italiano"
+     "id": "m10-a1b",
+     "title": "El cuerpo, con un gato y un pez",
+     "url": "https://youtu.be/7RPP_oVdkxk",
+     "source": "Comprehensible Italian",
+     "yt": "7RPP_oVdkxk",
+     "start": 0,
+     "end": 300,
+     "about_es": "Según su ficha, Clara compara su cuerpo con el de un gato y un pez. Muy lento.",
+     "look_es": "Toca cada parte de tu cuerpo cuando la nombre.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "m10-a2",
-     "title": "Las profesiones",
-     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-professioni/",
-     "source": "One World Italiano"
+     "id": "m10-a2b",
+     "title": "El tiempo: ayer, hoy y mañana",
+     "url": "https://youtu.be/nhsMd24YJuE",
+     "source": "Comprehensible Italian",
+     "yt": "nhsMd24YJuE",
+     "start": 0,
+     "end": 118,
+     "about_es": "Según su ficha, un pronóstico simple y muy lento.",
+     "look_es": "¿Qué tiempo hace hoy?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "m10-a3",
-     "title": "En la farmacia",
-     "url": "https://onlineitalianclub.com/italian-conversation-42-shopping-farmacia/",
-     "source": "OnlineItalianClub"
+     "id": "m10-a3b",
+     "title": "Con el médico",
+     "url": "https://youtu.be/1DKFNvzkyco",
+     "source": "ALMA Edizioni",
+     "yt": "1DKFNvzkyco",
+     "start": 0,
+     "end": 116,
+     "about_es": "Frases para explicar qué te duele.",
+     "look_es": "Anota dos síntomas.",
+     "subs": "italiano",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m10-v1",
+     "id": "m10-v1b",
      "title": "Dolores y molestias",
      "url": "https://youtu.be/MgPBaYc_2Gs",
-     "source": "Super Easy Italian"
-    },
-    {
-     "id": "m10-v2",
-     "title": "Con el médico",
-     "url": "https://youtu.be/1DKFNvzkyco",
-     "source": "ALMA Edizioni"
+     "source": "Super Easy Italian",
+     "yt": "MgPBaYc_2Gs",
+     "start": 0,
+     "end": 300,
+     "about_es": "Cómo decir qué te duele. Son los primeros 5 minutos.",
+     "look_es": "Anota dos dolores y dilos en voz alta: «ho mal di…».",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m10-r1",
+     "id": "m10-r1b",
      "title": "Le stagioni",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-le-stagioni/id1550036213?i=1000506365299",
+     "source": "Italiano Bello",
+     "min": 0.3
+    },
+    {
+     "id": "m10-r2b",
+     "title": "30 animali",
+     "url": "https://podcasts.apple.com/cl/podcast/vocabolario-30-animali/id1550036213?i=1000507737071",
+     "source": "Italiano Bello",
+     "min": 1.6
     }
    ],
    "help": [
@@ -550,33 +1403,24 @@
    "goal_es": "contar tu fin de semana durante un minuto",
    "listen": [
     {
-     "id": "m11-a1",
-     "title": "Unidad 8: esperando a Veronica",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-8/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "m11-a2",
-     "title": "Videolección 21",
-     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-21/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "m11-a3",
-     "title": "Videolección 23",
-     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-23/",
-     "source": "One World Italiano"
+     "id": "m11-a1b",
+     "title": "Cos'hai fatto ieri?",
+     "url": "https://podcasts.apple.com/cl/podcast/testo-coshai-fatto-ieri-passato-prossimo/id1550036213?i=1000536411111",
+     "source": "Italiano Bello",
+     "min": 1.0
     }
    ],
    "video": [],
    "again": [
     {
-     "id": "m11-r1",
-     "title": "Cos'hai fatto ieri?",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "id": "m11-r1b",
+     "title": "Il passato prossimo",
+     "url": "https://podcasts.apple.com/cl/podcast/grammatica-il-passato-prossimo/id1550036213?i=1000536430135",
+     "source": "Italiano Bello",
+     "min": 3.4
     }
    ],
+   "no_video_es": "Todavía no hay un video corto y fácil para este tema: usa los audios y la ayuda en español.",
    "help": [
     {
      "id": "m11-h1",
@@ -584,34 +1428,64 @@
      "url": "https://youtu.be/SSUrFszdbB4",
      "source": "Italianeando"
     }
-   ],
-   "no_video_es": "Todavía no hay un video corto en italiano para este tema: usa la ayuda en español y los audios."
+   ]
   },
   "m12": {
    "weeks": 2,
    "goal_es": "pedir una hora y dejar un mensaje",
    "listen": [
     {
-     "id": "m12-a1",
-     "title": "Unidad 13: al teléfono",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-13/",
-     "source": "One World Italiano"
+     "id": "m12-a1b",
+     "title": "Pedir una cita",
+     "url": "https://youtu.be/4susrxmmhTY",
+     "source": "L-Pack",
+     "yt": "4susrxmmhTY",
+     "start": 0,
+     "end": 181,
+     "about_es": "Un diálogo para fijar una cita. Es difícil para A1.",
+     "look_es": "Busca el día y la hora.",
+     "subs": "no",
+     "words": [],
+     "questions": []
+    },
+    {
+     "id": "m12-a2b",
+     "title": "Cancelar una cita",
+     "url": "https://youtu.be/dDVW4Tf7YQ0",
+     "source": "L-Pack",
+     "yt": "dDVW4Tf7YQ0",
+     "start": 0,
+     "end": 141,
+     "about_es": "El diálogo que sigue: hay que cancelar la cita.",
+     "look_es": "¿Por qué la cancela?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [
     {
-     "id": "m12-v1",
-     "title": "Una llamada (difícil: usa los subtítulos)",
+     "id": "m12-v1b",
+     "title": "Una llamada (difícil)",
      "url": "https://youtu.be/ulBAMdIrCz8",
-     "source": "L-Pack"
+     "source": "L-Pack",
+     "yt": "ulBAMdIrCz8",
+     "start": 0,
+     "end": 183,
+     "about_es": "Una conversación por teléfono para enviar un currículum.",
+     "look_es": "No busques entender todo: ¿quién llama y qué quiere?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "m12-r1",
-     "title": "Los episodios que más te costaron",
-     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
-     "source": "Italiano Bello"
+     "id": "m12-r1b",
+     "title": "Scrivere una cartolina",
+     "url": "https://podcasts.apple.com/cl/podcast/scrivere-una-cartolina/id1550036213?i=1000593046926",
+     "source": "Italiano Bello",
+     "min": 0.9
     }
    ],
    "help": [
@@ -628,29 +1502,100 @@
    "goal_es": "contar tu semana en 90 segundos, eligiendo bien «essere» o «avere»",
    "listen": [
     {
-     "id": "a2m01-a1",
-     "title": "Una giornata brutta",
-     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/new-free-a2-level-italian-listening-exercises-58/",
-     "source": "OnlineItalianClub"
+     "id": "a2m01-a1b",
+     "title": "Dos vecinos en el ascensor",
+     "url": "https://youtu.be/1fDVprd00VY",
+     "source": "L-Pack",
+     "yt": "1fDVprd00VY",
+     "start": 33,
+     "end": 155,
+     "about_es": "Alberto acaba de mudarse y conoce a su vecina Laura. Hablan a velocidad normal, de usted.",
+     "look_es": "Busca en qué piso vive él, por qué se mudó y qué ruido le molesta.",
+     "subs": "no",
+     "words": [
+      {
+       "it": "inquilino",
+       "es": "inquilino"
+      },
+      {
+       "it": "piano",
+       "es": "piso, y también piano"
+      },
+      {
+       "it": "mi sono laureato",
+       "es": "me gradué"
+      },
+      {
+       "it": "giurisprudenza",
+       "es": "derecho (la carrera)"
+      },
+      {
+       "it": "studio legale",
+       "es": "oficina de abogados"
+      }
+     ],
+     "questions": [
+      {
+       "prompt_es": "¿En qué piso vive Alberto?",
+       "options": [
+        "En el segundo",
+        "En el quinto",
+        "En el tercero"
+       ],
+       "answer": 1,
+       "it": "Sono il nuovo inquilino del quinto piano.",
+       "at": 41
+      },
+      {
+       "prompt_es": "¿Para qué se mudó?",
+       "options": [
+        "Para trabajar con abogados",
+        "Para estudiar",
+        "Para vivir con sus hijas"
+       ],
+       "answer": 0,
+       "it": "sono qui per lavorare in uno studio legale",
+       "at": 78
+      },
+      {
+       "prompt_es": "¿Qué ruido oye a veces de noche?",
+       "options": [
+        "El ascensor",
+        "Las puertas",
+        "Un piano"
+       ],
+       "answer": 2,
+       "it": "C'è qualcuno nel nostro palazzo che suona il piano, vero?",
+       "at": 120
+      }
+     ]
     },
     {
-     "id": "a2m01-a2",
-     "title": "Una gita a Roma",
-     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/new-free-a2-level-italian-listening-exercises-88/",
+     "id": "a2m01-a2b",
+     "title": "Una giornata brutta",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/new-free-a2-level-italian-listening-exercises-58/",
      "source": "OnlineItalianClub"
     }
    ],
    "video": [
     {
-     "id": "a2m01-v1",
+     "id": "a2m01-v1b",
      "title": "¿Qué hiciste ayer?",
      "url": "https://youtu.be/ZTOV1aCoUKI",
-     "source": "Easy Italian"
+     "source": "Easy Italian",
+     "yt": "ZTOV1aCoUKI",
+     "start": 0,
+     "end": 300,
+     "about_es": "Entrevistas en la calle, a velocidad normal. Son los primeros 5 minutos.",
+     "look_es": "Anota tres cosas que la gente hizo ayer.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m01-r1",
+     "id": "a2m01-r1b",
      "title": "13: Lettera dal caffè",
      "url": "https://www.podcastitaliano.com/podcast-episode/13-lettera-dal-caffe",
      "source": "Podcast Italiano"
@@ -670,34 +1615,29 @@
    "goal_es": "describir tu infancia",
    "listen": [
     {
-     "id": "a2m02-a1",
-     "title": "Unidad 16: en el parque",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-16/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "a2m02-a2",
+     "id": "a2m02-a1b",
      "title": "Vita da piccola",
      "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-1/",
      "source": "OnlineItalianClub"
-    }
-   ],
-   "video": [
+    },
     {
-     "id": "a2m02-v1",
-     "title": "Ti ricordi com'era?",
-     "url": "https://youtu.be/Qj3_pHX_qrM",
-     "source": "Loescher"
+     "id": "a2m02-a2b",
+     "title": "Cose che facevamo da bambini",
+     "url": "https://podcasts.apple.com/cl/podcast/ep-38-cose-che-facevamo-da-bambini/id1793498810?i=1000737556626",
+     "source": "Teacher Stefano",
+     "min": 9.4
     }
    ],
+   "video": [],
    "again": [
     {
-     "id": "a2m02-r1",
+     "id": "a2m02-r1b",
      "title": "21: Lettera dal treno",
      "url": "https://www.podcastitaliano.com/podcast-episode/21-lettera-dal-treno",
      "source": "Podcast Italiano"
     }
    ],
+   "no_video_es": "Todavía no hay un video corto y bueno para este tema: usa los audios y la ayuda en español.",
    "help": [
     {
      "id": "a2m02-h1",
@@ -712,13 +1652,7 @@
    "goal_es": "contar una anécdota de dos minutos, con lo que pasaba y lo que pasó",
    "listen": [
     {
-     "id": "a2m03-a1",
-     "title": "Unidad 19: el carnaval",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-19/",
-     "source": "One World Italiano"
-    },
-    {
-     "id": "a2m03-a2",
+     "id": "a2m03-a1b",
      "title": "Viaggio a Parigi",
      "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-2/",
      "source": "OnlineItalianClub"
@@ -726,18 +1660,27 @@
    ],
    "video": [
     {
-     "id": "a2m03-v1",
+     "id": "a2m03-v1b",
      "title": "¿Cómo se conocieron?",
      "url": "https://youtu.be/xIF_X3f1r6M",
-     "source": "Easy Italian"
+     "source": "Easy Italian",
+     "yt": "xIF_X3f1r6M",
+     "start": 0,
+     "end": 300,
+     "about_es": "Parejas cuentan en la calle cómo se conocieron, a velocidad normal. Son los primeros 5 minutos.",
+     "look_es": "Elige una pareja: ¿dónde estaban y qué pasó?",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m03-r1",
-     "title": "Episodio 12",
-     "url": "https://open.spotify.com/show/7etEyYB7O3BcGXlEPC3mOo",
-     "source": "Podcast Italiano"
+     "id": "a2m03-r1b",
+     "title": "Lettera da Budapest",
+     "url": "https://podcasts.apple.com/cl/podcast/12-lettera-da-budapest/id1756726796?i=1000661915105",
+     "source": "Podcast Italiano Principiante",
+     "min": 4.7
     }
    ],
    "help": [
@@ -754,21 +1697,31 @@
    "goal_es": "hablar de un regalo sin repetir los nombres",
    "listen": [
     {
-     "id": "a2m04-a1",
-     "title": "Unidad 18: conversar",
-     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-18/",
-     "source": "One World Italiano"
+     "id": "a2m04-a1b",
+     "title": "Una fiesta de cumpleaños",
+     "url": "https://youtu.be/cw26yUT0gco",
+     "source": "L-Pack",
+     "yt": "cw26yUT0gco",
+     "start": 0,
+     "end": 190,
+     "about_es": "Un diálogo sobre una fiesta de cumpleaños.",
+     "look_es": "¿De quién es el cumpleaños y qué regalo se nombra?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "video": [],
    "again": [
     {
-     "id": "a2m04-r1",
-     "title": "Episodio 14",
-     "url": "https://open.spotify.com/show/7etEyYB7O3BcGXlEPC3mOo",
-     "source": "Podcast Italiano"
+     "id": "a2m04-r1b",
+     "title": "Lettera dal pullman",
+     "url": "https://podcasts.apple.com/cl/podcast/14-lettera-dal-pullman/id1756726796?i=1000661915390",
+     "source": "Podcast Italiano Principiante",
+     "min": 4.6
     }
    ],
+   "no_video_es": "El video de este módulo está en «Escucha real».",
    "help": [
     {
      "id": "a2m04-h1",
@@ -776,21 +1729,28 @@
      "url": "https://youtu.be/xJY3pBmyPD4",
      "source": "Italianeando"
     }
-   ],
-   "no_video_es": "Todavía no hay un video corto en italiano para este tema: usa la ayuda en español y el audio."
+   ]
   },
   "a2m05": {
    "weeks": 3,
    "goal_es": "elegir entre dos cosas y explicar por qué",
    "listen": [
     {
-     "id": "a2m05-a1",
-     "title": "Fare la spesa",
-     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-5/",
-     "source": "OnlineItalianClub"
+     "id": "a2m05-a1b",
+     "title": "Pedir un reembolso",
+     "url": "https://youtu.be/S1es-vz49p4",
+     "source": "L-Pack",
+     "yt": "S1es-vz49p4",
+     "start": 0,
+     "end": 121,
+     "about_es": "Un diálogo en un centro comercial.",
+     "look_es": "¿Qué devuelve y por qué?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "a2m05-a2",
+     "id": "a2m05-a2b",
      "title": "Comprare una SIM e uno smartphone",
      "url": "https://onlineitalianclub.com/italian-conversation-26-comprare-una-sim-e-uno-smartphone/",
      "source": "OnlineItalianClub"
@@ -798,18 +1758,27 @@
    ],
    "video": [
     {
-     "id": "a2m05-v1",
+     "id": "a2m05-v1b",
      "title": "Comparar cosas",
      "url": "https://youtu.be/pMuI9y2eAiw",
-     "source": "Super Easy Italian"
+     "source": "Super Easy Italian",
+     "yt": "pMuI9y2eAiw",
+     "start": 0,
+     "end": 300,
+     "about_es": "Cómo decir «más que» y «menos que». Son los primeros 5 minutos.",
+     "look_es": "Anota dos comparaciones.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m05-r1",
-     "title": "Episodio 15",
-     "url": "https://open.spotify.com/show/7etEyYB7O3BcGXlEPC3mOo",
-     "source": "Podcast Italiano"
+     "id": "a2m05-r1b",
+     "title": "Lettera dalla mia stanza",
+     "url": "https://podcasts.apple.com/cl/podcast/15-lettera-dalla-mia-stanza/id1756726796?i=1000661915530",
+     "source": "Podcast Italiano Principiante",
+     "min": 4.6
     }
    ],
    "help": [
@@ -826,44 +1795,63 @@
    "goal_es": "resolver un trámite con un problema inesperado",
    "listen": [
     {
-     "id": "a2m06-a1",
+     "id": "a2m06-a1b",
+     "title": "En correos: el Bancoposta",
+     "url": "https://youtu.be/3Jlx3XKkGp4",
+     "source": "L-Pack",
+     "yt": "3Jlx3XKkGp4",
+     "start": 0,
+     "end": 144,
+     "about_es": "Un diálogo en la oficina de correos.",
+     "look_es": "¿Qué trámite quiere hacer?",
+     "subs": "no",
+     "words": [],
+     "questions": []
+    },
+    {
+     "id": "a2m06-a2b",
+     "title": "En una oficina",
+     "url": "https://youtu.be/77zjMa7RgWM",
+     "source": "L-Pack",
+     "yt": "77zjMa7RgWM",
+     "start": 0,
+     "end": 200,
+     "about_es": "Un diálogo en la policía, para un trámite.",
+     "look_es": "¿Qué documento le piden?",
+     "subs": "no",
+     "words": [],
+     "questions": []
+    },
+    {
+     "id": "a2m06-a3b",
      "title": "En correos: un paquete",
      "url": "https://onlineitalianclub.com/italian-conversation-16-ufficio-postale-mandarericevere-un-pacco/",
-     "source": "OnlineItalianClub"
-    },
-    {
-     "id": "a2m06-a2",
-     "title": "Alquilar una habitación",
-     "url": "https://onlineitalianclub.com/italian-conversation-57-in-viaggio-affitare-una-stanza/",
-     "source": "OnlineItalianClub"
-    },
-    {
-     "id": "a2m06-a3",
-     "title": "Problemas y reclamos",
-     "url": "https://onlineitalianclub.com/italian-conversation-25-problemi-reclami/",
      "source": "OnlineItalianClub"
     }
    ],
    "video": [
     {
-     "id": "a2m06-v1",
-     "title": "En una oficina",
-     "url": "https://youtu.be/77zjMa7RgWM",
-     "source": "L-Pack"
-    },
-    {
-     "id": "a2m06-v2",
+     "id": "a2m06-v1b",
      "title": "Buscar casa",
      "url": "https://youtu.be/eaaFuucps7E",
-     "source": "L-Pack"
+     "source": "L-Pack",
+     "yt": "eaaFuucps7E",
+     "start": 0,
+     "end": 175,
+     "about_es": "Un diálogo para encontrar alojamiento.",
+     "look_es": "¿Cómo es la casa que busca?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m06-r1",
-     "title": "Un episodio corto que ya conozcas",
-     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
-     "source": "Stefano y Mascia"
+     "id": "a2m06-r1b",
+     "title": "Ho litigato con una signora alle Poste!",
+     "url": "https://podcasts.apple.com/cl/podcast/ep-6-ho-litigato-con-una-signora-alle-poste/id1793498810?i=1000698038218",
+     "source": "Teacher Stefano",
+     "min": 8.6
     }
    ],
    "help": [
@@ -880,13 +1868,21 @@
    "goal_es": "organizar un plan y cambiarlo con «se…»",
    "listen": [
     {
-     "id": "a2m07-a1",
-     "title": "Invitar a alguien",
-     "url": "https://onlineitalianclub.com/italian-conversation-49-contesti-sociali-invitare-qualcuno/",
-     "source": "OnlineItalianClub"
+     "id": "a2m07-a1b",
+     "title": "Una invitación a cenar",
+     "url": "https://youtu.be/yk1mIrGAY-A",
+     "source": "L-Pack",
+     "yt": "yk1mIrGAY-A",
+     "start": 0,
+     "end": 178,
+     "about_es": "Un diálogo para invitar a cenar.",
+     "look_es": "¿Cuándo es la cena y acepta?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "a2m07-a2",
+     "id": "a2m07-a2b",
      "title": "Rechazar una invitación",
      "url": "https://onlineitalianclub.com/italian-conversation-50-contesti-sociali-rifiutare-un-invito/",
      "source": "OnlineItalianClub"
@@ -894,18 +1890,27 @@
    ],
    "video": [
     {
-     "id": "a2m07-v1",
+     "id": "a2m07-v1b",
      "title": "Hablar del futuro",
      "url": "https://youtu.be/PcRKQ9fv2l4",
-     "source": "Super Easy Italian"
+     "source": "Super Easy Italian",
+     "yt": "PcRKQ9fv2l4",
+     "start": 0,
+     "end": 300,
+     "about_es": "Una forma fácil de hablar de tus planes. Son los primeros 5 minutos.",
+     "look_es": "Anota dos planes.",
+     "subs": "automaticos",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m07-r1",
-     "title": "Un episodio corto que ya conozcas",
-     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
-     "source": "Stefano y Mascia"
+     "id": "a2m07-r1b",
+     "title": "La casa dei nostri sogni",
+     "url": "https://podcasts.apple.com/cl/podcast/ep-8-la-casa-dei-nostri-sogni/id1793498810?i=1000700070048",
+     "source": "Teacher Stefano",
+     "min": 12.6
     }
    ],
    "help": [
@@ -922,7 +1927,21 @@
    "goal_es": "pedir un favor y explicar una receta",
    "listen": [
     {
-     "id": "a2m08-a1",
+     "id": "a2m08-a1b",
+     "title": "Transporte e indicaciones",
+     "url": "https://youtu.be/W7FiYpUXyzs",
+     "source": "L-Pack",
+     "yt": "W7FiYpUXyzs",
+     "start": 0,
+     "end": 141,
+     "about_es": "Un diálogo para llegar a un lugar.",
+     "look_es": "Anota dos indicaciones, en orden.",
+     "subs": "no",
+     "words": [],
+     "questions": []
+    },
+    {
+     "id": "a2m08-a2b",
      "title": "Pedir direcciones",
      "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-3/",
      "source": "OnlineItalianClub"
@@ -931,12 +1950,14 @@
    "video": [],
    "again": [
     {
-     "id": "a2m08-r1",
-     "title": "Un episodio corto que ya conozcas",
-     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
-     "source": "Stefano y Mascia"
+     "id": "a2m08-r1b",
+     "title": "I segreti della pasta fresca",
+     "url": "https://podcasts.apple.com/cl/podcast/ep-61-i-segreti-della-pasta-fresca/id1793498810?i=1000769954825",
+     "source": "Teacher Stefano",
+     "min": 14.9
     }
    ],
+   "no_video_es": "El video de este módulo está en «Escucha real». Practica también con los juegos de rol de la app.",
    "help": [
     {
      "id": "a2m08-h1",
@@ -944,46 +1965,56 @@
      "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
      "source": "Italianeando"
     }
-   ],
-   "no_video_es": "Todavía no hay un video para este tema: practica con los juegos de rol de la app."
+   ]
   },
   "a2m09": {
    "weeks": 3,
    "goal_es": "reservar, reclamar y cambiar un pasaje",
    "listen": [
     {
-     "id": "a2m09-a1",
-     "title": "En la boletería de la estación",
-     "url": "https://onlineitalianclub.com/italian-conversation-52-in-viaggio-alla-biglietteria-della-stazione/",
-     "source": "OnlineItalianClub"
+     "id": "a2m09-a1b",
+     "title": "Reservar un viaje",
+     "url": "https://youtu.be/YSVARx3YZTQ",
+     "source": "L-Pack",
+     "yt": "YSVARx3YZTQ",
+     "start": 0,
+     "end": 241,
+     "about_es": "Un diálogo para reservar un viaje.",
+     "look_es": "¿A dónde va y cuándo?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "a2m09-a2",
+     "id": "a2m09-a2b",
      "title": "En el hotel",
      "url": "https://onlineitalianclub.com/hotel-madrelingua-ascolto-a2/",
-     "source": "OnlineItalianClub"
-    },
-    {
-     "id": "a2m09-a3",
-     "title": "Hacer reservas",
-     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-8/",
      "source": "OnlineItalianClub"
     }
    ],
    "video": [
     {
-     "id": "a2m09-v1",
-     "title": "Transporte público",
+     "id": "a2m09-v1b",
+     "title": "Medios de transporte",
      "url": "https://youtu.be/rugKKwV3zAg",
-     "source": "L-Pack"
+     "source": "L-Pack",
+     "yt": "rugKKwV3zAg",
+     "start": 0,
+     "end": 171,
+     "about_es": "Un diálogo sobre cómo viajar.",
+     "look_es": "¿Qué transporte elige?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m09-r1",
-     "title": "Un episodio corto que ya conozcas",
-     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
-     "source": "Stefano y Mascia"
+     "id": "a2m09-r1b",
+     "title": "Parliamo di vacanze",
+     "url": "https://podcasts.apple.com/cl/podcast/ep-16-parliamo-di-vacanze/id1793498810?i=1000709385516",
+     "source": "Teacher Stefano",
+     "min": 11.2
     }
    ],
    "help": [
@@ -1000,19 +2031,21 @@
    "goal_es": "explicar un problema de salud y dar tu opinión",
    "listen": [
     {
-     "id": "a2m10-a1",
-     "title": "En el médico",
-     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-4/",
-     "source": "OnlineItalianClub"
+     "id": "a2m10-a1b",
+     "title": "Ir al médico",
+     "url": "https://youtu.be/0zxoaf3LcKc",
+     "source": "L-Pack",
+     "yt": "0zxoaf3LcKc",
+     "start": 0,
+     "end": 167,
+     "about_es": "Un diálogo en la consulta.",
+     "look_es": "¿Qué le duele y qué le recomiendan?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     },
     {
-     "id": "a2m10-a2",
-     "title": "Buscar trabajo",
-     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-6/",
-     "source": "OnlineItalianClub"
-    },
-    {
-     "id": "a2m10-a3",
+     "id": "a2m10-a2b",
      "title": "Dar tu opinión",
      "url": "https://onlineitalianclub.com/italian-conversation-48-contesti-sociali-esprimere-la-propria-opinione/",
      "source": "OnlineItalianClub"
@@ -1020,18 +2053,27 @@
    ],
    "video": [
     {
-     "id": "a2m10-v1",
+     "id": "a2m10-v1b",
      "title": "Una entrevista de trabajo",
      "url": "https://youtu.be/uMYqaEN9VbY",
-     "source": "L-Pack"
+     "source": "L-Pack",
+     "yt": "uMYqaEN9VbY",
+     "start": 0,
+     "end": 242,
+     "about_es": "Una entrevista para trabajar en un hotel.",
+     "look_es": "¿Qué experiencia tiene?",
+     "subs": "no",
+     "words": [],
+     "questions": []
     }
    ],
    "again": [
     {
-     "id": "a2m10-r1",
-     "title": "Un episodio corto que ya conozcas",
-     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
-     "source": "Stefano y Mascia"
+     "id": "a2m10-r1b",
+     "title": "Rimedi per stare meglio",
+     "url": "https://podcasts.apple.com/cl/podcast/ep-36-rimedi-per-stare-meglio/id1793498810?i=1000735522322",
+     "source": "Teacher Stefano",
+     "min": 11.1
     }
    ],
    "help": [
