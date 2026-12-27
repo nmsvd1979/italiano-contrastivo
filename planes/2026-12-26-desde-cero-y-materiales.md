@@ -11,9 +11,9 @@ Plan detallado de referencia: al final de este archivo
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 1 | Revisar todos los enlaces | docs/ | - | sí | tabla con decisión por enlace | en curso | parte de 8366e861 |
-| 2 | Elegir los reemplazos (hasta 40 videos con Gemini) | docs/ | 1 | no | cada módulo con una escucha que cumple la regla | pendiente |  |
-| 3 | Maqueta del comienzo y del video | docs/maquetas/ | 2 | no | aprobada por el usuario | pendiente |  |
+| 1 | Revisar todos los enlaces | docs/ | - | sí | tabla con decisión por enlace | hecha | `docs/revision-materiales-externos-2026-12-26.md` |
+| 2 | Elegir los reemplazos (hasta 40 videos con Gemini) | docs/ | 1 | no | cada módulo con una escucha que cumple la regla | en curso |  |
+| 3 | Maqueta del comienzo y del video | docs/maquetas/ | 2 | no | aprobada por el usuario | en curso | `docs/maquetas/2026-12-26-desde-cero/`; espera visto bueno |
 | 4 | Video dentro de la app | ListeningScreen, listening_links.json, load.ts, weekplan.ts | 3 | no | se reproduce, corrige preguntas, maneja sin internet | pendiente |  |
 | 5 | Etapa «Primeros pasos» | course.json, course.py, pantallas de pasos | 3 | no | principiante simulado la termina sin pedir lo no enseñado | pendiente |  |
 | 6 | Revisar A1 en orden | contenido A1 y prueba nueva | 5 | no | cero casos sin enseñar o sin ayuda; prueba automática | pendiente |  |
