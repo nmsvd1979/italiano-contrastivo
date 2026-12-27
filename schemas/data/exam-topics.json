@@ -1,0 +1,21 @@
+{
+  "nota": "Tema de cada pregunta de gramática y vocabulario de los exámenes de muestra CILS A1 y A2 (junio de 2017) y la lección que lo ENSEÑA. Conexión hecha a mano leyendo las preguntas y las fichas; no la revisó un hablante nativo. Los `refs` de syllabus-*.json dicen dónde aparece un tema, no dónde se enseña. `units` vacío: palabras sin lección propia.",
+  "topics": {
+    "art": { "label_es": "Artículos: il, lo, la, gli", "units": ["u07"] },
+    "pasav": { "label_es": "Pasado con avere", "units": ["u58"] },
+    "pases": { "label_es": "Pasado con essere", "units": ["u08"] },
+    "pasirr": { "label_es": "Participios irregulares", "units": ["u75"] },
+    "aux": { "label_es": "Elegir avere o essere", "units": ["u76"] },
+    "conc": { "label_es": "Concordancia del participio", "units": ["u09"] },
+    "pres": { "label_es": "Presente en -ere e -ire", "units": ["u15"] },
+    "adj": { "label_es": "Adjetivos", "units": ["u41"] },
+    "plchi": { "label_es": "Plurales en -chi y -che", "units": ["u128"] },
+    "tiempo": { "label_es": "Palabras del calendario", "units": ["u25"] },
+    "ciudad": { "label_es": "Palabras de la ciudad", "units": ["u24"] },
+    "tiendas": { "label_es": "Palabras de tiendas", "units": ["u47"] },
+    "ropa": { "label_es": "Palabras de ropa", "units": ["u31"] },
+    "casa": { "label_es": "Palabras de la casa", "units": ["u23"] },
+    "salir": { "label_es": "El verbo uscire", "units": ["u130"] },
+    "voc": { "label_es": "Otras palabras", "units": [] }
+  }
+}
