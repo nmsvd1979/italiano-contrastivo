@@ -92,7 +92,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       {adapted && (
         <section className="adapt" aria-label="Tu plan y tu resultado">
           {adapted.normal ? <p><b>Estás en el plan normal.</b> Tu resultado sigue guardado.</p>
-            : <p><b>Tu plan cambió por tu {adapted.exam ? "examen" : "prueba corta"}.</b> {[plan.first && `Hoy entra primero «${plan.first.unit.title}»`, rows.some((r) => r.id.startsWith("refuerzo-")) && "se suma una sesión de lo que más te falta"].filter(Boolean).join(", y ")}.</p>}
+            : <p><b>Tu plan cambió por tu {adapted.exam ? "examen" : "prueba corta"}.</b> {[plan.first && `Hoy toca la lección «${plan.first.unit.title}»`, rows.some((r) => r.id.startsWith("refuerzo-")) && "se suma una sesión de lo que más te falta"].filter(Boolean).join(", y ")}.</p>}
           <button type="button" onClick={adapted.toggle}>{adapted.normal ? "Usar mi resultado" : "Volver al plan normal"}</button>
         </section>
       )}
