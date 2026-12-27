@@ -3,7 +3,7 @@ import type { ContentPack } from "../content/load";
 import { audioKey, moduleProgressId } from "../state/modules";
 import { finishListening } from "../state/progress";
 import type { Store } from "../state/store";
-import type { ListenMode } from "../state/weekplan";
+import { type ListenMode, linkMinutes } from "../state/weekplan";
 import { FocusHead } from "./kit/FocusHead";
 import { isVideo, VideoRun } from "./VideoRun";
 
@@ -15,7 +15,7 @@ export const HOW: Record<ListenMode, { title: string; minutes: number; steps: st
   dictado: { title: "Reoír y dictado", minutes: 7, steps: ["Óyelo una vez sin texto.", "Elige dos frases, óyelas por partes y escríbelas.", "Compáralas con el texto y repite solo donde perdiste la palabra."] },
   repetir: { title: "Repetir encima del audio", minutes: 7, steps: ["Elige de 20 a 60 segundos que ya entiendas.", "Habla encima del audio, imitando el ritmo.", "Repítelo tres veces y corrige una sola cosa cada vez."] },
   reoir: { title: "Volver a oír", minutes: 7, steps: ["Óyelo sin texto.", "Fíjate en algo que antes se te escapó."] },
-  facil: { title: "Audio fácil", minutes: 15, steps: ["Óyelo mientras caminas o cocinas.", "Si es un pódcast, busca el episodio por su nombre.", "No hace falta entender cada palabra."] },
+  facil: { title: "Audio fácil", minutes: 15, steps: ["Óyelo mientras caminas o cocinas.", "Si es corto, óyelo dos veces.", "No hace falta entender cada palabra."] },
   cuento: { title: "Cuento con audio", minutes: 12, steps: ["Elige un cuento de nivel 1 o 2 si estás en A1, y de 3 o 4 si estás en A2.", "Óyelo y síguelo con la vista.", "No busques más de tres palabras."] },
 };
 const QUESTIONS = ["¿Quiénes hablan?", "¿Dónde están?", "¿Qué pasa o qué quieren?"];
@@ -27,7 +27,8 @@ export function ListeningScreen({ pack, store, moduleId, linkId, mode, back }: {
   const link = links && [...links.listen, ...links.video, ...links.again, ...links.help, ...(pack.links?.story ? [pack.links.story] : [])].find((l) => l.id === linkId);
   const module = (pack.course.modules ?? []).find((m) => m.id === moduleId);
   const how = HOW[mode];
-  const [minutes, setMinutes] = useState(how.minutes);
+  const planned = link ? linkMinutes(link, mode, how.minutes) : how.minutes;
+  const [minutes, setMinutes] = useState(planned);
   const [online, setOnline] = useState(() => navigator.onLine !== false);
   const [heard, setHeard] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -46,7 +47,7 @@ export function ListeningScreen({ pack, store, moduleId, linkId, mode, back }: {
     try { await finishListening(store, moduleId, linkId, mode, minutes, new Date()); window.location.hash = back; }
     catch { saving.current = false; setFailed(true); }
   };
-  const options = [...new Set([5, how.minutes, 10, 20])].sort((a, b) => a - b);
+  const options = [...new Set([5, planned, 10, 20])].sort((a, b) => a - b);
   return (
     <main className="focus">
       <FocusHead progress={0} exitHref={back} />

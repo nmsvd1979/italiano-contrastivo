@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { ContentPack, ListeningLink } from "../content/load";
 import { STEP_LABEL, stepsFor } from "../state/course";
 import { MODULE_STEP_LABEL, type ModuleNext, type ModuleView, hablaMissing, audioKey, linksHeard, salidaKey, salidaMissing, textosMissing } from "../state/modules";
+import { linkMinutes } from "../state/weekplan";
 import { KIND_LABEL, type SessionKind, STAGE_KIND } from "../state/kinds";
 import { lessonSeconds, moduleSeconds, stageSeconds, stepSeconds } from "../state/moduleTime";
 import { formatDuration, loadSamples, type Samples } from "../state/timing";
@@ -35,7 +36,7 @@ function Links({ links, module, mode, done, open }: { links: ListeningLink[]; mo
       {links.map((l) => (
         <li key={l.id}>
           {open ? <a href={`#/escucha/${module}/${l.id}/${mode}/modulo`}>{l.title}</a> : <span>{l.title}</span>}
-          <span className="mins">{done[audioKey(l.id)] ? (mode === "video" ? "Visto ✓" : "Oído ✓") : mode === "video" ? "Video" : "Pendiente"}</span>
+          <span className="mins">{done[audioKey(l.id)] ? (mode === "video" || l.yt ? "Visto ✓" : "Oído ✓") : `${l.yt ? "Video, " : ""}${linkMinutes(l, mode, mode === "video" ? 12 : 15)} min`}</span>
         </li>
       ))}
     </ul>
@@ -73,8 +74,8 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
   type Stage = { id: string; title: string; kind: SessionKind; icon?: IconName; /** Duración, a la derecha del título. */ time?: string; state: "done" | "current" | "todo"; href?: string; body: ReactNode };
   const stages: (Stage | null)[] = [
     { id: "entrada", title: MODULE_STEP_LABEL.entrada, kind: STAGE_KIND.entrada, state: stateOf("entrada"), href: core("entrada")!.open ? `#/modulo/${module.id}/entrada` : undefined, time: time("entrada"), body: <>{core("entrada")!.done && <small>Hecha. Puedes repetirla.</small>}{entry && <small lang="it">«{entry.title}»</small>}</> },
-    links ? { id: "escucha", title: "Escucha real", kind: "entender", time: "15 min cada uno", state: heard === links.listen.length ? "done" : "todo",   // «toca ahora» es uno solo: el paso del botón «Continuar»
-      body: <><small>{heard} de {links.listen.length} {links.listen.length === 1 ? "audio" : "audios"} · se abren en internet</small><Links links={links.listen} module={module.id} mode="nuevo" done={progress.done} open={!locked} /></> } : null,
+    links ? { id: "escucha", title: "Escucha real", kind: "entender", time: undefined, state: heard === links.listen.length ? "done" : "todo",   // «toca ahora» es uno solo: el paso del botón «Continuar»
+      body: <><small>{heard} de {links.listen.length} {links.listen.length === 1 ? "hecho" : "hechos"} · necesitan internet</small><Links links={links.listen} module={module.id} mode="nuevo" done={progress.done} open={!locked} /></> } : null,
     { id: "capsulas", title: MODULE_STEP_LABEL.capsulas, kind: STAGE_KIND.capsulas, state: stateOf("capsulas"), time: time("capsulas"), body: (
       <>
         <small>{view.units.length} {view.units.length === 1 ? "lección" : "lecciones"} · {capsulesDone} {capsulesDone === 1 ? "completa" : "completas"}{core("capsulas")!.done && capsulesDone < view.units.length ? " · aprobaste la prueba final sin hacerlas todas" : ""}</small>

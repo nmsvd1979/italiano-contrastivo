@@ -64,7 +64,7 @@ export function VideoRun({ link, mode, place, back, onDone }: { link: ListeningL
         <>
           <h1>{link.title}</h1>
           {ask ? <p>{link.look_es} Míralo dos veces si hace falta.</p> : <ol className="howto">{HOW[mode].steps.map((s) => <li key={s}>{s}</li>)}</ol>}
-          <p><small>Video de {link.source}, en YouTube, que puede mostrar un anuncio. {SUBS[link.subs]}</small></p>
+          <p><small>Video de {link.source}, en YouTube, que puede mostrar un anuncio. {SUBS[link.subs]}{ask && !questions.length ? " Nadie lo analizó antes de enlazarlo: si no entiendes nada tras dos vistas, déjalo." : ""}</small></p>
           <div className="actions-bottom"><button type="button" className="primary block" onClick={() => (questions.length ? setPhase("preguntas") : void save())}>{questions.length ? `Ya lo vi: ${questions.length} preguntas` : "Hecho"}</button></div>
         </>
       )}

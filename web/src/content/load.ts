@@ -132,7 +132,7 @@ export type StressWord = { it: string; es: string; right: [string, string, strin
 export type MinimalPair = { id: string; a: string; b: string; gloss_a: string; gloss_b: string; kind: string; clips: { voice: string; a: string; b: string }[] };
 export type Course = { version: number; levels: CourseLevel[]; modules?: CourseModule[]; units: Unit[]; planned: PlannedUnit[] };
 /** Un enlace externo de escucha o video. La app no copia el audio: solo abre la página. */
-export type ListeningLink = { id: string; title: string; url: string; source: string } & Partial<VideoInfo>;
+export type ListeningLink = { id: string; title: string; url: string; source: string; /** Lo que dura un episodio de pódcast, en minutos. */ min?: number } & Partial<VideoInfo>;
 export type VideoQuestion = { prompt_es: string; options: string[]; answer: number; /** Lo que se oye en el video y en qué segundo. */ it: string; at: number };
 /** Un video de YouTube que se ve dentro de la app: el tramo que sirve, qué palabras saber antes y qué se pregunta. Lo describió una IA que lo vio (`docs/videos-elegidos-2026-12-27.md`). */
 export type VideoInfo = {

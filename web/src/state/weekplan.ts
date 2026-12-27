@@ -100,7 +100,7 @@ export type WeekPlan = {
 const heard = (l: ListeningLink, p?: UnitProgress) => p?.done[audioKey(l.id)];
 /** Qué enlace toca: uno nuevo (el primero sin oír) o, para reoír, el último que oíste. */
 export function pickLink(links: ModuleLinks, p: UnitProgress | undefined, mode: ListenMode): { link: ListeningLink; mode: ListenMode } | null {
-  if (mode === "facil") return links.again[0] ? { link: links.again[0], mode } : null;
+  if (mode === "facil") { const link = links.again.find((l) => !heard(l, p)) ?? links.again[0]; return link ? { link, mode } : null; }
   const last = links.listen.filter((l) => heard(l, p)).sort((a, b) => heard(a, p)!.localeCompare(heard(b, p)!)).at(-1);
   if (mode === "dictado" || mode === "repetir" || mode === "reoir") return last ? { link: last, mode } : { link: links.listen[0], mode: "nuevo" };   // sin nada oído todavía, primero se oye
   if (mode === "video") {
@@ -109,6 +109,14 @@ export function pickLink(links: ModuleLinks, p: UnitProgress | undefined, mode: 
   }
   const fresh = links.listen.find((l) => !heard(l, p));
   return fresh ? { link: fresh, mode } : { link: last ?? links.listen[0], mode: "reoir" };
+}
+/** Minutos que toma un enlace según lo que se hace con él: un video, dos vistas más sus palabras y preguntas; un episodio corto, dos veces. Sin ese dato, los que propone la semana. */
+export function linkMinutes(l: ListeningLink, mode: ListenMode, planned: number): number {
+  const once = l.end !== undefined ? (l.end - (l.start ?? 0)) / 60 : l.min;
+  if (once === undefined) return planned;
+  if (mode === "nuevo" || mode === "segundo" || mode === "video") return Math.max(4, Math.ceil(2 * once + (l.words?.length ?? 0) * 0.2 + (l.questions?.length ?? 0) * 0.5));
+  if (mode === "facil") return Math.max(3, Math.ceil(once > 5 ? once : 2 * once));
+  return Math.min(planned, Math.max(4, Math.ceil(2 * once)));
 }
 const LISTEN_SUB: Record<ListenMode, (t: string) => string> = {
   nuevo: (t) => `«${t}» · sin texto primero`, segundo: (t) => `«${t}» · sin texto primero`, video: (t) => `«${t}» · con subtítulos en italiano`,
@@ -261,7 +269,7 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   };
   const listen = (mode: ListenMode, m: number): WeekRow[] => {
     const row = (link: ListeningLink, real: ListenMode, key: ListenMode): WeekRow =>
-      ({ id: `escucha-${mode}`, kind: "entender", label: real === "video" ? "Video" : mode === "facil" ? "Audio fácil" : mode === "cuento" ? "Cuento con audio" : "Escucha", subtitle: done.has(listenKey(key)) ? "Hecho hoy" : LISTEN_SUB[real](link.title), minutes: m,
+      ({ id: `escucha-${mode}`, kind: "entender", label: real === "video" || (link.yt && mode !== "facil") ? "Video" : mode === "facil" ? "Audio fácil" : mode === "cuento" ? "Cuento con audio" : "Escucha", subtitle: done.has(listenKey(key)) ? "Hecho hoy" : link.yt && (real === "nuevo" || real === "segundo" || real === "video") ? `«${link.title}» · con ${link.questions?.length ? "palabras y preguntas" : "una tarea"}` : LISTEN_SUB[real](link.title), minutes: linkMinutes(link, real, m),
         href: `#/escucha/${focus!.id}/${link.id}/${real}`, done: done.has(listenKey(key)) });
     if (!links) return [{ id: `escucha-${mode}`, kind: "entender", label: "Italiano real", subtitle: `${m} minutos de oír o leer italiano de verdad`, minutes: m, href: "#/real", done: done.has("externa") }];
     if (mode === "cuento") { const story = pack.links?.story; return story ? [row(story, "cuento", "cuento")] : []; }
@@ -326,16 +334,18 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   let rows: WeekRow[];
   if (minutes === 15) rows = [...(exam.length ? exam : rep.length && !placed ? rep : lesson(8)), ...listen("reoir", 7)];
   else {
-    const lessonMin = shape.lesson ? shape.lesson + extra : 0;
     // Antes de terminar la primera lección, la lección va primero: abrir la app y encontrar un audio real sin texto como primer paso
     // desanima a quien aún no sabe decir «ciao» (ronda 0 del loop, grave 5). Después el orden es el del plan: oír y luego estudiar.
-    const heard = shape.listen ? listen(...shape.listen) : [], lessonRows = lessonMin ? lesson(lessonMin) : exam;
+    const heard = shape.listen ? listen(...shape.listen) : [];
+    const easy = minutes === 75 ? listen("facil", 15) : [];
+    const spare = (shape.listen && heard.length ? shape.listen[1] - heard[0].minutes : 0) + (easy.length ? 15 - easy[0].minutes : 0);   // lo que el video no usa (o usa de más) también va a la lección
+    const lessonMin = shape.lesson ? Math.max(8, shape.lesson + extra + spare) : 0, lessonRows = lessonMin ? lesson(lessonMin) : exam;
     rows = [...(placed ? [...lessonRows, ...rep, ...heard] : start ? [...rep, ...lessonRows, ...heard] : [...(shape.review ? rep : []), ...heard, ...lessonRows]), ...shape.use.flatMap(([u, m]) => useRow(u, u === "ia" && minutes === 75 ? m + 15 : m))];
     if (minutes === 75) {
-      if (shape === WEEK_SHAPE[6]) rows = [...rep, ...rows, ...(exam.length ? [] : lesson(22 + extra))];
+      if (shape === WEEK_SHAPE[6]) rows = [...rep, ...rows, ...(exam.length ? [] : lesson(22 + extra + spare))];
       else if (!start && !shape.use.some(([u]) => u === "ia")) rows.push(...useRow("ia", 15));
-      else if (start) rows = [...(placed ? [...lesson(37 + extra), ...rep] : [...rep, ...lesson(37 + extra)]), ...listen("nuevo", 15)];
-      rows.push(...listen("facil", 15));
+      else if (start) rows = [...(placed ? [...lesson(37 + extra + spare), ...rep] : [...rep, ...lesson(37 + extra + spare)]), ...listen("nuevo", 15)];
+      rows.push(...easy);
     }
   }
   // El día del examen, lo demás solo entra si cabe en el tiempo elegido.
