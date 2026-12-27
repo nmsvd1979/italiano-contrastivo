@@ -10,7 +10,7 @@ Registro de avances. Lo más reciente arriba.
 **Hecho:** `moduleTime.ts` calcula los minutos según el contenido; el plan abre lo siguiente si queda hueco, el día del examen no suma lo que no cabe y una frase explica toda diferencia de más de 3 min. Seis tipos de sesión con color e icono propios (`kinds.ts`, `Sessions.tsx`), barra de reparto del tiempo y minutos en pasos, lecciones, textos y prácticas habladas. Guía en `DESIGN.md`.
 **Comprobado:** simulación de 1.806 planes (un tercio de los módulos): con 45 min suman de 33 a 48 (domingo, 30) y no queda diferencia sin explicar. Web 4.175 pasan, raíz 29, Python 2.006; tipos y compilación. Capturas a 390 px claro y 320 px oscuro. Alumno simulado: módulos 1 y 2, 0 fallos.
 **Sin comprobar:** iPhone. Los ritmos (lectura, juegos de rol, escritura) son criterio propio, no medidos; solo los de los ejercicios se ajustan al uso.
-**Siguiente paso:** que el usuario vea las capturas y autorice publicar.
+**Publicado** con permiso del usuario (c5a3456e); Camino comprobado en línea, sin errores. **Siguiente paso:** que el usuario la pruebe en su iPhone.
 
 ## 2026-12-26 (103) — Rediseño «La calle al atardecer»: app rediseñada entera (publicado)
 **Diseño:** aprobado por el usuario sobre maqueta; guía en `DESIGN.md`. Cada módulo es una casa y cada lección, una ventana que se enciende al terminarla.
