@@ -87,7 +87,7 @@ Cada página se abrió con un navegador automático en tamaño iPhone 13. «Anun
 | Biblioteca: Super Easy Italian (Easy Languages) | [super-easy-italian](https://www.easy-languages.org/easy-italian) | 200 | 0 | 139 | Queda en la Biblioteca |
 
 ## Videos de YouTube ya enlazados
-De los 32 comprobados uno por uno el 2026-12-26, 31 permiten verse dentro de otra página. El de Loescher (`a2m02-v1`, `Qj3_pHX_qrM`) pidió iniciar sesión: sale. ALMA «Italiano in pratica» trae subtítulos en italiano propios; L-Pack no trae ninguno; el resto, automáticos.
+De los 31 comprobados uno por uno el 2026-12-26, 30 permiten verse dentro de otra página. El de Loescher (`a2m02-v1`, `Qj3_pHX_qrM`) pidió iniciar sesión: sale. ALMA «Italiano in pratica» trae subtítulos en italiano propios; L-Pack no trae ninguno; el resto, automáticos.
 
 ## Decisión pendiente
 Los reemplazos se eligen en la tarea 2 del plan `planes/2026-12-26-desde-cero-y-materiales.md`.
