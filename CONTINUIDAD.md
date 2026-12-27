@@ -4,7 +4,7 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
-## 2026-12-26 (104) — Sesiones que se distinguen y tiempos que cuadran (sin publicar)
+## 2026-12-26 (104) — Sesiones que se distinguen y tiempos que cuadran (publicado)
 **Pedido:** que se note cuál sesión es cuál y que los tiempos coincidan o se explique por qué no.
 **Causa:** las etapas del módulo tenían una duración fija (6 min de textos hubiera 2 o 7), y el plan no llenaba el hueco. Con 45 min elegidos, el plan iba de 26 a 90.
 **Hecho:** `moduleTime.ts` calcula los minutos según el contenido; el plan abre lo siguiente si queda hueco, el día del examen no suma lo que no cabe y una frase explica toda diferencia de más de 3 min. Seis tipos de sesión con color e icono propios (`kinds.ts`, `Sessions.tsx`), barra de reparto del tiempo y minutos en pasos, lecciones, textos y prácticas habladas. Guía en `DESIGN.md`.

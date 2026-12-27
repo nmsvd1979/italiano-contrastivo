@@ -1,6 +1,6 @@
 # Plan: contenido A1–A2 de punta a punta y rediseño completo
 Estado: activo
-Última actualización: 2026-12-26 15:15
+Última actualización: 2026-12-26 22:45
 Objetivo: comprobar que A1 y A2 se pueden estudiar de cero al examen con contenido correcto, y rediseñar la app para que oriente, se lea bien y dé ganas de volver.
 Terminado cuando: las tareas 1 a 14 están «hecha», la 15 está publicada con permiso del usuario, y pasan `npm test`, `npm run typecheck` y `npm --prefix web run build`.
 Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-26).
@@ -42,7 +42,7 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 | 12 | Lectura, diálogos y escucha | ReadingStep, ListeningScreen | 9 | no | pruebas y capturas | hecha | Web 4.170 pruebas y capturas a 375 y 320 px · 49b81ad2 |
 | 13 | Practicar, Progreso, repaso, examen, pareja y ajustes | web/src/ui/ | 10, 11 | no | pruebas y capturas | hecha | Web 4.170 pruebas y capturas a 375 y 320 px · 49b81ad2 |
 | 14 | Revisión completa y arreglos | web/src/ | 10 a 13 | no | recorrido real, `recorrer.py --jugar` en claro, oscuro y 320 px, copia antigua, orientación | hecha | 1.781 pantallas medidas en claro a 375 px y en oscuro a 320 px: quedaban 2 listas de 43 px y una tabla ancha, corregidas. Copia antigua restaurada sin pérdida. Orientación con tres lectores IA: aclaradas luces, plan por partes, cuentas y vuelta. Recorrido hasta el examen A2 y 1.262 pantallas contestando ejercicios: sin fallos |
-| 15 | Publicación y prueba en iPhone | - | 14 | no | permiso; comprobación en línea; iPhone, el usuario | hecha, sin probar | Publicada con permiso del usuario (4b0234a2) y comprobada en línea; falta su prueba en el iPhone |
+| 15 | Publicación y prueba en iPhone | - | 14 | no | permiso; comprobación en línea; iPhone, el usuario | hecha, sin probar | Publicada con permiso del usuario (4b0234a2 y c5a3456e) y comprobada en línea; falta su prueba en el iPhone |
 
 ## Registro
 - 2026-12-26 11:34 · El usuario aprueba el plan. Se empieza por las tareas 1, 2 y 3. Commit de partida a1480cc5.
@@ -56,3 +56,4 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 - 2026-12-26 18:14 · Tarea 14 hecha. Todo listo en local; espera permiso para publicar.
 - 2026-12-26 18:36 · El usuario autoriza publicar. En línea 4b0234a2: contenido idéntico al compilado, 5 pantallas sin errores. Falta el iPhone.
 - 2026-12-26 20:55 · El usuario pidió sesiones que se distingan y tiempos que cuadren: hecho y probado en local (entrada 104 de `CONTINUIDAD.md`); falta su visto bueno para publicar.
+- 2026-12-26 22:45 · El usuario autoriza publicar las sesiones y tiempos nuevos. En línea c5a3456e; Camino abre sin errores con los cambios a la vista. Falta el iPhone.
